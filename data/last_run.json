@@ -1,13 +1,7 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [
-  [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 194.64 < 20 EMA 194.92"
-  ]
- ],
+ "to_dt": [],
  "to_sp": [],
  "removed": [],
  "unchecked": [],
@@ -125,11 +119,6 @@
    "SONA",
    "Sonaselection India",
    "close 123.6 vs 20 EMA 115.61 → SP"
-  ],
-  [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 194.64 vs 20 EMA 194.92 → DT"
   ],
   [
    "TAMBOLIIN",
@@ -262,6 +251,11 @@
    "close 157.44 vs 20 EMA 164.56"
   ],
   [
+   "SWASTIKAIN",
+   "Swastika Infra",
+   "close 194.64 vs 20 EMA 194.92"
+  ],
+  [
    "TAALTECH",
    "TAAL Tech Ltd",
    "close 838.55 vs 20 EMA 893.62"
@@ -293,19 +287,19 @@
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 0,
-  "52W High": 0,
+  "TTM Profit > 30%": 8,
+  "52W High": 11,
   "Daily Volume Scan": 0,
   "Weekly Volume Scan": 0,
   "Ready after 6 Months": 0,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 0,
- "already_listed": 0,
+ "email_total": 11,
+ "already_listed": 11,
  "price_date": "27 Nov 2026",
  "monthly_pass": 0,
  "mode": "auto",
  "monthly_done": false,
- "run_at": "28 Nov 2026, 02:31 PM IST"
+ "run_at": "29 Nov 2026, 02:27 PM IST"
 }
