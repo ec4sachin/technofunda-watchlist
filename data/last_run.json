@@ -1,73 +1,12 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [
-  [
-   "542669",
-   "BMW Industries",
-   "close 49.62 < 200 EMA 49.87"
-  ],
+ "to_dt": [],
+ "to_sp": [
   [
    "544695",
    "Msafe Equipments",
-   "close 223.1 < 200 EMA 223.98"
-  ],
-  [
-   "ADISOFT",
-   "Adisoft Technol.",
-   "close 266.5 < 20 EMA 271"
-  ],
-  [
-   "HEXAGON",
-   "Hexagon Nutri.",
-   "close 59.31 < 20 EMA 60.56"
-  ],
-  [
-   "KANOHAR",
-   "Kanohar Elect.",
-   "close 1013.3 < 20 EMA 1019.04"
-  ],
-  [
-   "LTFOODS",
-   "L T Foods Ltd",
-   "close 407.3 < 200 EMA 408.67"
-  ],
-  [
-   "RBZJEWEL",
-   "RBZ Jewellers Lt",
-   "close 156.3 < 200 EMA 156.96"
-  ],
-  [
-   "MTARTECH",
-   "MTAR Technologies",
-   "close 5873 < 200 EMA 5883.07"
-  ]
- ],
- "to_sp": [
-  [
-   "544406",
-   "Unified Data",
-   "close 406.95 > 200 EMA 406.68"
-  ],
-  [
-   "544735",
-   "Novus Loyalty",
-   "close 189.75 > 20 EMA 181.08"
-  ],
-  [
-   "APOLLOPIPE",
-   "Apollo Pipes Ltd",
-   "close 486.65 > 200 EMA 484.43"
-  ],
-  [
-   "HUHTAMAKI",
-   "Huhtamaki India",
-   "close 223.92 > 200 EMA 223.86"
-  ],
-  [
-   "SEAMECLTD",
-   "SEAMEC Ltd",
-   "close 1501.3 > 200 EMA 1478.74"
+   "close 226.4 > 200 EMA 224.02"
   ]
  ],
  "removed": [],
@@ -77,14 +16,9 @@
  "warnings": [],
  "first_marked": [
   [
-   "MTARTECH",
-   "MTAR Technologies",
-   "9.9/11"
-  ],
-  [
-   "RAYMOND",
-   "Raymond Ltd",
-   "9.4/11"
+   "544844",
+   "Poojaa Precision Engg. Ltd",
+   "7.2/11 (was 6.6/11)"
   ]
  ],
  "new_listing": [
@@ -94,9 +28,14 @@
    "close 363 vs 20 EMA 330.61 → SP"
   ],
   [
+   "544735",
+   "Novus Loyalty",
+   "close 188.85 vs 20 EMA 180.99 → SP"
+  ],
+  [
    "544740",
    "TIPCO Engineering",
-   "close 431 vs 20 EMA 357.83 → SP"
+   "close 429.55 vs 20 EMA 357.69 → SP"
   ],
   [
    "544765",
@@ -111,17 +50,12 @@
   [
    "544844",
    "Poojaa Precision Engg. Ltd",
-   "close 1041 vs 20 EMA 940.78 → SP"
+   "close 1038.6 vs 20 EMA 940.56 → SP"
   ],
   [
    "544980",
    "SJP Ultrasonics",
-   "close 100 vs 20 EMA 94.45 → SP"
-  ],
-  [
-   "ADISOFT",
-   "Adisoft Technol.",
-   "close 266.5 vs 20 EMA 271 → DT"
+   "close 99.5 vs 20 EMA 94.4 → SP"
   ],
   [
    "AEROPLANE",
@@ -152,16 +86,6 @@
    "HALDYNGL",
    "Haldyn Glass",
    "close 154.51 vs 20 EMA 141.41 → SP"
-  ],
-  [
-   "HEXAGON",
-   "Hexagon Nutri.",
-   "close 59.31 vs 20 EMA 60.56 → DT"
-  ],
-  [
-   "KANOHAR",
-   "Kanohar Elect.",
-   "close 1013.3 vs 20 EMA 1019.04 → DT"
   ],
   [
    "MARSONS",
@@ -199,11 +123,6 @@
    "close 127.77 vs 20 EMA 116.78 → SP"
   ],
   [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 342.3 vs 20 EMA 321.12 → SP"
-  ],
-  [
    "TECHNOCRAF",
    "Technocraft Ven.",
    "close 508.3 vs 20 EMA 495.85 → SP"
@@ -234,29 +153,24 @@
    "close 181 vs 20 EMA 208.14"
   ],
   [
-   "544735",
-   "Novus Loyalty",
-   "close 189.75 vs 20 EMA 181.08"
-  ],
-  [
    "544746",
    "Safety Controls & Devices Ltd",
-   "close 69.06 vs 20 EMA 71.72"
+   "close 69.63 vs 20 EMA 71.78"
   ],
   [
    "544755",
    "Recode Studios",
-   "close 300 vs 20 EMA 361.7"
+   "close 303.75 vs 20 EMA 362.06"
   ],
   [
    "544773",
    "Merritronix",
-   "close 390 vs 20 EMA 397.88"
+   "close 390.05 vs 20 EMA 397.88"
   ],
   [
    "544774",
    "SMR Jewels",
-   "close 83.89 vs 20 EMA 87.41"
+   "close 82.45 vs 20 EMA 87.27"
   ],
   [
    "544809",
@@ -272,6 +186,11 @@
    "ACETEC",
    "Acetech E-Commerce",
    "close 130 vs 20 EMA 137.55"
+  ],
+  [
+   "ADISOFT",
+   "Adisoft Technol.",
+   "close 266.5 vs 20 EMA 271"
   ],
   [
    "ANAWIL",
@@ -304,9 +223,19 @@
    "close 54.21 vs 20 EMA 56.5"
   ],
   [
+   "HEXAGON",
+   "Hexagon Nutri.",
+   "close 59.31 vs 20 EMA 60.56"
+  ],
+  [
    "JSIPL",
    "Jindal Supreme",
    "close 159.8 vs 20 EMA 161.46"
+  ],
+  [
+   "KANOHAR",
+   "Kanohar Elect.",
+   "close 1013.3 vs 20 EMA 1019.04"
   ],
   [
    "KHAZANCHI",
@@ -379,5 +308,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "30 Nov 2026, 04:04 PM IST"
+ "run_at": "30 Nov 2026, 04:53 PM IST"
 }
