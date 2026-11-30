@@ -23,14 +23,15 @@ def fake(code, *a, **k):
 
 
 def test():
-    assert CFG["monthly_min_profit_growth"] == 20 and CFG["new_stock_min_profit_growth"] == 20 and CFG["profit_growth_qtr_exception"] == 35
+    assert CFG["monthly_min_profit_growth"] == 25 and CFG["new_stock_min_profit_growth"] == 20 and CFG["profit_growth_qtr_exception"] == 30
     storage.DATA = tempfile.mkdtemp()
     real = (fx.fetch_metrics, fx.score, fx.passes, fx.completeness, emails.fetch_alert_stocks)
     fx.fetch_metrics, fx.completeness = fake, (lambda m: 10)
     fx.score = lambda m, c, **k: (6, 10, [])
     fx.passes = lambda *a: True
     try:
-        cfg = dict(CFG, monthly_min_rs=0, monthly_min_rs3=0, new_stock_min_rs=0, new_stock_min_rs3=0)
+        cfg = dict(CFG, monthly_min_rs=0, monthly_min_rs3=0, new_stock_min_rs=0, new_stock_min_rs3=0,
+                   monthly_min_profit_growth=20, profit_growth_qtr_exception=35)   # the levels this test was written for
         sp = {c: {"symbol": c, "name": c, "consolidated": "yes"} for c in ("FAST", "SLOW", "NONE", "QTR")}
         dt = {c: {"symbol": c, "name": c, "consolidated": "yes"} for c in ("EDGE", "FALL", "Q35")}
         rep = {"removed": [], "unchecked": [], "monthly_pass": 0}

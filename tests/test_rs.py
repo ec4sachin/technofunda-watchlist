@@ -219,11 +219,13 @@ def test_monthly_and_preview():
         rep = {"removed": [], "unchecked": [], "monthly_pass": 0}
         hist = []
         main.monthly(sp, dt, cfg, "2026-12-01", rep, hist, {}, charts=charts)
-        assert set(sp) == {"S_STRONG", "S_NODATA"} and set(dt) == {"D_NEW"}, (sp.keys(), dt.keys())
+        assert set(sp) == {"S_STRONG", "S_NODATA"} and set(dt) == {"D_NEW", "S_WEAK"}, (sp.keys(), dt.keys())
         why = {s_: w for s_, _, w in rep["removed"]}
-        assert "need above 80" in why["S_WEAK"] and "3-month RS 40" in why["D_WEAK"] and "marks" in why["S_LOWMARKS"]
+        assert "3-month RS 40" in why["D_WEAK"] and "marks" in why["S_LOWMARKS"] and "S_WEAK" not in why
+        # 30 Nov 2026: weak RS in SP moves the stock to DT (flagged), not removed
+        assert dt["S_WEAK"]["rs_dt"] == "2026-12-01" and "need above 80" in rep["rs_to_dt"][0][2]
         assert used_chart["S_STRONG"] is charts["S_STRONG"]                # today's prices reused, not downloaded again
-        assert rep["unchecked"][0][0] == "S_NODATA" and rep["monthly_pass"] == 3
+        assert rep["unchecked"][0][0] == "S_NODATA" and rep["monthly_pass"] == 4
         # DT left out of the RS check
         sp, dt = lists()
         rep = {"removed": [], "unchecked": [], "monthly_pass": 0}

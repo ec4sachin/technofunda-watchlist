@@ -293,6 +293,8 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
                                           (f" vs {short} EMA {ema:g}" if ema is not None else " (too new for any EMA)")))
         if ema is None:
             continue
+        if dt[sym].get("rs_dt"):   # moved to DT for weak 3-month RS: waits for a monthly review with RS above 80 (30 Nov 2026)
+            continue
         if settings.get("move_dt_back_to_sp", True) and close > ema and not any(sym == x[0] for x in report["to_dt"]):
             sp[sym] = dt.pop(sym)
             report["to_sp"].append((sym, sp[sym]["name"], f"close {close:g} > {basis} EMA {ema:g}"))
@@ -517,8 +519,12 @@ def monthly(sp, dt, rules_cfg, today, report, history, snaps, charts=None):
         cats = storage.load_json("catalysts.json", {}) or {}   # Claude's notes incl. management guidance
     except Exception:
         cats = {}
+    moved = set()
     for list_name, items in (("SP", sp), ("DT", dt)):
         for sym in list(items):
+            if sym in moved:
+                continue        # moved SP -> DT a moment ago (weak RS): already checked
+            moved.add(sym)
             row = items[sym]
             m = fx.fetch_metrics(sym, row.get("consolidated", "yes") != "no")
             if m and fx.completeness(m) < 3:
@@ -549,13 +555,24 @@ def monthly(sp, dt, rules_cfg, today, report, history, snaps, charts=None):
                 reason = f"marks {mk} OK, but {slow}"
             elif _low_guidance(sym, snaps[sym], rules_cfg, "monthly_min_revenue_guidance", cats):   # rule of 13 Nov 2026
                 reason = f"marks {mk} OK, but " + _low_guidance(sym, snaps[sym], rules_cfg, "monthly_min_revenue_guidance", cats)
-            elif (min_rs or min_rs3) and list_name in rs_in:   # RS (12-month and 3-month) must be above the levels
+            elif (min_rs or min_rs3) and (list_name in rs_in or row.get("rs_dt")):   # RS (12-month and 3-month) must be above the levels
                 try:
                     status, _, note = rs.check(sym, m, min_rs, chart=(charts or {}).get(sym), min_rs3=min_rs3)
                 except Exception as e_:
                     status, note = "retry", f"RS check failed: {e_}"
-                if status == "fail":
-                    reason = f"marks {mk} OK, but {note}"
+                if status == "fail" and list_name == "SP":   # 30 Nov 2026: weak RS moves the stock to DT (not removed)
+                    row["rs_dt"] = today
+                    dt[sym] = items.pop(sym)
+                    report["monthly_pass"] += 1
+                    report.setdefault("rs_to_dt", []).append((sym, row["name"], f"marks {mk} OK, but {note}"))
+                    history.append({"date": today, "symbol": sym, "name": row["name"], "action": "SP -> DT",
+                                    "reason": f"3-month RS too low: {note}"})
+                    continue
+                if status == "fail" and not (row.get("rs_dt") and list_name not in rs_in):
+                    reason = f"marks {mk} OK, but {note}"     # a DT stock in an RS-checked DT list is removed (as before)
+                elif status == "pass" and row.get("rs_dt"):   # RS strong again: may go back to SP when above the 200 EMA
+                    row["rs_dt"] = ""
+                    report.setdefault("rs_ok_again", []).append((sym, row["name"], note))
                 elif status == "retry":
                     rs_skip += 1   # RS not known today: never removed for that
                     report["unchecked"].append((sym, row["name"], f"{list_name}: {note} — kept"))
@@ -793,7 +810,9 @@ def build_message(r, sp, dt, today_label, dashboard_url=""):
     block("🔼 <b>Moved DT → SP</b> (back above 200 EMA / 20 EMA)", r["to_sp"])
     if r.get("monthly_done"):
         L += ["", f"🗓 <b>Monthly fundamental review</b>: {r['monthly_pass']} passed, {len(r['removed'])} removed"]
-        block("❌ <b>Removed</b> (below monthly pass marks, TTM profit growth below 20%, or Relative Strength too low)", r["removed"])
+        block("❌ <b>Removed</b> (below monthly pass marks, TTM profit growth below 25%, or revenue guidance below 20%)", r["removed"])
+        block("🔻 <b>Moved SP → DT for weak 3-month RS</b> (stay in DT until a later monthly review finds RS above 80)", r.get("rs_to_dt") or [])
+        block("✅ <b>3-month RS strong again</b> (can go back to SP when above the 200 EMA)", r.get("rs_ok_again") or [])
     block("🆕 <b>Marks updated</b> (added by hand, or data was missing before)", r["first_marked"])
     block("⚠️ <b>Could not check</b>", r["unchecked"])
     if r["new_listing"]:
