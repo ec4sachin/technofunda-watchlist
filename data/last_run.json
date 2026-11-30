@@ -1,20 +1,8 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [
-  [
-   "544406",
-   "Unified Data",
-   "close 403.35 < 200 EMA 406.64"
-  ]
- ],
- "to_sp": [
-  [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 198.58 > 20 EMA 195.28"
-  ]
- ],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -65,7 +53,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 463.8 vs 20 EMA 444.07 → SP"
+   "close 463.8 (too new for any EMA)"
   ],
   [
    "BPLPHARMA",
@@ -115,12 +103,17 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 524.05 vs 20 EMA 522.83 → SP"
+   "close 524.05 (too new for any EMA)"
   ],
   [
    "SONA",
    "Sonaselection India",
    "close 127.77 vs 20 EMA 116.78 → SP"
+  ],
+  [
+   "SWASTIKAIN",
+   "Swastika Infra",
+   "close 198.58 (too new for any EMA)"
   ],
   [
    "TAMBOLIIN",
@@ -263,11 +256,6 @@
    "close 162.43 vs 20 EMA 164.36"
   ],
   [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 198.58 vs 20 EMA 195.28"
-  ],
-  [
    "TAALTECH",
    "TAAL Tech Ltd",
    "close 829.5 vs 20 EMA 887.51"
@@ -313,5 +301,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "30 Nov 2026, 05:28 PM IST"
+ "run_at": "30 Nov 2026, 08:36 PM IST"
 }
