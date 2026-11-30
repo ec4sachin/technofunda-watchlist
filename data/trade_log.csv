@@ -91,3 +91,7 @@ date,strategy,mode,action,symbol,name,qty,price,value,reason,pnl,pnl_pct,hold_da
 2026-11-26,Swing Strategy,paper,BUY,ZOTA,Zota Health Care Ltd,94,1344.31,126365.14,"Breakout above ₹1331 + 1% (stop ₹1263.65, target ₹1613.17)",,,,swing-ZOTA-2026-11-26
 2026-11-27,Swing Strategy,paper,SELL,544529,Aptus Pharma,273,489.7,133688.1,"Time stop (10 days, under +3%)",3223.77,2.89,16,swing-544529-2026-11-11
 2026-11-27,Swing Strategy,paper,BUY,MEGAFLEX,Mega Flex Plast.,641,198.5,127238.5,"Breakout above ₹190 + 1% (stop ₹186.59, target ₹238.2)",,,,swing-MEGAFLEX-2026-11-27
+2026-11-30,Swing Strategy,paper,BUY,PANACHE,Panache Digilife,76,852.05,64755.8,"Add-on (half size) · Breakout above ₹836 + 1% (stop ₹800.93, target ₹1022.46)",,,,swing-PANACHE-2026-11-30-add1
+2026-11-30,Positional Trading,paper,BUY,PANACHE,Panache Digilife,70,852.05,59643.5,"Add-on (half size) · Breakout above ₹836 + 1% (stop ₹800.93, target ₹1107.66)",,,,positional-PANACHE-2026-11-30-add1
+2026-11-30,Smart Switch,paper,BUY,PANACHE,Panache Digilife,70,852.05,59643.5,"Add-on (half size) · Breakout above ₹836 + 1% (stop ₹800.93, target ₹1107.66) · Smallcap 100 19,481 above EMA 50 19,232 → Positional exits",,,,switch-PANACHE-2026-11-30-add1
+2026-11-30,Smart Switch · Growth list,paper,BUY,PANACHE,Panache Digilife,46,852.05,39194.3,"Add-on (half size) · Breakout above ₹836 + 0.5% (stop ₹800.93, target ₹1107.66) · Smallcap 100 19,481 above EMA 50 19,232 → Positional exits",,,,growth_switch-PANACHE-2026-11-30-add1
