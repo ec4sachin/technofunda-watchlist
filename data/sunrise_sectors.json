@@ -1,66 +1,180 @@
 {
  "as_of": "2026-11-30",
- "how": "Top 10 Indian sunrise sectors, ranked by Claude on 4 things: (1) how long the business can keep growing (decades of runway), (2) expected growth of the industry, (3) money flow from FIIs, DIIs (mutual funds, insurers) and HNI / PMS funds, (4) government policy support. Score = 11 − rank (rank 1 = 10/10 … rank 10 = 1/10). A sub-sector outside the top 10 scores 0/10. Reviewed every 6 months.",
+ "how": "All 29 sector themes of your list, ranked by Claude on 4 things: (1) how many years the business can keep growing, (2) expected industry growth, (3) money flow from FIIs, DIIs (mutual funds, insurers) and HNI / PMS funds, (4) government policy support. Score = 10 × (29+1 − rank) ÷ 29: rank 1 = 10/10, rank 29 = 0.3/10. A stock is placed by what it really sells (company check) when that differs from its sub-sector name. Reviewed every 6 months.",
  "sectors": [
   {
    "rank": 1,
-   "score": 10,
+   "score": 10.0,
    "name": "Power & energy transition",
    "why": "Transmission & distribution equipment, renewables, storage. Power demand from AI data centres, EVs and factories; grid capex runs for decades; top pick of FIIs, DIIs and PMS funds."
   },
   {
    "rank": 2,
-   "score": 9,
+   "score": 9.7,
    "name": "Electronics & semiconductors",
    "why": "EMS, components and chips under PLI / component schemes; import substitution + exports (China+1); one of the fastest-growing manufacturing areas."
   },
   {
    "rank": 3,
-   "score": 8,
+   "score": 9.3,
    "name": "Defence & aerospace",
    "why": "Indigenisation rules, rising defence budget and exports, global aerospace supply-chain shift; long order books give visibility for many years."
   },
   {
    "rank": 4,
-   "score": 7,
+   "score": 9.0,
    "name": "Data centres, cloud & AI",
    "why": "India's data-centre capacity is set to multiply; tax holiday to 2047 for cloud providers; AI, SaaS and cybersecurity spending grows with it."
   },
   {
    "rank": 5,
-   "score": 6,
+   "score": 8.6,
    "name": "Healthcare – hospitals, devices, CDMO & diagnostics",
    "why": "Ageing population, insurance spread and global outsourcing (BioSecure, complex injectables); healthcare led market returns in 2026 and drew FII money."
   },
   {
    "rank": 6,
-   "score": 5,
+   "score": 8.3,
    "name": "Capital markets & fintech (financialisation)",
    "why": "Savings moving from gold/property to shares and funds: record SIP inflows, more demat accounts, digital payments and lending."
   },
   {
    "rank": 7,
-   "score": 4,
+   "score": 7.9,
    "name": "Railways, metro & modern logistics",
    "why": "Freight corridors, Vande Bharat / Kavach, metros, ports and Grade-A warehousing: steady government capex plus private logistics growth."
   },
   {
    "rank": 8,
-   "score": 3,
+   "score": 7.6,
    "name": "EV & clean mobility",
    "why": "Electric two/three-wheelers, EV fleets and charging; long runway as EV share is still small; policy and global auto shift support."
   },
   {
    "rank": 9,
-   "score": 2,
+   "score": 7.2,
    "name": "Premium consumption & organised retail",
    "why": "Rising incomes move buyers from unbranded to branded: organised jewellery, QSR, hotels, fashion, beauty, e-commerce; strong domestic fund buying in consumer discretionary."
   },
   {
    "rank": 10,
-   "score": 1,
+   "score": 6.9,
    "name": "Recycling, water & circular economy",
    "why": "E-waste / battery / metal recycling rules (EPR), water & wastewater treatment, refurbished goods: young industries with policy push and long runway."
+  },
+  {
+   "rank": 11,
+   "score": 6.6,
+   "name": "Specialty chemicals (China+1)",
+   "why": "Global buyers moving supply from China to India; long runway but 2025-26 hit by Chinese price dumping, so growth is uneven."
+  },
+  {
+   "rank": 12,
+   "score": 6.2,
+   "name": "Capital goods & factory automation",
+   "why": "Factory capex, PLI plants and automation need machines, pumps, tools and components; mutual funds overweight capital goods; cyclical but long runway."
+  },
+  {
+   "rank": 13,
+   "score": 5.9,
+   "name": "Pharma – generics, APIs & nutrition",
+   "why": "Steady long-term demand and export strength; mature compared with CDMO/devices, US price pressure limits growth."
+  },
+  {
+   "rank": 14,
+   "score": 5.5,
+   "name": "Infrastructure construction & building materials",
+   "why": "Big government capex on roads, water, housing; but low margins, payment delays and tender competition."
+  },
+  {
+   "rank": 15,
+   "score": 5.2,
+   "name": "Banking & lending",
+   "why": "Credit growth follows GDP for decades and FIIs hold the most money here, but it is a mature, rate-cycle business."
+  },
+  {
+   "rank": 16,
+   "score": 4.8,
+   "name": "Auto components",
+   "why": "Exports to global carmakers and premium vehicles help; growth tied to the auto cycle; EV shift is a risk for engine parts."
+  },
+  {
+   "rank": 17,
+   "score": 4.5,
+   "name": "IT services & digital services",
+   "why": "Large and stable, but AI is cutting classic IT-services growth; FII holding in tech at record low."
+  },
+  {
+   "rank": 18,
+   "score": 4.1,
+   "name": "Packaged food & FMCG brands",
+   "why": "Very long life and defensive, DIIs like it, but growth is single-digit to low-teens."
+  },
+  {
+   "rank": 19,
+   "score": 3.8,
+   "name": "Consumer durables & electronics retail",
+   "why": "Rising incomes lift appliance and phone buying; competitive, thin margins in distribution."
+  },
+  {
+   "rank": 20,
+   "score": 3.4,
+   "name": "Business services, testing & entertainment",
+   "why": "Outsourced services and testing labs grow with formal economy; small, fragmented markets."
+  },
+  {
+   "rank": 21,
+   "score": 3.1,
+   "name": "Real estate",
+   "why": "Housing upcycle and urbanisation, but highly cyclical and rate-sensitive."
+  },
+  {
+   "rank": 22,
+   "score": 2.8,
+   "name": "Agri inputs & fertilisers",
+   "why": "Food security keeps demand steady; subsidy and monsoon dependent, slow growth."
+  },
+  {
+   "rank": 23,
+   "score": 2.4,
+   "name": "Packaging & plastics",
+   "why": "Grows with consumption and exports; commodity-like pricing, raw-material swings."
+  },
+  {
+   "rank": 24,
+   "score": 2.1,
+   "name": "Trucking & road transport",
+   "why": "Grows with GDP; fragmented and low margins."
+  },
+  {
+   "rank": 25,
+   "score": 1.7,
+   "name": "Gold jewellery manufacturing",
+   "why": "Driven by gold price and wedding demand; thin margins, working-capital heavy (organised retail is in rank 9)."
+  },
+  {
+   "rank": 26,
+   "score": 1.4,
+   "name": "Oil & gas",
+   "why": "Energy demand stays, but the long-term shift to clean energy and price swings limit it; FIIs adding only selectively."
+  },
+  {
+   "rank": 27,
+   "score": 1.0,
+   "name": "Commodity chemicals & dyes",
+   "why": "Mature, price-taker businesses hurt by Chinese supply."
+  },
+  {
+   "rank": 28,
+   "score": 0.7,
+   "name": "Metals & steel",
+   "why": "Infra demand helps, but deeply cyclical with global prices; mutual funds underweight metals."
+  },
+  {
+   "rank": 29,
+   "score": 0.3,
+   "name": "Textiles & apparel",
+   "why": "Old, labour-heavy, low-margin industry; US tariffs and Bangladesh/Vietnam competition; little institutional interest."
   }
  ],
  "map": {
@@ -119,6 +233,221 @@
   "Water & wastewater treatment": "Recycling, water & circular economy",
   "Recommerce (refurbished & surplus goods)": "Recycling, water & circular economy",
   "Laptops & refurbished devices": "Recycling, water & circular economy",
-  "Environmental consulting": "Recycling, water & circular economy"
+  "Environmental consulting": "Recycling, water & circular economy",
+  "Fluorochemicals": "Specialty chemicals (China+1)",
+  "Specialty chemicals – others": "Specialty chemicals (China+1)",
+  "Pyridine & agro intermediates": "Specialty chemicals (China+1)",
+  "Rubber & polymer additives": "Specialty chemicals (China+1)",
+  "Bio-based & glycol chemicals": "Specialty chemicals (China+1)",
+  "Natural extracts & ingredients": "Specialty chemicals (China+1)",
+  "Food colours & food ingredients": "Specialty chemicals (China+1)",
+  "CNC machine tools": "Capital goods & factory automation",
+  "Factory automation & special-purpose machines": "Capital goods & factory automation",
+  "Precision engineered components": "Capital goods & factory automation",
+  "Compressors, Pumps & Diesel Engines": "Capital goods & factory automation",
+  "Process piping & flow solutions": "Capital goods & factory automation",
+  "Cutting tools & abrasives": "Capital goods & factory automation",
+  "Welding & wear-resistance solutions": "Capital goods & factory automation",
+  "Industrial furnaces": "Capital goods & factory automation",
+  "Mining & bulk-handling equipment": "Capital goods & factory automation",
+  "Elevators & escalators": "Capital goods & factory automation",
+  "Scaffolding & formwork": "Capital goods & factory automation",
+  "Tea & food processing machinery": "Capital goods & factory automation",
+  "HVAC & refrigeration": "Capital goods & factory automation",
+  "APIs & intermediates": "Pharma – generics, APIs & nutrition",
+  "Branded & export formulations": "Pharma – generics, APIs & nutrition",
+  "Generic formulations – regulated markets": "Pharma – generics, APIs & nutrition",
+  "Pharma excipients": "Pharma – generics, APIs & nutrition",
+  "Nutraceutical ingredients & nutrition": "Pharma – generics, APIs & nutrition",
+  "Pharma distribution & pharmacy retail": "Pharma – generics, APIs & nutrition",
+  "Ayurvedic & herbal medicines": "Pharma – generics, APIs & nutrition",
+  "Civil & building construction": "Infrastructure construction & building materials",
+  "Roads & highways EPC": "Infrastructure construction & building materials",
+  "Industrial EPC (piping, tanks, structures)": "Infrastructure construction & building materials",
+  "Pipeline EPC (oil, gas & water)": "Infrastructure construction & building materials",
+  "Marine works & dredging": "Infrastructure construction & building materials",
+  "Geosynthetics & slope protection": "Infrastructure construction & building materials",
+  "Plastic pipes": "Infrastructure construction & building materials",
+  "Roofing & pre-engineered buildings": "Infrastructure construction & building materials",
+  "uPVC profiles & surfaces": "Infrastructure construction & building materials",
+  "Construction materials supply (B2B)": "Infrastructure construction & building materials",
+  "Paints & coatings": "Infrastructure construction & building materials",
+  "Banks": "Banking & lending",
+  "NBFC – lending": "Banking & lending",
+  "NBFC – microfinance": "Banking & lending",
+  "Investment companies": "Banking & lending",
+  "Axles & drivetrain": "Auto components",
+  "Forgings & bearing rings": "Auto components",
+  "Seating & interiors": "Auto components",
+  "Sheet-metal & chassis parts": "Auto components",
+  "Wheels": "Auto components",
+  "IT services": "IT services & digital services",
+  "E-governance services": "IT services & digital services",
+  "ICT & AV system integration": "IT services & digital services",
+  "IT products distribution": "IT services & digital services",
+  "Publishing & e-learning services": "IT services & digital services",
+  "Business Process Outsourcing (BPO)/ Knowledge Process Outsourcing (KPO)": "IT services & digital services",
+  "Advertising & digital marketing": "IT services & digital services",
+  "Packaged foods": "Packaged food & FMCG brands",
+  "Dairy & ice cream": "Packaged food & FMCG brands",
+  "Ayurvedic & wellness products": "Packaged food & FMCG brands",
+  "Dry fruits & nuts": "Packaged food & FMCG brands",
+  "Rice (basmati) brands & exports": "Packaged food & FMCG brands",
+  "Spices & agri commodities": "Packaged food & FMCG brands",
+  "Corn & grain processing": "Packaged food & FMCG brands",
+  "Poultry, eggs & feed": "Packaged food & FMCG brands",
+  "Home appliances": "Consumer durables & electronics retail",
+  "Kitchen appliances, cookware & sinks": "Consumer durables & electronics retail",
+  "Consumer electronics distribution": "Consumer durables & electronics retail",
+  "Mobile & electronics retail": "Consumer durables & electronics retail",
+  "Testing & certification labs": "Business services, testing & entertainment",
+  "Facility management & technical services": "Business services, testing & entertainment",
+  "Events & exhibitions": "Business services, testing & entertainment",
+  "Education publishing": "Business services, testing & entertainment",
+  "Cinemas": "Business services, testing & entertainment",
+  "Residential developers": "Real estate",
+  "Specialty plant nutrients": "Agri inputs & fertilisers",
+  "Industrial chemicals & fertilisers": "Agri inputs & fertilisers",
+  "FIBC & woven sacks": "Packaging & plastics",
+  "Flexible packaging": "Packaging & plastics",
+  "Glass containers": "Packaging & plastics",
+  "Metal containers": "Packaging & plastics",
+  "Paper & packaging board": "Packaging & plastics",
+  "PVC & specialty films": "Packaging & plastics",
+  "Precision plastic components": "Packaging & plastics",
+  "Rubber products": "Packaging & plastics",
+  "Trucking & fleet services": "Trucking & road transport",
+  "Gold jewellery manufacturing": "Gold jewellery manufacturing",
+  "Exploration & production": "Oil & gas",
+  "Oilfield & offshore services": "Oil & gas",
+  "Specialty oils & lubricants": "Oil & gas",
+  "Bitumen & tanker logistics": "Oil & gas",
+  "Dyes & dye intermediates": "Commodity chemicals & dyes",
+  "Textile chemicals": "Commodity chemicals & dyes",
+  "Chemical trading & distribution": "Commodity chemicals & dyes",
+  "Castings (investment & steel)": "Metals & steel",
+  "Coated & processed steel": "Metals & steel",
+  "Copper & non-ferrous products": "Metals & steel",
+  "Ferro alloys": "Metals & steel",
+  "Industrial Minerals": "Metals & steel",
+  "Pig iron & ferrous castings": "Metals & steel",
+  "Refractories": "Metals & steel",
+  "Stainless steel products": "Metals & steel",
+  "Steel pipes & tubes": "Metals & steel",
+  "Steel – integrated & long products": "Metals & steel",
+  "Apparel – sourcing, brands & innerwear": "Textiles & apparel",
+  "Cotton yarn & fabrics": "Textiles & apparel",
+  "Denim, suiting & specialty fabrics": "Textiles & apparel",
+  "Digital textile printing (machines & inks)": "Textiles & apparel",
+  "Home textiles": "Textiles & apparel",
+  "Synthetic leather & coated fabrics": "Textiles & apparel",
+  "Synthetic yarn & fibre": "Textiles & apparel",
+  "Technical textiles": "Textiles & apparel",
+  "Switches & electrical products": "Consumer durables & electronics retail"
+ },
+ "sector_default": {
+  "Agri": "Agri inputs & fertilisers",
+  "Auto & Auto Parts": "Auto components",
+  "Building Materials": "Infrastructure construction & building materials",
+  "Capital Goods": "Capital goods & factory automation",
+  "Chemicals": "Specialty chemicals (China+1)",
+  "Consumer Durables": "Consumer durables & electronics retail",
+  "Consumer Services": "Premium consumption & organised retail",
+  "Defence & Aerospace": "Defence & aerospace",
+  "Electrical Equipment": "Power & energy transition",
+  "Electronics": "Electronics & semiconductors",
+  "FMCG & Food": "Packaged food & FMCG brands",
+  "Financial Services": "Banking & lending",
+  "IT & Internet": "IT services & digital services",
+  "Infrastructure": "Infrastructure construction & building materials",
+  "Jewellery": "Gold jewellery manufacturing",
+  "Logistics": "Railways, metro & modern logistics",
+  "Media & Services": "Business services, testing & entertainment",
+  "Metals": "Metals & steel",
+  "Oil & Gas": "Oil & gas",
+  "Packaging": "Packaging & plastics",
+  "Paper": "Packaging & plastics",
+  "Pharma & Healthcare": "Pharma – generics, APIs & nutrition",
+  "Plastics & Rubber": "Packaging & plastics",
+  "Power": "Power & energy transition",
+  "Railways": "Railways, metro & modern logistics",
+  "Realty": "Real estate",
+  "Retail": "Premium consumption & organised retail",
+  "Textiles & Apparel": "Textiles & apparel",
+  "Utilities": "Recycling, water & circular economy"
+ },
+ "company": {
+  "538401": [
+   "Electronics & semiconductors",
+   "Electronics maker (Maestros Electronics & Telecommunications Systems), not a mining-equipment company"
+  ],
+  "544773": [
+   "Electronics & semiconductors",
+   "Makes high-reliability electronics (ESDM) for defence, aerospace and telecom"
+  ],
+  "GALAPREC": [
+   "Power & energy transition",
+   "Its disc springs go mainly to wind turbines"
+  ],
+  "530427": [
+   "Business services, testing & entertainment",
+   "Makes X-ray / industrial radiography films for non-destructive testing, not a pharma distributor"
+  ],
+  "DENTALKART": [
+   "Healthcare – hospitals, devices, CDMO & diagnostics",
+   "Sells dental devices and consumables (own brands, digital dentistry)"
+  ],
+  "ZOTA": [
+   "Premium consumption & organised retail",
+   "Growth comes from its organised generic-pharmacy chain Davaindia (2,840 stores)"
+  ],
+  "SHAILY": [
+   "Healthcare – hospitals, devices, CDMO & diagnostics",
+   "Healthcare drug-delivery pens are now its main growth engine"
+  ],
+  "SWASTIKAIN": [
+   "Power & energy transition",
+   "Power transmission and distribution EPC contractor"
+  ],
+  "544538": [
+   "Railways, metro & modern logistics",
+   "Runs data-centre, CCTV and clock systems for Delhi Metro and RailTel"
+  ],
+  "BALUFORGE": [
+   "Defence & aerospace",
+   "Moving strongly into defence – 155mm artillery shell orders"
+  ],
+  "GRCL": [
+   "Railways, metro & modern logistics",
+   "Makes rubber parts for Indian Railways coaches"
+  ],
+  "XPROINDIA": [
+   "Electronics & semiconductors",
+   "Main growth from dielectric (capacitor) films for electronics, EV and power"
+  ],
+  "ARROWGREEN": [
+   "Recycling, water & circular economy",
+   "Water-soluble films and compostable plastics that replace single-use plastic"
+  ],
+  "544810": [
+   "Railways, metro & modern logistics",
+   "Multi-modal logistics with warehousing for OEMs (modern logistics)"
+  ],
+  "KMEW": [
+   "Railways, metro & modern logistics",
+   "Port dredging and green tugs for ports"
+  ],
+  "517336": [
+   "Power & energy transition",
+   "Makes overhead power conductors and line hardware for transmission projects"
+  ],
+  "544330": [
+   "Recycling, water & circular economy",
+   "Makes copper wire and rod from recycled copper scrap"
+  ],
+  "MAYURUNIQ": [
+   "Auto components",
+   "Synthetic leather mainly for car seats of global auto makers"
+  ]
  }
 }

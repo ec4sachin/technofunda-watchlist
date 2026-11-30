@@ -19,9 +19,12 @@ def test_about_text():
 
 
 def test_scores():
-    assert sunrise.score("Transformers", CFG) == {"rank": 1, "score": 10, "name": "Power"}
+    assert sunrise.score("Transformers", CFG) == {"rank": 1, "score": 10, "name": "Power", "by": "sub"}
     assert sunrise.score("Hospitals", CFG)["score"] == 6
     assert sunrise.score("Cotton yarn", CFG) == {"score": 0}
+    cfg = {**CFG, "sector_default": {"Health care": "Health"}, "company": {"X": ["Power", "sells to grid"]}}
+    assert sunrise.score("New sub", cfg, "Health care")["by"] == "sector"
+    assert sunrise.score("Hospitals", cfg, "", "X") == {"rank": 1, "score": 10, "name": "Power", "by": "company", "why": "sells to grid"}
     v = sunrise.view({"A": {}}, {"B": {}}, {"A": {}, "B": {"sector_path": ["", "Health", "", "Hospitals"]}},
                      cfg=CFG, override={"A": ["Electrical", "Transformers"]})
     assert v["stocks"]["A"]["score"] == 10 and v["stocks"]["B"]["sub"] == "Hospitals" and v["stocks"]["B"]["rank"] == 5
@@ -29,9 +32,12 @@ def test_scores():
 
 def test_real_file_maps_known_subsectors():
     cfg = storage.load_json(sunrise.FILE, {})
-    assert len(cfg["sectors"]) == 10 and [s["score"] for s in cfg["sectors"]] == list(range(10, 0, -1))
+    n, names = len(cfg["sectors"]), {s["name"] for s in cfg["sectors"]}
+    assert [s["rank"] for s in cfg["sectors"]] == list(range(1, n + 1)) and cfg["sectors"][0]["score"] == 10
+    assert [s["score"] for s in cfg["sectors"]] == [round(10 * (n + 1 - r) / n, 1) for r in range(1, n + 1)]
     subs = {v[1] for v in storage.load_json("subsectors.json", {}).values()}
-    assert set(cfg["map"]) <= subs and set(cfg["map"].values()) <= {s["name"] for s in cfg["sectors"]}
+    assert subs <= set(cfg["map"])                                   # every sub-sector of the list is ranked
+    assert set(cfg["map"].values()) | set(cfg["sector_default"].values()) | {v[0] for v in cfg["company"].values()} <= names
 
 
 def test_read_about_once():

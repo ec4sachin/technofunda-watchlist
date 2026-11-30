@@ -376,6 +376,7 @@ main.wide{max-width:max(1080px,80vw)}
         <option value="ema">Closest to EMA</option>
         <option value="new">Newest added</option>
         <option value="name">Name A–Z</option>
+        <option value="sun">Sunrise sector score</option>
       </select>
     </div>
     <div class="list" id="list"></div>
@@ -486,24 +487,28 @@ function tgtChip(r){
 // Business Overview box (30 Nov 2026): Screener's "About" text, the sub-sector, and the sunrise-sector score
 // (data/sunrise_sectors.json: rank 1 = 10/10 ... rank 10 = 1/10, not in the top 10 = 0/10)
 const BIZ = D.biz || {};
-const sunCls = s => s >= 7 ? "hi" : s >= 1 ? "mid" : "";
+const sunCls = s => s >= 7 ? "hi" : s >= 4 ? "mid" : "";
+const sunTxt = s => (+s).toFixed(1).replace(/\.0$/, "");
 function bizBox(r){
   const b = (BIZ.stocks || {})[r.symbol], f = (D.fund || {})[r.symbol], about = f && f.about;
   if (!b && !about) return `<div class="cat biz none">Business overview after the next robot run</div>`;
   const sc = b ? b.score || 0 : null;
   return `<button class="cat biz" data-cat="${esc(r.symbol)}" aria-label="Business overview and catalyst of ${esc(r.name || r.symbol)}">
-    <span class="ct">Business${sc == null ? "" : ` <span class="sun ${sunCls(sc)}" title="${sc ? "Sunrise sector #" + b.rank + ": " + esc(b.name) : "Sub-sector is not in the top 10 sunrise sectors"}">☀ ${sc}/10</span>`}</span>
+    <span class="ct">Business${sc == null ? "" : ` <span class="sun ${sunCls(sc)}" title="${b.rank ? "Sunrise rank #" + b.rank + " of " + (BIZ.list || []).length + ": " + esc(b.name) + (b.by === "company" ? " (placed by what it sells)" : "") : "Sector not ranked yet"}">☀ ${sunTxt(sc)}/10</span>`}</span>
     <span class="cx">${b ? `<span class="sb">${esc(b.sub)}</span>${about ? " · " : ""}` : ""}${about ? esc(about) : ""}</span></button>`;
 }
 function bizHTML(sym){
   const b = (BIZ.stocks || {})[sym], f = (D.fund || {})[sym], about = f && f.about;
   const sc = b ? b.score || 0 : null;
-  const list = (BIZ.list || []).map(s => `<li class="${b && b.rank === s.rank ? "me" : ""}" title="${esc(s.why)}">${esc(s.name)} — ${s.score}/10</li>`).join("");
+  const list = (BIZ.list || []).map(s => `<li class="${b && b.rank === s.rank ? "me" : ""}" title="${esc(s.why)}">${esc(s.name)} — ${sunTxt(s.score)}/10</li>`).join("");
+  const me = b && b.rank ? (BIZ.list || []).find(s => s.rank === b.rank) : null;
   return `<div class="cs"><h4>Business Overview</h4>
     ${about ? `<p class="about">${esc(about)}</p>` : `<div class="mut">Company description appears after the robot reads its Screener page (60 stocks a day).</div>`}
     ${b ? `<h5>Sub-sector</h5><div class="nv"><span>${esc(b.sector)} › <b>${esc(b.sub)}</b></span></div>
-    <h5>Sunrise sector score</h5><div class="pt">${sc}/10 <span class="sun ${sunCls(sc)}">${sc ? "#" + b.rank + " " + esc(b.name) : "not in top 10"}</span></div>` : ""}
-    ${list ? `<details><summary class="how">Top 10 sunrise sectors of India (${esc(BIZ.as_of || "")})</summary><ol class="sunl">${list}</ol><div class="how">${esc(BIZ.how || "")}</div></details>` : ""}</div>`;
+    <h5>Sunrise sector score</h5><div class="pt">${sunTxt(sc)}/10 <span class="sun ${sunCls(sc)}">${b.rank ? "rank #" + b.rank + " of " + (BIZ.list || []).length + " · " + esc(b.name) : "not ranked yet"}</span></div>
+    ${b.by === "company" ? `<div class="how">Placed by what the company really sells: ${esc(b.why || "")}</div>` : ""}
+    ${me ? `<div class="how">Why this rank: ${esc(me.why)}</div>` : ""}` : ""}
+    ${list ? `<details><summary class="how">All ${(BIZ.list || []).length} sectors ranked (${esc(BIZ.as_of || "")})</summary><ol class="sunl">${list}</ol><div class="how">${esc(BIZ.how || "")}</div></details>` : ""}</div>`;
 }
 function catBox(r){
   const k = CAT[r.symbol], f = (D.fund || {})[r.symbol], st = qStats(f);
@@ -665,7 +670,8 @@ function listRows(key){
   const q = document.getElementById("q").value.trim().toLowerCase();
   let rows = D[key].filter(r => [r.symbol, r.name, r.nse, r.bse].join(" ").toLowerCase().includes(q));
   const s = document.getElementById("sort").value;
-  const by = {marks: r => -(marksOf(r) ?? -1), ema: r => Math.abs(emaGap(r) ?? 999), new: r => -Date.parse(r.added_on || 0), name: r => (r.name || r.symbol).toLowerCase()}[s];
+  const by = {marks: r => -(marksOf(r) ?? -1), ema: r => Math.abs(emaGap(r) ?? 999), new: r => -Date.parse(r.added_on || 0), name: r => (r.name || r.symbol).toLowerCase(),
+    sun: r => -((((BIZ.stocks || {})[r.symbol] || {}).score ?? -1) * 100 + (marksOf(r) ?? 0))}[s];
   rows.sort((a, b) => { const x = by(a), y = by(b); return x < y ? -1 : x > y ? 1 : 0; });
   return rows;
 }
