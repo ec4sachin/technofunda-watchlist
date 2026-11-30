@@ -50,6 +50,7 @@ def members(key):
     name, f = INDEXES[key]
     s = requests.Session()
     s.headers.update(market.UA)
+    s.headers.update({"Referer": "https://www.niftyindices.com/indices/equity/broad-based-indices"})
     text = None
     for u in URLS:
         try:
@@ -66,6 +67,25 @@ def members(key):
         open(path, "w", encoding="utf-8").write(text)
     elif os.path.exists(path):
         text = open(path, encoding="utf-8").read()
+    if not text:   # NSE website API (needs the cookies of the home page first)
+        api = {"smallcap250": "NIFTY SMALLCAP 250", "midcap150": "NIFTY MIDCAP 150"}[key]
+        try:
+            s.headers.update({"Accept": "application/json,text/html,*/*", "Accept-Language": "en-US,en;q=0.9",
+                              "Referer": "https://www.nseindia.com/market-data/live-equity-market"})
+            s.get("https://www.nseindia.com/", timeout=30)
+            s.get("https://www.nseindia.com/market-data/live-equity-market", timeout=30)
+            r = s.get("https://www.nseindia.com/api/equity-stockIndices", params={"index": api}, timeout=30)
+            print("NSE API ->", r.status_code)
+            data = r.json().get("data", []) if r.ok else []
+            rows = [(d["symbol"], (d.get("meta") or {}).get("companyName") or d["symbol"]) for d in data
+                    if d.get("symbol") and d.get("priority", 0) == 0 and d["symbol"] != api]
+            if rows:
+                text = "Company Name,Industry,Symbol,Series,ISIN Code\n" + "\n".join(
+                    f'"{n}",,{sym},EQ,' for sym, n in rows)
+                os.makedirs(os.path.dirname(path), exist_ok=True)
+                open(path, "w", encoding="utf-8").write(text)
+        except Exception as e:
+            print("NSE API failed:", e)
     if not text:
         return []
     out = []
