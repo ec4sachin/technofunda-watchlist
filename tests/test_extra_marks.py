@@ -65,8 +65,8 @@ def test_rules():
     # ROCE falls below 85% while ROE is fine -> 0
     _, it = marks(page(q_pbt=(13, 13, 15, 15, 10)))   # ROCE (10 + 1) x 4 / 250 = 17.6% = 73% of 24%
     assert it["ROE"][1] == 0.0
-    # promoter 44.9% < 45%; cash 40% of profit < 50%; growth 24% < 25%; PEG 20/24 = 0.83 still <= 1
-    _, it = marks(page(promoter=44.9, cfo=(6, 7, 8), growth_ttm=24))
+    # promoter 44.9% < 45%; cash 40% of profit < 50%; growth 19% < 20% (20 from 30 Nov 2026); PEG 20/19 = 1.05 still <= 2
+    _, it = marks(page(promoter=44.9, cfo=(6, 7, 8), growth_ttm=19))
     assert it["Promoter"][1] == 0 and it["Cash from"][1] == 0 and it["TTM profit"][1] == 0 and it["TTM PEG"][1] == 0.5
     # PEG: P/E 70 / growth 30 = 2.33 > 2 (peg_max 2 from 30 Nov 2026) -> 0; falling profit -> no PEG mark
     _, it = marks(page(pe=70))

@@ -810,7 +810,7 @@ def build_message(r, sp, dt, today_label, dashboard_url=""):
     block("🔼 <b>Moved DT → SP</b> (back above 200 EMA / 20 EMA)", r["to_sp"])
     if r.get("monthly_done"):
         L += ["", f"🗓 <b>Monthly fundamental review</b>: {r['monthly_pass']} passed, {len(r['removed'])} removed"]
-        block("❌ <b>Removed</b> (below monthly pass marks, TTM profit growth below 25%, or revenue guidance below 20%)", r["removed"])
+        block("❌ <b>Removed</b> (below monthly pass marks, TTM profit growth below 20%, or revenue guidance below 20%)", r["removed"])
         block("🔻 <b>Moved SP → DT for weak 3-month RS</b> (stay in DT until a later monthly review finds RS above 80)", r.get("rs_to_dt") or [])
         block("✅ <b>3-month RS strong again</b> (can go back to SP when above the 200 EMA)", r.get("rs_ok_again") or [])
     block("🆕 <b>Marks updated</b> (added by hand, or data was missing before)", r["first_marked"])

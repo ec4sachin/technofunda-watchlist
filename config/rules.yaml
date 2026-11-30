@@ -58,7 +58,7 @@ extra_rules:
   return_tolerance_pct: 15      # ROE / ROCE may be up to 15% below the 4-quarter average
   promoter_min: 45              # %
   cfo_profit_min_pct: 50        # % of net profit, over the last 3 years
-  ttm_profit_growth_min: 25     # %
+  ttm_profit_growth_min: 20     # % (25 until 30 Nov 2026)
   peg_max: 2                    # 1 until 30 Nov 2026
 
 # Pass marks — out of your full system of 11 marks.
@@ -76,7 +76,7 @@ new_stock_no_guidance_min_profit_growth: 25   # Step 2 — new stock with NO rev
 new_stock_min_rs: 0      # Step 2 — 12-month RS (3/6/9/12 months, last 3 counted double): off
 new_stock_min_rs3: 80    # Step 2 — new stock's 3-month RS (last 3 months only) must be above this
 monthly_pass: 5          # Step 5 — stock in SP/DT needs this shown score to stay
-monthly_min_profit_growth: 25     # (20 until 30 Nov 2026) Step 5 — SP / DT stock with TTM profit growth below this % is removed (0 = off)
+monthly_min_profit_growth: 20     # (was 25 for a moment on 30 Nov 2026) Step 5 — SP / DT stock with TTM profit growth below this % is removed (0 = off)
 profit_growth_qtr_exception: 30   # (35 until 30 Nov 2026) ... unless its latest quarter profit growth (vs same quarter last year) is above this % (0 = no exception)
 monthly_min_revenue_guidance: 20     # Step 5 — SP / DT stock whose revenue guidance (current or next year) is below this % a year is removed; range = middle; no guidance = kept (0 = off; 15 on 13 Nov 2026, 20 from 21 Nov 2026)
 monthly_min_rs: 0        # Step 5 — 12-month RS: off

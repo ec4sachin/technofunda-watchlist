@@ -23,7 +23,7 @@ def fake(code, *a, **k):
 
 
 def test():
-    assert CFG["monthly_min_profit_growth"] == 25 and CFG["new_stock_min_profit_growth"] == 20 and CFG["profit_growth_qtr_exception"] == 30
+    assert CFG["monthly_min_profit_growth"] == 20 and CFG["new_stock_min_profit_growth"] == 20 and CFG["profit_growth_qtr_exception"] == 30
     storage.DATA = tempfile.mkdtemp()
     real = (fx.fetch_metrics, fx.score, fx.passes, fx.completeness, emails.fetch_alert_stocks)
     fx.fetch_metrics, fx.completeness = fake, (lambda m: 10)
