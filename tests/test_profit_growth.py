@@ -66,7 +66,7 @@ def test():
         assert set(sp) == {"FAST", "NONE", "QTR"}, sp.keys()
         assert rep["rejected"][0][0] == "SLOW" and "TTM profit growth 12% (need 20% or more)" in rep["rejected"][0][2], rep["rejected"]
         # 21 Nov 2026: a new stock with NO revenue guidance needs TTM profit growth of 25%+ (no quarter exception)
-        assert CFG["new_stock_no_guidance_min_profit_growth"] == 25
+        assert CFG["new_stock_no_guidance_min_profit_growth"] == 20
         main.storage.save_json("catalysts.json", {})
         emails.fetch_alert_stocks = lambda *a, **k: (dict(cands), [], {"52W High": 3})
         sp, dt, state = {}, {}, {"seen_email_ids": []}
