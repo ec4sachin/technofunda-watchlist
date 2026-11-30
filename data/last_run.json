@@ -1,12 +1,18 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [],
+ "to_dt": [
+  [
+   "544406",
+   "Unified Data",
+   "close 403.35 < 200 EMA 406.64"
+  ]
+ ],
  "to_sp": [
   [
-   "544695",
-   "Msafe Equipments",
-   "close 226.4 > 200 EMA 224.02"
+   "SWASTIKAIN",
+   "Swastika Infra",
+   "close 198.58 > 20 EMA 195.28"
   ]
  ],
  "removed": [],
@@ -14,13 +20,7 @@
  "investor_moves": [],
  "no_price": [],
  "warnings": [],
- "first_marked": [
-  [
-   "544844",
-   "Poojaa Precision Engg. Ltd",
-   "7.2/11 (was 6.6/11)"
-  ]
- ],
+ "first_marked": [],
  "new_listing": [
   [
    "544694",
@@ -65,7 +65,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 463.8 (too new for any EMA)"
+   "close 463.8 vs 20 EMA 444.07 → SP"
   ],
   [
    "BPLPHARMA",
@@ -115,12 +115,17 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 524.05 (too new for any EMA)"
+   "close 524.05 vs 20 EMA 522.83 → SP"
   ],
   [
    "SONA",
    "Sonaselection India",
    "close 127.77 vs 20 EMA 116.78 → SP"
+  ],
+  [
+   "TAMBOLIIN",
+   "Tamboli Industri",
+   "close 342.3 vs 20 EMA 321.12 → SP"
   ],
   [
    "TECHNOCRAF",
@@ -260,7 +265,7 @@
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 198.58 (too new for any EMA)"
+   "close 198.58 vs 20 EMA 195.28"
   ],
   [
    "TAALTECH",
@@ -308,5 +313,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "30 Nov 2026, 04:53 PM IST"
+ "run_at": "30 Nov 2026, 05:28 PM IST"
 }
