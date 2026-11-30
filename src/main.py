@@ -188,6 +188,11 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
         classify(sp, dt, snaps)
     except Exception as e:   # never stop the run for this
         report["warnings"].append(f"Sub-sector reading failed: {e}")
+    # Business Overview text ("About" + "Key Points" of the Screener page), read once per stock, 60 stocks a run
+    try:
+        read_about(sp, dt, snaps)
+    except Exception as e:   # never stop the run for this
+        report["warnings"].append(f"Business overview reading failed: {e}")
 
     # New stocks: a specific sub-sector of their own (joins an existing one, or a new one is made) - saved in subsectors.json
     try:
@@ -341,6 +346,22 @@ def classify(sp, dt, snaps, limit=CLASSIFY_PER_RUN, override=None):
             snap["sector_path"] = m.get("sector_path") or ["", "", "", ""]   # no classification on the page: not asked again
             if m.get("_quarters"):
                 snap["quarters"] = m["_quarters"]
+    return n
+
+
+def read_about(sp, dt, snaps, limit=CLASSIFY_PER_RUN):
+    """Stocks whose saved Screener data has no "about" text yet (read before 30 Nov 2026): read their page once
+    (max `limit` a run, SP first). A page without the text saves "" so it is not asked again."""
+    n = 0
+    for items in (sp, dt):
+        for sym, row in items.items():
+            snap = snaps.get(sym)
+            if snap is None or "about" in snap or n >= limit or storage.screener_blocked():
+                continue
+            n += 1
+            m = fx.fetch_metrics(sym, row.get("consolidated", "yes") != "no")
+            if m:
+                snap["about"] = m.get("about", "")
     return n
 
 

@@ -1,0 +1,124 @@
+{
+ "as_of": "2026-11-30",
+ "how": "Top 10 Indian sunrise sectors, ranked by Claude on 4 things: (1) how long the business can keep growing (decades of runway), (2) expected growth of the industry, (3) money flow from FIIs, DIIs (mutual funds, insurers) and HNI / PMS funds, (4) government policy support. Score = 11 − rank (rank 1 = 10/10 … rank 10 = 1/10). A sub-sector outside the top 10 scores 0/10. Reviewed every 6 months.",
+ "sectors": [
+  {
+   "rank": 1,
+   "score": 10,
+   "name": "Power & energy transition",
+   "why": "Transmission & distribution equipment, renewables, storage. Power demand from AI data centres, EVs and factories; grid capex runs for decades; top pick of FIIs, DIIs and PMS funds."
+  },
+  {
+   "rank": 2,
+   "score": 9,
+   "name": "Electronics & semiconductors",
+   "why": "EMS, components and chips under PLI / component schemes; import substitution + exports (China+1); one of the fastest-growing manufacturing areas."
+  },
+  {
+   "rank": 3,
+   "score": 8,
+   "name": "Defence & aerospace",
+   "why": "Indigenisation rules, rising defence budget and exports, global aerospace supply-chain shift; long order books give visibility for many years."
+  },
+  {
+   "rank": 4,
+   "score": 7,
+   "name": "Data centres, cloud & AI",
+   "why": "India's data-centre capacity is set to multiply; tax holiday to 2047 for cloud providers; AI, SaaS and cybersecurity spending grows with it."
+  },
+  {
+   "rank": 5,
+   "score": 6,
+   "name": "Healthcare – hospitals, devices, CDMO & diagnostics",
+   "why": "Ageing population, insurance spread and global outsourcing (BioSecure, complex injectables); healthcare led market returns in 2026 and drew FII money."
+  },
+  {
+   "rank": 6,
+   "score": 5,
+   "name": "Capital markets & fintech (financialisation)",
+   "why": "Savings moving from gold/property to shares and funds: record SIP inflows, more demat accounts, digital payments and lending."
+  },
+  {
+   "rank": 7,
+   "score": 4,
+   "name": "Railways, metro & modern logistics",
+   "why": "Freight corridors, Vande Bharat / Kavach, metros, ports and Grade-A warehousing: steady government capex plus private logistics growth."
+  },
+  {
+   "rank": 8,
+   "score": 3,
+   "name": "EV & clean mobility",
+   "why": "Electric two/three-wheelers, EV fleets and charging; long runway as EV share is still small; policy and global auto shift support."
+  },
+  {
+   "rank": 9,
+   "score": 2,
+   "name": "Premium consumption & organised retail",
+   "why": "Rising incomes move buyers from unbranded to branded: organised jewellery, QSR, hotels, fashion, beauty, e-commerce; strong domestic fund buying in consumer discretionary."
+  },
+  {
+   "rank": 10,
+   "score": 1,
+   "name": "Recycling, water & circular economy",
+   "why": "E-waste / battery / metal recycling rules (EPR), water & wastewater treatment, refurbished goods: young industries with policy push and long runway."
+  }
+ ],
+ "map": {
+  "Transformers": "Power & energy transition",
+  "Switchgear & control panels": "Power & energy transition",
+  "Insulators": "Power & energy transition",
+  "Wires & cables": "Power & energy transition",
+  "Winding wires": "Power & energy transition",
+  "Transmission equipment & EPC": "Power & energy transition",
+  "Solar EPC & solar projects": "Power & energy transition",
+  "Electronics manufacturing services (EMS)": "Electronics & semiconductors",
+  "Power electronics & semiconductors": "Electronics & semiconductors",
+  "Telecom equipment": "Electronics & semiconductors",
+  "LED displays & hearing aids": "Electronics & semiconductors",
+  "Security & surveillance systems": "Electronics & semiconductors",
+  "Auto electronics & software": "Electronics & semiconductors",
+  "Aerospace castings & titanium": "Defence & aerospace",
+  "Aerospace components & precision parts": "Defence & aerospace",
+  "Naval systems & equipment": "Defence & aerospace",
+  "Cloud & data centres": "Data centres, cloud & AI",
+  "SaaS & data platforms": "Data centres, cloud & AI",
+  "IT infrastructure & cybersecurity": "Data centres, cloud & AI",
+  "Engineering R&D services": "Data centres, cloud & AI",
+  "Internet platforms": "Data centres, cloud & AI",
+  "Injectables": "Healthcare – hospitals, devices, CDMO & diagnostics",
+  "Medical devices": "Healthcare – hospitals, devices, CDMO & diagnostics",
+  "Hospitals": "Healthcare – hospitals, devices, CDMO & diagnostics",
+  "Diagnostics": "Healthcare – hospitals, devices, CDMO & diagnostics",
+  "Culture media & life-science reagents": "Healthcare – hospitals, devices, CDMO & diagnostics",
+  "Healthcare Research, Analytics & Technology": "Healthcare – hospitals, devices, CDMO & diagnostics",
+  "Oncology formulations": "Healthcare – hospitals, devices, CDMO & diagnostics",
+  "Stock broking": "Capital markets & fintech (financialisation)",
+  "Wealth & asset management": "Capital markets & fintech (financialisation)",
+  "Fintech & payments": "Capital markets & fintech (financialisation)",
+  "Loan distribution & fintech": "Capital markets & fintech (financialisation)",
+  "Rail castings & track components": "Railways, metro & modern logistics",
+  "Rail coach components & interiors": "Railways, metro & modern logistics",
+  "Rail electronics & control systems": "Railways, metro & modern logistics",
+  "Rail services & maintenance": "Railways, metro & modern logistics",
+  "Metro & urban infrastructure": "Railways, metro & modern logistics",
+  "Warehousing": "Railways, metro & modern logistics",
+  "Port & container logistics": "Railways, metro & modern logistics",
+  "Freight forwarding": "Railways, metro & modern logistics",
+  "Electric two-wheelers (makers & dealers)": "EV & clean mobility",
+  "Employee transport (EV fleets)": "EV & clean mobility",
+  "Jewellery retail": "Premium consumption & organised retail",
+  "Diamond & lab-grown diamond jewellery": "Premium consumption & organised retail",
+  "Restaurants & cloud kitchens": "Premium consumption & organised retail",
+  "Hotels": "Premium consumption & organised retail",
+  "Fashion & lifestyle retail": "Premium consumption & organised retail",
+  "Supermarkets": "Premium consumption & organised retail",
+  "E-commerce": "Premium consumption & organised retail",
+  "Cosmetics & personal care": "Premium consumption & organised retail",
+  "Luggage": "Premium consumption & organised retail",
+  "Metal recycling (lead, brass, aluminium)": "Recycling, water & circular economy",
+  "Water & wastewater treatment": "Recycling, water & circular economy",
+  "Recommerce (refurbished & surplus goods)": "Recycling, water & circular economy",
+  "Laptops & refurbished devices": "Recycling, water & circular economy",
+  "Environmental consulting": "Recycling, water & circular economy"
+ }
+}

@@ -60,7 +60,7 @@ main{padding-block:18px 56px}
 .tools input{flex:1 1 220px;min-width:0}
 input,select{font:15px var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:9px 11px}
 .list{display:flex;flex-direction:column;gap:8px}
-.row{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,2fr) minmax(86px,.3fr) auto;gap:10px 18px;align-items:center}
+.row{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.45fr) minmax(0,1.75fr) minmax(86px,.3fr) auto;gap:10px 14px;align-items:center}
 .row .mk{min-width:0}.row .mk .top{font-size:11px}.row .mk .top b{font-size:12px}.row .mk .bar{height:6px}
 .nmline{display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap}
 .nmline .px{font-size:14px;color:var(--ink);white-space:nowrap}
@@ -70,6 +70,16 @@ input,select{font:15px var(--f-body);color:var(--ink);background:var(--surface);
 .cat .ct{display:block;font:700 10.5px var(--f-body);letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
 .cat .cx{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .cat.none{cursor:default;color:var(--muted);font-style:italic}.cat.none:hover{border-color:var(--line)}
+.cat.biz .ct{color:var(--ink)}.sun{display:inline-block;font:700 10.5px var(--f-mono);letter-spacing:0;padding:0 6px;border-radius:999px;margin-left:4px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.sun.hi{background:var(--up-soft);color:var(--up);border-color:transparent}.sun.mid{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.cat .sb{font-weight:600}
+.order.wide.two{width:min(980px,calc(100vw - 24px))}
+.bizcat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px}.bizcat>.cs{border-top:0;padding-top:0}
+.bizcat>.cs+.cs{border-left:1px solid var(--line);padding-left:16px}
+@media(max-width:760px){.bizcat{grid-template-columns:1fr}.bizcat>.cs+.cs{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:10px}}
+.cs h5{margin:12px 0 4px;font:700 13px var(--f-body);color:var(--ink)}
+.order .catbody .bizcat p.about{font-size:14px}
+.sunl{margin:4px 0 0;padding-left:20px;font-size:12.5px;color:var(--muted)}.sunl li.me{color:var(--ink);font-weight:700}
 .order .oh.cat{background:var(--accent)}
 .order .oh .ohr{display:flex;align-items:center;gap:8px;flex-shrink:0}.secnav{display:flex;align-items:center;gap:6px}
 .secnav .btn{padding:5px 10px;font-size:13px}.secnav .small{color:#fff;opacity:.9;white-space:nowrap}
@@ -245,6 +255,7 @@ td.r{color:var(--muted);font-family:var(--f-mono);font-size:12.5px}
 @media (max-width:720px){
   .row{grid-template-columns:minmax(0,1fr) auto}
   .row .cat{grid-column:1/-1;order:2}
+  .row .cat.biz{order:1}
   .row .mk{grid-column:1/-1;order:3;width:25%;min-width:110px}
   .row .acts{grid-column:1/-1;order:4;flex-direction:row;align-items:center;justify-content:flex-start}
   .row .pricecol{text-align:right}
@@ -472,6 +483,28 @@ function tgtChip(r){
   const up = pt.up;
   return `<span class="tgt ${up == null ? "" : up >= 0 ? "up" : "down"}" title="Price Target Expected: current P/E × ${PT_RULES[pt.band]} · TTM PEG ${pt.peg.toFixed(2)}">Target <b>${fmtINR(Math.round(pt.price))}</b>${up == null ? "" : ` (${pctTxt(up)})`}</span>`;
 }
+// Business Overview box (30 Nov 2026): Screener's "About" text, the sub-sector, and the sunrise-sector score
+// (data/sunrise_sectors.json: rank 1 = 10/10 ... rank 10 = 1/10, not in the top 10 = 0/10)
+const BIZ = D.biz || {};
+const sunCls = s => s >= 7 ? "hi" : s >= 1 ? "mid" : "";
+function bizBox(r){
+  const b = (BIZ.stocks || {})[r.symbol], f = (D.fund || {})[r.symbol], about = f && f.about;
+  if (!b && !about) return `<div class="cat biz none">Business overview after the next robot run</div>`;
+  const sc = b ? b.score || 0 : null;
+  return `<button class="cat biz" data-cat="${esc(r.symbol)}" aria-label="Business overview and catalyst of ${esc(r.name || r.symbol)}">
+    <span class="ct">Business${sc == null ? "" : ` <span class="sun ${sunCls(sc)}" title="${sc ? "Sunrise sector #" + b.rank + ": " + esc(b.name) : "Sub-sector is not in the top 10 sunrise sectors"}">☀ ${sc}/10</span>`}</span>
+    <span class="cx">${b ? `<span class="sb">${esc(b.sub)}</span>${about ? " · " : ""}` : ""}${about ? esc(about) : ""}</span></button>`;
+}
+function bizHTML(sym){
+  const b = (BIZ.stocks || {})[sym], f = (D.fund || {})[sym], about = f && f.about;
+  const sc = b ? b.score || 0 : null;
+  const list = (BIZ.list || []).map(s => `<li class="${b && b.rank === s.rank ? "me" : ""}" title="${esc(s.why)}">${esc(s.name)} — ${s.score}/10</li>`).join("");
+  return `<div class="cs"><h4>Business Overview</h4>
+    ${about ? `<p class="about">${esc(about)}</p>` : `<div class="mut">Company description appears after the robot reads its Screener page (60 stocks a day).</div>`}
+    ${b ? `<h5>Sub-sector</h5><div class="nv"><span>${esc(b.sector)} › <b>${esc(b.sub)}</b></span></div>
+    <h5>Sunrise sector score</h5><div class="pt">${sc}/10 <span class="sun ${sunCls(sc)}">${sc ? "#" + b.rank + " " + esc(b.name) : "not in top 10"}</span></div>` : ""}
+    ${list ? `<details><summary class="how">Top 10 sunrise sectors of India (${esc(BIZ.as_of || "")})</summary><ol class="sunl">${list}</ol><div class="how">${esc(BIZ.how || "")}</div></details>` : ""}</div>`;
+}
 function catBox(r){
   const k = CAT[r.symbol], f = (D.fund || {})[r.symbol], st = qStats(f);
   if (!(k && k.text) && !(st && st.last)) return `<div class="cat none">Catalyst and results not available yet</div>`;
@@ -597,10 +630,12 @@ function openCat(sym){
       : `<div class="mut">Not available: ${esc(pt.why)}</div>`}
       <div class="how">Rule: PEG ≤ 0.5 → P/E × (latest EPS × 4 + previous × 2) · 0.5–1 → P/E × (latest × 4 + previous × 1) · 1–3 → P/E × (latest × 4) · above 3 → Don't invest. TTM profit growth below 20% → Don't invest, unless the latest quarter's profit growth is above 35%.</div></div>`;
   const o = document.getElementById("order");
-  o.classList.add("wide");
+  o.classList.add("wide", "two");
   o.innerHTML = `<div class="oh cat"><h3 id="o-title">${esc(r.name || sym)}</h3><button class="btn x" data-oclose aria-label="Close">✕</button></div>
     <div class="ob catbody">
-      <div class="cs"><h4>Catalyst</h4>${k.text ? `<p>${hl(k.text)}</p>` : `<div class="mut">Not written yet — ask Claude for the next catalyst batch.</div>`}${k.text ? guideHTML(k.guide, f, k.ob) : ""}</div>
+      <div class="bizcat">${bizHTML(sym)}
+      <div class="cs"><h4>Catalyst</h4>${k.text ? `<p>${hl(k.text)}</p>` : `<div class="mut">Not written yet — ask Claude for the next catalyst batch.</div>`}
+        ${k.structural ? `<h5>Strong structural changes</h5><p>${hl(k.structural)}</p>` : ""}${k.text ? guideHTML(k.guide, f, k.ob) : ""}</div></div>
       ${annHTML(sym, k)}
       ${st ? qBlock(`Latest ${word} Numbers`, st.last, st.prev) + qBlock(`Previous ${word} Numbers`, st.prev, null) : ""}
       ${tgt}
@@ -614,6 +649,7 @@ function stockRow(r, list){
   return `<article class="row ${list === "DT" ? "dt" : ""}">
     <div><div class="nmline"><button class="nm linkish" data-open="${esc(r.symbol)}" data-tab="chart">${esc(r.name || r.symbol)}</button><span class="px">${c ? fmtINR(c) : "—"}</span></div>
       <div class="meta">${codesHTML(r)}${tgtChip(r)}</div></div>
+    ${bizBox(r)}
     ${catBox(r)}
     <div class="mk"${r.last_fund_check ? ` title="Marks checked ${esc(r.last_fund_check)}"` : ""}><div class="top"><span>Marks</span><b>${mk == null ? "not marked" : mk + "/" + FULL}</b></div>
       <div class="bar ${mk != null && mk < PASS ? "low" : ""}" role="img" aria-label="${mk == null ? "No marks yet" : mk + " of " + FULL + " marks, pass mark " + PASS}"><i style="width:${pct}%"></i><u style="left:${PASS / FULL * 100}%"></u></div></div>
@@ -1237,7 +1273,7 @@ function openOrder(sym, side){
   document.getElementById("oscrim").hidden = false; document.getElementById("order").hidden = false;
   document.getElementById("o-qty").focus();
 }
-function closeOrder(){ const o = document.getElementById("order"); o.hidden = true; o.classList.remove("wide");
+function closeOrder(){ const o = document.getElementById("order"); o.hidden = true; o.classList.remove("wide", "two");
   if (secChart) { secChart.remove(); secChart = null; } document.getElementById("oscrim").hidden = true; }
 function drawOrder(r){
   const c = num(r.last_close), buy = ORD.side === "BUY";
@@ -1924,6 +1960,15 @@ def _catalysts(sp, dt):
     return {k: v for k, v in cat.items() if (k in sp or k in dt) and isinstance(v, dict) and v.get("text")}
 
 
+def _business(sp, dt, snaps):
+    """Business Overview box: sub-sector + sunrise-sector score of each stock (src/sunrise.py)."""
+    try:
+        import sunrise
+        return sunrise.view(sp, dt, snaps or {})
+    except Exception:
+        return {}
+
+
 def _announcements(sp, dt):
     """Business announcements of the last 30 days (data/announcements.json, written by the robot from BSE / NSE)."""
     try:
@@ -1943,6 +1988,7 @@ def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=Non
         "alerts": _alerts_view(alerts),
         "catalysts": _catalysts(sp, dt),
         "ann": _announcements(sp, dt),
+        "biz": _business(sp, dt, snaps),
         "strat": _strategy_view(strategies, sp, dt),
         "charts": charts,  # None on the live site: the page loads charts/SYMBOL.json instead
         "cfg": {"full": rules_cfg.get("full_marks", 11), "pass_new": rules_cfg.get("new_stock_pass", 7),

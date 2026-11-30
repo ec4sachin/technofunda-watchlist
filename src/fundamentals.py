@@ -99,6 +99,25 @@ def _pct(new, old):
 
 
 # ---------------------------------------------------------------- parsing
+def _about(soup, limit=1000):
+    """Screener's company description ("About") and "Key Points" as plain text, or ""."""
+    parts = []
+    for sel in (".company-profile .about", ".company-profile .commentary", ".about", ".commentary"):
+        for el in soup.select(sel):
+            t = el.get_text(" ", strip=True)
+            if t and t not in parts and not any(t in p for p in parts):
+                parts.append(t)
+        if len(parts) >= 2:
+            break
+    txt = " ".join(parts)
+    txt = re.sub(r"\[\s*\d+\s*\]", "", txt)                       # source markers [1]
+    txt = re.sub(r"\[?\s*(edit about|add key points|Read More|Read Less)\s*\]?", "", txt, flags=re.I)
+    txt = re.sub(r"\s+([,.;:])", r"\1", re.sub(r"\s+", " ", txt)).strip()
+    if len(txt) > limit:
+        txt = txt[:limit].rsplit(" ", 1)[0] + "…"
+    return txt
+
+
 def parse_company_page(html):
     soup = BeautifulSoup(html, "lxml")
     m = {}
@@ -119,6 +138,10 @@ def parse_company_page(html):
         path.append(a_.get_text(" ", strip=True) if a_ else "")
     if any(path):
         m["sector_path"] = path
+    # "About" + "Key Points" text of the company (Business Overview box on the dashboard, 30 Nov 2026)
+    about = _about(soup)
+    if about:
+        m["about"] = about
 
     # Top ratios box
     for li in soup.select("#top-ratios li"):
@@ -276,7 +299,7 @@ SNAPSHOT_KEYS = ("market_cap", "price", "high_52w", "low_52w", "pe", "book_value
                  "profit_growth_qtr_yoy", "opm_latest_qtr", "opm_last_year", "net_profit_ttm",
                  "debt_to_equity", "interest_coverage", "cfo_to_profit_5y", "debtor_days",
                  "working_capital_days", "promoter_holding", "promoter_change_1y", "fii_dii_latest",
-                 "shareholders_latest", "result_period_months", "sector_path")
+                 "shareholders_latest", "result_period_months", "sector_path", "about")
 
 
 def snapshot(m, today=""):
