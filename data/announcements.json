@@ -1,20 +1,20 @@
 {
- "last": "2026-11-30",
+ "last": "2026-12-01",
  "status": {
   "bse": {
-   "days": 1,
+   "days": 2,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 1,
-   "rows": 440,
+   "days": 2,
+   "rows": 506,
    "last_error": ""
   },
   "matched": {
-   "bse_codes": 93,
-   "nse_only_codes": 240,
-   "new": 2
+   "bse_codes": 94,
+   "nse_only_codes": 249,
+   "new": 1
   }
  },
  "items": {
@@ -710,6 +710,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/ZOTA_30112026184220_AcqKMHP30112026.pdf",
     "ex": "NSE",
     "seen": "2026-11-30"
+   }
+  ],
+  "INFINIUM": [
+   {
+    "d": "2026-11-30",
+    "t": "INFINIUM: Infinium Pharmachem Limited has informed the Exchange about receipt of Listing Approval from NSE pursuant to migration of its equity shares from NSE SME Platform (EMERGE) to NSE Main Board.",
+    "k": "Product / approval",
+    "url": "https://nsearchives.nseindia.in/corporate/INFINIUM1_30112026190252_Intimation.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-01"
    }
   ]
  }

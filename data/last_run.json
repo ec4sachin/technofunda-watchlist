@@ -1,14 +1,576 @@
 {
- "added": [],
- "rejected": [],
- "to_dt": [],
- "to_sp": [],
- "removed": [],
- "unchecked": [],
+ "added": [
+  [
+   "TIPSMUSIC",
+   "Tips Music",
+   "marks 11.1/13 · 3-month RS 89 (vs 3655 BSE stocks) · TTM Profit > 30%, 52W High"
+  ],
+  [
+   "KPL",
+   "Kwality Pharma",
+   "marks 10.4/13 · 3-month RS 92 (vs 4263 BSE stocks) · TTM Profit > 30%, 52W High"
+  ],
+  [
+   "KROSS",
+   "Kross Ltd",
+   "marks 10.4/13 · 3-month RS 93 (vs 3655 BSE stocks) · TTM Profit > 30%, 52W High"
+  ],
+  [
+   "NELCAST",
+   "Nelcast",
+   "marks 11.7/13 · 3-month RS 92 (vs 3655 BSE stocks) · TTM Profit > 30%, Ready after 6 Months, 52W High"
+  ],
+  [
+   "AMCL",
+   "ANB Metal",
+   "marks 7.8/13 · 3-month RS 90 (vs 3655 BSE stocks) · TTM Profit > 30%, 52W High"
+  ],
+  [
+   "SPORTKING",
+   "Sportking India",
+   "marks 12.4/13 · 3-month RS 82 (vs 3655 BSE stocks) · Daily Volume Scan"
+  ],
+  [
+   "544310",
+   "Yash Highvoltage",
+   "marks 11.7/13 · 3-month RS 93 (vs 3817 BSE stocks) · 52W High"
+  ],
+  [
+   "SPECTRUM",
+   "Spectrum Electr.",
+   "marks 9.1/13 · 3-month RS 98 (vs 3655 BSE stocks) · 52W High"
+  ],
+  [
+   "DRAGARWQ",
+   "Dr Agarwal's Eye",
+   "marks 13/13 · 3-month RS 84 (vs 4263 BSE stocks) · 52W High"
+  ],
+  [
+   "MMP",
+   "MMP Industries",
+   "marks 10.4/13 · 3-month RS 87 (vs 3655 BSE stocks) · 52W High"
+  ]
+ ],
+ "rejected": [
+  [
+   "KINGFA",
+   "Kingfa Science",
+   "5.2/13"
+  ],
+  [
+   "THYROCARE",
+   "Thyrocare Tech.",
+   "7.2/13 · 3-month RS 28 (need above 80)"
+  ],
+  [
+   "VADILALIND",
+   "Vadilal Inds.",
+   "9.1/13 · 3-month RS 40 (need above 80)"
+  ],
+  [
+   "RAMCOSYS",
+   "Ramco Systems",
+   "3.9/13"
+  ],
+  [
+   "523411",
+   "ADC India",
+   "13/13 · 3-month RS 50 (need above 80)"
+  ],
+  [
+   "SHINDL",
+   "Sharat Industrie",
+   "12.4/13 · 3-month RS 42 (need above 80)"
+  ],
+  [
+   "544440",
+   "Cryogenic OGS",
+   "7.2/13 · 3-month RS 79 (need above 80)"
+  ],
+  [
+   "544584",
+   "SK Minerals & Additives",
+   "6.5/13 · 3-month RS 51 (need above 80)"
+  ],
+  [
+   "TALBROAUTO",
+   "Talbros Auto.",
+   "13/13 · 3-month RS 46 (need above 80)"
+  ],
+  [
+   "MARINE",
+   "Marine Electric.",
+   "11.7/13 · 3-month RS 74 (need above 80)"
+  ],
+  [
+   "ARTEMISMED",
+   "Artemis Medicare",
+   "10.4/13 · 3-month RS 76 (need above 80)"
+  ]
+ ],
+ "to_dt": [
+  [
+   "APOLLOPIPE",
+   "Apollo Pipes Ltd",
+   "close 472.75 < 200 EMA 484.41"
+  ],
+  [
+   "HUHTAMAKI",
+   "Huhtamaki India",
+   "close 223.68 < 200 EMA 223.86"
+  ],
+  [
+   "SEAMECLTD",
+   "SEAMEC Ltd",
+   "close 1434.2 < 200 EMA 1478.52"
+  ],
+  [
+   "SWASTIKAIN",
+   "Swastika Infra",
+   "close 194.64 < 20 EMA 194.92"
+  ]
+ ],
+ "to_sp": [
+  [
+   "RBZJEWEL",
+   "RBZ Jewellers Lt",
+   "close 159.57 > 200 EMA 156.97"
+  ]
+ ],
+ "removed": [
+  [
+   "500220",
+   "Jasch Industries",
+   "SP: marks 5/13 — missed: Q-EPS (EPS 0.85 vs prev 5.6); Margin vs 4Q average (OPM 2.48% vs 9.28% avg of previous 4 quarters (needs 7.89%)); FII/DII buying (0% vs 0%) …"
+  ],
+  [
+   "530427",
+   "Choksi Asia",
+   "SP: marks 5.4/13 — missed: Q-Sales growth (-19.04% vs needed -3.2%); Fixed assets stable/up (15.5 vs 16.39 Cr); FII/DII buying (0.18% vs 0.18%) …"
+  ],
+  [
+   "530615",
+   "Garg Furnace",
+   "SP: marks 5.5/13 — missed: Fixed assets stable/up (13 vs 14 Cr); FII/DII buying (0% vs 0%); ROE & ROCE vs 4Q average (ROE 11.27% vs avg 14.7%, ROCE 12.29% vs avg 15.85% (need 85% of avg)) …"
+  ],
+  [
+   "540652",
+   "Captain Techno.",
+   "SP: marks 4.5/13 — missed: Q-Sales growth (-3.23% vs needed 9.6%); Fixed assets stable/up (30 vs 34 Cr); FII/DII buying (0% vs 0%) …"
+  ],
+  [
+   "543963",
+   "Shelter Pharma",
+   "SP: marks 8/13 OK, but TTM profit growth 19% (need 20% or more) and latest quarter profit growth 15.78% (need above 30%)"
+  ],
+  [
+   "544383",
+   "Paradeep Pari.",
+   "SP: marks 9.5/13 OK, but TTM profit growth -12% (need 20% or more) and latest quarter profit growth 6.25% (need above 30%)"
+  ],
+  [
+   "BALUFORGE",
+   "Balu Forge Industries Ltd",
+   "SP: marks 8.7/13 OK, but TTM profit growth 15% (need 20% or more) and latest quarter profit growth 18.46% (need above 30%)"
+  ],
+  [
+   "CEIGALL",
+   "Ceigall India",
+   "SP: marks 11.4/13 OK, but revenue guidance +15.0% a year (need 20% or more)"
+  ],
+  [
+   "DENTALKART",
+   "Vasa Denticity Ltd",
+   "SP: marks 11.4/13 OK, but TTM profit growth -24% (need 20% or more) and latest quarter profit growth 4.21% (need above 30%)"
+  ],
+  [
+   "INDIAGLYCO",
+   "India Glycols",
+   "SP: marks 2.7/13 — missed: Q-Sales growth (-66.85% vs needed -24.0%); Q-EPS (EPS 3.54 vs prev 4.86); Margin vs 4Q average (OPM 11% vs 14.5% avg of previous 4 quarters (needs 12.32%)) …"
+  ],
+  [
+   "INTEGRITY",
+   "Integrity Infra.",
+   "SP: marks 4.9/13 — missed: Q-EPS (EPS 7.19 vs prev 10.47); Margin vs 4Q average (OPM 6% vs 9% avg of previous 2 half-years (needs 7.65%)); Fixed assets stable/up (21 vs 23 Cr) …"
+  ],
+  [
+   "J&KBANK",
+   "Jammu and Kashmir Bank Ltd",
+   "SP: marks 7/13 OK, but TTM profit growth 13% (need 20% or more) and latest quarter profit growth 11.72% (need above 30%)"
+  ],
+  [
+   "KILITCH",
+   "Kilitch Drugs (India) Ltd",
+   "SP: marks 6.5/13 OK, but TTM profit growth -13% (need 20% or more) and latest quarter profit growth -82.34% (need above 30%)"
+  ],
+  [
+   "NITINSPIN",
+   "Nitin Spinners Ltd",
+   "SP: marks 11.4/13 OK, but revenue guidance +18.2% a year (need 20% or more)"
+  ],
+  [
+   "NUVAMA",
+   "Nuvama Wealth Management Ltd",
+   "SP: marks 8.7/13 OK, but TTM profit growth 10% (need 20% or more) and latest quarter profit growth 19.29% (need above 30%)"
+  ],
+  [
+   "PROTEAN",
+   "Protean eGov Technologies Ltd",
+   "SP: marks 4.9/13 — missed: Q-Sales growth (8.4% vs needed 15.2%); Margin vs 4Q average (OPM 9% vs 10.75% avg of previous 4 quarters (needs 9.14%)); FII/DII buying (26.2% vs 27.17%) …"
+  ],
+  [
+   "SHEETAL",
+   "Sheetal Univer.",
+   "SP: marks 4.9/13 — missed: Q-EPS (EPS 5.55 vs prev 8.71); Margin vs 4Q average (OPM 9% vs 11.5% avg of previous 2 half-years (needs 9.78%)); Fixed assets stable/up (15 vs 17 Cr) …"
+  ],
+  [
+   "TANFACIND",
+   "Tanfac Industries Ltd",
+   "SP: marks 6.5/13 OK, but TTM profit growth -26% (need 20% or more) and latest quarter profit growth 11.76% (need above 30%)"
+  ],
+  [
+   "THEJO",
+   "Thejo Engineering Ltd",
+   "SP: marks 10.8/13 OK, but TTM profit growth 17% (need 20% or more) and latest quarter profit growth 28.57% (need above 30%)"
+  ],
+  [
+   "ZOTA",
+   "Zota Health Care Ltd",
+   "SP: marks 9.2/13 OK, but TTM profit growth -74% (need 20% or more) and latest quarter profit growth not comparable (need above 30%)"
+  ],
+  [
+   "RBZJEWEL",
+   "RBZ Jewellers Lt",
+   "SP: marks 8.1/13 OK, but TTM profit growth 15% (need 20% or more) and latest quarter profit growth -15.79% (need above 30%)"
+  ],
+  [
+   "500346",
+   "Punjab Commun.",
+   "DT: marks 4.9/13 — missed: Q-Sales growth (-34.52% vs needed -0.8%); Q-EPS (EPS -2.33 vs prev 2.39); Margin vs 4Q average (OPM -101.12% vs -18.77% avg of previous 4 quarters (needs -21.59%)) …"
+  ],
+  [
+   "526071",
+   "Stellant Secu.",
+   "DT: marks 4.3/13 — missed: Q-Sales growth (-49.82% vs needed -8.0%); Q-EPS (EPS 0.7 vs prev 30.83); FII/DII buying (2% vs 2.25%) …"
+  ],
+  [
+   "526638",
+   "Texel Industries Ltd",
+   "DT: marks 4.3/13 — missed: Margin vs 4Q average (OPM 7.21% vs 12.63% avg of previous 4 quarters (needs 10.74%)); Fixed assets stable/up (39 vs 42 Cr); FII/DII buying (0% vs 0%) …"
+  ],
+  [
+   "530741",
+   "Ovobel Foods",
+   "DT: marks 5/13 — missed: Q-Sales growth (0.35% vs needed 22.4%); Q-EPS (EPS 4.68 vs prev 16.21); Margin vs 4Q average (OPM 8.87% vs 15.22% avg of previous 4 quarters (needs 12.94%)) …"
+  ],
+  [
+   "538565",
+   "Vistar Amar",
+   "DT: marks 4.9/13 — missed: Q-Sales growth (140.43% vs needed 252.0%); Q-EPS (EPS 1.44 vs prev 7.05); Margin vs 4Q average (OPM 7.12% vs 9.81% avg of previous 4 quarters (needs 8.34%)) …"
+  ],
+  [
+   "538862",
+   "My Money Sec.",
+   "DT: marks 3.8/13 — missed: Q-Sales growth (-71.43% vs needed 180.8%); Q-EPS (EPS -0.03 vs prev 1.21); Margin vs 4Q average (n/a) …"
+  ],
+  [
+   "541083",
+   "Inflame Appliances Ltd",
+   "DT: marks 8.7/13 OK, but TTM profit growth -6% (need 20% or more) and latest quarter profit growth -25% (need above 30%)"
+  ],
+  [
+   "543351",
+   "Naapbooks",
+   "DT: marks 4.9/13 — missed: Q-Sales growth (-32.37% vs needed -16.8%); Q-EPS (EPS 2.96 vs prev 4.62); Receivables < 0.5×Revenue (debtor days 217.54) …"
+  ],
+  [
+   "543895",
+   "Exhicon Events",
+   "DT: marks 6/13 OK, but TTM profit growth 17% (need 20% or more) and latest quarter profit growth 13.64% (need above 30%)"
+  ],
+  [
+   "544047",
+   "Siyaram Recycling Industries Ltd",
+   "DT: marks 7.6/13 OK, but TTM profit growth -66% (need 20% or more) and latest quarter profit growth 0% (need above 30%)"
+  ],
+  [
+   "544354",
+   "Solarium Green Energy Ltd",
+   "DT: marks 8.7/13 OK, but TTM profit growth -2% (need 20% or more) and latest quarter profit growth 22.22% (need above 30%)"
+  ],
+  [
+   "544458",
+   "Shree Refrigerations Ltd",
+   "DT: marks 4.3/13 — missed: Q-EPS (EPS 1.92 vs prev 5.6); Margin vs 4Q average (OPM 14% vs 18.5% avg of previous 2 half-years (needs 15.72%)); Receivables < 0.5×Revenue (debtor days 251) …"
+  ],
+  [
+   "544809",
+   "Adon Agro",
+   "DT: marks 4.3/13 — missed: Q-EPS (EPS 7.16 vs prev 12.19); Margin vs 4Q average (OPM 8% vs 9.6% avg of previous 2 half-years (needs 8.16%)); Fixed assets stable/up (11 vs 15 Cr) …"
+  ],
+  [
+   "APEXECO",
+   "Apex Ecotech",
+   "DT: marks 4.3/13 — missed: Q-EPS (EPS 3.03 vs prev 10.96); Margin vs 4Q average (OPM 6% vs 12.5% avg of previous 2 half-years (needs 10.62%)); Fixed assets stable/up (2 vs 3 Cr) …"
+  ],
+  [
+   "BELLACASA",
+   "Bella Casa Fashion & Retail Ltd",
+   "DT: marks 6/13 OK, but TTM profit growth -18% (need 20% or more) and latest quarter profit growth -37.44% (need above 30%)"
+  ],
+  [
+   "CANARYS",
+   "Canarys Automa.",
+   "DT: marks 5.4/13 — missed: Q-Sales growth (-2.97% vs needed 22.4%); Margin vs 4Q average (OPM 9% vs 11% avg of previous 2 half-years (needs 9.35%)); FII/DII buying (1.27% vs 2.71%) …"
+  ],
+  [
+   "CAPACITE",
+   "Capacite Infraprojects Ltd",
+   "DT: marks 8.1/13 OK, but TTM profit growth -8% (need 20% or more) and latest quarter profit growth -5.88% (need above 30%)"
+  ],
+  [
+   "CARYSIL",
+   "Carysil Ltd",
+   "DT: marks 10.3/13 OK, but revenue guidance +15.0% a year (need 20% or more)"
+  ],
+  [
+   "DBREALTY",
+   "Valor Estate Ltd",
+   "DT: marks 9.2/13 OK, but TTM profit growth -1072% (need 20% or more) and latest quarter profit growth -15.86% (need above 30%)"
+  ],
+  [
+   "DEEPA",
+   "Deepa Jewellers",
+   "DT: marks 5.5/13 — missed: Q-Sales growth (24.7% vs needed 30.4%); Margin vs 4Q average (OPM 7% vs 8.25% avg of previous 4 quarters (needs 7.01%)); FII/DII buying (n/a) …"
+  ],
+  [
+   "EPWINDIA",
+   "EPW India",
+   "DT: marks 5.4/13 — missed: Q-Sales growth (47.73% vs needed 53.6%); Fixed assets stable/up (6 vs 7 Cr); FII/DII buying (8.36% vs 8.9%) …"
+  ],
+  [
+   "HIRECT",
+   "Hirect Ltd",
+   "DT: marks 6.5/13 OK, but TTM profit growth -36% (need 20% or more) and latest quarter profit growth -80.5% (need above 30%)"
+  ],
+  [
+   "IFBIND",
+   "IFB Industries Ltd",
+   "DT: marks 9.2/13 OK, but TTM profit growth 11% (need 20% or more) and latest quarter profit growth -20% (need above 30%)"
+  ],
+  [
+   "INDOAMIN",
+   "Indo Amines",
+   "DT: marks 6.5/13 OK, but TTM profit growth 2% (need 20% or more) and latest quarter profit growth -52.51% (need above 30%)"
+  ],
+  [
+   "JKIL",
+   "J Kumar Infraprojects Ltd",
+   "DT: marks 11.9/13 OK, but TTM profit growth 1% (need 20% or more) and latest quarter profit growth 25.27% (need above 30%)"
+  ],
+  [
+   "KIRLFER",
+   "Kirloskar Ferrous Industries Ltd",
+   "DT: marks 10.3/13 OK, but TTM profit growth -17% (need 20% or more) and latest quarter profit growth 10.11% (need above 30%)"
+  ],
+  [
+   "LTFOODS",
+   "L T Foods Ltd",
+   "DT: marks 9.8/13 OK, but TTM profit growth 3% (need 20% or more) and latest quarter profit growth 9.76% (need above 30%)"
+  ],
+  [
+   "LUXIND",
+   "Lux Industries Ltd",
+   "DT: marks 7.6/13 OK, but TTM profit growth -19% (need 20% or more) and latest quarter profit growth 0% (need above 30%)"
+  ],
+  [
+   "MEGATHERM",
+   "Megatherm Induction Ltd",
+   "DT: marks 6.5/13 OK, but TTM profit growth -9% (need 20% or more) and latest quarter profit growth -16.67% (need above 30%)"
+  ],
+  [
+   "MPSLTD",
+   "MPS Ltd",
+   "DT: marks 8.7/13 OK, but TTM profit growth 16% (need 20% or more) and latest quarter profit growth -5.45% (need above 30%)"
+  ],
+  [
+   "MVGJL",
+   "Manoj Vaibhav",
+   "DT: marks 9.2/13 OK, but TTM profit growth 13% (need 20% or more) and latest quarter profit growth 12.5% (need above 30%)"
+  ],
+  [
+   "MYMUDRA",
+   "My Mudra Fin.",
+   "DT: marks 8.1/13 OK, but TTM profit growth 10% (need 20% or more) and latest quarter profit growth 20% (need above 30%)"
+  ],
+  [
+   "OSELDEVICE",
+   "OSEL Devices Ltd",
+   "DT: marks 6/13 OK, but TTM profit growth 17% (need 20% or more) and latest quarter profit growth 20% (need above 30%)"
+  ],
+  [
+   "PRAKASH",
+   "Prakash Industries Ltd",
+   "DT: marks 7.6/13 OK, but TTM profit growth -3% (need 20% or more) and latest quarter profit growth 4.84% (need above 30%)"
+  ],
+  [
+   "PRATHAM",
+   "Pratham EPC Projects Ltd",
+   "DT: marks 9.2/13 OK, but TTM profit growth -36% (need 20% or more) and latest quarter profit growth 20% (need above 30%)"
+  ],
+  [
+   "RELTD",
+   "Ravindra Energy Ltd",
+   "DT: marks 8.7/13 OK, but TTM profit growth -42% (need 20% or more) and latest quarter profit growth -38.71% (need above 30%)"
+  ],
+  [
+   "SAFARI",
+   "Safari Industries (India) Ltd",
+   "DT: marks 6/13 OK, but TTM profit growth -7% (need 20% or more) and latest quarter profit growth -21.28% (need above 30%)"
+  ],
+  [
+   "SARDAEN",
+   "Sarda Energy & Minerals Ltd",
+   "DT: marks 8.1/13 OK, but TTM profit growth 4% (need 20% or more) and latest quarter profit growth -2.44% (need above 30%)"
+  ],
+  [
+   "SHANTIGOLD",
+   "Shanti Gold International",
+   "DT: marks 5.5/13 — missed: Q-Sales growth (73.49% vs needed 86.4%); Q-EPS (EPS 3.85 vs prev 7); Margin vs 4Q average (OPM 6% vs 10.75% avg of previous 4 quarters (needs 9.14%)) …"
+  ],
+  [
+   "SHREEOSFM",
+   "Shree OSFM E-Mobility Ltd",
+   "DT: marks 6/13 OK, but TTM profit growth -40% (need 20% or more) and latest quarter profit growth -20% (need above 30%)"
+  ],
+  [
+   "SIDDHIKA",
+   "Siddhika Coatins",
+   "DT: marks 5.4/13 — missed: Q-Sales growth (3.67% vs needed 6.4%); Fixed assets stable/up (1.21 vs 4.47 Cr); FII/DII buying (0.87% vs 0.92%) …"
+  ],
+  [
+   "TECHERA",
+   "Techera Engineering India Ltd",
+   "DT: marks 6/13 OK, but TTM profit growth -135% (need 20% or more) and latest quarter profit growth -287.05% (need above 30%)"
+  ],
+  [
+   "TRACXN",
+   "Tracxn Technologies Ltd",
+   "DT: marks 5.4/13 — missed: Q-EPS (EPS -0.39 vs prev -0.28); Margin vs 4Q average (OPM -27.93% vs -12.67% avg of previous 4 quarters (needs -14.57%)); FII/DII buying (3.86% vs 4.15%) …"
+  ],
+  [
+   "UNIDT",
+   "United Drilling",
+   "DT: marks 6/13 OK, but TTM profit growth 5% (need 20% or more) and latest quarter profit growth -70.63% (need above 30%)"
+  ],
+  [
+   "VENKEYS",
+   "Venky's (India)",
+   "DT: marks 7.6/13 OK, but revenue guidance +15.0% a year (need 20% or more)"
+  ],
+  [
+   "YAAP",
+   "Yaap Digital Ltd",
+   "DT: marks 3.3/13 — missed: Q-Sales growth (4.08% vs needed 16.8%); Q-EPS (EPS -4.74 vs prev 7.29); Margin vs 4Q average (OPM -10% vs 12.5% avg of previous 2 half-years (needs 10.62%)) …"
+  ],
+  [
+   "APOLLOPIPE",
+   "Apollo Pipes Ltd",
+   "DT: marks 8.7/13 OK, but TTM profit growth -134% (need 20% or more) and latest quarter profit growth -54.68% (need above 30%)"
+  ]
+ ],
+ "unchecked": [
+  [
+   "SHUKRAPHAR",
+   "Shukra Pharma.",
+   "SP: Screener page not found — kept"
+  ]
+ ],
  "investor_moves": [],
  "no_price": [],
  "warnings": [],
- "first_marked": [],
+ "first_marked": [
+  [
+   "544844",
+   "Poojaa Precision Engg. Ltd",
+   "8.1/13 (was 7.2/11)"
+  ],
+  [
+   "ESCONET",
+   "Esconet",
+   "8.1/13 (was 6.1/11)"
+  ],
+  [
+   "SIMCA",
+   "Simca Advertis.",
+   "7/13 (was 6.1/11)"
+  ],
+  [
+   "SMT",
+   "Sahajanand Medical Technologies Ltd",
+   "7.6/13 (was 5.5/11)"
+  ],
+  [
+   "SONA",
+   "Sonaselection India",
+   "6/13 (was 5.5/11)"
+  ],
+  [
+   "SWASTIKAIN",
+   "Swastika Infra",
+   "8.7/13 (was 6.6/11)"
+  ],
+  [
+   "TECHNOCRAF",
+   "Technocraft Ven.",
+   "7/13 (was 6.1/11)"
+  ],
+  [
+   "544809",
+   "Adon Agro",
+   "4.3/13 (was 3.3/11)"
+  ],
+  [
+   "544810",
+   "Sampark India",
+   "6.5/13 (was 4.4/11)"
+  ],
+  [
+   "ANAWIL",
+   "Anawil Wire and Engineering Ltd",
+   "8.1/13 (was 6.1/11)"
+  ],
+  [
+   "DEEPA",
+   "Deepa Jewellers",
+   "5.5/13 (was 5/11)"
+  ],
+  [
+   "ESDS",
+   "ESDS Software Solution Ltd",
+   "8.7/13 (was 6.6/11)"
+  ],
+  [
+   "JSIPL",
+   "Jindal Supreme",
+   "6/13 (was 5.5/11)"
+  ],
+  [
+   "KANOHAR",
+   "Kanohar Elect.",
+   "10.8/13 (was 8.8/11)"
+  ],
+  [
+   "MPIMANIPAL",
+   "Manipal Payment and Identity Solutions Ltd",
+   "9.2/13 (was 7.2/11)"
+  ],
+  [
+   "XTRANET",
+   "Xtranet Techno.",
+   "7.6/13 (was 6.6/11)"
+  ]
+ ],
  "new_listing": [
   [
    "544694",
@@ -48,12 +610,12 @@
   [
    "AEROPLANE",
    "A C J K Exports",
-   "close 242.37 vs 20 EMA 234 → SP"
+   "close 243.33 vs 20 EMA 233.12 → SP"
   ],
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 463.8 (too new for any EMA)"
+   "close 463.8 vs 20 EMA 444.07 → SP"
   ],
   [
    "BPLPHARMA",
@@ -68,12 +630,12 @@
   [
    "DHABRIYA",
    "Dhabriya Poly.",
-   "close 500.4 vs 20 EMA 477.12 → SP"
+   "close 483.4 vs 20 EMA 474.66 → SP"
   ],
   [
    "HALDYNGL",
    "Haldyn Glass",
-   "close 154.51 vs 20 EMA 141.41 → SP"
+   "close 151.1 vs 20 EMA 140.03 → SP"
   ],
   [
    "MARSONS",
@@ -88,7 +650,7 @@
   [
    "ORIRAIL",
    "Oriental Rail Infrastructure Ltd",
-   "close 120.15 vs 20 EMA 118 → SP"
+   "close 119.81 vs 20 EMA 117.77 → SP"
   ],
   [
    "SHUKRAPHAR",
@@ -103,7 +665,7 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 524.05 (too new for any EMA)"
+   "close 524.05 vs 20 EMA 522.83 → SP"
   ],
   [
    "SONA",
@@ -113,17 +675,27 @@
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 198.58 (too new for any EMA)"
+   "close 194.64 vs 20 EMA 194.92 → DT"
   ],
   [
    "TAMBOLIIN",
    "Tamboli Industri",
-   "close 342.3 vs 20 EMA 321.12 → SP"
+   "close 330.65 vs 20 EMA 318.88 → SP"
   ],
   [
    "TECHNOCRAF",
    "Technocraft Ven.",
-   "close 508.3 vs 20 EMA 495.85 → SP"
+   "close 501.85 vs 20 EMA 494.54 → SP"
+  ],
+  [
+   "KPL",
+   "Kwality Pharma",
+   "close 4094.8 vs 20 EMA 3954.51 → SP"
+  ],
+  [
+   "DRAGARWQ",
+   "Dr Agarwal's Eye",
+   "close 5834 vs 20 EMA 5574.91 → SP"
   ],
   [
    "544538",
@@ -203,7 +775,7 @@
   [
    "DEEPA",
    "Deepa Jewellers",
-   "close 184.49 vs 20 EMA 200.1"
+   "close 184.6 vs 20 EMA 201.75"
   ],
   [
    "EPWINDIA",
@@ -213,7 +785,7 @@
   [
    "ESDS",
    "ESDS Software Solution Ltd",
-   "close 1136 vs 20 EMA 1183.87"
+   "close 1152.1 vs 20 EMA 1188.93"
   ],
   [
    "FEDDERSHOL",
@@ -228,7 +800,7 @@
   [
    "JSIPL",
    "Jindal Supreme",
-   "close 159.8 vs 20 EMA 161.46"
+   "close 158.47 vs 20 EMA 161.64"
   ],
   [
    "KANOHAR",
@@ -238,17 +810,17 @@
   [
    "KHAZANCHI",
    "Khazanchi Jewell",
-   "close 711.35 vs 20 EMA 712.86"
+   "close 708.8 vs 20 EMA 713.04"
   ],
   [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
-   "close 305.7 vs 20 EMA 316.9"
+   "close 306.15 vs 20 EMA 318.09"
   ],
   [
    "RAMBHAJO",
    "Advit Jewels",
-   "close 317.5 vs 20 EMA 324.98"
+   "close 320.1 vs 20 EMA 325.77"
   ],
   [
    "RSL",
@@ -258,7 +830,7 @@
   [
    "TAALTECH",
    "TAAL Tech Ltd",
-   "close 829.5 vs 20 EMA 887.51"
+   "close 838.55 vs 20 EMA 893.62"
   ],
   [
    "TEAMTECH",
@@ -268,12 +840,12 @@
   [
    "TRANSPEK",
    "Transpek Industry Ltd",
-   "close 1295.6 vs 20 EMA 1312.57"
+   "close 1283.2 vs 20 EMA 1314.36"
   ],
   [
    "UDAYJEW",
    "Uday Jewellery",
-   "close 205.05 vs 20 EMA 209.14"
+   "close 203.58 vs 20 EMA 209.57"
   ],
   [
    "XTRANET",
@@ -287,19 +859,19 @@
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 0,
-  "52W High": 0,
-  "Daily Volume Scan": 0,
+  "TTM Profit > 30%": 19,
+  "52W High": 30,
+  "Daily Volume Scan": 5,
   "Weekly Volume Scan": 0,
-  "Ready after 6 Months": 0,
+  "Ready after 6 Months": 1,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 0,
- "already_listed": 0,
+ "email_total": 34,
+ "already_listed": 13,
  "price_date": "30 Nov 2026",
- "monthly_pass": 0,
- "mode": "daily",
- "monthly_done": false,
- "run_at": "30 Nov 2026, 08:36 PM IST"
+ "monthly_pass": 274,
+ "mode": "auto",
+ "monthly_done": true,
+ "run_at": "01 Dec 2026, 09:25 AM IST"
 }
