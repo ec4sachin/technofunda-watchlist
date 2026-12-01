@@ -604,6 +604,88 @@ function guideHTML(G, f, OB){
     return `<div class="gwarn">⚠ Revenue guidance ${pctTxt(yr)} a year is below 20% — removed from SP / DT at the monthly review.</div>`;
   }
 }
+// Next Quarter Expected Numbers (1 Dec 2026). Same quarter last year (base) x expected growth.
+//  1. Claude's forecast in data/catalysts.json "nextq" (from concall / investor PPT / annual report), when written
+//  2. else management guidance in the catalyst note: revenue growth (FY % or ₹ cr vs last FY), EBITDA margin (= OPM),
+//     profit growth (guided, else sales growth x margin change vs the base quarter)
+//  3. else a statistical estimate like Screener's "expected quarterly" numbers: median YoY growth of the last 4
+//     quarters (2 half-years) and the average OPM of the last 4 quarters (2 half-years)
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+function nextLabel(t, add){ const m = /^(\w{3}) (\d{4})$/.exec(t || ""); if (!m) return "";
+  let i = MON.indexOf(m[1]) + add, y = +m[2]; while (i > 11) { i -= 12; y++; } return MON[i] + " " + y; }
+function nextQ(r, f, k){
+  const q = f && f.quarters; if (!q || !q.t || q.t.length < 2) return null;
+  const half = +f.result_period_months === 6, back = half ? 2 : 4, n = q.t.length, j = n - back;
+  const t = nextLabel(q.t[n - 1], half ? 6 : 3);
+  const S0 = j >= 0 ? q.sales[j] : null, P0 = j >= 0 ? q.profit[j] : null, E0 = j >= 0 ? q.eps[j] : null, O0 = j >= 0 ? q.opm[j] : null;
+  const vs = j >= 0 ? q.t[j] : "";
+  const N = k && k.nextq;
+  if (N && (N.sales_g != null || N.profit_g != null || N.eps != null)) {
+    const eps = N.eps != null ? N.eps : (E0 != null && E0 > 0 && N.profit_g != null ? E0 * (1 + N.profit_g / 100) : null);
+    return {t: N.q || t, vs, sales: N.sales_g ?? null, profit: N.profit_g ?? null, eps: eps == null ? null : +eps.toFixed(2),
+      epsg: N.eps_g != null ? N.eps_g : (eps != null && E0 > 0 ? (eps - E0) / E0 * 100 : N.profit_g ?? null),
+      opm: N.opm ?? null, opmch: N.opm != null && O0 != null ? N.opm - O0 : null,
+      basis: "Claude forecast" + (N.date ? " of " + N.date : ""), note: N.note || ""};
+  }
+  if (j < 0 || S0 == null) return {t, why: "needs the same " + (half ? "half-year" : "quarter") + " of last year"};
+  const med = a => { a = a.filter(x => x != null && isFinite(x)).sort((x, y) => x - y); if (!a.length) return null;
+    const m = Math.floor(a.length / 2); return a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2; };
+  const yoy = arr => { const out = []; for (let i = Math.max(back, n - back); i < n; i++) {
+      const a = arr[i], b = arr[i - back]; if (a != null && b != null && b > 0) out.push((a - b) / b * 100); } return out; };
+  const avg = a => { a = a.filter(x => x != null); return a.length ? a.reduce((s, x) => s + x, 0) / a.length : null; };
+  // guidance (only for the financial year the next quarter falls in, or a multi-year path)
+  const G = (k && k.guide) || {}, ly = lastFY(f);
+  const midA = a => a && a.length ? (a.length > 1 && a[1] != null ? (a[0] + a[1]) / 2 : a[0]) : null;
+  const yrs = g => { const m = /FY(\d{2})/.exec(g.fy || ""); return ly && m ? (2000 + +m[1]) - ly.y : null; };
+  const gGrowth = (g, base) => { if (!g) return null;
+    if (g.pct) return midA(g.pct);
+    if (g.cr && base > 0) { const n_ = Math.max(1, yrs(g) || 1); return (Math.pow(midA(g.cr) / base, 1 / n_) - 1) * 100; }
+    return null; };
+  let sg = gGrowth(G.rev, ly && ly.sales), basis = [];
+  // revenue guidance for the current year: what is left of it after the results already out this year
+  // (e.g. FY27 guided ₹1,000 cr, Apr–Sep done ₹420 cr vs ₹350 cr last year -> Oct–Mar needs ₹580 cr vs last year's rest)
+  if (sg != null && ly && ly.sales > 0 && G.rev && G.rev.fy === "FY" + String(ly.y + 1).slice(2)) {
+    const fyEnd = ly.y + 1, inFY = (tt, y) => { const m = /^(\w{3}) (\d{4})$/.exec(tt || ""); if (!m) return false;
+      const i = MON.indexOf(m[1]); return (+m[2] === y - 1 && i >= 3) || (+m[2] === y && i <= 2); };
+    let ytd = 0, ytdLY = 0, ok = true, cnt = 0;
+    q.t.forEach((tt, i) => { if (inFY(tt, fyEnd)) { const b_ = i - back; cnt++;
+      if (b_ < 0 || q.sales[i] == null || q.sales[b_] == null) ok = false; else { ytd += q.sales[i]; ytdLY += q.sales[b_]; } } });
+    const fyG = ly.sales * (1 + sg / 100), restLY = ly.sales - ytdLY;
+    if (ok && cnt && restLY > 0) { sg = ((fyG - ytd) / restLY - 1) * 100; basis.push("rest-of-year"); }
+  }
+  let opm = G.margin && G.margin.pct && (G.margin.kind || "EBITDA") !== "PAT" ? midA(G.margin.pct) : null;
+  let pg = G.profit && (G.profit.kind || "PAT") !== "EBITDA" ? gGrowth(G.profit, ly && ly.profit) : null;
+  if (sg != null) basis.unshift("revenue guidance"); if (opm != null) basis.push("margin guidance"); if (pg != null) basis.push("profit guidance");
+  const stat = !basis.length;
+  let lossToProfit = false;
+  if (sg == null) sg = med(yoy(q.sales));
+  if (opm == null) opm = avg(q.opm.slice(n - back));
+  if (pg == null) {
+    if (!stat && P0 > 0 && O0 != null && O0 >= 5 && opm != null && sg != null) pg = ((1 + sg / 100) * (opm / O0) - 1) * 100;
+    else if (sg != null && P0 != null) {     // expected sales x average net margin of the last 4 quarters (2 half-years)
+      const npm = avg(q.t.map((_, i) => i >= n - back && q.sales[i] > 0 && q.profit[i] != null ? q.profit[i] / q.sales[i] : null));
+      const pNext = npm == null ? null : S0 * (1 + sg / 100) * npm;
+      if (pNext != null) { if (P0 > 0) pg = (pNext - P0) / P0 * 100; else if (pNext > 0) lossToProfit = true; }
+    }
+    if (pg == null && !lossToProfit) pg = med(yoy(q.profit));
+  }
+  if (sg == null && pg == null && !lossToProfit) return {t, why: "not enough past results"};
+  const eps = E0 != null && E0 > 0 && pg != null ? E0 * (1 + pg / 100)
+    : (q.eps[n - 1] != null && q.profit[n - 1] > 0 && P0 != null && pg != null ? q.eps[n - 1] / q.profit[n - 1] * P0 * (1 + pg / 100) : null);
+  return {t, vs, lossToProfit, sales: sg, profit: pg, eps: eps == null ? null : +eps.toFixed(2), epsg: eps != null && E0 > 0 ? (eps - E0) / E0 * 100 : pg,
+    opm, opmch: opm != null && O0 != null ? opm - O0 : null,
+    basis: stat ? `statistical estimate like Screener's expected numbers: sales = median YoY growth of the last ${back} ${half ? "half-years" : "quarters"}, profit = that sales × their average net margin, OPM = their average`
+                : "from management " + basis.filter(x => x !== "rest-of-year").join(" + ") + (G.rev && G.rev.fy ? " (" + G.rev.fy + ")" : "")
+                  + (basis.includes("rest-of-year") ? "; sales growth = what the yearly guidance still needs after the results already out this year" : "")};
+}
+function nextQBlock(r, f, k, word){
+  const x = nextQ(r, f, k); if (!x) return "";
+  if (x.why) return `<div class="cs"><h4>Next ${word} Expected Numbers<small>${esc(x.t)}</small></h4><div class="mut">Not available: ${esc(x.why)}.</div></div>`;
+  const o = {...x, opm: x.opm == null ? null : +(+x.opm).toFixed(1), sales: x.sales == null ? null : +(+x.sales).toFixed(1),
+    profit: x.profit == null ? null : +(+x.profit).toFixed(1), epsg: x.epsg == null ? null : +(+x.epsg).toFixed(1)};
+  return qBlock(`Next ${word} Expected Numbers`, o, null).replace("</div></div>",
+    `</div><div class="how">Estimate, not reported numbers — ${esc(x.basis)}.${x.note ? " " + hl(x.note) : ""}</div></div>`);
+}
 function qBlock(title, x, better){
   if (!x) return "";
   const cmp = (a, b) => better && a != null && b != null && a > b && a > 0;      // green = better than the quarter before
@@ -651,7 +733,7 @@ function openCat(sym){
       <div class="cs"><h4>Catalyst</h4>${k.text ? `<p>${hl(k.text)}</p>` : `<div class="mut">Not written yet — ask Claude for the next catalyst batch.</div>`}
         ${k.structural ? `<h5>Strong structural changes</h5><p>${hl(k.structural)}</p>` : ""}${k.text ? guideHTML(k.guide, f, k.ob) : ""}</div></div>
       ${annHTML(sym, k)}
-      ${st ? qBlock(`Latest ${word} Numbers`, st.last, st.prev) + qBlock(`Previous ${word} Numbers`, st.prev, null) : ""}
+      ${st ? nextQBlock(r, f, k, word) + qBlock(`Latest ${word} Numbers`, st.last, st.prev) + qBlock(`Previous ${word} Numbers`, st.prev, null) : ""}
       ${tgt}
       <p class="src">Green = important point, or better than the ${word.toLowerCase()} before. Numbers: Screener ${esc((f && f.basis) || "")} results${f && f.as_of ? " as read on " + esc(f.as_of) : ""}.
       ${k.text ? `Catalyst written ${esc(k.date || "")}${src ? " · Sources: " + src : ""}.` : ""} Not investment advice.</p></div>`;
