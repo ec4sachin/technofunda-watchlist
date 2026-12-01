@@ -663,11 +663,15 @@ function nextQ(r, f, k){
   if (stat && (f.exq_sales != null || f.exq_profit != null || f.exq_eps != null || f.exq_sales_g != null)) {
     const es = num(f.exq_sales), ep = num(f.exq_profit), ee = num(f.exq_eps), eo = num(f.exq_op);
     const s_g = num(f.exq_sales_g) != null ? num(f.exq_sales_g) : es != null && S0 > 0 ? (es - S0) / S0 * 100 : null;
-    const p_g = num(f.exq_profit_g) != null ? num(f.exq_profit_g) : ep != null && P0 > 0 ? (ep - P0) / P0 * 100 : null;
-    const o = eo != null && es > 0 ? eo / es * 100 : null;
+    const e_g = ee != null && E0 > 0 ? (ee - E0) / E0 * 100 : null;
+    // no expected net profit on the page: profit grows like EPS (same number of shares)
+    const p_g = num(f.exq_profit_g) != null ? num(f.exq_profit_g) : ep != null && P0 > 0 ? (ep - P0) / P0 * 100 : e_g;
+    // no expected operating profit: OPM = average of the last 4 quarters (2 half-years)
+    const oAvg = avg(q.opm.slice(n - back)), o = eo != null && es > 0 ? eo / es * 100 : oAvg;
     return {t, vs, lossToProfit: ep != null && P0 != null && P0 <= 0 && ep > 0, sales: s_g, profit: p_g,
-      eps: ee, epsg: ee != null && E0 > 0 ? (ee - E0) / E0 * 100 : p_g, opm: o, opmch: o != null && O0 != null ? o - O0 : null,
-      basis: "Screener's expected quarterly numbers" + (f.as_of ? " (read " + f.as_of + ")" : "")};
+      eps: ee, epsg: e_g != null ? e_g : p_g, opm: o, opmch: o != null && O0 != null ? o - O0 : null,
+      basis: "Screener's expected quarterly numbers" + (f.as_of ? " (read " + f.as_of + ")" : "")
+        + (ep == null && e_g != null ? "; profit growth = expected EPS growth" : "") + (eo == null && o != null ? "; OPM = average of recent quarters" : "")};
   }
   if (sg == null) sg = med(yoy(q.sales));
   if (opm == null) opm = avg(q.opm.slice(n - back));
