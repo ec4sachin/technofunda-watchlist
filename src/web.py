@@ -608,7 +608,8 @@ function guideHTML(G, f, OB){
 //  1. Claude's forecast in data/catalysts.json "nextq" (from concall / investor PPT / annual report), when written
 //  2. else management guidance in the catalyst note: revenue growth (FY % or ₹ cr vs last FY), EBITDA margin (= OPM),
 //     profit growth (guided, else sales growth x margin change vs the base quarter)
-//  3. else a statistical estimate like Screener's "expected quarterly" numbers: median YoY growth of the last 4
+//  3. else Screener's own "Expected quarterly" numbers (needs Sacheen's Screener login, GitHub secret SCREENER_SESSIONID)
+//  4. else a statistical estimate like Screener's "expected quarterly" numbers: median YoY growth of the last 4
 //     quarters (2 half-years) and the average OPM of the last 4 quarters (2 half-years)
 const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 function nextLabel(t, add){ const m = /^(\w{3}) (\d{4})$/.exec(t || ""); if (!m) return "";
@@ -658,6 +659,16 @@ function nextQ(r, f, k){
   if (sg != null) basis.unshift("revenue guidance"); if (opm != null) basis.push("margin guidance"); if (pg != null) basis.push("profit guidance");
   const stat = !basis.length;
   let lossToProfit = false;
+  // no guidance: Screener's own "Expected quarterly" numbers (read with Sacheen's Screener login), when there
+  if (stat && (f.exq_sales != null || f.exq_profit != null || f.exq_eps != null || f.exq_sales_g != null)) {
+    const es = num(f.exq_sales), ep = num(f.exq_profit), ee = num(f.exq_eps), eo = num(f.exq_op);
+    const s_g = num(f.exq_sales_g) != null ? num(f.exq_sales_g) : es != null && S0 > 0 ? (es - S0) / S0 * 100 : null;
+    const p_g = num(f.exq_profit_g) != null ? num(f.exq_profit_g) : ep != null && P0 > 0 ? (ep - P0) / P0 * 100 : null;
+    const o = eo != null && es > 0 ? eo / es * 100 : null;
+    return {t, vs, lossToProfit: ep != null && P0 != null && P0 <= 0 && ep > 0, sales: s_g, profit: p_g,
+      eps: ee, epsg: ee != null && E0 > 0 ? (ee - E0) / E0 * 100 : p_g, opm: o, opmch: o != null && O0 != null ? o - O0 : null,
+      basis: "Screener's expected quarterly numbers" + (f.as_of ? " (read " + f.as_of + ")" : "")};
+  }
   if (sg == null) sg = med(yoy(q.sales));
   if (opm == null) opm = avg(q.opm.slice(n - back));
   if (pg == null) {

@@ -356,12 +356,19 @@ def read_about(sp, dt, snaps, limit=CLASSIFY_PER_RUN):
     for items in (sp, dt):
         for sym, row in items.items():
             snap = snaps.get(sym)
-            if snap is None or "about" in snap or n >= limit or storage.screener_blocked():
+            # with Sacheen's Screener login: also read once for Screener's "Expected quarterly" numbers
+            need_exq = fx.logged_in() and "exq_read" not in snap if snap is not None else False
+            if snap is None or ("about" in snap and not need_exq) or n >= limit or storage.screener_blocked():
                 continue
             n += 1
             m = fx.fetch_metrics(sym, row.get("consolidated", "yes") != "no")
             if m:
                 snap["about"] = m.get("about", "")
+                for k_ in ("exq_sales_g", "exq_profit_g", "exq_op", "exq_profit", "exq_eps", "exq_sales"):
+                    if m.get(k_) is not None:
+                        snap[k_] = m[k_]
+                if fx.logged_in():
+                    snap["exq_read"] = 1
     return n
 
 

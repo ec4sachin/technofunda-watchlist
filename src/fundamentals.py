@@ -1,5 +1,6 @@
 """Steps 2 & 5 - read fundamentals from Screener.in and score them with your marks system (rules.yaml)."""
 import math
+import os
 import re
 import time
 
@@ -14,6 +15,31 @@ HEADERS = {
                   "(KHTML, like Gecko) Chrome/128.0 Safari/537.36",
     "Accept-Language": "en-IN,en;q=0.9",
 }
+# Sacheen's own Screener login (1 Dec 2026): the "sessionid" cookie kept ONLY in the GitHub secret SCREENER_SESSIONID.
+# With it the company page also shows the ratios he added to his Screener ratio list (e.g. Expected quarterly sales).
+if os.environ.get("SCREENER_SESSIONID"):
+    HEADERS["Cookie"] = "sessionid=" + os.environ["SCREENER_SESSIONID"].strip()
+
+
+def logged_in():
+    return "Cookie" in HEADERS
+
+
+def _expected(label):
+    """Screener's "Expected quarterly ..." ratios -> our key (None for other ratios)."""
+    if not (label.startswith("expected quarterly") or label.startswith("exp qtr") or label.startswith("expected qtr")):
+        return None
+    if "growth" in label:
+        return "exq_sales_g" if "sales" in label else "exq_profit_g" if "profit" in label else None
+    if "operating profit" in label:
+        return "exq_op"
+    if "net profit" in label or label.endswith("profit"):
+        return "exq_profit"
+    if "eps" in label:
+        return "exq_eps"
+    if "sales" in label:
+        return "exq_sales"
+    return None
 
 TOP_RATIO_NAMES = {
     "market cap": "market_cap", "current price": "price", "stock p/e": "pe",
@@ -153,7 +179,7 @@ def parse_company_page(html):
         if label.startswith("high / low") and len(numbers) >= 2:
             m["high_52w"], m["low_52w"] = numbers[0], numbers[1]
             continue
-        key = TOP_RATIO_NAMES.get(label) or re.sub(r"[^a-z0-9]+", "_", label).strip("_")
+        key = TOP_RATIO_NAMES.get(label) or _expected(label) or re.sub(r"[^a-z0-9]+", "_", label).strip("_")
         if numbers:
             m[key] = numbers[0]
     if m.get("price") and m.get("high_52w"):
@@ -299,7 +325,8 @@ SNAPSHOT_KEYS = ("market_cap", "price", "high_52w", "low_52w", "pe", "book_value
                  "profit_growth_qtr_yoy", "opm_latest_qtr", "opm_last_year", "net_profit_ttm",
                  "debt_to_equity", "interest_coverage", "cfo_to_profit_5y", "debtor_days",
                  "working_capital_days", "promoter_holding", "promoter_change_1y", "fii_dii_latest",
-                 "shareholders_latest", "result_period_months", "sector_path", "about")
+                 "shareholders_latest", "result_period_months", "sector_path", "about",
+                 "exq_sales_g", "exq_profit_g", "exq_op", "exq_profit", "exq_eps", "exq_sales")
 
 
 def snapshot(m, today=""):
@@ -309,6 +336,8 @@ def snapshot(m, today=""):
         snap["quarters"] = m["_quarters"]
     snap["basis"] = "Consolidated" if "consolidated" in m.get("_path", "") else "Standalone"
     snap["as_of"] = today
+    if logged_in():
+        snap["exq_read"] = 1      # Screener's expected quarterly numbers were looked for on this read
     return snap
 
 

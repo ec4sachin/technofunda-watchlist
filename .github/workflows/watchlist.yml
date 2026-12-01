@@ -45,6 +45,7 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SCREENER_SESSIONID: ${{ secrets.SCREENER_SESSIONID }}
         run: python src/main.py ${{ github.event.inputs.mode || 'auto' }}
 
       - name: Save updated watchlists

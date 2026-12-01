@@ -73,7 +73,18 @@ def test_signal_order():
     stg.SUNRISE = {}
 
 
+def test_expected_quarterly_ratios():
+    li = lambda n, v: f'<li><span class="name">{n}</span><span class="nowrap value">₹ <span class="number">{v}</span> Cr.</span></li>'
+    html = '<ul id="top-ratios">' + li("Stock P/E", "25.1") + li("Expected quarterly sales", "120.5") + \
+           li("Expected quarterly net profit", "14.2") + li("Expected quarterly EPS", "6.10") + \
+           li("Expected quarterly operating profit", "21.0") + li("Expected quarterly sales growth", "18.4") + "</ul>"
+    m = fx.parse_company_page(html)
+    assert (m["pe"], m["exq_sales"], m["exq_profit"], m["exq_eps"], m["exq_op"], m["exq_sales_g"]) == (25.1, 120.5, 14.2, 6.1, 21.0, 18.4)
+    snap = fx.snapshot(m)
+    assert snap["exq_sales"] == 120.5 and snap["exq_eps"] == 6.1
+
+
 if __name__ == "__main__":
-    test_sunrise_marks(); test_signal_order()
+    test_expected_quarterly_ratios(); test_sunrise_marks(); test_signal_order()
     test_about_text(); test_scores(); test_real_file_maps_known_subsectors(); test_read_about_once()
     print("Business overview OK")
