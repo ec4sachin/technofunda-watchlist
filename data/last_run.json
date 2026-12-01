@@ -1,70 +1,8 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [
-  [
-   "531569",
-   "Sanjivani Paranteral Ltd",
-   "close 166.25 < 200 EMA 171.08"
-  ],
-  [
-   "543991",
-   "Techknowgreen",
-   "close 125.1 < 200 EMA 127.49"
-  ],
-  [
-   "ASHIANA",
-   "Ashiana Housing",
-   "close 349.4 < 200 EMA 352.86"
-  ]
- ],
- "to_sp": [
-  [
-   "544551",
-   "Bhavik Enterpris",
-   "close 150 > 20 EMA 148.58"
-  ],
-  [
-   "KANOHAR",
-   "Kanohar Elect.",
-   "close 1019.6 > 20 EMA 1019.09"
-  ],
-  [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 713.9 > 20 EMA 712.97"
-  ],
-  [
-   "MAYURUNIQ",
-   "Mayur Uniquoters",
-   "close 701 > 200 EMA 695.16"
-  ],
-  [
-   "MTARTECH",
-   "MTAR Technologies",
-   "close 7047.5 > 200 EMA 5894.65"
-  ],
-  [
-   "RSL",
-   "Rajputana Stain.",
-   "close 170.41 > 20 EMA 164.93"
-  ],
-  [
-   "SOTL",
-   "Savita Oil Tech",
-   "close 582.1 > 200 EMA 581.52"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 910.65 > 20 EMA 889.71"
-  ],
-  [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1319.3 > 20 EMA 1313.21"
-  ]
- ],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -72,6 +10,11 @@
  "warnings": [],
  "first_marked": [],
  "new_listing": [
+  [
+   "544551",
+   "Bhavik Enterpris",
+   "close 150 vs 20 EMA 148.58 → SP"
+  ],
   [
    "544623",
    "Mother Nutri",
@@ -90,17 +33,17 @@
   [
    "544735",
    "Novus Loyalty",
-   "close 197.95 vs 20 EMA 182.61 → SP"
+   "close 197.75 vs 20 EMA 182.59 → SP"
   ],
   [
    "544740",
    "TIPCO Engineering",
-   "close 433 vs 20 EMA 364.86 → SP"
+   "close 430.7 vs 20 EMA 364.65 → SP"
   ],
   [
    "544765",
    "Vegorama Punjabi",
-   "close 374.5 vs 20 EMA 300.24 → SP"
+   "close 372.55 vs 20 EMA 300.06 → SP"
   ],
   [
    "544812",
@@ -110,7 +53,7 @@
   [
    "544844",
    "Poojaa Precision Engg. Ltd",
-   "close 1043 vs 20 EMA 950.31 → SP"
+   "close 1039.7 vs 20 EMA 950 → SP"
   ],
   [
    "544980",
@@ -153,6 +96,16 @@
    "close 164.16 vs 20 EMA 143.58 → SP"
   ],
   [
+   "KANOHAR",
+   "Kanohar Elect.",
+   "close 1019.6 vs 20 EMA 1019.09 → SP"
+  ],
+  [
+   "KHAZANCHI",
+   "Khazanchi Jewell",
+   "close 713.9 vs 20 EMA 712.97 → SP"
+  ],
+  [
    "KPL",
    "Kwality Pharma",
    "close 4165.5 vs 20 EMA 3991.98 → SP"
@@ -171,6 +124,11 @@
    "ORIRAIL",
    "Oriental Rail Infrastructure Ltd",
    "close 119.07 vs 20 EMA 118.1 → SP"
+  ],
+  [
+   "RSL",
+   "Rajputana Stain.",
+   "close 170.41 vs 20 EMA 164.93 → SP"
   ],
   [
    "SHUKRAPHAR",
@@ -198,6 +156,11 @@
    "close 196.98 (too new for any EMA)"
   ],
   [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 910.65 vs 20 EMA 889.71 → SP"
+  ],
+  [
    "TAMBOLIIN",
    "Tamboli Industri",
    "close 339.95 vs 20 EMA 322.91 → SP"
@@ -208,14 +171,14 @@
    "close 514 vs 20 EMA 497.58 → SP"
   ],
   [
+   "TRANSPEK",
+   "Transpek Industry Ltd",
+   "close 1319.3 vs 20 EMA 1313.21 → SP"
+  ],
+  [
    "544538",
    "Praruh Tech",
    "close 124 vs 20 EMA 133.66"
-  ],
-  [
-   "544551",
-   "Bhavik Enterpris",
-   "close 150 vs 20 EMA 148.58"
   ],
   [
    "544682",
@@ -225,17 +188,17 @@
   [
    "544746",
    "Safety Controls & Devices Ltd",
-   "close 68.1 vs 20 EMA 71.43"
+   "close 68.57 vs 20 EMA 71.47"
   ],
   [
    "544755",
    "Recode Studios",
-   "close 303 vs 20 EMA 356.44"
+   "close 303.15 vs 20 EMA 356.45"
   ],
   [
    "544773",
    "Merritronix",
-   "close 385 vs 20 EMA 396.66"
+   "close 384.5 vs 20 EMA 396.61"
   ],
   [
    "544774",
@@ -288,16 +251,6 @@
    "close 158.6 vs 20 EMA 161.18"
   ],
   [
-   "KANOHAR",
-   "Kanohar Elect.",
-   "close 1019.6 vs 20 EMA 1019.09"
-  ],
-  [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 713.9 vs 20 EMA 712.97"
-  ],
-  [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
    "close 308.8 vs 20 EMA 316.13"
@@ -308,24 +261,9 @@
    "close 311.35 vs 20 EMA 323.69"
   ],
   [
-   "RSL",
-   "Rajputana Stain.",
-   "close 170.41 vs 20 EMA 164.93"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 910.65 vs 20 EMA 889.71"
-  ],
-  [
    "TEAMTECH",
    "Teamtech Formwork",
    "close 151.5 vs 20 EMA 157.28"
-  ],
-  [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1319.3 vs 20 EMA 1313.21"
   ],
   [
    "UDAYJEW",
@@ -351,7 +289,7 @@
  "already_listed": 0,
  "price_date": "01 Dec 2026",
  "monthly_pass": 0,
- "mode": "daily",
+ "mode": "auto",
  "monthly_done": false,
- "run_at": "01 Dec 2026, 04:17 PM IST"
+ "run_at": "01 Dec 2026, 11:08 PM IST"
 }

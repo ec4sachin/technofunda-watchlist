@@ -8,13 +8,13 @@
   },
   "nse": {
    "days": 1,
-   "rows": 300,
+   "rows": 612,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 75,
    "nse_only_codes": 200,
-   "new": 0
+   "new": 3
   }
  },
  "items": {
@@ -540,6 +540,14 @@
   ],
   "HOACFOODS": [
    {
+    "d": "2026-12-01",
+    "t": "Business Update - Intimation regarding the Establishment of a New Regional Office in Bhopal, Madhya Pradesh pursuant to Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"Listing Regulations\").",
+    "k": "Business update",
+    "url": "https://nsearchives.nseindia.in/corporate/HOAC_01122026165641_Business_Update.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-01"
+   },
+   {
     "d": "2026-11-24",
     "t": "Business Update on Full-Container Export Consignment to Hong Kong-Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"Listing Regulations\")",
     "k": "Business update",
@@ -728,6 +736,26 @@
     "t": "Update on capacity enhancement of Liquid Cooling SFN Skid Assemblies of Aeroflex Industries Limited, the Material Subsidiary of the Company",
     "k": "Capacity",
     "url": "https://nsearchives.nseindia.in/corporate/SATINDUSTRIES_01122026115413_Final_AEL_Update_on_Liquid_Cooling_Skid_Expansion_update_of_AIL.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-01"
+   }
+  ],
+  "STAR": [
+   {
+    "d": "2026-12-01",
+    "t": "Strides Pharma Science Limited has informed the Exchange about 'Receipt of ECOWAS Antitrust Approval for the Proposed Transaction with Sandoz.'",
+    "k": "Product / approval",
+    "url": "https://nsearchives.nseindia.in/corporate/STRIDES_532531_01122026174215_StridesSEIntimation.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-01"
+   }
+  ],
+  "AYMSYNTEX": [
+   {
+    "d": "2026-12-01",
+    "t": "AYM Syntex Limited has informed the Exchange about the Order passed by Hon'ble NCLT, Mumbai Bench sanctioning the Scheme of Amalgamation.",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/AYMSYNTEX_01122026172811_IntimationonreceiptofNCLTOrderfinal.pdf",
     "ex": "NSE",
     "seen": "2026-12-01"
    }

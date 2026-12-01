@@ -2,7 +2,7 @@
  "swing": {
   "entry_test": {
    "old": {
-    "return_pct": 55.4,
+    "return_pct": 55.3,
     "trades": 181,
     "win_rate": 44.2,
     "max_drawdown_pct": 6.9,
@@ -54,7 +54,7 @@
    "losses": 127,
    "win_rate": 44.1,
    "total_pnl": 458328.2,
-   "open_pnl": 64972.8,
+   "open_pnl": 64805.44,
    "avg_win": 10701.75,
    "avg_loss": -4817.69,
    "profit_factor": 1.75,
@@ -1018,7 +1018,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -234.61,
+    "open_pnl": -401.97,
     "type": "swing",
     "regime": ""
    },
@@ -7305,8 +7305,8 @@
    "start": "2024-12-01",
    "capital": 1000000.0,
    "pct": 13.0,
-   "final": 1503119.84,
-   "profit": 503119.84,
+   "final": 1502792.41,
+   "profit": 502792.41,
    "open_trades": 10,
    "return_pct": 50.3,
    "trades": 183,
@@ -7340,7 +7340,7 @@
     "2026-09": 80753.77,
     "2026-10": 27136.89,
     "2026-11": 17556.18,
-    "2026-12": 77539.29
+    "2026-12": 77211.86
    },
    "curve": [
     [
@@ -7441,7 +7441,7 @@
     ],
     [
      "2026-12",
-     1503119.94
+     1502792.51
     ]
    ],
    "first_trade": "2024-12-04",
@@ -7452,8 +7452,8 @@
      "entry_date": "2026-12-01",
      "closed_on": "2026-12-01",
      "open": true,
-     "money": 195568,
-     "pnl": -1251.6,
+     "money": 195526,
+     "pnl": -1251.33,
      "pnl_pct": -0.64
     },
     {
@@ -7463,8 +7463,8 @@
      "closed_on": "2026-12-01",
      "open": true,
      "money": 195628,
-     "pnl": -459.38,
-     "pnl_pct": -0.23
+     "pnl": -787.08,
+     "pnl_pct": -0.4
     },
     {
      "name": "Indo Count Industries Ltd",
@@ -10049,10 +10049,10 @@
    "start": "2025-12-01",
    "capital": 1000000.0,
    "pct": 13.0,
-   "final": 1560780.36,
-   "profit": 560780.36,
+   "final": 1560440.37,
+   "profit": 560440.37,
    "open_trades": 10,
-   "return_pct": 56.1,
+   "return_pct": 56.0,
    "trades": 115,
    "skipped": 44,
    "wins": 55,
@@ -10072,7 +10072,7 @@
     "2026-09": 83851.54,
     "2026-10": 28177.86,
     "2026-11": 18229.64,
-    "2026-12": 80513.74
+    "2026-12": 80173.74
    },
    "curve": [
     [
@@ -10125,7 +10125,7 @@
     ],
     [
      "2026-12",
-     1560780.39
+     1560440.39
     ]
    ],
    "first_trade": "2025-12-01",
@@ -10136,8 +10136,8 @@
      "entry_date": "2026-12-01",
      "closed_on": "2026-12-01",
      "open": true,
-     "money": 203070,
-     "pnl": -1299.61,
+     "money": 203026,
+     "pnl": -1299.33,
      "pnl_pct": -0.64
     },
     {
@@ -10147,8 +10147,8 @@
      "closed_on": "2026-12-01",
      "open": true,
      "money": 203132,
-     "pnl": -477.0,
-     "pnl_pct": -0.23
+     "pnl": -817.28,
+     "pnl_pct": -0.4
     },
     {
      "name": "Indo Count Industries Ltd",
@@ -11357,9 +11357,9 @@
     "max_drawdown_pct": 7.2
    },
    "2026": {
-    "final": 1567719.92,
+    "final": 1567378.42,
     "open_trades": 10,
-    "return_pct": 56.8,
+    "return_pct": 56.7,
     "trades": 109,
     "win_rate": 47.7,
     "max_drawdown_pct": 1.4
@@ -11381,21 +11381,21 @@
  "positional": {
   "entry_test": {
    "old": {
-    "return_pct": 82.6,
+    "return_pct": 82.8,
     "trades": 112,
     "win_rate": 29.5,
     "max_drawdown_pct": 10.2,
     "skipped": 62
    },
    "new": {
-    "return_pct": 79.1,
+    "return_pct": 79.3,
     "trades": 114,
     "win_rate": 28.1,
     "max_drawdown_pct": 10.8,
     "skipped": 59
    },
    "gap3": {
-    "return_pct": 77.8,
+    "return_pct": 77.9,
     "trades": 112,
     "win_rate": 27.7,
     "max_drawdown_pct": 10.8,
@@ -11404,7 +11404,7 @@
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 85.4,
+    "return_pct": 85.5,
     "trades": 97,
     "win_rate": 32.0,
     "max_drawdown_pct": 10.9,
@@ -11415,7 +11415,7 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 79.1,
+    "return_pct": 79.3,
     "trades": 114,
     "win_rate": 28.1,
     "max_drawdown_pct": 10.8,
@@ -11433,7 +11433,7 @@
    "losses": 127,
    "win_rate": 24.0,
    "total_pnl": 676091.57,
-   "open_pnl": 231605.52,
+   "open_pnl": 232353.77,
    "avg_win": 34677.63,
    "avg_loss": -5598.53,
    "profit_factor": 1.95,
@@ -12155,7 +12155,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -234.61,
+    "open_pnl": -401.97,
     "type": "positional",
     "regime": ""
    },
@@ -12267,7 +12267,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1318.04,
+    "open_pnl": -1017.75,
     "type": "positional",
     "regime": ""
    },
@@ -12340,7 +12340,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -778.24,
+    "open_pnl": -162.92,
     "type": "positional",
     "regime": ""
    },
@@ -17044,10 +17044,10 @@
    "start": "2024-12-01",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1791366.81,
-   "profit": 791366.81,
+   "final": 1792739.35,
+   "profit": 792739.35,
    "open_trades": 12,
-   "return_pct": 79.1,
+   "return_pct": 79.3,
    "trades": 114,
    "skipped": 59,
    "wins": 32,
@@ -17078,7 +17078,7 @@
     "2026-09": 25917.51,
     "2026-10": 65588.32,
     "2026-11": 185749.53,
-    "2026-12": 57276.69
+    "2026-12": 58649.24
    },
    "curve": [
     [
@@ -17175,7 +17175,7 @@
     ],
     [
      "2026-12",
-     1791366.78
+     1792739.33
     ]
    ],
    "first_trade": "2024-12-09",
@@ -17186,8 +17186,8 @@
      "entry_date": "2026-12-01",
      "closed_on": "2026-12-01",
      "open": true,
-     "money": 215129,
-     "pnl": -1376.79,
+     "money": 215294,
+     "pnl": -1377.84,
      "pnl_pct": -0.64
     },
     {
@@ -17196,9 +17196,9 @@
      "entry_date": "2026-12-01",
      "closed_on": "2026-12-01",
      "open": true,
-     "money": 215190,
-     "pnl": -505.32,
-     "pnl_pct": -0.23
+     "money": 215398,
+     "pnl": -866.63,
+     "pnl_pct": -0.4
     },
     {
      "name": "Indo Count Industries Ltd",
@@ -17247,8 +17247,8 @@
      "closed_on": "2026-12-01",
      "open": true,
      "money": 94255,
-     "pnl": -2506.08,
-     "pnl_pct": -2.66
+     "pnl": -1935.12,
+     "pnl_pct": -2.05
     },
     {
      "name": "DC Infotech",
@@ -17267,8 +17267,8 @@
      "closed_on": "2026-12-01",
      "open": true,
      "money": 188509,
-     "pnl": -1472.13,
-     "pnl_pct": -0.78
+     "pnl": -308.18,
+     "pnl_pct": -0.16
     },
     {
      "name": "Gandhar Oil Ref.",
@@ -18918,10 +18918,10 @@
    "start": "2025-12-01",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1661790.45,
-   "profit": 661790.45,
+   "final": 1663055.4,
+   "profit": 663055.4,
    "open_trades": 12,
-   "return_pct": 66.2,
+   "return_pct": 66.3,
    "trades": 61,
    "skipped": 53,
    "wins": 24,
@@ -18940,7 +18940,7 @@
     "2026-09": 23644.58,
     "2026-10": 63079.59,
     "2026-11": 179598.05,
-    "2026-12": 53068.36
+    "2026-12": 54333.32
    },
    "curve": [
     [
@@ -18989,7 +18989,7 @@
     ],
     [
      "2026-12",
-     1661790.43
+     1663055.39
     ]
    ],
    "first_trade": "2025-12-01",
@@ -19000,8 +19000,8 @@
      "entry_date": "2026-12-01",
      "closed_on": "2026-12-01",
      "open": true,
-     "money": 199568,
-     "pnl": -1277.2,
+     "money": 199720,
+     "pnl": -1278.17,
      "pnl_pct": -0.64
     },
     {
@@ -19010,9 +19010,9 @@
      "entry_date": "2026-12-01",
      "closed_on": "2026-12-01",
      "open": true,
-     "money": 199624,
-     "pnl": -468.77,
-     "pnl_pct": -0.23
+     "money": 199817,
+     "pnl": -803.94,
+     "pnl_pct": -0.4
     },
     {
      "name": "Indo Count Industries Ltd",
@@ -19061,8 +19061,8 @@
      "closed_on": "2026-12-01",
      "open": true,
      "money": 86984,
-     "pnl": -2312.78,
-     "pnl_pct": -2.66
+     "pnl": -1785.85,
+     "pnl_pct": -2.05
     },
     {
      "name": "DC Infotech",
@@ -19081,8 +19081,8 @@
      "closed_on": "2026-12-01",
      "open": true,
      "money": 173969,
-     "pnl": -1358.58,
-     "pnl_pct": -0.78
+     "pnl": -284.41,
+     "pnl_pct": -0.16
     },
     {
      "name": "Gandhar Oil Ref.",
@@ -19681,9 +19681,9 @@
     "max_drawdown_pct": 9.8
    },
    "2026": {
-    "final": 1562150.06,
+    "final": 1563332.64,
     "open_trades": 12,
-    "return_pct": 56.2,
+    "return_pct": 56.3,
     "trades": 59,
     "win_rate": 37.3,
     "max_drawdown_pct": 3.8
@@ -19705,21 +19705,21 @@
  "switch": {
   "entry_test": {
    "old": {
-    "return_pct": 72.9,
+    "return_pct": 73.1,
     "trades": 150,
     "win_rate": 38.7,
     "max_drawdown_pct": 8.2,
     "skipped": 52
    },
    "new": {
-    "return_pct": 64.1,
+    "return_pct": 64.3,
     "trades": 153,
     "win_rate": 37.3,
     "max_drawdown_pct": 8.9,
     "skipped": 50
    },
    "gap3": {
-    "return_pct": 63.1,
+    "return_pct": 63.3,
     "trades": 151,
     "win_rate": 37.7,
     "max_drawdown_pct": 8.9,
@@ -19728,7 +19728,7 @@
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 58.0,
+    "return_pct": 58.1,
     "trades": 130,
     "win_rate": 38.5,
     "max_drawdown_pct": 8.0,
@@ -19739,7 +19739,7 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 64.1,
+    "return_pct": 64.3,
     "trades": 153,
     "win_rate": 37.3,
     "max_drawdown_pct": 8.9,
@@ -19757,7 +19757,7 @@
    "losses": 129,
    "win_rate": 36.1,
    "total_pnl": 755024.87,
-   "open_pnl": 78823.2,
+   "open_pnl": 79571.45,
    "avg_win": 19531.73,
    "avg_loss": -5199.93,
    "profit_factor": 2.13,
@@ -20621,7 +20621,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -234.61,
+    "open_pnl": -401.97,
     "type": "positional",
     "regime": "Smallcap 100 19,661 above EMA 50 19,248 → Positional exits"
    },
@@ -20831,7 +20831,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1318.04,
+    "open_pnl": -1017.75,
     "type": "positional",
     "regime": "Smallcap 100 19,489 above EMA 50 19,122 → Positional exits"
    },
@@ -20904,7 +20904,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -778.24,
+    "open_pnl": -162.92,
     "type": "positional",
     "regime": "Smallcap 100 18,595 below EMA 50 19,130 → Swing exits"
    },
@@ -26322,10 +26322,10 @@
    "start": "2024-12-01",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1641170.65,
-   "profit": 641170.65,
+   "final": 1642562.15,
+   "profit": 642562.15,
    "open_trades": 12,
-   "return_pct": 64.1,
+   "return_pct": 64.3,
    "trades": 153,
    "skipped": 50,
    "wins": 57,
@@ -26357,7 +26357,7 @@
     "2026-09": 212099.54,
     "2026-10": 81088.28,
     "2026-11": -8910.59,
-    "2026-12": 79983.33
+    "2026-12": 81374.83
    },
    "curve": [
     [
@@ -26458,7 +26458,7 @@
     ],
     [
      "2026-12",
-     1641170.69
+     1642562.19
     ]
    ],
    "first_trade": "2024-12-04",
@@ -26469,8 +26469,8 @@
      "entry_date": "2026-12-01",
      "closed_on": "2026-12-01",
      "open": true,
-     "money": 197092,
-     "pnl": -1261.35,
+     "money": 197259,
+     "pnl": -1262.42,
      "pnl_pct": -0.64
     },
     {
@@ -26479,9 +26479,9 @@
      "entry_date": "2026-12-01",
      "closed_on": "2026-12-01",
      "open": true,
-     "money": 197147,
-     "pnl": -462.95,
-     "pnl_pct": -0.23
+     "money": 197354,
+     "pnl": -794.03,
+     "pnl_pct": -0.4
     },
     {
      "name": "Indo Count Industries Ltd",
@@ -26530,8 +26530,8 @@
      "closed_on": "2026-12-01",
      "open": true,
      "money": 93643,
-     "pnl": -2489.82,
-     "pnl_pct": -2.66
+     "pnl": -1922.56,
+     "pnl_pct": -2.05
     },
     {
      "name": "DC Infotech",
@@ -26560,8 +26560,8 @@
      "closed_on": "2026-12-01",
      "open": true,
      "money": 187286,
-     "pnl": -1462.57,
-     "pnl_pct": -0.78
+     "pnl": -306.18,
+     "pnl_pct": -0.16
     },
     {
      "name": "Lead Reclaim",
@@ -28716,10 +28716,10 @@
    "start": "2025-12-01",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1658096.09,
-   "profit": 658096.09,
+   "final": 1659501.94,
+   "profit": 659501.94,
    "open_trades": 12,
-   "return_pct": 65.8,
+   "return_pct": 66.0,
    "trades": 90,
    "skipped": 45,
    "wins": 38,
@@ -28739,7 +28739,7 @@
     "2026-09": 214286.91,
     "2026-10": 81924.52,
     "2026-11": -9002.47,
-    "2026-12": 80808.21
+    "2026-12": 82214.05
    },
    "curve": [
     [
@@ -28792,7 +28792,7 @@
     ],
     [
      "2026-12",
-     1658096.12
+     1659501.96
     ]
    ],
    "first_trade": "2025-12-01",
@@ -28803,8 +28803,8 @@
      "entry_date": "2026-12-01",
      "closed_on": "2026-12-01",
      "open": true,
-     "money": 199124,
-     "pnl": -1274.36,
+     "money": 199293,
+     "pnl": -1275.44,
      "pnl_pct": -0.64
     },
     {
@@ -28813,9 +28813,9 @@
      "entry_date": "2026-12-01",
      "closed_on": "2026-12-01",
      "open": true,
-     "money": 199181,
-     "pnl": -467.72,
-     "pnl_pct": -0.23
+     "money": 199390,
+     "pnl": -802.22,
+     "pnl_pct": -0.4
     },
     {
      "name": "Indo Count Industries Ltd",
@@ -28864,8 +28864,8 @@
      "closed_on": "2026-12-01",
      "open": true,
      "money": 94609,
-     "pnl": -2515.49,
-     "pnl_pct": -2.66
+     "pnl": -1942.39,
+     "pnl_pct": -2.05
     },
     {
      "name": "DC Infotech",
@@ -28894,8 +28894,8 @@
      "closed_on": "2026-12-01",
      "open": true,
      "money": 189217,
-     "pnl": -1477.66,
-     "pnl_pct": -0.78
+     "pnl": -309.34,
+     "pnl_pct": -0.16
     },
     {
      "name": "Lead Reclaim",
@@ -29774,9 +29774,9 @@
     "max_drawdown_pct": 9.1
    },
    "2026": {
-    "final": 1684996.32,
+    "final": 1686424.98,
     "open_trades": 12,
-    "return_pct": 68.5,
+    "return_pct": 68.6,
     "trades": 84,
     "win_rate": 42.9,
     "max_drawdown_pct": 1.2
@@ -29840,7 +29840,7 @@
     "partial": false
    },
    "2026": {
-    "change": 11.0,
+    "change": 11.9,
     "above_ema50_days_pct": 62,
     "phase": "sideways",
     "partial": true
