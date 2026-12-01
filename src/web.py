@@ -60,7 +60,7 @@ main{padding-block:18px 56px}
 .tools input{flex:1 1 220px;min-width:0}
 input,select{font:15px var(--f-body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:9px 11px}
 .list{display:flex;flex-direction:column;gap:8px}
-.row{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.45fr) minmax(0,1.75fr) minmax(86px,.3fr) auto;gap:10px 14px;align-items:center}
+.row{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,2.4fr) minmax(86px,.3fr) auto;gap:10px 16px;align-items:center}
 .row .mk{min-width:0}.row .mk .top{font-size:11px}.row .mk .top b{font-size:12px}.row .mk .bar{height:6px}
 .nmline{display:flex;align-items:baseline;gap:4px 10px;flex-wrap:wrap}
 .nmline .px{font-size:14px;color:var(--ink);white-space:nowrap}
@@ -68,7 +68,7 @@ input,select{font:15px var(--f-body);color:var(--ink);background:var(--surface);
 .cat{appearance:none;display:block;width:100%;min-width:0;text-align:left;font:13px/1.4 var(--f-body);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
 .cat:hover{border-color:var(--accent)}
 .cat .ct{display:block;font:700 10.5px var(--f-body);letter-spacing:.07em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
-.cat .cx{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cat .cx{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .cat.none{cursor:default;color:var(--muted);font-style:italic}.cat.none:hover{border-color:var(--line)}
 .cat.biz .ct{color:var(--ink)}.sun{display:inline-block;font:700 10.5px var(--f-mono);letter-spacing:0;padding:0 6px;border-radius:999px;margin-left:4px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
 .sun.hi{background:var(--up-soft);color:var(--up);border-color:transparent}.sun.mid{background:var(--accent-soft);color:var(--accent);border-color:transparent}
@@ -512,12 +512,21 @@ function bizHTML(sym){
 }
 function catBox(r){
   const k = CAT[r.symbol], f = (D.fund || {})[r.symbol], st = qStats(f);
-  if (!(k && k.text) && !(st && st.last)) return `<div class="cat none">Catalyst and results not available yet</div>`;
+  // one box (1 Dec 2026): "Business ☀ score / Catalyst" - sub-sector + sunrise score, then the catalyst note
+  const b = (BIZ.stocks || {})[r.symbol], sc = b ? b.score || 0 : null;
+  const bizHead = `Business${sc == null ? "" : ` <span class="sun ${sunCls(sc)}" title="${b.rank ? "Sunrise rank #" + b.rank + " of " + (BIZ.list || []).length + ": " + esc(b.name) + (b.by === "company" ? " (placed by what it sells)" : "") : "Sector not ranked yet"}">☀ ${sunTxt(sc)}/10</span>`}`;
+  const subTxt = b && b.sub ? `<span class="sb">${esc(b.sub)}</span> · ` : "";
+  if (!(k && k.text) && !(st && st.last)) {
+    const about = f && f.about;
+    if (!b && !about) return `<div class="cat none">Business, catalyst and results not available yet</div>`;
+    return `<button class="cat" data-cat="${esc(r.symbol)}" aria-label="Business and catalyst of ${esc(r.name || r.symbol)}">
+      <span class="ct">${bizHead} / Catalyst · tap for details</span><span class="cx">${subTxt}${about ? esc(about) : "Catalyst not written yet"}</span></button>`;
+  }
   const L = st && st.last;
   const body = k && k.text ? hl(k.text)
     : `Latest ${st.half ? "half-year" : "quarter"} (${esc(L.t)}): sales ${pctTxt(L.sales)} · profit ${L.lossToProfit ? "loss → profit" : pctTxt(L.profit)} · EPS ₹${esc(L.eps ?? "—")}`;
-  return `<button class="cat" data-cat="${esc(r.symbol)}" aria-label="Catalyst, results and price target of ${esc(r.name || r.symbol)}">
-    <span class="ct">${k && k.text ? "Catalyst" : "Results"} · tap for details${newAnn(r.symbol, k).length ? ` <b class="nb">📢 ${newAnn(r.symbol, k).length} new</b>` : ""}</span><span class="cx">${body}</span></button>`;
+  return `<button class="cat" data-cat="${esc(r.symbol)}" aria-label="Business, catalyst, results and price target of ${esc(r.name || r.symbol)}">
+    <span class="ct">${bizHead} / ${k && k.text ? "Catalyst" : "Results"} · tap for details${newAnn(r.symbol, k).length ? ` <b class="nb">📢 ${newAnn(r.symbol, k).length} new</b>` : ""}</span><span class="cx">${subTxt}${body}</span></button>`;
 }
 // Management guidance (added 13 Nov 2026), written by Claude in data/catalysts.json as
 //   "guide": {"rev": {"fy": "FY27", "cr": [lo, hi]} or {"fy", "pct": [lo, hi]}, "profit": {..., "kind": "PAT"|"EBITDA"},
@@ -654,7 +663,6 @@ function stockRow(r, list){
   return `<article class="row ${list === "DT" ? "dt" : ""}">
     <div><div class="nmline"><button class="nm linkish" data-open="${esc(r.symbol)}" data-tab="chart">${esc(r.name || r.symbol)}</button><span class="px">${c ? fmtINR(c) : "—"}</span></div>
       <div class="meta">${codesHTML(r)}${tgtChip(r)}</div></div>
-    ${bizBox(r)}
     ${catBox(r)}
     <div class="mk"${r.last_fund_check ? ` title="Marks checked ${esc(r.last_fund_check)}"` : ""}><div class="top"><span>Marks</span><b>${mk == null ? "not marked" : mk + "/" + FULL}</b></div>
       <div class="bar ${mk != null && mk < PASS ? "low" : ""}" role="img" aria-label="${mk == null ? "No marks yet" : mk + " of " + FULL + " marks, pass mark " + PASS}"><i style="width:${pct}%"></i><u style="left:${PASS / FULL * 100}%"></u></div></div>
