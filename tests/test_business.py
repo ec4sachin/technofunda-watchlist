@@ -80,6 +80,10 @@ def test_expected_quarterly_ratios():
            li("Expected quarterly operating profit", "21.0") + li("Expected quarterly sales growth", "18.4") + "</ul>"
     m = fx.parse_company_page(html)
     assert (m["pe"], m["exq_sales"], m["exq_profit"], m["exq_eps"], m["exq_op"], m["exq_sales_g"]) == (25.1, 120.5, 14.2, 6.1, 21.0, 18.4)
+    short = '<ul id="top-ratios">' + li("Exp Qtr Sales Var", "146") + li("Exp Qtr NP", "123") + li("Exp Qtr EPS", "39.8") + \
+            li("Exp Qtr Sales", "683") + li("Exp Qtr OP", "159") + "</ul>"
+    m2 = fx.parse_company_page(short)
+    assert (m2["exq_sales_g"], m2["exq_profit"], m2["exq_eps"], m2["exq_sales"], m2["exq_op"]) == (146, 123, 39.8, 683, 159)
     snap = fx.snapshot(m)
     assert snap["exq_sales"] == 120.5 and snap["exq_eps"] == 6.1
 

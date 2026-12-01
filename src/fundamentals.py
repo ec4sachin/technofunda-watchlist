@@ -26,20 +26,25 @@ def logged_in():
 
 
 def _expected(label):
-    """Screener's "Expected quarterly ..." ratios -> our key (None for other ratios)."""
-    if not (label.startswith("expected quarterly") or label.startswith("exp qtr") or label.startswith("expected qtr")):
+    """Screener's expected quarterly ratios -> our key (None for other ratios). Screener's short names (seen 1 Dec 2026):
+    Exp Qtr Sales, Exp Qtr Sales Var (%), Exp Qtr NP, Exp Qtr OP, Exp Qtr EPS (long names like "Expected quarterly
+    net profit" are understood too)."""
+    m = re.match(r"^(?:expected quarterly|expected qtr|exp\.? qtr|exp\.? quarterly)\s+(.*)$", label)
+    if not m:
         return None
-    if "growth" in label:
-        return "exq_sales_g" if "sales" in label else "exq_profit_g" if "profit" in label else None
-    if "operating profit" in label:
+    rest = m.group(1).strip()
+    if re.search(r"\b(var|variation|growth)\b", rest):
+        return "exq_sales_g" if "sales" in rest else "exq_profit_g" if re.search(r"\b(np|profit)\b", rest) else None
+    if re.search(r"\b(op|operating profit|ebitda)\b", rest):
         return "exq_op"
-    if "net profit" in label or label.endswith("profit"):
+    if re.search(r"\b(np|net profit|profit|pat)\b", rest):
         return "exq_profit"
-    if "eps" in label:
+    if "eps" in rest:
         return "exq_eps"
-    if "sales" in label:
+    if "sales" in rest or "revenue" in rest:
         return "exq_sales"
     return None
+
 
 TOP_RATIO_NAMES = {
     "market cap": "market_cap", "current price": "price", "stock p/e": "pe",
