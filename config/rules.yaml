@@ -84,8 +84,8 @@ monthly_min_profit_growth: 20     # (was 25 for a moment on 30 Nov 2026) Step 5 
 profit_growth_qtr_exception: 30   # (35 until 30 Nov 2026) ... unless its latest quarter profit growth (vs same quarter last year) is above this % (0 = no exception)
 monthly_min_revenue_guidance: 20     # Step 5 — SP / DT stock whose revenue guidance (current or next year) is below this % a year is removed; range = middle; no guidance = kept (0 = off; 15 on 13 Nov 2026, 20 from 21 Nov 2026)
 monthly_min_rs: 0        # Step 5 — 12-month RS: off
-monthly_min_rs3: 80      # Step 5 — 3-month RS must be above this; an SP stock below it moves to DT (30 Nov 2026; was removed before)
-                         # and stays in DT until a later monthly review finds its 3-month RS above the level again
+monthly_min_rs3: 0       # Step 5 — monthly 3-month RS check: OFF from 1 Dec 2026 (was 80 on 1 Dec: SP stocks with RS 80 or below
+                         # moved to DT). Now only the 200 EMA decides SP (above) or DT (below). New stocks still need RS3 > 80.
 monthly_rs_lists: [SP]   # which lists the monthly RS check removes from (DT not checked: its stocks are below the 200 EMA)
 
 # What counts as "stable"

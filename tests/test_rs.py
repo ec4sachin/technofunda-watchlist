@@ -167,7 +167,7 @@ def test_monthly_and_preview():
     storage.DATA = tempfile.mkdtemp()
     cfg = dict(yaml.safe_load(open(os.path.join(HERE, "..", "config", "rules.yaml"))))
     # 8 Nov 2026: only the 3-month RS is used
-    assert cfg["monthly_min_rs"] == 0 and cfg["monthly_min_rs3"] == 80 and cfg["new_stock_min_rs"] == 0 and cfg["new_stock_min_rs3"] == 80
+    assert cfg["monthly_min_rs"] == 0 and cfg["monthly_min_rs3"] == 0 and cfg["new_stock_min_rs"] == 0 and cfg["new_stock_min_rs3"] == 80
     cfg.update(monthly_min_rs=80)          # both checks tested below
     assert cfg["monthly_rs_lists"] == ["SP"]   # DT not checked (8 Nov 2026)
     cfg["monthly_rs_lists"] = ["SP", "DT"]     # both lists tested here
