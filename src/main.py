@@ -1072,6 +1072,11 @@ def main():
     storage.save_json("fundamentals.json", snaps)
     storage.log(history)
     state["last_run"] = now.isoformat(timespec="minutes")
+    if fx.logged_in() and fx.LOGIN_SEEN["pages"]:      # Tasks tab: is the Screener login key still working?
+        state["screener_login"] = {"checked": today, "ok": fx.LOGIN_SEEN["ok"] > 0,
+                                   "pages": fx.LOGIN_SEEN["pages"], "logged": fx.LOGIN_SEEN["ok"]}
+    elif not fx.logged_in():
+        state["screener_login"] = {"checked": today, "ok": False, "missing": True}
     storage.save_state(state)
     summary = {k: report.get(k) for k in ("added", "rejected", "to_dt", "to_sp", "removed", "unchecked", "investor_moves",
                                           "no_price", "warnings", "first_marked", "new_listing", "per_alert", "email_total",

@@ -1,0 +1,85 @@
+"""Tasks tab (1 Dec 2026): every job that keeps the watchlist data up to date, how often it runs, when it was last done,
+and how far each job's backlog is (e.g. structural notes 120 of 275 stocks).
+
+The robot fills "last" from its own saved data each run; the page then checks GitHub live (latest workflow run, latest
+commit of a data file) and works out the status against the clock: Done / Running / Late / Failed / Pending.
+
+  every_h   the job is LATE when the last done time is older than this many hours
+  gh_wf     GitHub workflow file: the page reads its latest run (time, running, success / failure)
+  gh_path   data file: the page reads its latest commit time (optional gh_msg = words the commit message must contain)
+  monthly   due once a month (on or after the 1st): late when this month's date is missing after the 2nd
+  once      one-time job on this date: pending until done, late a day after
+"""
+import storage
+
+QUARTER_H = 95 * 24
+
+
+def _pct(done, total, label):
+    return {"done": done, "total": total, "label": label}
+
+
+def build(sp, dt, snaps, state=None, cat=None, sun=None, robust=None, universe=None, index_test=None):
+    state = storage.load_state() if state is None else state
+    cat = storage.load_json("catalysts.json", {}) if cat is None else cat
+    sun = storage.load_json("sunrise_sectors.json", {}) if sun is None else sun
+    robust = storage.load_json("robust_test.json", {}) if robust is None else robust
+    universe = storage.load_json("universe_backtest.json", {}) if universe is None else universe
+    index_test = storage.load_json("index_strategy_test.json", {}) if index_test is None else index_test
+    listed = list(sp) + list(dt)
+    n = len(listed)
+    snaps = snaps or {}
+    have = lambda f: sum(1 for s in listed if f(snaps.get(s) or {}))
+    notes = [cat.get(s) or {} for s in listed]
+    login = state.get("screener_login") or {}
+    T = []
+    add = lambda **k: T.append(k)
+
+    # ---------------------------------------------------------------- every 15 minutes
+    add(id="alerts", group="Every 15 minutes", name="Price alerts on Telegram", who="Robot (GitHub)",
+        when="Every 15 min, Mon–Fri 8:37 AM – 4:22 PM", what="Checks your price alerts and sends Telegram messages.",
+        gh_wf="alerts.yml", market=True, every_h=1)
+    # ---------------------------------------------------------------- daily
+    add(id="robot", group="Daily", name="Watchlist robot (daily run)", who="Robot (GitHub)", when="Every day 7:00 AM (GitHub can start it late)",
+        what="New stocks from emails, marks, SP ↔ DT by 200 EMA, paper trading, charts, Sector Rotation, dashboard.",
+        last=state.get("last_run", ""), gh_wf="watchlist.yml", every_h=30)
+    add(id="results", group="Daily", name="New quarterly results from Screener", who="Robot (GitHub)", when="Every daily run, 40 stocks",
+        what="Reads the Screener page again when a newer quarter may be out (marks, numbers, expected numbers).",
+        last=state.get("last_run", ""), every_h=30,
+        progress=_pct(have(lambda x: bool(x.get("quarters"))), n, "stocks with quarterly results"))
+    add(id="about", group="Daily", name="Business Overview text", who="Robot (GitHub)", when="Every daily run, 60 stocks until all done",
+        what="Company description (About + Key Points) for the Business box.", last=state.get("last_run", ""), every_h=30,
+        progress=_pct(have(lambda x: "about" in x), n, "stocks read"))
+    add(id="screener_exp", group="Daily", name="Screener expected quarterly numbers", who="Robot (GitHub) with your Screener login",
+        when="Every daily run, 60 stocks until all done; again after new results",
+        what="Exp Qtr Sales / Sales Var / NP / OP / EPS for Next Quarter Expected Numbers.", last=state.get("last_run", ""), every_h=30,
+        progress=_pct(have(lambda x: bool(x.get("exq_read"))), n, "stocks read"))
+    add(id="catalyst", group="Daily", name="Catalyst daily update", who="Claude (scheduled task)", when="Tue–Sat 6:17 AM",
+        what="News + new results in catalyst notes, 50 structural-change notes and 15 next-quarter forecasts a day.",
+        gh_path="data/catalysts.json", gh_msg="Catalyst notes", every_h=80,
+        progress=[_pct(sum(1 for k in notes if k.get("text")), n, "catalyst notes"),
+                  _pct(sum(1 for k in notes if k.get("structural")), n, "structural changes"),
+                  _pct(sum(1 for k in notes if k.get("nextq")), n, "Claude next-quarter forecasts")])
+    # ---------------------------------------------------------------- weekly
+    add(id="universe", group="Weekly", name="Growth-list backtest", who="Robot (GitHub)", when="Weekly (inside the daily run)",
+        what="Backtest of your strategies on the growth stock list.", last=universe.get("as_of", ""), every_h=9 * 24)
+    add(id="robust", group="Weekly", name="Smart Switch fair test", who="Robot (GitHub)", when="Weekly (inside the daily run)",
+        what="Checks Smart Switch before real money.", last=robust.get("as_of", ""), every_h=9 * 24)
+    # ---------------------------------------------------------------- monthly
+    add(id="monthly", group="Monthly", name="Monthly review of SP and DT", who="Robot (GitHub)", when="1st of every month",
+        what="Marks (pass 5.9/13), profit growth, guidance – removes failing stocks.", last=state.get("last_monthly", ""), monthly=True)
+    add(id="papercheck", group="Monthly", name="Paper-trading monthly check", who="Robot (GitHub)", when="1st of every month",
+        what="Live paper result vs what the backtest expected.", last=state.get("last_strategy_check", ""), monthly=True)
+    # ---------------------------------------------------------------- every 3 months
+    add(id="rerank", group="Every 3 months", name="Sunrise sectors re-rank", who="Claude (scheduled task)",
+        when="2 Feb, 2 May, 2 Aug, 2 Nov – 11:47 AM", what="Re-ranks the 29 sectors (sunrise score and marks).",
+        last=sun.get("as_of", ""), every_h=QUARTER_H)
+    # ---------------------------------------------------------------- one-time / on request / you
+    add(id="companycheck", group="One-time", name="Sunrise company check", who="Claude (scheduled task)", when="Sun 6 Dec 2026, 10:43 AM",
+        what="Places every stock by what it really sells.", once="2026-12-06", gh_path="data/sunrise_sectors.json", gh_msg="– company check")
+    add(id="login", group="Your jobs", name="Screener login key", who="You", when="Only when it stops working",
+        what="GitHub secret SCREENER_SESSIONID. Renew it (copy sessionid again) after you log out of Screener.",
+        login=login, last=login.get("checked", ""))
+    add(id="indextest", group="On request", name="Index strategy comparison", who="Robot (GitHub button)", when="Only when you ask",
+        what="Compares 8 strategies on Smallcap 250 / Midcap 150 stocks.", last=index_test.get("as_of", ""), gh_wf="index_test.yml", on_request=True)
+    return T

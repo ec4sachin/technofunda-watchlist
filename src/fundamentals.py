@@ -21,6 +21,9 @@ if os.environ.get("SCREENER_SESSIONID"):
     HEADERS["Cookie"] = "sessionid=" + os.environ["SCREENER_SESSIONID"].strip()
 
 
+LOGIN_SEEN = {"pages": 0, "ok": 0}   # pages read this run / pages that showed the logged-in account (Tasks tab)
+
+
 def logged_in():
     return "Cookie" in HEADERS
 
@@ -379,6 +382,10 @@ def fetch_metrics(code, consolidated=True, session=None, pause=2.0):
         if r is None or r.status_code != 200:
             continue
         metrics = parse_company_page(r.text)
+        if logged_in():
+            LOGIN_SEEN["pages"] += 1
+            if "/logout" in r.text or any(k.startswith("exq_") for k in metrics):
+                LOGIN_SEEN["ok"] += 1
         metrics["_path"] = path
         if best is None or completeness(metrics) > completeness(best):
             best = metrics

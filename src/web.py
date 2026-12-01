@@ -46,10 +46,24 @@ h1{font:800 22px/1.1 var(--f-display);font-stretch:85%;letter-spacing:.01em;marg
 h1 span{color:var(--accent)}
 .runline{color:var(--muted);font-size:12.5px;font-family:var(--f-mono)}
 .tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+/* Tasks tab (1 Dec 2026) */
+.tk-sum{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}.tk-sum span{font:600 13px var(--f-body);padding:4px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
+.tk-g{margin:18px 0 6px;font:700 12px var(--f-body);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.tk{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1.2fr) minmax(0,1fr) auto;gap:6px 16px;align-items:center}
+.tk.late,.tk.fail{border-color:var(--down);background:var(--down-soft)}.tk.pend{border-color:var(--warn)}
+.tk b.n{font:700 14.5px var(--f-body)}.tk .w{font-size:12.5px;color:var(--muted)}.tk .lt{font:500 12.5px var(--f-mono)}
+.tk .bars{grid-column:1/-1;display:flex;flex-direction:column;gap:3px}.tk .pb{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.tk .pb i{flex:0 0 160px;height:6px;border-radius:3px;background:var(--line);position:relative;overflow:hidden}.tk .pb i u{position:absolute;inset:0 auto 0 0;background:var(--up)}
+.tk .st{font:700 12px var(--f-body);padding:3px 10px;border-radius:999px;white-space:nowrap;text-align:center}
+.st.ok{background:var(--up-soft);color:var(--up)}.st.run{background:var(--accent-soft);color:var(--accent)}.st.late,.st.fail{background:var(--down);color:#fff}
+.st.pend{background:var(--warn-soft);color:var(--warn)}.st.idle{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+@media(max-width:720px){.tk{grid-template-columns:minmax(0,1fr) auto}.tk .lt{grid-column:1/-1}}
+
 .tab{appearance:none;border:0;background:none;color:var(--muted);font:600 14px var(--f-body);padding:10px 14px 12px;cursor:pointer;border-bottom:3px solid transparent;white-space:nowrap}
 .tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
 .tab:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .tab b{font:500 12px var(--f-mono);margin-left:6px;padding:1px 7px;border-radius:999px;background:var(--bg);color:var(--ink)}
+.tab b.bad{background:var(--down);color:#fff}
 main{padding-block:18px 56px}
 .strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:18px}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
@@ -363,6 +377,7 @@ main.wide{max-width:max(1080px,80vw)}
     <button class="tab" role="tab" data-v="alerts" id="t-alerts">Alerts<b id="c-alerts">0</b></button>
     <button class="tab" role="tab" data-v="strategy" id="t-strategy">Strategy<b id="c-strategy">0</b></button>
     <button class="tab" role="tab" data-v="sector" id="t-sector">Sector Rotation</button>
+    <button class="tab" role="tab" data-v="tasks" id="t-tasks">Tasks<b id="c-tasks">…</b></button>
   </nav>
 </div></header>
 
@@ -385,6 +400,7 @@ main.wide{max-width:max(1080px,80vw)}
   <section id="v-alerts" hidden></section>
   <section id="v-strategy" hidden></section>
   <section id="v-sector" hidden></section>
+  <section id="v-tasks" hidden></section>
   <section class="viewer" id="panel" hidden aria-label="Stock chart and details">
     <div class="list" id="p-row"></div>
     <div class="pcard">
@@ -1967,8 +1983,83 @@ async function migrateLocal(){
   showToast("✅ Saved to GitHub."); laterRefreshStrat(); drawStrategies();
 }
 
+// ---------------------------------------------------------------- Tasks tab (1 Dec 2026)
+// Every job that keeps your data up to date. The robot saves when each job was last done (src/tasks.py); this page
+// also asks GitHub live for the latest robot runs and data commits, and works out the status against the clock.
+const TASKS = D.tasks || [];
+const TK_LIVE = {};          // id -> {last, running, failed, url}
+const toD = v => { if (!v) return null; const d = new Date(/^\d{4}-\d{2}-\d{2}$/.test(v) ? v + "T12:00:00+05:30" : v); return isNaN(d) ? null : d; };
+const agoTxt = d => { if (!d) return "never"; const m = (Date.now() - d) / 60000;
+  return m < 1 ? "just now" : m < 60 ? Math.round(m) + " min ago" : m < 48 * 60 ? Math.round(m / 60) + " h ago" : Math.round(m / 1440) + " days ago"; };
+const dTxt = d => d ? d.toLocaleString("en-IN", {day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Asia/Kolkata"}) : "—";
+function marketOpen(now){ const ist = new Date(now.getTime() + (330 + now.getTimezoneOffset()) * 60000);
+  const wd = ist.getDay(), m = ist.getHours() * 60 + ist.getMinutes(); return wd >= 1 && wd <= 5 && m >= 9 * 60 + 15 && m <= 16 * 60 + 22; }
+function taskStatus(t){
+  const L = TK_LIVE[t.id] || {}, now = new Date();
+  let last = toD(t.last); const ll = toD(L.last); if (ll && (!last || ll > last)) last = ll;
+  if (L.running) return {cls: "run", txt: "Running now", last};
+  if (L.failed) return {cls: "fail", txt: "Failed – check", last};
+  if (t.login) { const g = t.login; if (g.missing) return {cls: "late", txt: "Key missing", last};
+    return g.ok === false ? {cls: "late", txt: "Key not working – renew", last} : g.ok ? {cls: "ok", txt: "Working", last} : {cls: "idle", txt: "Not checked yet", last}; }
+  if (t.on_request) return {cls: "idle", txt: "When you ask", last};
+  if (t.once) { const due = toD(t.once); if (last && t.gh_path ? L.found : false) return {cls: "ok", txt: "Done", last};
+    return now > new Date(due.getTime() + 36 * 3600e3) ? {cls: "late", txt: "Late – not done", last} : {cls: "pend", txt: "Pending (" + dTxt(due).split(",")[0] + ")", last}; }
+  if (t.market) { if (!marketOpen(now)) return {cls: "idle", txt: "Market closed", last};
+    return last && now - last < 45 * 60e3 ? {cls: "ok", txt: "Running OK", last} : {cls: "late", txt: "Late", last}; }
+  if (t.monthly) { const ym = now.toISOString().slice(0, 7), done = t.last && String(t.last).slice(0, 7) === ym;
+    if (done) return {cls: "ok", txt: "Done this month", last};
+    return now.getDate() >= 2 ? {cls: "late", txt: "Late – not done this month", last} : {cls: "pend", txt: "Due today", last}; }
+  if (!last) return {cls: "pend", txt: "Not done yet", last};
+  const age = (now - last) / 3600e3;
+  return age <= t.every_h ? {cls: "ok", txt: "Done", last} : {cls: "late", txt: "Late", last};
+}
+function progHTML(p){ if (!p) return ""; return (Array.isArray(p) ? p : [p]).map(x => { const pc = x.total ? Math.round(x.done / x.total * 100) : 0;
+  return `<div class="pb"><i><u style="width:${pc}%"></u></i><span><b>${x.done}</b> of ${x.total} ${esc(x.label)} (${pc}%)</span></div>`; }).join(""); }
+function drawTasks(){
+  const el = document.getElementById("v-tasks"); if (!el) return;
+  if (!TASKS.length) { el.innerHTML = `<div class="empty">The task list appears after the next robot run.</div>`; return; }
+  const rows = TASKS.map(t => ({t, s: taskStatus(t)}));
+  const bad = rows.filter(x => x.s.cls === "late" || x.s.cls === "fail").length;
+  document.getElementById("c-tasks").textContent = bad || "✓";
+  document.getElementById("c-tasks").className = bad ? "bad" : "";
+  const cnt = c => rows.filter(x => x.s.cls === c).length;
+  const groups = [...new Set(TASKS.map(t => t.group))];
+  el.innerHTML = `<div class="st-head"><div><h2 style="margin:0">Tasks<span class="cnt">${TASKS.length}</span></h2>
+      <div class="meta">Every job that keeps your data up to date · checked live with GitHub · ${dTxt(new Date())}</div></div></div>
+    <div class="tk-sum"><span>✅ ${cnt("ok")} done</span><span>🔄 ${cnt("run")} running</span><span>⏳ ${cnt("pend")} pending</span>
+      <span style="${bad ? "color:var(--down);border-color:var(--down)" : ""}">⚠ ${bad} late / failed</span><span>💤 ${cnt("idle")} not needed now</span></div>
+    ${bad ? `<div class="aform" style="display:block;border-color:var(--down)">⚠ <b>${bad} job${bad > 1 ? "s are" : " is"} late or failed</b> – the data may be old. Tell Claude in chat: “Task X is late”.</div>` : ""}
+    ${groups.map(g => `<div class="tk-g">${esc(g)}</div>` + rows.filter(x => x.t.group === g).map(({t, s}) => `
+      <div class="tk ${s.cls}"><div><b class="n">${esc(t.name)}</b><div class="w">${esc(t.what)}</div></div>
+        <div><div class="w">${esc(t.who)}</div><div class="w">⏰ ${esc(t.when)}</div></div>
+        <div class="lt">Last: ${s.last ? dTxt(s.last) + " · " + agoTxt(s.last) : "—"}${(TK_LIVE[t.id] || {}).url ? ` · <a href="${esc(TK_LIVE[t.id].url)}" target="_blank" rel="noopener">GitHub ↗</a>` : ""}</div>
+        <span class="st ${s.cls}">${esc(s.txt)}</span>
+        ${t.progress ? `<div class="bars">${progHTML(t.progress)}</div>` : ""}</div>`).join("")).join("")}
+    <p class="src">Done = finished within its normal time. Late = not done when it should have been (GitHub sometimes starts the 7 AM robot a few hours late).
+      Progress bars show jobs that work through all stocks a few at a time. Claude's scheduled tasks are checked by their saved data on GitHub.</p>`;
+}
+async function refreshTasks(){
+  if (!REPO) { drawTasks(); return; }
+  const get = u => fetch("https://api.github.com/repos/" + REPO + u, {cache: "no-store"}).then(r => r.ok ? r.json() : null).catch(() => null);
+  await Promise.all(TASKS.map(async t => {
+    try {
+      if (t.gh_wf) { const j = await get(`/actions/workflows/${t.gh_wf}/runs?per_page=5`); const runs = (j && j.workflow_runs) || [];
+        const r0 = runs[0]; if (!r0) return;
+        const done = runs.find(r => r.status === "completed");
+        TK_LIVE[t.id] = {running: r0.status !== "completed", failed: r0.status === "completed" && r0.conclusion === "failure",
+          last: done ? done.updated_at : null, url: r0.html_url}; }
+      if (t.gh_path) { const j = await get(`/commits?path=${encodeURIComponent(t.gh_path)}&per_page=30`);
+        const since = t.once ? new Date(toD(t.once).getTime() - 2 * 86400e3) : null;    // a one-time job counts only near its date
+        const c = (j || []).find(x => (!t.gh_msg || (x.commit.message || "").toLowerCase().includes(t.gh_msg.toLowerCase()))
+                                      && (!since || new Date(x.commit.committer.date) >= since));
+        if (c) TK_LIVE[t.id] = {last: c.commit.committer.date, found: true, url: c.html_url}; }
+    } catch (e) {}
+  }));
+  drawTasks();
+}
+
 function show(v){
-  if (!["sp", "dt", "today", "history", "alerts", "strategy", "sector"].includes(v)) v = "sp";
+  if (!["sp", "dt", "today", "history", "alerts", "strategy", "sector", "tasks"].includes(v)) v = "sp";
   view = v;
   if (cur) { if (chartObj) { chartObj.remove(); chartObj = null; } cur = null; document.getElementById("panel").hidden = true;
     document.getElementById("strip").hidden = false; document.querySelector("main").classList.remove("wide"); document.body.classList.remove("viewing"); }
@@ -1979,6 +2070,8 @@ function show(v){
   document.getElementById("v-alerts").hidden = v !== "alerts";
   document.getElementById("v-strategy").hidden = v !== "strategy";
   document.getElementById("v-sector").hidden = v !== "sector";
+  document.getElementById("v-tasks").hidden = v !== "tasks";
+  if (v === "tasks") drawTasks();
   if (v === "sp" || v === "dt") drawList();
   if (v === "strategy") drawStrategies();
   if (v === "sector") drawSectors();
@@ -2005,7 +2098,7 @@ let drawStrip = () => {};
     `The black line on each marks bar is the pass mark. Marks shown are the automatic part of the TechnoFunda system, scaled to ${FULL}.` + (D.cfg.banner ? " " + D.cfg.banner : "");
   drawToday(); drawHistory(); drawAlerts(); drawStrategies();
   document.getElementById("c-alerts").textContent = (AL.active || []).length;
-  refreshAlerts(); refreshStrat();
+  refreshAlerts(); refreshStrat(); drawTasks(); refreshTasks(); setInterval(refreshTasks, 5 * 60e3);
   document.querySelectorAll(".tabs .tab").forEach(t => t.addEventListener("click", () => { location.hash = t.dataset.v; show(t.dataset.v); }));
   document.getElementById("q").addEventListener("input", drawList);
   document.getElementById("sort").addEventListener("change", drawList);
@@ -2080,6 +2173,15 @@ def _business(sp, dt, snaps):
         return {}
 
 
+def _tasks(sp, dt, snaps):
+    """Tasks tab: every job that keeps the data up to date (src/tasks.py)."""
+    try:
+        import tasks
+        return tasks.build(sp, dt, snaps or {})
+    except Exception:
+        return []
+
+
 def _announcements(sp, dt):
     """Business announcements of the last 30 days (data/announcements.json, written by the robot from BSE / NSE)."""
     try:
@@ -2099,6 +2201,7 @@ def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=Non
         "alerts": _alerts_view(alerts),
         "catalysts": _catalysts(sp, dt),
         "ann": _announcements(sp, dt),
+        "tasks": _tasks(sp, dt, snaps),
         "biz": _business(sp, dt, snaps),
         "strat": _strategy_view(strategies, sp, dt),
         "charts": charts,  # None on the live site: the page loads charts/SYMBOL.json instead
