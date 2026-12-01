@@ -352,6 +352,7 @@ def fetch_metrics(code, consolidated=True, session=None, pause=2.0):
             break
     if best is not None:
         add_outlook(best, code)
+        best["_code"] = code
     return best
 
 
@@ -499,7 +500,7 @@ def score(m, cfg, extra=None):
         f"{h1:,.0f} vs {h0:,.0f}" if h1 is not None and h0 is not None else "")
 
     if extra:
-        _extra_checks(m, cfg, add)
+        _extra_checks(m, cfg, add, items)
     got = sum(i[1] for i in items)
     out_of = sum(i[2] for i in items)
     return round(got, 2), round(out_of, 2), items
@@ -513,7 +514,7 @@ def extra_mode(cfg):
     return "preview" if str(v).strip().lower() == "preview" else "off"
 
 
-def _extra_checks(m, cfg, add):
+def _extra_checks(m, cfg, add, items=None):
     """Business (2), Management (1) and Future (2) - rules given 7 Nov 2026."""
     g = m.get
     x = cfg.get("extra_rules", {}) or {}
@@ -545,6 +546,20 @@ def _extra_checks(m, cfg, add):
     o = g("outlook_ok")
     if o is not None:
         add("outlook", "Management outlook (1 year)", o, str(g("outlook_note") or ""))
+    # Sunrise sector (1 Dec 2026): 2 marks when the stock's sector scores 7+/10, 1 above 4, 0.5 up to 4 (0 = not ranked).
+    # Sector not known yet (brand-new stock): this mark is left out, like the outlook.
+    sc = g("sunrise_score")
+    if sc is None and g("_code"):
+        try:
+            import sunrise
+            sc = sunrise.stock_score(g("_code"), {"sector_path": g("sector_path")})
+        except Exception:
+            sc = None
+    out_of = float((cfg.get("auto_marks") or {}).get("sunrise", 0))
+    if sc is not None and out_of:
+        import sunrise
+        mk = min(sunrise.marks(float(sc), cfg), out_of)
+        items.append(("Sunrise sector", mk, out_of, f"sector score {sc:g}/10"))
 
 
 def on_full_scale(got, out_of, cfg):

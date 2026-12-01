@@ -30,6 +30,24 @@ def score(sub, cfg, broad="", code=""):
     return {"score": 0}
 
 
+def stock_score(code, snap=None, cfg=None, override=None):
+    """Sunrise score (0.3-10) of one stock, or None when its sector is not known yet."""
+    cfg = storage.load_json(FILE, {}) if cfg is None else cfg
+    override = storage.load_json(sectors.OVERRIDE_FILE, {}) if override is None else override
+    ss = sectors.sub_sector(snap or {}, override.get(code)) or ("", "")
+    s = score(ss[1], cfg, ss[0], code)
+    return s["score"] if s.get("rank") else None
+
+
+def marks(sc, cfg_rules):
+    """Marks for the sunrise score (rules of 1 Dec 2026): 7 or more = 2, above 4 = 1, above 0 = 0.5, else 0."""
+    bands = (cfg_rules.get("extra_rules") or {}).get("sunrise_bands") or [[7, 2], [4.0001, 1], [0.0001, 0.5]]
+    for low, mk in bands:
+        if sc >= low - 1e-9:
+            return float(mk)
+    return 0.0
+
+
 def view(sp, dt, snaps, cfg=None, override=None):
     """{"list": [all sectors], "how": text, "stocks": {CODE: {sector, sub, rank, score, name, by, why?}}} for the page."""
     cfg = storage.load_json(FILE, {}) if cfg is None else cfg

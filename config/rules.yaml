@@ -2,7 +2,7 @@
 #  FUNDAMENTAL MARKS — Sacheen's TechnoFunda system
 # ============================================================
 #
-#  Full system = 11 marks:
+#  Full system = 13 marks (11 until 1 Dec 2026, + 2 Sunrise sector marks):
 #     1. Business         2    ✅ automatic when extra_marks: on  (ROE & ROCE vs 4-quarter average)
 #     2. P&L Statement    3    ✅ automatic
 #     3. Balance Sheet    1.5  ✅ automatic
@@ -10,6 +10,8 @@
 #     5. Holding pattern  1.5  ✅ automatic
 #     6. Future           2    ✅ automatic when extra_marks: on  (TTM profit growth, TTM PEG)
 #                              + 1 mark management outlook (1 year) from PPT / concall: checked by Claude on request
+#     7. Sunrise sector   2    ✅ automatic (1 Dec 2026): sector score (data/sunrise_sectors.json, shown in the
+#                              Business Overview box) 7 or more = 2, above 4 = 1, 4 or less = 0.5, not ranked = 0
 #
 #  The robot calculates the 6 automatic marks from Screener.in:
 #
@@ -46,6 +48,7 @@ auto_marks:
   cfo_3y: 0.5               # cash from operations (3 years) >= cfo_profit_min_pct of net profit (3 years)
   ttm_profit_growth: 0.5    # TTM profit growth >= ttm_profit_growth_min
   ttm_peg: 0.5              # P/E / TTM profit growth <= peg_max
+  sunrise: 2                # Sunrise sector score: 7+/10 = 2 marks, above 4 = 1, 4 or less = 0.5 (bands below)
   outlook: 1                # management outlook (1 year) from PPT / concall / announcements, checked by Claude on request
                             # (data/outlook.json, valid ~90 days); a stock not checked yet: this mark is left out
 
@@ -60,22 +63,23 @@ extra_rules:
   cfo_profit_min_pct: 50        # % of net profit, over the last 3 years
   ttm_profit_growth_min: 20     # % (25 until 30 Nov 2026)
   peg_max: 2                    # 1 until 30 Nov 2026
+  sunrise_bands: [[7, 2], [4.0001, 1], [0.0001, 0.5]]   # [lowest sector score, marks]: 7+ = 2, above 4 = 1, above 0 = 0.5
 
-# Pass marks — out of your full system of 11 marks.
+# Pass marks — out of your full system of 13 marks (5 of 11 until 1 Dec 2026 = same 45% as 5.9 of 13).
 # The robot applies the same percentage to the marks it can check:
 #   The score shown (on the 11 scale, rounded to 0.1) must be at least the pass mark:
 #   5.0/11  = 3 out of the 6 basic marks (extra_marks: off / preview)
 #           = 4.5 out of 10 when extra_marks: on (stock without an outlook check)  -> shown 5.0/11
 #           = 5 out of 11 when the stock has an outlook check
-full_marks: 11
-new_stock_pass: 5        # Step 2 — new stock from emails needs this shown score to enter SP
+full_marks: 13
+new_stock_pass: 5.9        # Step 2 — new stock from emails needs this shown score to enter SP
 new_stock_min_profit_growth: 20   # Step 2 — and TTM profit growth of at least this % (0 = off; rule of 11 Nov 2026)
 new_stock_min_revenue_guidance: 20   # Step 2 — and management revenue guidance for the current or next year (Claude's data/catalysts.json) of at least this % a year; range = middle; no guidance = not checked (0 = off; 15 on 13 Nov 2026, 20 from 21 Nov 2026)
 new_stock_no_guidance_min_profit_growth: 20   # (25 until 30 Nov 2026) Step 2 — new stock with NO revenue guidance needs TTM profit growth of at least this % (0 = off; 21 Nov 2026)
 # Relative Strength (RS) rating 1-99 vs all BSE stocks. Only the 3-month RS is used (8 Nov 2026); 0 = that check is off.
 new_stock_min_rs: 0      # Step 2 — 12-month RS (3/6/9/12 months, last 3 counted double): off
 new_stock_min_rs3: 80    # Step 2 — new stock's 3-month RS (last 3 months only) must be above this
-monthly_pass: 5          # Step 5 — stock in SP/DT needs this shown score to stay
+monthly_pass: 5.9          # Step 5 — stock in SP/DT needs this shown score to stay
 monthly_min_profit_growth: 20     # (was 25 for a moment on 30 Nov 2026) Step 5 — SP / DT stock with TTM profit growth below this % is removed (0 = off)
 profit_growth_qtr_exception: 30   # (35 until 30 Nov 2026) ... unless its latest quarter profit growth (vs same quarter last year) is above this % (0 = no exception)
 monthly_min_revenue_guidance: 20     # Step 5 — SP / DT stock whose revenue guidance (current or next year) is below this % a year is removed; range = middle; no guidance = kept (0 = off; 15 on 13 Nov 2026, 20 from 21 Nov 2026)

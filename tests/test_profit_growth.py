@@ -40,7 +40,7 @@ def test():
         # 20% exactly stays; unknown stays; TTM 8% but latest quarter +58% stays; quarter exactly 35% is not "above 35"
         assert set(sp) == {"FAST", "NONE", "QTR"} and set(dt) == {"EDGE"}, (sp.keys(), dt.keys())
         why = {s: w for s, _, w in rep["removed"]}
-        assert why["SLOW"] == ("SP: marks 6.6/11 OK, but TTM profit growth 12% (need 20% or more) and latest quarter "
+        assert why["SLOW"] == ("SP: marks 7.8/13 OK, but TTM profit growth 12% (need 20% or more) and latest quarter "
                                "profit growth 20% (need above 35%)"), why
         assert "TTM profit growth -30%" in why["FALL"] and "not comparable" in why["FALL"] and rep["monthly_pass"] == 4
         assert any(h["action"] == "REMOVED from DT" and h["symbol"] == "FALL" for h in hist)

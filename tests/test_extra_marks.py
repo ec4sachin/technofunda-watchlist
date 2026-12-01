@@ -89,7 +89,9 @@ def test_off_and_preview_do_not_change_marks():
     for v in (False, "off", "preview", None):
         assert fx.score(m, dict(CFG, extra_marks=v))[1] == 6.0, v
     # pass mark 5: the shown score counts (4.5 of 10 shows 5.0/11 -> passes; 4.4 of 10 shows 4.8 -> fails)
-    assert fx.passes(4.5, 10, 5, CFG) and not fx.passes(4.4, 10, 5, CFG) and fx.passes(3, 6, 5, CFG) and not fx.passes(2.5, 6, 5, CFG)
+    c11 = {**CFG, "full_marks": 11}   # the 11-mark scale of 7 Nov 2026 (13 marks with the sunrise check from 1 Dec 2026)
+    assert fx.passes(4.5, 10, 5, c11) and not fx.passes(4.4, 10, 5, c11) and fx.passes(3, 6, 5, c11) and not fx.passes(2.5, 6, 5, c11)
+    assert fx.passes(6, 13, 5.9, CFG) and not fx.passes(5.8, 13, 5.9, CFG)
     got, out_of, items = fx.score(m, dict(CFG, extra_marks="on"))
     assert out_of == 10.0     # 6 + 2 + 1 + 1 (no outlook check for this stock: that mark is left out)
     print("Off / preview / on OK")

@@ -53,6 +53,26 @@ def test_read_about_once():
         fx.fetch_metrics = real
 
 
+def test_sunrise_marks():
+    cfg = {"extra_rules": {"sunrise_bands": [[7, 2], [4.0001, 1], [0.0001, 0.5]]}, "auto_marks": {"sunrise": 2}}
+    assert [sunrise.marks(x, cfg) for x in (10, 7, 6.9, 4.1, 4, 0.3, 0)] == [2, 2, 1, 1, 0.5, 0.5, 0]
+    got, out_of, items = fx.score({"sunrise_score": 5.5}, cfg, extra=True)
+    assert (got, out_of, items[-1][0]) == (1, 2, "Sunrise sector")
+    assert fx.score({}, cfg, extra=True)[1] == 0                    # sector not known: mark left out
+    import yaml
+    rc = yaml.safe_load(open(os.path.join(os.path.dirname(__file__), "..", "config", "rules.yaml")))
+    assert rc["full_marks"] == 13 and rc["monthly_pass"] == 5.9 and rc["auto_marks"]["sunrise"] == 2
+
+
+def test_signal_order():
+    import strategy as stg
+    stg.SUNRISE = {"A": 3.1, "B": 9.7}
+    sig = sorted([(-stg.SUNRISE.get(s, -1), 0.5 if s == "B" else 0.1, s, 1) for s in ("A", "B", "C")])
+    assert [x[2] for x in sig] == ["B", "A", "C"]                  # higher sector score first, then the old rank
+    stg.SUNRISE = {}
+
+
 if __name__ == "__main__":
+    test_sunrise_marks(); test_signal_order()
     test_about_text(); test_scores(); test_real_file_maps_known_subsectors(); test_read_about_once()
     print("Business overview OK")

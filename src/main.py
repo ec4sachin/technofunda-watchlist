@@ -944,6 +944,11 @@ def main():
             report["warnings"].append(f"Growth list prices failed: {e}")
     if mode in ("auto", "daily") and charts:
         try:
+            try:   # sunrise sector score: decides which buy signal is taken first (1 Dec 2026)
+                import sunrise
+                strategy.SUNRISE = {k: v["score"] for k, v in sunrise.view(sp, dt, snaps)["stocks"].items() if v.get("rank")}
+            except Exception:
+                strategy.SUNRISE = {}
             report["strategy"] = strategy.run(strat_cfg, book, {**g_charts, **charts}, sp, dt, mood=mood, growth=growth)
             report["strategy"]["health"] = strategy.edge(book.get("closed"))
             storage.save_json("strategy_trades.json", book)
