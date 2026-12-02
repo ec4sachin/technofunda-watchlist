@@ -2,13 +2,7 @@
  "added": [],
  "rejected": [],
  "to_dt": [],
- "to_sp": [
-  [
-   "544623",
-   "Mother Nutri",
-   "close 158.05 > 20 EMA 157.52"
-  ]
- ],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -16,6 +10,11 @@
  "warnings": [],
  "first_marked": [],
  "new_listing": [
+  [
+   "544623",
+   "Mother Nutri",
+   "close 158.05 vs 20 EMA 157.52 → SP"
+  ],
   [
    "544667",
    "Dachepalli Pub.",
@@ -69,7 +68,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 518.65 vs 20 EMA 453.32 → SP"
+   "close 518.65 (too new for any EMA)"
   ],
   [
    "BPLPHARMA",
@@ -149,7 +148,7 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 524.15 vs 20 EMA 521.58 → SP"
+   "close 524.15 (too new for any EMA)"
   ],
   [
    "SONA",
@@ -180,11 +179,6 @@
    "544551",
    "Bhavik Enterpris",
    "close 147 vs 20 EMA 148.43"
-  ],
-  [
-   "544623",
-   "Mother Nutri",
-   "close 158.05 vs 20 EMA 157.52"
   ],
   [
    "544682",
@@ -264,7 +258,7 @@
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 191.95 vs 20 EMA 195.1"
+   "close 191.95 (too new for any EMA)"
   ],
   [
    "TEAMTECH",
@@ -302,5 +296,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "02 Dec 2026, 04:59 PM IST"
+ "run_at": "02 Dec 2026, 05:44 PM IST"
 }
