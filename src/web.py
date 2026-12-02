@@ -839,7 +839,32 @@ function drawToday(){
     evBlock("Checked but below pass marks", "Not added", "p-warn", r.rejected),
     evBlock("Needs attention", "Check", "p-warn", warn),
   ].join("");
-  document.getElementById("v-today").innerHTML = html || `<div class="empty">No changes in the last run.</div>`;
+  document.getElementById("v-today").innerHTML = actionHTML() + `<h2 style="margin-top:22px">List changes in the last run</h2>` +
+    (html || `<div class="empty">No changes in the last run.</div>`);
+}
+// Today's Action (2 Dec 2026, src/action.py): what to do today – Smart Switch setups (best overall rank first),
+// open trades near their stop or above target, trades closed in the last run, new results / news
+function actionHTML(){
+  const A = D.action || {}; if (!A.buy) return "";
+  const inr = v => "₹" + Number(v).toLocaleString("en-IN", {maximumFractionDigits: 2});
+  const buy = A.buy.length ? `<div class="tk-g">🟢 Ready to buy today · Smart Switch · best rank first</div>` + A.buy.map((x, i) => `
+      <div class="tk" style="grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) auto"><div><b class="n">${i + 1}. ${esc(x.name)}${x.add ? " (add)" : ""}</b>
+        <div class="w">${x.rank ? `Rank #${x.rank} · ${Math.round(x.score)}/100` : ""}</div></div>
+        <div class="lt">Buy above <b>${inr(x.buy_above)}</b>${x.max_open ? ` <small>(skip if it opens above ${inr(x.max_open)})</small>` : ""}<br>
+          Stop <b>${inr(x.stop)}</b> <small>· risk ${x.risk_pct}%</small> · <b>${x.qty}</b> shares <small>(${inr(Math.round(x.amount))})</small></div>
+        <button class="btn" data-open="${esc(x.symbol)}" data-tab="chart">Chart</button></div>`).join("")
+    : `<div class="empty">🟢 No stock is ready to buy today — no setup meets all the entry rules.</div>`;
+  const watch = (A.watch || []).length ? `<div class="tk-g">⚠ Open trades to watch</div>` + A.watch.map(x => `
+      <div class="tk pend" style="grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) auto"><b class="n">${esc(x.name)}</b>
+        <div class="lt">${inr(x.ltp)} <small>(${x.gain_pct > 0 ? "+" : ""}${x.gain_pct}%)</small> – ${esc(x.why)}</div>
+        <button class="btn" data-open="${esc(x.symbol)}" data-tab="chart">Chart</button></div>`).join("") : "";
+  const closed = (A.closed || []).length ? `<div class="tk-g">🔚 Closed in the last run</div><div class="w">` +
+    A.closed.map(x => `<b>${esc(x.name)}</b> ${(x.pnl_pct || 0) > 0 ? "+" : ""}${x.pnl_pct}% <small>(${esc(x.why)})</small>`).join(" · ") + `</div>` : "";
+  const news = (A.news || []).length ? `<div class="tk-g">📰 New results / news (${A.news_count})</div>` + A.news.map(x => {
+      const [r] = findRow(x.symbol); return `<div class="tk" style="grid-template-columns:minmax(0,1fr) auto"><div><b class="n">${esc((r && r.name) || x.symbol)}</b>
+        <div class="w">${esc(x.text)}…</div></div><button class="btn" data-cat="${esc(x.symbol)}">Read</button></div>`; }).join("") : "";
+  return `<div class="st-head"><div><h2 style="margin:0">Today's Action</h2><div class="meta">Paper trading only · from the robot run ${esc(A.run_at || "")}</div></div></div>`
+    + buy + watch + closed + news;
 }
 function drawHistory(){
   document.getElementById("hist").innerHTML = D.history.length ? D.history.map(h =>
@@ -2245,6 +2270,14 @@ def _business(sp, dt, snaps):
         return {}
 
 
+def _action():
+    try:
+        import action
+        return action.build()
+    except Exception:
+        return {}
+
+
 def _overall_rank():
     try:
         import storage
@@ -2283,6 +2316,7 @@ def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=Non
         "ann": _announcements(sp, dt),
         "tasks": _tasks(sp, dt, snaps),
         "rank": _overall_rank(),
+        "action": _action(),
         "biz": _business(sp, dt, snaps),
         "strat": _strategy_view(strategies, sp, dt),
         "charts": charts,  # None on the live site: the page loads charts/SYMBOL.json instead

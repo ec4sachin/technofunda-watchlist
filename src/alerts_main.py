@@ -40,6 +40,11 @@ def main():
     try:   # morning health check (Mon-Fri, first run after 9:00 AM): are all data jobs done on time?
         import health
         if health.due(store):
+            try:   # Today's Action first (what to buy / watch today), then the health check
+                import action
+                tg.send(token, chat, action.message())
+            except Exception as e:
+                print(f"Today's Action message failed: {e}")
             if tg.send(token, chat, health.message()):
                 store["health_sent"] = health.datetime.now(health.IST).strftime("%Y-%m-%d")
     except Exception as e:
