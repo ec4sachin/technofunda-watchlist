@@ -1,87 +1,8 @@
 {
- "added": [
-  [
-   "FRONTSP",
-   "Frontier Springs",
-   "marks 12.4/13 · 3-month RS 90 (vs 4135 BSE stocks) · Ready after 6 Months, 52W High"
-  ]
- ],
- "rejected": [
-  [
-   "HNDFDS",
-   "Hindustan Foods",
-   "13/13 · 3-month RS 31 (need above 80)"
-  ],
-  [
-   "ADOR",
-   "Ador Welding",
-   "11.7/13 · 3-month RS 21 (need above 80)"
-  ],
-  [
-   "NITTAGELA",
-   "Nitta Gelatin",
-   "12.4/13 · 3-month RS 72 (need above 80)"
-  ],
-  [
-   "SACHEEROME",
-   "Sacheerome",
-   "7.2/13 · 3-month RS 61 (need above 80)"
-  ],
-  [
-   "CANTABIL",
-   "Cantabil Retail",
-   "3.9/13"
-  ],
-  [
-   "OMNI",
-   "Omnitech Engg.",
-   "6.5/13 · 3-month RS 78 (need above 80)"
-  ]
- ],
- "to_dt": [
-  [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 711.35 < 20 EMA 712.86"
-  ],
-  [
-   "MAYURUNIQ",
-   "Mayur Uniquoters",
-   "close 674.95 < 200 EMA 695.1"
-  ],
-  [
-   "RSL",
-   "Rajputana Stain.",
-   "close 162.43 < 20 EMA 164.36"
-  ],
-  [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 507.8 < 20 EMA 522.32"
-  ],
-  [
-   "SOTL",
-   "Savita Oil Tech",
-   "close 560.2 < 200 EMA 581.52"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 829.5 < 20 EMA 887.51"
-  ],
-  [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1295.6 < 20 EMA 1312.57"
-  ]
- ],
- "to_sp": [
-  [
-   "ASHIANA",
-   "Ashiana Housing",
-   "close 358.45 > 200 EMA 352.89"
-  ]
- ],
+ "added": [],
+ "rejected": [],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -170,6 +91,11 @@
    "close 5834 vs 20 EMA 5574.91 → SP"
   ],
   [
+   "FRONTSP",
+   "Frontier Springs",
+   "close 1513.8 vs 20 EMA 1406.89 → SP"
+  ],
+  [
    "HALDYNGL",
    "Haldyn Glass",
    "close 154.51 vs 20 EMA 141.41 → SP"
@@ -178,11 +104,6 @@
    "KANOHAR",
    "Kanohar Elect.",
    "close 1019.6 vs 20 EMA 1019.09 → SP"
-  ],
-  [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 711.35 vs 20 EMA 712.86 → DT"
   ],
   [
    "KPL",
@@ -205,11 +126,6 @@
    "close 120.15 vs 20 EMA 118 → SP"
   ],
   [
-   "RSL",
-   "Rajputana Stain.",
-   "close 162.43 vs 20 EMA 164.36 → DT"
-  ],
-  [
    "SHUKRAPHAR",
    "Shukra Pharma.",
    "close 104.97 vs 20 EMA 85.69 → SP"
@@ -218,11 +134,6 @@
    "SIMCA",
    "Simca Advertis.",
    "close 502.95 vs 20 EMA 486.7 → SP"
-  ],
-  [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 507.8 vs 20 EMA 522.32 → DT"
   ],
   [
    "SONA",
@@ -235,11 +146,6 @@
    "close 196.98 vs 20 EMA 195.31 → SP"
   ],
   [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 829.5 vs 20 EMA 887.51 → DT"
-  ],
-  [
    "TAMBOLIIN",
    "Tamboli Industri",
    "close 342.3 vs 20 EMA 321.12 → SP"
@@ -248,16 +154,6 @@
    "TECHNOCRAF",
    "Technocraft Ven.",
    "close 508.3 vs 20 EMA 495.85 → SP"
-  ],
-  [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1295.6 vs 20 EMA 1312.57 → DT"
-  ],
-  [
-   "FRONTSP",
-   "Frontier Springs",
-   "close 1513.8 vs 20 EMA 1406.89 → SP"
   ],
   [
    "544538",
@@ -335,6 +231,11 @@
    "close 158.6 vs 20 EMA 161.18"
   ],
   [
+   "KHAZANCHI",
+   "Khazanchi Jewell",
+   "close 711.35 vs 20 EMA 712.86"
+  ],
+  [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
    "close 305.7 vs 20 EMA 316.9"
@@ -345,9 +246,29 @@
    "close 317.5 vs 20 EMA 324.98"
   ],
   [
+   "RSL",
+   "Rajputana Stain.",
+   "close 162.43 vs 20 EMA 164.36"
+  ],
+  [
+   "SMT",
+   "Sahajanand Medical Technologies Ltd",
+   "close 507.8 vs 20 EMA 522.32"
+  ],
+  [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 829.5 vs 20 EMA 887.51"
+  ],
+  [
    "TEAMTECH",
    "Teamtech Formwork",
    "close 151.5 vs 20 EMA 157.28"
+  ],
+  [
+   "TRANSPEK",
+   "Transpek Industry Ltd",
+   "close 1295.6 vs 20 EMA 1312.57"
   ],
   [
    "UDAYJEW",
@@ -361,19 +282,19 @@
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 9,
-  "52W High": 12,
-  "Daily Volume Scan": 2,
-  "Weekly Volume Scan": 1,
-  "Ready after 6 Months": 2,
+  "TTM Profit > 30%": 0,
+  "52W High": 0,
+  "Daily Volume Scan": 0,
+  "Weekly Volume Scan": 0,
+  "Ready after 6 Months": 0,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 15,
- "already_listed": 8,
+ "email_total": 0,
+ "already_listed": 0,
  "price_date": "01 Dec 2026",
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "02 Dec 2026, 10:03 AM IST"
+ "run_at": "02 Dec 2026, 10:34 AM IST"
 }
