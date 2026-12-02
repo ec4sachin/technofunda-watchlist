@@ -1969,6 +1969,24 @@ function setupRows(list){
       <td class="num ra">${inr2(x.stop)}</td><td class="num ra">${esc(x.risk_pct)}%</td><td class="num ra">${esc(x.qty)}</td><td class="num ra">${inr0(x.amount)}</td><td class="num ra">${esc(x.range_pct)}%</td></tr>`).join("") +
     `</tbody></table></div>`;
 }
+// Does the Overall rank work? (2 Dec 2026, src/rank_check.py): each month the top 20 vs bottom 20 ranked SP stocks
+function rankCheckHTML(){
+  const R = D.rankcheck || {}, ps = R.periods || []; if (!ps.length) return "";
+  const f = v => v == null ? "—" : (v > 0 ? "+" : "") + v.toFixed(1) + "%";
+  const col = v => v == null ? "" : `style="color:var(--${v >= 0 ? "up" : "down"});font-weight:700"`;
+  const S = R.summary || {};
+  const rows = ps.slice().reverse().map(p => { const r = p.result || {}, win = r.top != null && r.bottom != null && r.top > r.bottom;
+    return `<tr><td>${esc(p.start.slice(0, 7))}${p.end ? "" : " <small>(running)</small>"}</td><td ${col(r.top)}>${f(r.top)}</td><td ${col(r.bottom)}>${f(r.bottom)}</td>
+      <td ${col(r.all)}>${f(r.all)}</td><td ${col(r.index)}>${f(r.index)}</td><td>${p.end ? (win ? "✅" : "⚠") : "…"}</td></tr>`; }).join("");
+  const open = ps[ps.length - 1];
+  return `<div class="st-head"><div><h2 style="margin:0">Does the Overall rank work?</h2>
+      <div class="meta">On the 1st of each month: top 20 vs bottom 20 ranked SP stocks, equal money each, vs all SP and the Smallcap 100</div></div></div>
+    <div class="aform" style="display:block;overflow-x:auto"><table class="rc" style="width:100%;border-collapse:collapse;font:500 13px var(--f-mono)">
+      <tr style="text-align:left;color:var(--muted)"><th>Month</th><th>Top 20</th><th>Bottom 20</th><th>All SP</th><th>Smallcap 100</th><th>Top won?</th></tr>${rows}</table>
+      <p class="src" style="margin:8px 0 0">${S.months ? `So far the top 20 beat the bottom 20 in <b>${S.top_beat_bottom} of ${S.months}</b> months · total: top 20 ${f((S.total || {}).top)}, bottom 20 ${f((S.total || {}).bottom)}, Smallcap 100 ${f((S.total || {}).index)}.`
+        : `First result on the 1st of next month. This month's top 20 (from ${esc(open.start)}): ${esc((open.top || []).slice(0, 8).join(", "))}…`}
+        A stock that leaves the lists counts at its last price. The rank works if the top 20 keeps winning month after month.</p></div>`;
+}
 function drawStrategies(){
   const on = STRAT.filter(t => t.on).length;
   document.getElementById("c-strategy").textContent = on;
@@ -2011,7 +2029,7 @@ function drawStrategies(){
   }).join("");
   const local = LOCAL_ST.length ? `<div class="st-note">📱 ${LOCAL_ST.length} strateg${LOCAL_ST.length > 1 ? "ies were" : "y was"} saved only on this device earlier
       (${LOCAL_ST.map(l => esc(l.name)).join(", ")}). <button class="btn" data-st-migrate>Save to GitHub</button> <button class="btn" data-st-forget>Forget</button></div>` : "";
-  document.getElementById("v-strategy").innerHTML = `
+  document.getElementById("v-strategy").innerHTML = rankCheckHTML() + `
     <div class="st-head"><div><h2 style="margin:0">Strategies<span class="cnt">${STRAT.length}</span></h2>
       <div class="meta">${on} ON · data of ${esc((D.run || {}).price_date || "—")}</div></div>
       ${f ? "" : `<button class="btn pri" data-st-new>+ Add strategy</button>`}</div>
@@ -2403,6 +2421,18 @@ def _business(sp, dt, snaps):
         return {}
 
 
+def _rank_check():
+    """Month-by-month check of the Overall rank (src/rank_check.py), without the long member lists."""
+    try:
+        import storage
+        d = storage.load_json("rank_check.json", {})
+        ps = [{"start": p["start"], "end": p.get("end"), "result": p.get("result") or {},
+               "top": [m["name"] for m in p["groups"]["top"]][:20]} for p in d.get("periods") or []]
+        return {"periods": ps, "summary": d.get("summary") or {}}
+    except Exception:
+        return {}
+
+
 def _action():
     try:
         import action
@@ -2450,6 +2480,7 @@ def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=Non
         "tasks": _tasks(sp, dt, snaps),
         "rank": _overall_rank(),
         "action": _action(),
+        "rankcheck": _rank_check(),
         "biz": _business(sp, dt, snaps),
         "strat": _strategy_view(strategies, sp, dt),
         "charts": charts,  # None on the live site: the page loads charts/SYMBOL.json instead

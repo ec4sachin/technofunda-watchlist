@@ -971,6 +971,14 @@ def main():
                 ready = {x["symbol"] for lst in (book.get("setups") or {}).values() for x in (lst or [])}
                 ov = overall.build(sp, dt, snaps, cat_notes, ov_rs3, strategy.SUNRISE, ready, full=float(rules_cfg.get("full_marks", 13)))
                 storage.save_json("overall_rank.json", {"as_of": today, "weights": overall.W, "stocks": ov})
+                try:   # does the rank work? top 20 vs bottom 20 vs all SP vs Smallcap 100, month by month
+                    import rank_check
+                    rc_data, rc_closed = rank_check.update(sp, dt, {"stocks": ov}, idx_hist, today)
+                    if rc_closed:
+                        tg.send(os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID"),
+                                rank_check.message(rc_closed, rc_data["summary"]))
+                except Exception as e:
+                    report["warnings"].append(f"Rank check failed: {e}")
             except Exception as e:
                 report["warnings"].append(f"Overall rank failed: {e}")
             report["strategy"]["health"] = strategy.edge(book.get("closed"))
