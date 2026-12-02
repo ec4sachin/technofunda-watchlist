@@ -88,6 +88,11 @@ input,select{font:15px var(--f-body);color:var(--ink);background:var(--surface);
 .cat.biz .ct{color:var(--ink)}.sun{display:inline-block;font:700 10.5px var(--f-mono);letter-spacing:0;padding:0 6px;border-radius:999px;margin-left:4px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
 .sun.hi{background:var(--up-soft);color:var(--up);border-color:transparent}.sun.mid{background:var(--accent-soft);color:var(--accent);border-color:transparent}
 .cat .sb{font-weight:600}
+.explain{background:var(--surface);border:1px solid var(--line);border-radius:10px;margin:0 0 12px;padding:0 14px}
+.explain summary{cursor:pointer;padding:10px 0;font:600 13.5px var(--f-body);color:var(--accent)}
+.ex-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:0 0 12px;font-size:13px;line-height:1.5}
+.ex-grid p{margin:4px 0}.ex-grid ul{margin:4px 0;padding-left:18px}
+@media(max-width:820px){.ex-grid{grid-template-columns:1fr}}
 .rk{cursor:pointer;margin-left:8px;font-size:11px;padding:1px 8px}
 .order.wide.two{width:min(980px,calc(100vw - 24px))}
 .bizcat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px}.bizcat>.cs{border-top:0;padding-top:0}
@@ -398,6 +403,31 @@ main.wide{max-width:max(1080px,80vw)}
         <option value="sun">Sunrise sector score</option>
       </select>
     </div>
+    <details class="explain" id="explain" open>
+      <summary>📘 What do Overall rank, Marks and Sunrise sector score mean?</summary>
+      <div class="ex-grid">
+        <div><b>🏆 Overall rank (#12 · 85)</b>
+          <p>One score out of <b>100</b> that ranks each list from best (#1) to weakest. Tap the chip on a stock to see its points.</p>
+          <ul><li>Fundamental marks – <b>25</b></li><li>3-month RS (strength vs all BSE stocks) – <b>20</b></li>
+            <li>Next quarter expected profit growth – <b>20</b> (40%+ = full)</li><li>Sunrise sector score – <b>20</b></li>
+            <li>Chart setup – <b>15</b> (ready to buy = full; 0–25% above 200 EMA = 10)</li></ul>
+          <p>When several buy signals come on the same day, the higher rank is bought first. SP and DT are ranked separately.</p></div>
+        <div><b>📊 Marks (out of 13)</b>
+          <p>The TechnoFunda fundamental check of the business, read from Screener:</p>
+          <ul><li>Business (ROE &amp; ROCE trend) – <b>2</b></li><li>P&amp;L statement (sales &amp; profit growth, margins) – <b>3</b></li>
+            <li>Balance sheet (debt, cash) – <b>1.5</b></li><li>Management (promoter, cash from operations) – <b>1</b></li>
+            <li>Holding pattern (promoter / FII / DII) – <b>1.5</b></li><li>Future (TTM profit growth, PEG) – <b>2</b></li>
+            <li>Sunrise sector – <b>2</b></li></ul>
+          <p><b>Pass mark 5.9 / 13</b> – a new stock needs it to enter SP, and every stock needs it at the monthly review (1st of each
+            month) to stay. The coloured bar shows the marks; its black line is the pass mark.</p></div>
+        <div><b>☀ Sunrise sector score (out of 10)</b>
+          <p>How strong the future of the stock's sector is: all 29 sectors ranked on how long the business can grow, industry
+            growth, FII / DII / HNI money flow and government support. Rank 1 (Power &amp; energy transition) = <b>10</b>, rank 29
+            (Textiles) = <b>0.3</b>. A stock is placed by what it really sells.</p>
+          <p>Marks from it: score 7+ = <b>2</b>, above 4 = <b>1</b>, 4 or less = <b>0.5</b>. Re-ranked every 3 months. Tap the Business box
+            of a stock for its sector and the full list.</p></div>
+      </div>
+    </details>
     <div class="list" id="list"></div>
   </section>
   <section id="v-today" hidden></section>
@@ -789,6 +819,10 @@ function rankText(sym){ const o = RANKS[sym]; if (!o) return ""; const p = o.par
   return `<div style="display:block;text-align:left;line-height:1.55"><b>Overall rank #${o.rank} of ${o.of} · ${o.score}/100</b>` +
     L.map(([t, k]) => `<div>${esc(t)}: <b>${p[k] ?? 0}</b> / ${RANK_W[k]}</div>`).join("") + `</div>`; }
 document.addEventListener("click", e => { const b = e.target.closest("[data-rank]"); if (!b) return; e.stopPropagation(); showToast(rankText(b.dataset.rank), 9000); });
+// the explanation box remembers whether you closed it
+(() => { const ex = document.getElementById("explain"); if (!ex) return;
+  try { if (localStorage.getItem("tf-explain") === "closed") ex.open = false; } catch (e) {}
+  ex.addEventListener("toggle", () => { try { localStorage.setItem("tf-explain", ex.open ? "open" : "closed"); } catch (e) {} }); })();
 function stockRow(r, list){
   const mk = marksOf(r), c = num(r.last_close);
   const pct = mk == null ? 0 : Math.min(100, mk / FULL * 100);
