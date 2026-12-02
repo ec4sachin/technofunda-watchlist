@@ -1,20 +1,20 @@
 {
- "last": "2026-12-01",
+ "last": "2026-12-02",
  "status": {
   "bse": {
-   "days": 1,
+   "days": 2,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 1,
-   "rows": 612,
+   "days": 2,
+   "rows": 625,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 75,
-   "nse_only_codes": 200,
-   "new": 3
+   "nse_only_codes": 201,
+   "new": 1
   }
  },
  "items": {
@@ -758,6 +758,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/AYMSYNTEX_01122026172811_IntimationonreceiptofNCLTOrderfinal.pdf",
     "ex": "NSE",
     "seen": "2026-12-01"
+   }
+  ],
+  "MANINDS": [
+   {
+    "d": "2026-12-02",
+    "t": "Man Industries (India) Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/MANINDS_02122026084810_MIIL_Order_annoucement_Rs1200_cr_02122026.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-02"
    }
   ]
  }

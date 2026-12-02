@@ -40,8 +40,8 @@
      "volume": 1.02
     }
    },
-   "ltp": 456.0,
-   "ltp_date": "2026-12-01"
+   "ltp": 459.9,
+   "ltp_date": "2026-11-30"
   },
   {
    "id": "positional-DCI-2026-11-05",
@@ -83,8 +83,8 @@
      "volume": 0.35
     }
    },
-   "ltp": 339.0,
-   "ltp_date": "2026-12-01"
+   "ltp": 340.3,
+   "ltp_date": "2026-11-30"
   },
   {
    "id": "positional-MODIS-2026-11-05",
@@ -126,8 +126,8 @@
      "volume": 1.02
     }
    },
-   "ltp": 456.0,
-   "ltp_date": "2026-12-01"
+   "ltp": 459.9,
+   "ltp_date": "2026-11-30"
   },
   {
    "id": "switch-DCI-2026-11-05",
@@ -169,8 +169,8 @@
      "volume": 0.35
     }
    },
-   "ltp": 339.0,
-   "ltp_date": "2026-12-01",
+   "ltp": 340.3,
+   "ltp_date": "2026-11-30",
    "below50": 0,
    "switches": [
     "2026-11-06: → positional",
@@ -218,8 +218,8 @@
      "volume": 1.02
     }
    },
-   "ltp": 456.0,
-   "ltp_date": "2026-12-01",
+   "ltp": 459.9,
+   "ltp_date": "2026-11-30",
    "below50": 0,
    "switches": [
     "2026-11-06: → positional",
@@ -267,8 +267,8 @@
      "volume": 1.6
     }
    },
-   "ltp": 869.05,
-   "ltp_date": "2026-12-01",
+   "ltp": 852.05,
+   "ltp_date": "2026-11-30",
    "below50": 0,
    "switches": [
     "2026-11-06: → positional",
@@ -317,8 +317,8 @@
      "volume": 0.35
     }
    },
-   "ltp": 339.0,
-   "ltp_date": "2026-12-01",
+   "ltp": 340.3,
+   "ltp_date": "2026-11-30",
    "below50": 0,
    "switches": [
     "2026-11-06: → positional",
@@ -366,8 +366,8 @@
      "volume": 0.63
     }
    },
-   "ltp": 855.0,
-   "ltp_date": "2026-12-01",
+   "ltp": 853.8,
+   "ltp_date": "2026-11-30",
    "below50": 0,
    "switches": [
     "2026-11-06: → positional",
@@ -416,8 +416,8 @@
      "volume": 1.02
     }
    },
-   "ltp": 456.0,
-   "ltp_date": "2026-12-01",
+   "ltp": 459.9,
+   "ltp_date": "2026-11-30",
    "below50": 0,
    "switches": [
     "2026-11-06: → positional",
@@ -474,8 +474,8 @@
      "volume": 1.4
     }
    },
-   "ltp": 869.05,
-   "ltp_date": "2026-12-01",
+   "ltp": 852.05,
+   "ltp_date": "2026-11-30",
    "add_done": true
   },
   {
@@ -518,8 +518,8 @@
      "volume": 1.4
     }
    },
-   "ltp": 869.05,
-   "ltp_date": "2026-12-01",
+   "ltp": 852.05,
+   "ltp_date": "2026-11-30",
    "add_done": true
   },
   {
@@ -562,8 +562,8 @@
      "volume": 1.4
     }
    },
-   "ltp": 869.05,
-   "ltp_date": "2026-12-01",
+   "ltp": 852.05,
+   "ltp_date": "2026-11-30",
    "below50": 0,
    "switches": [
     "2026-11-08: → swing",
@@ -611,8 +611,8 @@
      "volume": 0.79
     }
    },
-   "ltp": 228.18,
-   "ltp_date": "2026-12-01",
+   "ltp": 217.32,
+   "ltp_date": "2026-11-30",
    "below50": 0,
    "switches": [
     "2026-11-11: → positional"
@@ -902,8 +902,8 @@
      "volume": 0.75
     }
    },
-   "ltp": 1110.0,
-   "ltp_date": "2026-12-01",
+   "ltp": 1107.6,
+   "ltp_date": "2026-11-30",
    "add_done": true
   },
   {
@@ -1077,8 +1077,8 @@
     },
     "above_pct": 0.5
    },
-   "ltp": 721.65,
-   "ltp_date": "2026-12-01"
+   "ltp": 722.05,
+   "ltp_date": "2026-11-30"
   },
   {
    "id": "growth_switch-GCSL-2026-11-23-add1",
@@ -1123,8 +1123,8 @@
    },
    "add": 1,
    "base_id": "growth_switch-GCSL-2026-11-05",
-   "ltp": 855.0,
-   "ltp_date": "2026-12-01"
+   "ltp": 853.8,
+   "ltp_date": "2026-11-30"
   },
   {
    "id": "growth_switch-AGARWALEYE-2026-11-23",
@@ -1706,8 +1706,8 @@
    },
    "add": 1,
    "base_id": "swing-PANACHE-2026-11-06",
-   "ltp": 869.05,
-   "ltp_date": "2026-12-01"
+   "ltp": 852.05,
+   "ltp_date": "2026-11-30"
   },
   {
    "id": "positional-PANACHE-2026-11-30-add1",
@@ -1752,8 +1752,8 @@
    },
    "add": 1,
    "base_id": "positional-PANACHE-2026-11-06",
-   "ltp": 869.05,
-   "ltp_date": "2026-12-01"
+   "ltp": 852.05,
+   "ltp_date": "2026-11-30"
   },
   {
    "id": "switch-PANACHE-2026-11-30-add1",
@@ -1798,8 +1798,8 @@
    },
    "add": 1,
    "base_id": "switch-PANACHE-2026-11-06",
-   "ltp": 869.05,
-   "ltp_date": "2026-12-01"
+   "ltp": 852.05,
+   "ltp_date": "2026-11-30"
   },
   {
    "id": "growth_switch-PANACHE-2026-11-30-add1",
@@ -1844,8 +1844,8 @@
    },
    "add": 1,
    "base_id": "growth_switch-PANACHE-2026-11-05",
-   "ltp": 869.05,
-   "ltp_date": "2026-12-01"
+   "ltp": 852.05,
+   "ltp_date": "2026-11-30"
   }
  ],
  "closed": [
@@ -3380,7 +3380,7 @@
    "538401": "2026-12-01",
    "SHRIAHIMSA": "2026-12-01",
    "BHAGERIA": "2026-12-01",
-   "SHUKRAPHAR": "2026-11-30",
+   "SHUKRAPHAR": "2026-12-01",
    "PRIMECAB": "2026-12-01",
    "OCCLLTD": "2026-12-01",
    "FORCAS": "2026-12-01",
@@ -3402,7 +3402,6 @@
    "ARIS": "2026-12-01",
    "FAZE3Q": "2026-12-01",
    "SIMCA": "2026-12-01",
-   "SMT": "2026-12-01",
    "544529": "2026-12-01",
    "NEOCHEM": "2026-12-01",
    "544391": "2026-11-30",
@@ -3476,14 +3475,10 @@
    "544623": "2026-12-01",
    "544667": "2026-12-01",
    "KANOHAR": "2026-12-01",
-   "KHAZANCHI": "2026-12-01",
    "544551": "2026-12-01",
-   "MAYURUNIQ": "2026-12-01",
    "MTARTECH": "2026-12-01",
-   "RSL": "2026-12-01",
-   "SOTL": "2026-12-01",
-   "TAALTECH": "2026-12-01",
-   "TRANSPEK": "2026-12-01"
+   "ASHIANA": "2026-11-30",
+   "FRONTSP": "2026-11-30"
   },
   "positional": {
    "SAAKSHI": "2026-11-30",
@@ -3590,7 +3585,7 @@
    "538401": "2026-12-01",
    "SHRIAHIMSA": "2026-12-01",
    "BHAGERIA": "2026-12-01",
-   "SHUKRAPHAR": "2026-11-30",
+   "SHUKRAPHAR": "2026-12-01",
    "PRIMECAB": "2026-12-01",
    "OCCLLTD": "2026-12-01",
    "FORCAS": "2026-12-01",
@@ -3612,7 +3607,6 @@
    "ARIS": "2026-12-01",
    "FAZE3Q": "2026-12-01",
    "SIMCA": "2026-12-01",
-   "SMT": "2026-12-01",
    "544529": "2026-12-01",
    "NEOCHEM": "2026-12-01",
    "544391": "2026-11-30",
@@ -3685,14 +3679,10 @@
    "544623": "2026-12-01",
    "544667": "2026-12-01",
    "KANOHAR": "2026-12-01",
-   "KHAZANCHI": "2026-12-01",
    "544551": "2026-12-01",
-   "MAYURUNIQ": "2026-12-01",
    "MTARTECH": "2026-12-01",
-   "RSL": "2026-12-01",
-   "SOTL": "2026-12-01",
-   "TAALTECH": "2026-12-01",
-   "TRANSPEK": "2026-12-01"
+   "ASHIANA": "2026-11-30",
+   "FRONTSP": "2026-11-30"
   },
   "switch": {
    "SAAKSHI": "2026-11-30",
@@ -3799,7 +3789,7 @@
    "538401": "2026-12-01",
    "SHRIAHIMSA": "2026-12-01",
    "BHAGERIA": "2026-12-01",
-   "SHUKRAPHAR": "2026-11-30",
+   "SHUKRAPHAR": "2026-12-01",
    "PRIMECAB": "2026-12-01",
    "OCCLLTD": "2026-12-01",
    "FORCAS": "2026-12-01",
@@ -3821,7 +3811,6 @@
    "ARIS": "2026-12-01",
    "FAZE3Q": "2026-12-01",
    "SIMCA": "2026-12-01",
-   "SMT": "2026-12-01",
    "544529": "2026-12-01",
    "NEOCHEM": "2026-12-01",
    "544391": "2026-11-30",
@@ -3894,14 +3883,10 @@
    "544623": "2026-12-01",
    "544667": "2026-12-01",
    "KANOHAR": "2026-12-01",
-   "KHAZANCHI": "2026-12-01",
    "544551": "2026-12-01",
-   "MAYURUNIQ": "2026-12-01",
    "MTARTECH": "2026-12-01",
-   "RSL": "2026-12-01",
-   "SOTL": "2026-12-01",
-   "TAALTECH": "2026-12-01",
-   "TRANSPEK": "2026-12-01"
+   "ASHIANA": "2026-11-30",
+   "FRONTSP": "2026-11-30"
   },
   "growth_switch": {
    "540718": "2026-12-01",
@@ -4772,35 +4757,23 @@
    "USHAFIN": "2026-12-01",
    "512377": "2026-11-30",
    "544975": "2026-11-30",
-   "TSFINV": "2026-12-01",
    "SAIFL": "2026-11-30",
    "SHRADHA": "2026-12-01",
    "SIGNORIA": "2026-11-30",
    "SILKFLEX": "2026-11-30",
-   "TGL": "2026-11-30",
-   "TIMESCAN": "2026-11-30",
    "TIRUPATIFL": "2026-12-01",
-   "TOUCHWOOD": "2026-12-01",
-   "TRANSTEEL": "2026-11-30",
    "TUNWAL": "2026-11-30",
    "UNIHEALTH": "2026-11-30",
-   "URBAN": "2026-11-30",
-   "UWCSL": "2026-11-30",
    "VEEKAYEM": "2026-11-30",
    "VERITAAS": "2026-11-30",
    "VERTOZ": "2026-12-01",
    "VILAS": "2026-11-30",
    "VILINBIO": "2026-11-30",
-   "VINSYS": "2026-11-30",
-   "VINYAS": "2026-11-30",
-   "VISHNUINFR": "2026-11-30",
    "VR": "2026-11-30",
    "WALPAR": "2026-11-30",
    "WINSOL": "2026-11-30",
    "WTICAB": "2026-11-30",
-   "YASHOPTICS": "2026-11-30",
-   "ZEAL": "2026-11-30",
-   "BCSSL": "2026-12-01"
+   "ZEAL": "2026-11-30"
   }
  },
  "setups": {
@@ -4809,24 +4782,24 @@
     "symbol": "DIFFNKG",
     "name": "Diffusion Eng",
     "add": false,
-    "buy_above": 449.35,
-    "max_open": 467.14,
+    "buy_above": 440.81,
+    "max_open": 458.27,
     "gap_pct": 5.0,
-    "stop": 422.39,
-    "qty": 287,
-    "amount": 128963.45,
-    "range_pct": 6.0,
+    "stop": 414.36,
+    "qty": 292,
+    "amount": 128716.52,
+    "range_pct": 4.4,
     "risk_pct": 6.0,
-    "as_of": "2026-12-01",
+    "as_of": "2026-11-30",
     "score": {
-     "tight": 5.99,
-     "strength": 33.76,
-     "near_high": 15.42,
-     "trend": 3.56,
+     "tight": 4.39,
+     "strength": 27.59,
+     "near_high": 17.32,
+     "trend": 1.38,
      "low_risk": 6.0,
-     "volume": 0.33
+     "volume": 0.32
     },
-    "turnover": 35743612,
+    "turnover": 35096764,
     "sunrise": 6.2
    },
    {
@@ -4859,24 +4832,24 @@
     "symbol": "DIFFNKG",
     "name": "Diffusion Eng",
     "add": false,
-    "buy_above": 449.35,
-    "max_open": 467.14,
+    "buy_above": 440.81,
+    "max_open": 458.27,
     "gap_pct": 5.0,
-    "stop": 422.39,
-    "qty": 260,
-    "amount": 116831.0,
-    "range_pct": 6.0,
+    "stop": 414.36,
+    "qty": 265,
+    "amount": 116814.65,
+    "range_pct": 4.4,
     "risk_pct": 6.0,
-    "as_of": "2026-12-01",
+    "as_of": "2026-11-30",
     "score": {
-     "tight": 5.99,
-     "strength": 33.76,
-     "near_high": 15.42,
-     "trend": 3.56,
+     "tight": 4.39,
+     "strength": 27.59,
+     "near_high": 17.32,
+     "trend": 1.38,
      "low_risk": 6.0,
-     "volume": 0.33
+     "volume": 0.32
     },
-    "turnover": 35743612,
+    "turnover": 35096764,
     "sunrise": 6.2
    },
    {
@@ -4909,24 +4882,24 @@
     "symbol": "DIFFNKG",
     "name": "Diffusion Eng",
     "add": false,
-    "buy_above": 449.35,
-    "max_open": 467.14,
+    "buy_above": 440.81,
+    "max_open": 458.27,
     "gap_pct": 5.0,
-    "stop": 422.39,
-    "qty": 260,
-    "amount": 116831.0,
-    "range_pct": 6.0,
+    "stop": 414.36,
+    "qty": 265,
+    "amount": 116814.65,
+    "range_pct": 4.4,
     "risk_pct": 6.0,
-    "as_of": "2026-12-01",
+    "as_of": "2026-11-30",
     "score": {
-     "tight": 5.99,
-     "strength": 33.76,
-     "near_high": 15.42,
-     "trend": 3.56,
+     "tight": 4.39,
+     "strength": 27.59,
+     "near_high": 17.32,
+     "trend": 1.38,
      "low_risk": 6.0,
-     "volume": 0.33
+     "volume": 0.32
     },
-    "turnover": 35743612,
+    "turnover": 35096764,
     "sunrise": 6.2
    },
    {
@@ -4959,24 +4932,24 @@
     "symbol": "DIFFNKG",
     "name": "Diffusion Eng",
     "add": false,
-    "buy_above": 447.12,
-    "max_open": 458.25,
+    "buy_above": 438.63,
+    "max_open": 449.54,
     "gap_pct": 3.0,
-    "stop": 420.29,
-    "qty": 174,
-    "amount": 77798.88,
-    "range_pct": 6.0,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-01",
+    "stop": 413.42,
+    "qty": 177,
+    "amount": 77637.51,
+    "range_pct": 4.4,
+    "risk_pct": 5.7,
+    "as_of": "2026-11-30",
     "score": {
-     "tight": 5.99,
-     "strength": 33.76,
-     "near_high": 15.42,
-     "trend": 3.56,
-     "low_risk": 6.0,
-     "volume": 0.33
+     "tight": 4.39,
+     "strength": 27.59,
+     "near_high": 17.32,
+     "trend": 1.38,
+     "low_risk": 5.75,
+     "volume": 0.32
     },
-    "turnover": 35743612,
+    "turnover": 35096764,
     "sunrise": 6.2
    },
    {
@@ -5007,48 +4980,24 @@
     "symbol": "LUMAXIND",
     "name": "Lumax Industries",
     "add": false,
-    "buy_above": 5648.1,
-    "max_open": 5788.6,
+    "buy_above": 5658.25,
+    "max_open": 5799.0,
     "gap_pct": 3.0,
     "stop": 5375.8,
     "qty": 13,
-    "amount": 73425.3,
-    "range_pct": 3.4,
-    "risk_pct": 4.8,
-    "as_of": "2026-12-01",
+    "amount": 73557.25,
+    "range_pct": 3.6,
+    "risk_pct": 5.0,
+    "as_of": "2026-11-30",
     "score": {
-     "tight": 3.39,
-     "strength": -0.18,
-     "near_high": 19.18,
-     "trend": 1.6,
-     "low_risk": 4.82,
-     "volume": 0.51
+     "tight": 3.59,
+     "strength": -6.72,
+     "near_high": 19.58,
+     "trend": 1.16,
+     "low_risk": 4.99,
+     "volume": 0.53
     },
-    "turnover": 45645704,
-    "sunrise": null
-   },
-   {
-    "symbol": "NEPHROPLUS",
-    "name": "Nephrocare Health Services",
-    "add": false,
-    "buy_above": 685.21,
-    "max_open": 702.25,
-    "gap_pct": 3.0,
-    "stop": 648.99,
-    "qty": 113,
-    "amount": 77428.73,
-    "range_pct": 3.9,
-    "risk_pct": 5.3,
-    "as_of": "2026-12-01",
-    "score": {
-     "tight": 3.89,
-     "strength": 12.8,
-     "near_high": 13.58,
-     "trend": 3.65,
-     "low_risk": 5.29,
-     "volume": 0.45
-    },
-    "turnover": 80178740,
+    "turnover": 46882439,
     "sunrise": null
    },
    {
@@ -5096,7 +5045,7 @@
      "low_risk": 6.0,
      "volume": 0.58
     },
-    "turnover": 194424865,
+    "turnover": 194424924,
     "sunrise": null
    },
    {
@@ -5120,31 +5069,7 @@
      "low_risk": 6.0,
      "volume": 2.52
     },
-    "turnover": 291477776,
-    "sunrise": null
-   },
-   {
-    "symbol": "CHALET",
-    "name": "Chalet Hotels",
-    "add": false,
-    "buy_above": 900.38,
-    "max_open": 922.78,
-    "gap_pct": 3.0,
-    "stop": 846.36,
-    "qty": 86,
-    "amount": 77432.68,
-    "range_pct": 5.3,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-01",
-    "score": {
-     "tight": 5.31,
-     "strength": 11.73,
-     "near_high": 6.73,
-     "trend": 4.7,
-     "low_risk": 6.0,
-     "volume": 0.99
-    },
-    "turnover": 128914196,
+    "turnover": 291477846,
     "sunrise": null
    },
    {
@@ -5168,7 +5093,31 @@
      "low_risk": 6.0,
      "volume": 0.95
     },
-    "turnover": 444133456,
+    "turnover": 444144508,
+    "sunrise": null
+   },
+   {
+    "symbol": "ETHOSLTD",
+    "name": "Ethos",
+    "add": false,
+    "buy_above": 2824.05,
+    "max_open": 2894.3,
+    "gap_pct": 3.0,
+    "stop": 2654.61,
+    "qty": 27,
+    "amount": 76249.35,
+    "range_pct": 5.7,
+    "risk_pct": 6.0,
+    "as_of": "2026-11-30",
+    "score": {
+     "tight": 5.7,
+     "strength": 15.53,
+     "near_high": 14.94,
+     "trend": 3.2,
+     "low_risk": 6.0,
+     "volume": 0.64
+    },
+    "turnover": 131536146,
     "sunrise": null
    },
    {
@@ -5181,18 +5130,18 @@
     "stop": 190.64,
     "qty": 384,
     "amount": 77879.04,
-    "range_pct": 5.3,
+    "range_pct": 5.8,
     "risk_pct": 6.0,
-    "as_of": "2026-12-01",
+    "as_of": "2026-11-30",
     "score": {
-     "tight": 5.26,
-     "strength": 84.99,
-     "near_high": 6.23,
-     "trend": 9.21,
+     "tight": 5.85,
+     "strength": 82.1,
+     "near_high": 7.91,
+     "trend": 7.66,
      "low_risk": 6.0,
-     "volume": 0.97
+     "volume": 1.01
     },
-    "turnover": 218965484,
+    "turnover": 227830685,
     "sunrise": null
    },
    {
@@ -5217,30 +5166,6 @@
      "volume": 2.13
     },
     "turnover": 6417340,
-    "sunrise": null
-   },
-   {
-    "symbol": "TI",
-    "name": "Tilaknagar Inds.",
-    "add": false,
-    "buy_above": 567.77,
-    "max_open": 581.9,
-    "gap_pct": 3.0,
-    "stop": 533.7,
-    "qty": 137,
-    "amount": 77784.49,
-    "range_pct": 5.3,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-01",
-    "score": {
-     "tight": 5.29,
-     "strength": 19.9,
-     "near_high": 10.18,
-     "trend": 3.9,
-     "low_risk": 6.0,
-     "volume": 0.9
-    },
-    "turnover": 399978822,
     "sunrise": null
    }
   ]
@@ -5318,23 +5243,23 @@
  "guard": {
   "swing": {
    "peak": 1054848.45,
-   "equity": 1054610.45,
-   "fall_pct": 0.0
+   "equity": 1052939.75,
+   "fall_pct": 0.2
   },
   "positional": {
    "peak": 1065418.12,
-   "equity": 1065418.12,
-   "fall_pct": 0.0
+   "equity": 1062871.72,
+   "fall_pct": 0.2
   },
   "switch": {
    "peak": 1065418.12,
-   "equity": 1065418.12,
-   "fall_pct": 0.0
+   "equity": 1062871.72,
+   "fall_pct": 0.2
   },
   "growth_switch": {
    "peak": 1029324.47,
-   "equity": 1029324.47,
-   "fall_pct": 0.0
+   "equity": 1022852.33,
+   "fall_pct": 0.6
   }
  }
 }
