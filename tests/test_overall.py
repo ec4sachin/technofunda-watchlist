@@ -11,9 +11,9 @@ def test_score_and_rank():
     ov = overall.build(sp, dt, {}, {"A": {"nextq": {"profit_g": 50}}, "B": {"nextq": {"profit_g": -5}}},
                        {"A": 99, "B": 50}, {"A": 10, "B": 3}, ready={"B"})
     a, b, c = ov["A"], ov["B"], ov["C"]
-    assert a["parts"] == {"marks": 35.0, "rs": 20.0, "nextq": 15.0, "sector": 15.0, "setup": 10.0} and a["score"] == 95.0
-    assert b["parts"]["setup"] == 15 and b["parts"]["nextq"] == 0 and b["parts"]["marks"] == 17.5
-    assert c["parts"]["setup"] == 0 and c["parts"]["rs"] == 10 and c["parts"]["nextq"] == 5 and c["parts"]["sector"] == 5
+    assert a["parts"] == {"marks": 25.0, "rs": 20.0, "nextq": 20.0, "sector": 20.0, "setup": 10.0} and a["score"] == 95.0
+    assert b["parts"]["setup"] == 15 and b["parts"]["nextq"] == 0 and b["parts"]["marks"] == 12.5
+    assert c["parts"]["setup"] == 0 and c["parts"]["rs"] == 10 and round(c["parts"]["nextq"], 1) == 6.7 and round(c["parts"]["sector"], 1) == 6.7
     assert (a["rank"], b["rank"], c["rank"], c["of"]) == (1, 2, 1, 1)
 
 

@@ -773,10 +773,10 @@ function openCat(sym){
       ${k.text ? `Catalyst written ${esc(k.date || "")}${src ? " · Sources: " + src : ""}.` : ""} Not investment advice.</p></div>`;
   document.getElementById("oscrim").hidden = false; o.hidden = false; o.querySelector("[data-oclose]").focus();
 }
-// Overall Rank Score (2 Dec 2026, src/overall.py): marks 35 + 3-month RS 20 + next quarter 15 + sunrise sector 15 +
+// Overall Rank Score (2 Dec 2026, src/overall.py): marks 25 + 3-month RS 20 + next quarter 20 + sunrise sector 20 +
 // chart setup 15 = 100. Rank = place inside its own list (SP or DT). Tap the chip to see the points of each part.
 const RANKS = (D.rank && D.rank.stocks) || {};
-const RANK_W = (D.rank && D.rank.weights) || {marks: 35, rs: 20, nextq: 15, sector: 15, setup: 15};
+const RANK_W = (D.rank && D.rank.weights) || {marks: 25, rs: 20, nextq: 20, sector: 20, setup: 15};
 function rankChip(r){ const o = RANKS[r.symbol]; if (!o) return "";
   const cls = o.score >= 70 ? "hi" : o.score >= 50 ? "mid" : "";
   return `<button class="rk sun ${cls}" data-rank="${esc(r.symbol)}" title="Overall rank – tap for details">#${o.rank} · ${Math.round(o.score)}</button>`; }

@@ -1,18 +1,18 @@
 """Overall Rank Score out of 100 for every SP / DT stock (2 Dec 2026) – ranks the lists top to bottom and decides which
 buy signal is taken first when several come on the same day.
 
-  Fundamental marks (out of 13)              35 points
+  Fundamental marks (out of 13)              25 points   (weights changed by Sacheen 2 Dec 2026; were 35/20/15/15/15)
   3-month RS (1-99 rating vs all BSE stocks)  20 points
-  Next quarter expected profit growth         15 points   0% or less = 0, 40% or more = 15
-  Sunrise sector score (out of 10)            15 points
+  Next quarter expected profit growth         20 points   0% or less = 0, 40% or more = 20
+  Sunrise sector score (out of 10)            20 points
   Chart setup                                 15 points   in the "buy tomorrow" list = 15; else above the 200 EMA by
                                                           0-25% = 10, 25-40% = 6, more = 3; below the 200 EMA = 0
-A part that is not known yet gets a middle value (RS 10, next quarter 5, sector 5) so a new stock is not pushed down.
+A part that is not known yet gets a middle value (half of RS, a third of next quarter / sector) so a new stock is not pushed down.
 """
 import json
 import re
 
-W = {"marks": 35, "rs": 20, "nextq": 15, "sector": 15, "setup": 15}
+W = {"marks": 25, "rs": 20, "nextq": 20, "sector": 20, "setup": 15}
 
 
 def _f(x):
@@ -103,8 +103,8 @@ def score(row, rs3=None, pg=None, sun=None, ready=False, full=13):
     parts = {
         "marks": round(W["marks"] * min(mk, full) / full, 1) if mk is not None else 0.0,
         "rs": round(W["rs"] * max(0, min(99, rs3)) / 99, 1) if rs3 is not None else W["rs"] / 2,
-        "nextq": round(W["nextq"] * max(0.0, min(40.0, pg)) / 40, 1) if pg is not None else W["nextq"] / 3,
-        "sector": round(W["sector"] * max(0.0, min(10.0, sun)) / 10, 1) if sun is not None else W["sector"] / 3,
+        "nextq": round(W["nextq"] * max(0.0, min(40.0, pg)) / 40, 1) if pg is not None else round(W["nextq"] / 3, 1),
+        "sector": round(W["sector"] * max(0.0, min(10.0, sun)) / 10, 1) if sun is not None else round(W["sector"] / 3, 1),
         "setup": round(setup_points(row, ready), 1),
     }
     return round(sum(parts.values()), 1), parts
