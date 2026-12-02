@@ -77,6 +77,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: python src/alerts_main.py ${{ github.event.inputs.force == 'true' && '--force' || '' }}
 
       - name: Save alerts

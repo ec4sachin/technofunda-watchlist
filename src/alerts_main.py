@@ -37,6 +37,13 @@ def main():
     if applied:
         print(f"Applied {applied} request(s) from the dashboard.")
     alerts.process_commands(store, token, chat, sp, dt)
+    try:   # morning health check (Mon-Fri, first run after 9:00 AM): are all data jobs done on time?
+        import health
+        if health.due(store):
+            if tg.send(token, chat, health.message()):
+                store["health_sent"] = health.datetime.now(health.IST).strftime("%Y-%m-%d")
+    except Exception as e:
+        print(f"Morning health check failed: {e}")
     if alerts.market_open() or "--force" in sys.argv:
         fired = alerts.check_alerts(store, token, chat, sp, dt, lang,
                                     save=lambda: storage.save_json("alerts.json", store))
