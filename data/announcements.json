@@ -8,13 +8,13 @@
   },
   "nse": {
    "days": 1,
-   "rows": 13,
+   "rows": 111,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 75,
    "nse_only_codes": 201,
-   "new": 0
+   "new": 1
   }
  },
  "items": {
@@ -766,6 +766,14 @@
     "t": "Man Industries (India) Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
     "k": "Order",
     "url": "https://nsearchives.nseindia.in/corporate/MANINDS_02122026084810_MIIL_Order_annoucement_Rs1200_cr_02122026.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-02"
+   },
+   {
+    "d": "2026-12-02",
+    "t": "Man Industries (India) Limited has informed the Exchange regarding a press release dated December 02, 2026, titled \"Press Release - Man Industries (India) Limited receives new orders of approx. Rs.1200 Crores.\".",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/MANINDS_02122026112451_MIIL_Press_Release_02122026.pdf",
     "ex": "NSE",
     "seen": "2026-12-02"
    }

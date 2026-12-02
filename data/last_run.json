@@ -1,8 +1,50 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [],
- "to_sp": [],
+ "to_dt": [
+  [
+   "ASHIANA",
+   "Ashiana Housing",
+   "close 349.4 < 200 EMA 352.86"
+  ]
+ ],
+ "to_sp": [
+  [
+   "KHAZANCHI",
+   "Khazanchi Jewell",
+   "close 713.9 > 20 EMA 712.97"
+  ],
+  [
+   "MAYURUNIQ",
+   "Mayur Uniquoters",
+   "close 701 > 200 EMA 695.16"
+  ],
+  [
+   "ROCKINGDCE",
+   "Rockingdeals Cir",
+   "close 211.7 > 200 EMA 210.27"
+  ],
+  [
+   "RSL",
+   "Rajputana Stain.",
+   "close 170.41 > 20 EMA 164.93"
+  ],
+  [
+   "SOTL",
+   "Savita Oil Tech",
+   "close 582.1 > 200 EMA 581.52"
+  ],
+  [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 910.65 > 20 EMA 889.71"
+  ],
+  [
+   "TRANSPEK",
+   "Transpek Industry Ltd",
+   "close 1319.3 > 20 EMA 1313.21"
+  ]
+ ],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -73,7 +115,7 @@
   [
    "BPLPHARMA",
    "Bharat Parenterals Ltd",
-   "close 2417.2 vs 20 EMA 2143.92 → SP"
+   "close 2485 vs 20 EMA 2176.43 → SP"
   ],
   [
    "BRANDMAN",
@@ -83,7 +125,7 @@
   [
    "DHABRIYA",
    "Dhabriya Poly.",
-   "close 500.4 vs 20 EMA 477.12 → SP"
+   "close 498.2 vs 20 EMA 479.12 → SP"
   ],
   [
    "DRAGARWQ",
@@ -93,12 +135,12 @@
   [
    "FRONTSP",
    "Frontier Springs",
-   "close 1513.8 vs 20 EMA 1406.89 → SP"
+   "close 1539.8 vs 20 EMA 1419.56 → SP"
   ],
   [
    "HALDYNGL",
    "Haldyn Glass",
-   "close 154.51 vs 20 EMA 141.41 → SP"
+   "close 164.16 vs 20 EMA 143.58 → SP"
   ],
   [
    "KANOHAR",
@@ -108,7 +150,7 @@
   [
    "KPL",
    "Kwality Pharma",
-   "close 4155.8 vs 20 EMA 3973.7 → SP"
+   "close 4165.5 vs 20 EMA 3991.98 → SP"
   ],
   [
    "MARSONS",
@@ -123,7 +165,7 @@
   [
    "ORIRAIL",
    "Oriental Rail Infrastructure Ltd",
-   "close 120.15 vs 20 EMA 118 → SP"
+   "close 119.07 vs 20 EMA 118.1 → SP"
   ],
   [
    "SHUKRAPHAR",
@@ -138,7 +180,7 @@
   [
    "SONA",
    "Sonaselection India",
-   "close 127.77 vs 20 EMA 116.78 → SP"
+   "close 127.44 vs 20 EMA 117.81 → SP"
   ],
   [
    "SWASTIKAIN",
@@ -148,12 +190,12 @@
   [
    "TAMBOLIIN",
    "Tamboli Industri",
-   "close 342.3 vs 20 EMA 321.12 → SP"
+   "close 339.95 vs 20 EMA 322.91 → SP"
   ],
   [
    "TECHNOCRAF",
    "Technocraft Ven.",
-   "close 508.3 vs 20 EMA 495.85 → SP"
+   "close 514 vs 20 EMA 497.58 → SP"
   ],
   [
    "544538",
@@ -213,17 +255,17 @@
   [
    "ESDS",
    "ESDS Software Solution Ltd",
-   "close 1136 vs 20 EMA 1183.87"
+   "close 1092.9 vs 20 EMA 1175.18"
   ],
   [
    "FEDDERSHOL",
    "Fedders Holding",
-   "close 54.21 vs 20 EMA 56.5"
+   "close 54.58 vs 20 EMA 56.32"
   ],
   [
    "HEXAGON",
    "Hexagon Nutri.",
-   "close 59.31 vs 20 EMA 60.56"
+   "close 60.22 vs 20 EMA 60.53"
   ],
   [
    "JSIPL",
@@ -233,22 +275,22 @@
   [
    "KHAZANCHI",
    "Khazanchi Jewell",
-   "close 711.35 vs 20 EMA 712.86"
+   "close 713.9 vs 20 EMA 712.97"
   ],
   [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
-   "close 305.7 vs 20 EMA 316.9"
+   "close 308.8 vs 20 EMA 316.13"
   ],
   [
    "RAMBHAJO",
    "Advit Jewels",
-   "close 317.5 vs 20 EMA 324.98"
+   "close 311.35 vs 20 EMA 323.69"
   ],
   [
    "RSL",
    "Rajputana Stain.",
-   "close 162.43 vs 20 EMA 164.36"
+   "close 170.41 vs 20 EMA 164.93"
   ],
   [
    "SMT",
@@ -258,7 +300,7 @@
   [
    "TAALTECH",
    "TAAL Tech Ltd",
-   "close 829.5 vs 20 EMA 887.51"
+   "close 910.65 vs 20 EMA 889.71"
   ],
   [
    "TEAMTECH",
@@ -268,17 +310,17 @@
   [
    "TRANSPEK",
    "Transpek Industry Ltd",
-   "close 1295.6 vs 20 EMA 1312.57"
+   "close 1319.3 vs 20 EMA 1313.21"
   ],
   [
    "UDAYJEW",
    "Uday Jewellery",
-   "close 205.05 vs 20 EMA 209.14"
+   "close 208.55 vs 20 EMA 209.08"
   ],
   [
    "XTRANET",
    "Xtranet Techno.",
-   "close 252.25 vs 20 EMA 263.46"
+   "close 252.65 vs 20 EMA 262.43"
   ]
  ],
  "per_alert": {
@@ -296,5 +338,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "02 Dec 2026, 10:34 AM IST"
+ "run_at": "02 Dec 2026, 02:41 PM IST"
 }
