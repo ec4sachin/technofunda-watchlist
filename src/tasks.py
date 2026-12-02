@@ -38,45 +38,45 @@ def build(sp, dt, snaps, state=None, cat=None, sun=None, robust=None, universe=N
     # ---------------------------------------------------------------- every 15 minutes
     add(id="alerts", group="Every 15 minutes", name="Price alerts on Telegram", who="Robot (GitHub)",
         when="Every 15 min, Mon–Fri 8:37 AM – 4:22 PM", what="Checks your price alerts and sends Telegram messages.",
-        gh_wf="alerts.yml", market=True, every_h=1)
+        gh_wf="alerts.yml", market=True, every_h=1, nxt="every15")
     # ---------------------------------------------------------------- daily
     add(id="robot", group="Daily", name="Watchlist robot (daily run)", who="Robot (GitHub)", when="Every day 7:00 AM (GitHub can start it late)",
         what="New stocks from emails, marks, SP ↔ DT by 200 EMA, paper trading, charts, Sector Rotation, dashboard.",
-        last=state.get("last_run", ""), gh_wf="watchlist.yml", every_h=30)
+        last=state.get("last_run", ""), gh_wf="watchlist.yml", every_h=30, nxt="daily 07:00")
     add(id="results", group="Daily", name="New quarterly results from Screener", who="Robot (GitHub)", when="Every daily run, 40 stocks",
         what="Reads the Screener page again when a newer quarter may be out (marks, numbers, expected numbers).",
-        last=state.get("last_run", ""), every_h=30,
+        last=state.get("last_run", ""), every_h=30, nxt="daily 07:00",
         progress=_pct(have(lambda x: bool(x.get("quarters"))), n, "stocks with quarterly results"))
     add(id="about", group="Daily", name="Business Overview text", who="Robot (GitHub)", when="Every daily run, 60 stocks until all done",
-        what="Company description (About + Key Points) for the Business box.", last=state.get("last_run", ""), every_h=30,
+        what="Company description (About + Key Points) for the Business box.", last=state.get("last_run", ""), every_h=30, nxt="daily 07:00",
         progress=_pct(have(lambda x: "about" in x), n, "stocks read"))
     add(id="screener_exp", group="Daily", name="Screener expected quarterly numbers", who="Robot (GitHub) with your Screener login",
         when="Every daily run, 60 stocks until all done; again after new results",
-        what="Exp Qtr Sales / Sales Var / NP / OP / EPS for Next Quarter Expected Numbers.", last=state.get("last_run", ""), every_h=30,
+        what="Exp Qtr Sales / Sales Var / NP / OP / EPS for Next Quarter Expected Numbers.", last=state.get("last_run", ""), every_h=30, nxt="daily 07:00",
         progress=_pct(have(lambda x: bool(x.get("exq_read"))), n, "stocks read"))
     add(id="catalyst", group="Daily", name="Catalyst daily update", who="Claude (scheduled task)", when="Tue–Sat 6:17 AM",
         what="News + new results in catalyst notes, 50 structural-change notes and 15 next-quarter forecasts a day.",
-        gh_path="data/catalysts.json", gh_msg="Catalyst notes", every_h=80,
+        gh_path="data/catalysts.json", gh_msg="Catalyst notes", every_h=80, nxt="dow 2-6 06:17",
         progress=[_pct(sum(1 for k in notes if k.get("text")), n, "catalyst notes"),
                   _pct(sum(1 for k in notes if k.get("structural")), n, "structural changes"),
                   _pct(sum(1 for k in notes if k.get("nextq")), n, "Claude next-quarter forecasts")])
     # ---------------------------------------------------------------- weekly
     add(id="universe", group="Weekly", name="Growth-list backtest", who="Robot (GitHub)", when="Weekly (inside the daily run)",
-        what="Backtest of your strategies on the growth stock list.", last=universe.get("as_of", ""), every_h=9 * 24)
+        what="Backtest of your strategies on the growth stock list.", last=universe.get("as_of", ""), every_h=9 * 24, nxt="weekly")
     add(id="robust", group="Weekly", name="Smart Switch fair test", who="Robot (GitHub)", when="Weekly (inside the daily run)",
-        what="Checks Smart Switch before real money.", last=robust.get("as_of", ""), every_h=9 * 24)
+        what="Checks Smart Switch before real money.", last=robust.get("as_of", ""), every_h=9 * 24, nxt="weekly")
     # ---------------------------------------------------------------- monthly
     add(id="monthly", group="Monthly", name="Monthly review of SP and DT", who="Robot (GitHub)", when="1st of every month",
-        what="Marks (pass 5.9/13), profit growth, guidance – removes failing stocks.", last=state.get("last_monthly", ""), monthly=True)
+        what="Marks (pass 5.9/13), profit growth, guidance – removes failing stocks.", last=state.get("last_monthly", ""), monthly=True, nxt="monthly 07:00")
     add(id="papercheck", group="Monthly", name="Paper-trading monthly check", who="Robot (GitHub)", when="1st of every month",
-        what="Live paper result vs what the backtest expected.", last=state.get("last_strategy_check", ""), monthly=True)
+        what="Live paper result vs what the backtest expected.", last=state.get("last_strategy_check", ""), monthly=True, nxt="monthly 07:00")
     # ---------------------------------------------------------------- every 3 months
     add(id="rerank", group="Every 3 months", name="Sunrise sectors re-rank", who="Claude (scheduled task)",
         when="2 Feb, 2 May, 2 Aug, 2 Nov – 11:47 AM", what="Re-ranks the 29 sectors (sunrise score and marks).",
-        last=sun.get("as_of", ""), every_h=QUARTER_H)
+        last=sun.get("as_of", ""), every_h=QUARTER_H, nxt="months 2,5,8,11 day 2 11:47")
     # ---------------------------------------------------------------- one-time / on request / you
     add(id="companycheck", group="One-time", name="Sunrise company check", who="Claude (scheduled task)", when="Sun 6 Dec 2026, 10:43 AM",
-        what="Places every stock by what it really sells.", once="2026-12-06", gh_path="data/sunrise_sectors.json", gh_msg="– company check")
+        what="Places every stock by what it really sells.", once="2026-12-06", nxt="once 2026-12-06 10:43", gh_path="data/sunrise_sectors.json", gh_msg="– company check")
     add(id="login", group="Your jobs", name="Screener login key", who="You", when="Only when it stops working",
         what="GitHub secret SCREENER_SESSIONID. Renew it (copy sessionid again) after you log out of Screener.",
         login=login, last=login.get("checked", ""))

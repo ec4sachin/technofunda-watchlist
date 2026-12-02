@@ -49,9 +49,9 @@ h1 span{color:var(--accent)}
 /* Tasks tab (1 Dec 2026) */
 .tk-sum{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}.tk-sum span{font:600 13px var(--f-body);padding:4px 10px;border-radius:999px;background:var(--surface);border:1px solid var(--line)}
 .tk-g{margin:18px 0 6px;font:700 12px var(--f-body);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
-.tk{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1.2fr) minmax(0,1fr) auto;gap:6px 16px;align-items:center}
+.tk{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1.05fr) minmax(0,1.4fr) auto;gap:6px 16px;align-items:center}
 .tk.late,.tk.fail{border-color:var(--down);background:var(--down-soft)}.tk.pend{border-color:var(--warn)}
-.tk b.n{font:700 14.5px var(--f-body)}.tk .w{font-size:12.5px;color:var(--muted)}.tk .lt{font:500 12.5px var(--f-mono)}
+.tk b.n{font:700 14.5px var(--f-body)}.tk .lt .lb{display:inline-block;min-width:68px;font:700 10.5px var(--f-body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}.tk .lt small{color:var(--muted)}.tk .lt>div+div{margin-top:3px}.tk .w{font-size:12.5px;color:var(--muted)}.tk .lt{font:500 12.5px var(--f-mono)}
 .tk .bars{grid-column:1/-1;display:flex;flex-direction:column;gap:3px}.tk .pb{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
 .tk .pb i{flex:0 0 160px;height:6px;border-radius:3px;background:var(--line);position:relative;overflow:hidden}.tk .pb i u{position:absolute;inset:0 auto 0 0;background:var(--up)}
 .tk .st{font:700 12px var(--f-body);padding:3px 10px;border-radius:999px;white-space:nowrap;text-align:center}
@@ -2013,12 +2013,43 @@ function taskStatus(t){
   const age = (now - last) / 3600e3;
   return age <= t.every_h ? {cls: "ok", txt: "Done", last} : {cls: "late", txt: "Late", last};
 }
+// next due time of a task (India time), from its schedule rule in src/tasks.py ("nxt")
+const IST = 330 * 60e3;
+const istParts = d => { const x = new Date(d.getTime() + IST); return {y: x.getUTCFullYear(), m: x.getUTCMonth(), d: x.getUTCDate(), wd: x.getUTCDay(), h: x.getUTCHours(), mi: x.getUTCMinutes()}; };
+const istDate = (y, m, d, h, mi) => new Date(Date.UTC(y, m, d, h, mi) - IST);
+function nextTime(t, st){
+  const r = t.nxt || "", now = new Date(), p = istParts(now), last = st.last;
+  let m;
+  if (r === "every15") {        // alert slots :07 :22 :37 :52 (8:37 AM – 4:22 PM), Mon–Fri
+    for (let k = 1; k < 7 * 24 * 4 + 8; k++) { const c = new Date(Math.ceil(now / 900e3) * 900e3 + (k - 1) * 900e3 + 7 * 60e3);
+      const q = istParts(c), mins = q.h * 60 + q.mi; if (q.wd >= 1 && q.wd <= 5 && mins >= 8 * 60 + 37 && mins <= 16 * 60 + 22 && c > now) return c; }
+    return null; }
+  if ((m = /^daily (\d+):(\d+)$/.exec(r))) { let c = istDate(p.y, p.m, p.d, +m[1], +m[2]);
+    const doneToday = last && istParts(last).d === p.d && last >= c;
+    if (c <= now && (doneToday || !last || last >= c)) c = istDate(p.y, p.m, p.d + 1, +m[1], +m[2]);
+    return c; }
+  if ((m = /^dow (\d)-(\d) (\d+):(\d+)$/.exec(r))) { for (let k = 0; k < 8; k++) { const c = istDate(p.y, p.m, p.d + k, +m[3], +m[4]);
+      const wd = istParts(c).wd; if (wd >= +m[1] && wd <= +m[2] && c > now) return c; } return null; }
+  if (r === "weekly") return last ? new Date(last.getTime() + 7 * 86400e3) : now;
+  if ((m = /^monthly (\d+):(\d+)$/.exec(r))) { const doneThis = t.last && String(t.last).slice(0, 7) === now.toISOString().slice(0, 7);
+    return doneThis ? istDate(p.y, p.m + 1, 1, +m[1], +m[2]) : istDate(p.y, p.m, 1, +m[1], +m[2]); }
+  if ((m = /^months ([\d,]+) day (\d+) (\d+):(\d+)$/.exec(r))) { const ms = m[1].split(",").map(Number);
+    for (let k = 0; k < 15; k++) { const mm = p.m + k, c = istDate(p.y, mm, +m[2], +m[3], +m[4]); if (ms.includes(((mm % 12) + 12) % 12 + 1) && c > now) return c; } return null; }
+  if ((m = /^once (\S+) (\d+):(\d+)$/.exec(r))) { const [y, mo, d] = m[1].split("-").map(Number); return istDate(y, mo - 1, d, +m[2], +m[3]); }
+  return null;
+}
+const inTxt = d => { const m = (d - Date.now()) / 60000; if (m < 0) return "overdue";
+  return m < 60 ? "in " + Math.round(m) + " min" : m < 48 * 60 ? "in " + Math.round(m / 60) + " h" : "in " + Math.round(m / 1440) + " days"; };
+
 function progHTML(p){ if (!p) return ""; return (Array.isArray(p) ? p : [p]).map(x => { const pc = x.total ? Math.round(x.done / x.total * 100) : 0;
   return `<div class="pb"><i><u style="width:${pc}%"></u></i><span><b>${x.done}</b> of ${x.total} ${esc(x.label)} (${pc}%)</span></div>`; }).join(""); }
 function drawTasks(){
   const el = document.getElementById("v-tasks"); if (!el) return;
   if (!TASKS.length) { el.innerHTML = `<div class="empty">The task list appears after the next robot run.</div>`; return; }
-  const rows = TASKS.map(t => ({t, s: taskStatus(t)}));
+  const rows = TASKS.map(t => { let s = taskStatus(t);
+    // done before, but this time's run has not started yet (e.g. GitHub starts the 7 AM robot late)
+    if (s.cls === "ok" && !t.once && !t.market) { const nx = nextTime(t, s); if (nx && nx < new Date()) s = {...s, cls: "pend", txt: "Due now – not started yet"}; }
+    return {t, s}; });
   const bad = rows.filter(x => x.s.cls === "late" || x.s.cls === "fail").length;
   document.getElementById("c-tasks").textContent = bad || "✓";
   document.getElementById("c-tasks").className = bad ? "bad" : "";
@@ -2032,7 +2063,10 @@ function drawTasks(){
     ${groups.map(g => `<div class="tk-g">${esc(g)}</div>` + rows.filter(x => x.t.group === g).map(({t, s}) => `
       <div class="tk ${s.cls}"><div><b class="n">${esc(t.name)}</b><div class="w">${esc(t.what)}</div></div>
         <div><div class="w">${esc(t.who)}</div><div class="w">⏰ ${esc(t.when)}</div></div>
-        <div class="lt">Last: ${s.last ? dTxt(s.last) + " · " + agoTxt(s.last) : "—"}${(TK_LIVE[t.id] || {}).url ? ` · <a href="${esc(TK_LIVE[t.id].url)}" target="_blank" rel="noopener">GitHub ↗</a>` : ""}</div>
+        <div class="lt"><div><span class="lb">Last done</span> ${s.last ? dTxt(s.last) + " <small>· " + agoTxt(s.last) + "</small>" : "—"}${(TK_LIVE[t.id] || {}).url ? ` <a href="${esc(TK_LIVE[t.id].url)}" target="_blank" rel="noopener">↗</a>` : ""}</div>
+          <div><span class="lb">Next due</span> ${(() => { if (t.on_request) return "when you ask"; if (t.login) return "only if it stops working";
+            const nx = nextTime(t, s); if (!nx) return "—"; if (t.once && s.cls === "ok") return "— (done)";
+            return dTxt(nx) + ` <small>· ${inTxt(nx)}</small>`; })()}</div></div>
         <span class="st ${s.cls}">${esc(s.txt)}</span>
         ${t.progress ? `<div class="bars">${progHTML(t.progress)}</div>` : ""}</div>`).join("")).join("")}
     <p class="src">Done = finished within its normal time. Late = not done when it should have been (GitHub sometimes starts the 7 AM robot a few hours late).
