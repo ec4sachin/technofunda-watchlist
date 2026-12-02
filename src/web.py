@@ -379,6 +379,7 @@ main.wide{max-width:max(1080px,80vw)}
     <button class="tab" role="tab" data-v="alerts" id="t-alerts">Alerts<b id="c-alerts">0</b></button>
     <button class="tab" role="tab" data-v="strategy" id="t-strategy">Strategy<b id="c-strategy">0</b></button>
     <button class="tab" role="tab" data-v="sector" id="t-sector">Sector Rotation</button>
+    <button class="tab" role="tab" data-v="hold" id="t-hold">My Holdings<b id="c-hold">0</b></button>
     <button class="tab" role="tab" data-v="tasks" id="t-tasks">Tasks<b id="c-tasks">…</b></button>
   </nav>
 </div></header>
@@ -404,6 +405,7 @@ main.wide{max-width:max(1080px,80vw)}
   <section id="v-strategy" hidden></section>
   <section id="v-sector" hidden></section>
   <section id="v-tasks" hidden></section>
+  <section id="v-hold" hidden></section>
   <section class="viewer" id="panel" hidden aria-label="Stock chart and details">
     <div class="list" id="p-row"></div>
     <div class="pcard">
@@ -863,8 +865,12 @@ function actionHTML(){
   const news = (A.news || []).length ? `<div class="tk-g">📰 New results / news (${A.news_count})</div>` + A.news.map(x => {
       const [r] = findRow(x.symbol); return `<div class="tk" style="grid-template-columns:minmax(0,1fr) auto"><div><b class="n">${esc((r && r.name) || x.symbol)}</b>
         <div class="w">${esc(x.text)}…</div></div><button class="btn" data-cat="${esc(x.symbol)}">Read</button></div>`; }).join("") : "";
+  const hs = HOLD.map(h => ({h, x: holdCalc(h)})).filter(({x}) => x.flags.length);
+  const hold = hs.length ? `<div class="tk-g">💼 Your holdings that need action (this device)</div>` + hs.map(({h, x}) => `
+      <div class="tk ${x.flags.some(f => f[0] === "bad") ? "late" : "pend"}" style="grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) auto"><b class="n">${esc((x.r && x.r.name) || h.name || h.symbol)}</b>
+        <div class="lt">${x.flags.map(f => esc(f[1])).join("<br>")}</div><button class="btn" data-v-go="hold">Open</button></div>`).join("") : "";
   return `<div class="st-head"><div><h2 style="margin:0">Today's Action</h2><div class="meta">Paper trading only · from the robot run ${esc(A.run_at || "")}</div></div></div>`
-    + buy + watch + closed + news;
+    + hold + buy + watch + closed + news;
 }
 function drawHistory(){
   document.getElementById("hist").innerHTML = D.history.length ? D.history.map(h =>
@@ -2026,6 +2032,95 @@ async function migrateLocal(){
   showToast("✅ Saved to GitHub."); laterRefreshStrat(); drawStrategies();
 }
 
+// ---------------------------------------------------------------- My Holdings (2 Dec 2026)
+// Your real shares, kept ONLY in this browser (localStorage "tf-holdings") – never sent to GitHub, because the repo is
+// public. Copy the backup code to move them to another phone / computer.
+// Stop rule shown for each holding: buy price − 6% at first; once up 10% the stop moves to the buy price (no loss);
+// once up 20% it trails 10% below the highest close since you bought.
+let HOLD = []; try { HOLD = JSON.parse(localStorage.getItem("tf-holdings") || "[]") || []; } catch (e) { HOLD = []; }
+const saveHold = () => { try { localStorage.setItem("tf-holdings", JSON.stringify(HOLD)); } catch (e) {} };
+const HOLD_INFO = {};      // symbol -> {hi: highest close since buy, last, date} from the chart file
+async function holdInfo(h){
+  try { const ch = await loadChart(h.symbol); if (!ch || !ch.t) return;
+    let hi = null; ch.t.forEach((d, i) => { if (d >= h.date && ch.c[i] != null) hi = Math.max(hi ?? -1e18, ch.c[i]); });
+    HOLD_INFO[h.id] = {hi, last: ch.c[ch.c.length - 1], date: ch.t[ch.t.length - 1]}; } catch (e) {}
+}
+function holdCalc(h){
+  const [r, list] = findRow(h.symbol), inf = HOLD_INFO[h.id] || {};
+  const now = num(inf.last) || num(r && r.last_close), buy = +h.price, qty = +h.qty;
+  const hi = Math.max(inf.hi || 0, now || 0, buy);
+  const up = now ? (now / buy - 1) * 100 : null, best = (hi / buy - 1) * 100;
+  const stop = best >= 20 ? Math.max(buy, hi * 0.9) : best >= 10 ? buy : buy * 0.94;
+  const stopWhy = best >= 20 ? "10% below the highest close since you bought" : best >= 10 ? "moved to your buy price (was up 10%+)" : "6% below your buy price";
+  const o = RANKS[h.symbol];
+  const flags = [];
+  if (!r) flags.push(["warn", "Not in your SP / DT lists – price not tracked by the robot"]);
+  else if (list === "DT") flags.push(["warn", "Left SP – price is below its 200 EMA"]);
+  if (now && now <= stop) flags.push(["bad", `Stop hit – closed ${fmtINR(now)} at or below the stop ${fmtINR(stop)}`]);
+  else if (now && (now - stop) / now * 100 <= 3) flags.push(["warn", `Near the stop (${((now - stop) / now * 100).toFixed(1)}% away)`]);
+  if (o && o.score < 60) flags.push(["warn", `Overall rank is weak (${Math.round(o.score)}/100)`]);
+  return {r, list, now, buy, qty, up, stop, stopWhy, o, flags, value: now ? now * qty : null, cost: buy * qty};
+}
+function holdFlagsCount(){ return HOLD.map(holdCalc).filter(x => x.flags.length).length; }
+function drawHold(){
+  const el = document.getElementById("v-hold"); if (!el) return;
+  const rows = HOLD.map(h => ({h, x: holdCalc(h)}));
+  const cost = rows.reduce((a, {x}) => a + x.cost, 0), val = rows.reduce((a, {x}) => a + (x.value ?? x.cost), 0);
+  const pnl = val - cost, inr = v => fmtINR(Math.round(v));
+  const need = rows.filter(({x}) => x.flags.length).length;
+  document.getElementById("c-hold").textContent = HOLD.length; document.getElementById("c-hold").className = need ? "bad" : "";
+  const names = [...D.SP, ...D.DT].map(r => `<option value="${esc(r.name || r.symbol)} · ${esc(r.symbol)}"></option>`).join("");
+  el.innerHTML = `<div class="st-head"><div><h2 style="margin:0">My Holdings<span class="cnt">${HOLD.length}</span></h2>
+      <div class="meta">Saved only on this device – not on GitHub (your repo is public) · prices from the last robot run</div></div></div>
+    ${HOLD.length ? `<div class="tk-sum"><span>Invested <b>${inr(cost)}</b></span><span>Value <b>${inr(val)}</b></span>
+      <span style="color:var(--${pnl >= 0 ? "up" : "down"})">P&amp;L <b>${pnl >= 0 ? "+" : ""}${inr(pnl)} (${cost ? (pnl / cost * 100).toFixed(1) : 0}%)</b></span>
+      <span style="${need ? "color:var(--down);border-color:var(--down)" : ""}">⚠ ${need} need attention</span></div>` : ""}
+    ${rows.map(({h, x}) => `<div class="tk ${x.flags.some(f => f[0] === "bad") ? "late" : x.flags.length ? "pend" : ""}" style="grid-template-columns:minmax(0,1.2fr) minmax(0,1.6fr) auto">
+      <div><b class="n">${esc((x.r && x.r.name) || h.name || h.symbol)}</b>${x.o ? ` <span class="sun ${x.o.score >= 70 ? "hi" : x.o.score >= 50 ? "mid" : ""}">#${x.o.rank} · ${Math.round(x.o.score)}</span>` : ""}
+        <div class="w">${h.qty} sh · bought ${fmtINR(+h.price)} on ${esc(h.date)}</div></div>
+      <div class="lt">Now <b>${x.now ? fmtINR(x.now) : "—"}</b>${x.up != null ? ` <b style="color:var(--${x.up >= 0 ? "up" : "down"})">${x.up >= 0 ? "+" : ""}${x.up.toFixed(1)}% · ${x.value - x.cost >= 0 ? "+" : ""}${inr(x.value - x.cost)}</b>` : ""}<br>
+        Stop <b>${fmtINR(Math.round(x.stop * 100) / 100)}</b> <small>· ${esc(x.stopWhy)}</small>
+        ${x.flags.map(([k, t]) => `<div style="color:var(--${k === "bad" ? "down" : "warn"});font-family:var(--f-body);font-weight:600">${k === "bad" ? "🔴" : "⚠"} ${esc(t)}</div>`).join("") || `<div style="color:var(--up);font-family:var(--f-body);font-weight:600">🟢 Hold – all fine</div>`}</div>
+      <div class="tkr">${x.r ? `<button class="btn" data-open="${esc(h.symbol)}" data-tab="chart">Chart</button>` : ""}<button class="btn" data-hold-del="${esc(h.id)}">Remove</button></div></div>`).join("")
+      || `<div class="empty">No holdings yet. Add the shares you own below – the dashboard then shows profit / loss, a stop for each and warnings.</div>`}
+    <div class="tk-g">Add a holding</div>
+    <div class="aform"><input id="h-stock" list="h-names" placeholder="Stock (type a name)" style="flex:2;min-width:180px"><datalist id="h-names">${names}</datalist>
+      <input id="h-date" type="date" value="${new Date().toISOString().slice(0, 10)}" aria-label="Buy date">
+      <input id="h-price" type="number" step="0.05" min="0" placeholder="Buy price ₹" style="width:120px">
+      <input id="h-qty" type="number" step="1" min="1" placeholder="Shares" style="width:100px">
+      <button class="btn pri" data-hold-add>Add</button></div>
+    <p class="src">Stocks outside your SP / DT lists can be added with their NSE / BSE code, but the robot has no price for them.
+      Stop rule: buy price − 6% at first; once up 10% the stop moves to your buy price; once up 20% it trails 10% below the highest close.</p>
+    <div class="tk-g">Use on another phone / computer</div>
+    <div class="aform"><button class="btn" data-hold-export>📋 Copy backup code</button>
+      <input id="h-import" placeholder="Paste a backup code here" style="flex:1;min-width:180px"><button class="btn" data-hold-import>Load</button></div>`;
+  rows.forEach(({h}) => { if (!HOLD_INFO[h.id]) holdInfo(h).then(() => { if (HOLD_INFO[h.id]) drawHold(); }); });
+}
+document.addEventListener("click", async e => {
+  const t = e.target;
+  if (t.closest("[data-hold-add]")) {
+    const raw = document.getElementById("h-stock").value.trim(), price = +document.getElementById("h-price").value,
+          qty = +document.getElementById("h-qty").value, date = document.getElementById("h-date").value;
+    const sym = (raw.includes(" · ") ? raw.split(" · ").pop() : raw).trim().toUpperCase();
+    const [r] = findRow(sym);
+    const row = r || [...D.SP, ...D.DT].find(x => (x.name || "").toLowerCase() === raw.toLowerCase());
+    if (!sym || !(price > 0) || !(qty > 0) || !date) { showToast("Please fill stock, buy date, buy price and shares."); return; }
+    HOLD.push({id: Date.now().toString(36), symbol: row ? row.symbol : sym, name: row ? row.name : raw, price, qty, date});
+    saveHold(); drawHold(); showToast("✅ Holding added (saved on this device only).");
+  } else if (t.closest("[data-hold-del]")) {
+    const id = t.closest("[data-hold-del]").dataset.holdDel, h = HOLD.find(x => x.id === id);
+    if (h && confirm(`Remove ${h.name || h.symbol} from your holdings?`)) { HOLD = HOLD.filter(x => x.id !== id); saveHold(); drawHold(); }
+  } else if (t.closest("[data-hold-export]")) {
+    const code = btoa(unescape(encodeURIComponent(JSON.stringify(HOLD))));
+    try { await navigator.clipboard.writeText(code); showToast("📋 Backup code copied. Paste it on the other device (My Holdings → Load)."); }
+    catch (er) { document.getElementById("h-import").value = code; showToast("Select the code in the box and copy it."); }
+  } else if (t.closest("[data-hold-import]")) {
+    try { const v = JSON.parse(decodeURIComponent(escape(atob(document.getElementById("h-import").value.trim()))));
+      if (!Array.isArray(v)) throw 0; HOLD = v; saveHold(); drawHold(); showToast(`✅ Loaded ${v.length} holdings.`); }
+    catch (er) { showToast("⚠️ That backup code is not valid."); }
+  }
+});
+
 // ---------------------------------------------------------------- Tasks tab (1 Dec 2026)
 // Every job that keeps your data up to date. The robot saves when each job was last done (src/tasks.py); this page
 // also asks GitHub live for the latest robot runs and data commits, and works out the status against the clock.
@@ -2153,8 +2248,9 @@ async function refreshTasks(){
   drawTasks();
 }
 
+document.addEventListener("click", e => { const b = e.target.closest("[data-v-go]"); if (b) { location.hash = b.dataset.vGo; show(b.dataset.vGo); } });
 function show(v){
-  if (!["sp", "dt", "today", "history", "alerts", "strategy", "sector", "tasks"].includes(v)) v = "sp";
+  if (!["sp", "dt", "today", "history", "alerts", "strategy", "sector", "tasks", "hold"].includes(v)) v = "sp";
   view = v;
   if (cur) { if (chartObj) { chartObj.remove(); chartObj = null; } cur = null; document.getElementById("panel").hidden = true;
     document.getElementById("strip").hidden = false; document.querySelector("main").classList.remove("wide"); document.body.classList.remove("viewing"); }
@@ -2169,6 +2265,9 @@ function show(v){
   // the 4 count boxes (SP / DT / changes / average marks) only on the SP, DT and Sector Rotation tabs (2 Dec 2026)
   document.getElementById("strip").hidden = !["sp", "dt", "sector"].includes(v);
   if (v === "tasks") drawTasks();
+  document.getElementById("v-hold").hidden = v !== "hold";
+  if (v === "hold") drawHold();
+  if (v === "today") drawToday();        // your holdings may have changed on the My Holdings tab
   if (v === "sp" || v === "dt") drawList();
   if (v === "strategy") drawStrategies();
   if (v === "sector") drawSectors();
@@ -2195,7 +2294,7 @@ let drawStrip = () => {};
     `The black line on each marks bar is the pass mark. Marks shown are the automatic part of the TechnoFunda system, scaled to ${FULL}.` + (D.cfg.banner ? " " + D.cfg.banner : "");
   drawToday(); drawHistory(); drawAlerts(); drawStrategies();
   document.getElementById("c-alerts").textContent = (AL.active || []).length;
-  refreshAlerts(); refreshStrat(); drawTasks(); refreshTasks(); setInterval(refreshTasks, 5 * 60e3);
+  refreshAlerts(); refreshStrat(); drawTasks(); drawHold(); refreshTasks(); setInterval(refreshTasks, 5 * 60e3);
   document.querySelectorAll(".tabs .tab").forEach(t => t.addEventListener("click", () => { location.hash = t.dataset.v; show(t.dataset.v); }));
   document.getElementById("q").addEventListener("input", drawList);
   document.getElementById("sort").addEventListener("change", drawList);
