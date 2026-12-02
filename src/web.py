@@ -51,6 +51,7 @@ h1 span{color:var(--accent)}
 .tk-g{margin:18px 0 6px;font:700 12px var(--f-body);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
 .tk{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1.05fr) minmax(0,1.4fr) auto;gap:6px 16px;align-items:center}
 .tk.late,.tk.fail{border-color:var(--down);background:var(--down-soft)}.tk.pend{border-color:var(--warn)}
+.tk .tkr{display:flex;flex-direction:column;gap:6px;align-items:stretch}.tk .tkrun{font-size:12px;padding:4px 10px}
 .tk b.n{font:700 14.5px var(--f-body)}.tk .lt .lb{display:inline-block;min-width:68px;font:700 10.5px var(--f-body);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}.tk .lt small{color:var(--muted)}.tk .lt>div+div{margin-top:3px}.tk .w{font-size:12.5px;color:var(--muted)}.tk .lt{font:500 12.5px var(--f-mono)}
 .tk .bars{grid-column:1/-1;display:flex;flex-direction:column;gap:3px}.tk .pb{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
 .tk .pb i{flex:0 0 160px;height:6px;border-radius:3px;background:var(--line);position:relative;overflow:hidden}.tk .pb i u{position:absolute;inset:0 auto 0 0;background:var(--up)}
@@ -1334,7 +1335,7 @@ function connectBox(){
       <li><b>Generate token</b>, copy it, paste it here and tap Connect.</li></ol>
     <div class="cmd"><input id="gh-key" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub token" style="flex:1;min-width:0">
       <button class="btn pri" data-gh-connect>Connect</button></div>
-    <p class="src">The key is stored only in this browser and is sent only to GitHub. It can only start the Price Alerts robot of this one repository — it cannot change any file. Disconnect any time, or delete the token on GitHub.</p></div>`;
+    <p class="src">The key is stored only in this browser and is sent only to GitHub. It can only start the robots of this one repository (price alerts, and “Run now” in the Tasks tab) — it cannot change any file. Disconnect any time, or delete the token on GitHub.</p></div>`;
 }
 function drawAlerts(){
   const act = [...activeAlerts(), ...AL.pending.map(a => Object.assign({pending: true, status: "active"}, a))], done = AL.done || [];
@@ -2067,11 +2068,29 @@ function drawTasks(){
           <div><span class="lb">Next due</span> ${(() => { if (t.on_request) return "when you ask"; if (t.login) return "only if it stops working";
             const nx = nextTime(t, s); if (!nx) return "—"; if (t.once && s.cls === "ok") return "— (done)";
             return dTxt(nx) + ` <small>· ${inTxt(nx)}</small>`; })()}</div></div>
-        <span class="st ${s.cls}">${esc(s.txt)}</span>
+        <div class="tkr"><span class="st ${s.cls}">${esc(s.txt)}</span>
+          ${t.run ? `<button class="btn tkrun" data-run="${esc(t.id)}" title="Start it now on GitHub">▶ Run now</button>`
+                  : t.ask ? `<button class="btn tkrun" data-ask="${esc(t.ask)}" title="Copy a message for Claude">💬 Ask Claude</button>` : ""}</div>
         ${t.progress ? `<div class="bars">${progHTML(t.progress)}</div>` : ""}</div>`).join("")).join("")}
     <p class="src">Done = finished within its normal time. Late = not done when it should have been (GitHub sometimes starts the 7 AM robot a few hours late).
       Progress bars show jobs that work through all stocks a few at a time. Claude's scheduled tasks are checked by their saved data on GitHub.</p>`;
 }
+// Run a missed job by hand: with this device connected to GitHub (Alerts tab) it starts at once; otherwise the GitHub
+// page of that robot opens, where the green "Run workflow" button starts it. Claude jobs: copy a message for Claude.
+document.addEventListener("click", async e => {
+  const b = e.target.closest("[data-run],[data-ask]"); if (!b || !b.closest("#v-tasks")) return;
+  if (b.dataset.ask) { const msg = b.dataset.ask; try { await navigator.clipboard.writeText(msg); } catch (er) {}
+    showToast(`📋 Copied: “${esc(msg)}”. Paste it to Claude in chat.`); return; }
+  const t = TASKS.find(x => x.id === b.dataset.run); if (!t || !t.run) return;
+  if (!connected()) { window.open(`https://github.com/${REPO}/actions/workflows/${t.run.wf}`, "_blank", "noopener");
+    showToast("On GitHub: click <b>Run workflow</b> → green <b>Run workflow</b>." + (t.run.inputs.mode ? ` Mode: <b>${esc(t.run.inputs.mode)}</b>.` : "")); return; }
+  b.disabled = true;
+  try { await gh(`/repos/${REPO}/actions/workflows/${t.run.wf}/dispatches`, {method: "POST",
+          body: JSON.stringify({ref: "main", inputs: t.run.inputs || {}})});
+    showToast("▶ Started on GitHub. The status here changes to Running in a minute."); setTimeout(refreshTasks, 20e3); setTimeout(refreshTasks, 90e3); }
+  catch (er) { showToast(`⚠️ Could not start it (${er.status === 403 || er.status === 401 ? "the connected key cannot start this robot" : "GitHub error " + (er.status || "")}).`); }
+  b.disabled = false;
+});
 async function refreshTasks(){
   if (!REPO) { drawTasks(); return; }
   const get = u => fetch("https://api.github.com/repos/" + REPO + u, {cache: "no-store"}).then(r => r.ok ? r.json() : null).catch(() => null);

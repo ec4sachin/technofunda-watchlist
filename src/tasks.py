@@ -33,7 +33,28 @@ def build(sp, dt, snaps, state=None, cat=None, sun=None, robust=None, universe=N
     notes = [cat.get(s) or {} for s in listed]
     login = state.get("screener_login") or {}
     T = []
-    add = lambda **k: T.append(k)
+    DAILY = {"wf": "watchlist.yml", "inputs": {"mode": "daily"}}
+    AUTO = {"wf": "watchlist.yml", "inputs": {"mode": "auto"}}    # does the monthly review only if this month's is missing
+
+    def add(**k):
+        # how to do it by hand when it did not run by itself ("Run now" button / what to tell Claude)
+        if k["id"] in ("robot", "results", "about", "screener_exp", "universe", "robust"):
+            k["run"] = DAILY
+        elif k["id"] in ("monthly", "papercheck"):
+            k["run"] = AUTO
+        elif k["id"] == "alerts":
+            k["run"] = {"wf": "alerts.yml", "inputs": {}}
+        elif k["id"] == "indextest":
+            k["run"] = {"wf": "index_test.yml", "inputs": {}}
+        elif k["id"] == "catalyst":
+            k["ask"] = "run the catalyst daily update now"
+        elif k["id"] == "rerank":
+            k["ask"] = "re-rank the sunrise sectors now"
+        elif k["id"] == "companycheck":
+            k["ask"] = "run the sunrise company check now"
+        elif k["id"] == "login":
+            k["ask"] = "my Screener login key stopped working"
+        T.append(k)
 
     # ---------------------------------------------------------------- every 15 minutes
     add(id="alerts", group="Every 15 minutes", name="Price alerts on Telegram", who="Robot (GitHub)",
