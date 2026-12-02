@@ -951,12 +951,28 @@ def main():
             report["warnings"].append(f"Growth list prices failed: {e}")
     if mode in ("auto", "daily") and charts:
         try:
-            try:   # sunrise sector score: decides which buy signal is taken first (1 Dec 2026)
+            try:   # sunrise sector score: tie-break of the buy order (1 Dec 2026)
                 import sunrise
                 strategy.SUNRISE = {k: v["score"] for k, v in sunrise.view(sp, dt, snaps)["stocks"].items() if v.get("rank")}
             except Exception:
                 strategy.SUNRISE = {}
+            # Overall Rank Score (2 Dec 2026): ranks SP / DT top to bottom and decides which buy signal is taken first
+            import overall
+            cat_notes = storage.load_json("catalysts.json", {})
+            ov_rs3 = overall.rs3_all(sp, dt, charts)
+            try:
+                ov = overall.build(sp, dt, snaps, cat_notes, ov_rs3, strategy.SUNRISE, full=float(rules_cfg.get("full_marks", 13)))
+                strategy.OVERALL = {k: v["score"] for k, v in ov.items()}
+            except Exception as e:
+                strategy.OVERALL = {}
+                report["warnings"].append(f"Overall rank failed: {e}")
             report["strategy"] = strategy.run(strat_cfg, book, {**g_charts, **charts}, sp, dt, mood=mood, growth=growth)
+            try:   # again with the "buy tomorrow" stocks (full chart-setup points), saved for the dashboard
+                ready = {x["symbol"] for lst in (book.get("setups") or {}).values() for x in (lst or [])}
+                ov = overall.build(sp, dt, snaps, cat_notes, ov_rs3, strategy.SUNRISE, ready, full=float(rules_cfg.get("full_marks", 13)))
+                storage.save_json("overall_rank.json", {"as_of": today, "weights": overall.W, "stocks": ov})
+            except Exception as e:
+                report["warnings"].append(f"Overall rank failed: {e}")
             report["strategy"]["health"] = strategy.edge(book.get("closed"))
             storage.save_json("strategy_trades.json", book)
             storage.append_trade_log(report["strategy"].get("log"))

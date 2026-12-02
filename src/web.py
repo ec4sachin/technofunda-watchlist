@@ -88,6 +88,7 @@ input,select{font:15px var(--f-body);color:var(--ink);background:var(--surface);
 .cat.biz .ct{color:var(--ink)}.sun{display:inline-block;font:700 10.5px var(--f-mono);letter-spacing:0;padding:0 6px;border-radius:999px;margin-left:4px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
 .sun.hi{background:var(--up-soft);color:var(--up);border-color:transparent}.sun.mid{background:var(--accent-soft);color:var(--accent);border-color:transparent}
 .cat .sb{font-weight:600}
+.rk{cursor:pointer;margin-left:8px;font-size:11px;padding:1px 8px}
 .order.wide.two{width:min(980px,calc(100vw - 24px))}
 .bizcat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px}.bizcat>.cs{border-top:0;padding-top:0}
 .bizcat>.cs+.cs{border-left:1px solid var(--line);padding-left:16px}
@@ -388,6 +389,7 @@ main.wide{max-width:max(1080px,80vw)}
     <div class="tools">
       <input id="q" type="search" placeholder="Search name, NSE or BSE code" aria-label="Search name or symbol">
       <select id="sort" aria-label="Sort by">
+        <option value="rank" selected>Overall rank (best first)</option>
         <option value="marks">Highest marks</option>
         <option value="ema">Closest to EMA</option>
         <option value="new">Newest added</option>
@@ -771,11 +773,25 @@ function openCat(sym){
       ${k.text ? `Catalyst written ${esc(k.date || "")}${src ? " · Sources: " + src : ""}.` : ""} Not investment advice.</p></div>`;
   document.getElementById("oscrim").hidden = false; o.hidden = false; o.querySelector("[data-oclose]").focus();
 }
+// Overall Rank Score (2 Dec 2026, src/overall.py): marks 35 + 3-month RS 20 + next quarter 15 + sunrise sector 15 +
+// chart setup 15 = 100. Rank = place inside its own list (SP or DT). Tap the chip to see the points of each part.
+const RANKS = (D.rank && D.rank.stocks) || {};
+const RANK_W = (D.rank && D.rank.weights) || {marks: 35, rs: 20, nextq: 15, sector: 15, setup: 15};
+function rankChip(r){ const o = RANKS[r.symbol]; if (!o) return "";
+  const cls = o.score >= 70 ? "hi" : o.score >= 50 ? "mid" : "";
+  return `<button class="rk sun ${cls}" data-rank="${esc(r.symbol)}" title="Overall rank – tap for details">#${o.rank} · ${Math.round(o.score)}</button>`; }
+function rankText(sym){ const o = RANKS[sym]; if (!o) return ""; const p = o.parts || {};
+  const L = [["Fundamental marks", "marks"], ["3-month RS" + (o.rs3 != null ? " (" + o.rs3 + ")" : " (not known)"), "rs"],
+    ["Next quarter profit growth" + (o.pg != null ? " (" + (o.pg > 0 ? "+" : "") + o.pg + "%)" : " (not known)"), "nextq"],
+    ["Sunrise sector" + (o.sun != null ? " (" + o.sun + "/10)" : ""), "sector"], ["Chart setup", "setup"]];
+  return `<div style="display:block;text-align:left;line-height:1.55"><b>Overall rank #${o.rank} of ${o.of} · ${o.score}/100</b>` +
+    L.map(([t, k]) => `<div>${esc(t)}: <b>${p[k] ?? 0}</b> / ${RANK_W[k]}</div>`).join("") + `</div>`; }
+document.addEventListener("click", e => { const b = e.target.closest("[data-rank]"); if (!b) return; e.stopPropagation(); showToast(rankText(b.dataset.rank), 9000); });
 function stockRow(r, list){
   const mk = marksOf(r), c = num(r.last_close);
   const pct = mk == null ? 0 : Math.min(100, mk / FULL * 100);
   return `<article class="row ${list === "DT" ? "dt" : ""}">
-    <div><div class="nmline"><button class="nm linkish" data-open="${esc(r.symbol)}" data-tab="chart">${esc(r.name || r.symbol)}</button><span class="px">${c ? fmtINR(c) : "—"}</span></div>
+    <div><div class="nmline"><button class="nm linkish" data-open="${esc(r.symbol)}" data-tab="chart">${esc(r.name || r.symbol)}</button><span class="px">${c ? fmtINR(c) : "—"}</span>${rankChip(r)}</div>
       <div class="meta">${codesHTML(r)}${tgtChip(r)}</div></div>
     ${catBox(r)}
     <div class="mk"${r.last_fund_check ? ` title="Marks checked ${esc(r.last_fund_check)}"` : ""}><div class="top"><span>Marks</span><b>${mk == null ? "not marked" : mk + "/" + FULL}</b></div>
@@ -792,7 +808,8 @@ function listRows(key){
   const q = document.getElementById("q").value.trim().toLowerCase();
   let rows = D[key].filter(r => [r.symbol, r.name, r.nse, r.bse].join(" ").toLowerCase().includes(q));
   const s = document.getElementById("sort").value;
-  const by = {marks: r => -(marksOf(r) ?? -1), ema: r => Math.abs(emaGap(r) ?? 999), new: r => -Date.parse(r.added_on || 0), name: r => (r.name || r.symbol).toLowerCase(),
+  const by = {rank: r => { const o = RANKS[r.symbol]; return o ? o.rank : 1e6 - (marksOf(r) ?? 0); },
+    marks: r => -(marksOf(r) ?? -1), ema: r => Math.abs(emaGap(r) ?? 999), new: r => -Date.parse(r.added_on || 0), name: r => (r.name || r.symbol).toLowerCase(),
     sun: r => -((((BIZ.stocks || {})[r.symbol] || {}).score ?? -1) * 100 + (marksOf(r) ?? 0))}[s];
   rows.sort((a, b) => { const x = by(a), y = by(b); return x < y ? -1 : x > y ? 1 : 0; });
   return rows;
@@ -2228,6 +2245,14 @@ def _business(sp, dt, snaps):
         return {}
 
 
+def _overall_rank():
+    try:
+        import storage
+        return storage.load_json("overall_rank.json", {})
+    except Exception:
+        return {}
+
+
 def _tasks(sp, dt, snaps):
     """Tasks tab: every job that keeps the data up to date (src/tasks.py)."""
     try:
@@ -2257,6 +2282,7 @@ def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=Non
         "catalysts": _catalysts(sp, dt),
         "ann": _announcements(sp, dt),
         "tasks": _tasks(sp, dt, snaps),
+        "rank": _overall_rank(),
         "biz": _business(sp, dt, snaps),
         "strat": _strategy_view(strategies, sp, dt),
         "charts": charts,  # None on the live site: the page loads charts/SYMBOL.json instead

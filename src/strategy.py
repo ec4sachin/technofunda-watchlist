@@ -100,6 +100,9 @@ RANKS = {
 # on the same day, the stock with the higher sector score is taken first; the rank above decides only between equal
 # scores. Stocks without a score (growth list only) come after the scored ones.
 SUNRISE = {}
+# Overall Rank Score (0-100, src/overall.py) of each SP / DT stock (2 Dec 2026): decides FIRST which buy signal is taken
+# when several come on the same day; the sunrise score breaks a tie, then the old rank. Growth-list stocks have none.
+OVERALL = {}
 RANK = "low_risk"      # chosen 5 Nov 2026 (most consistent of the 7 in the stock-list backtest)
 DEF_CAPITAL, DEF_PCT = 1_000_000.0, 10.0   # paper capital, and % of the CURRENT capital per trade
 
@@ -755,8 +758,8 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
                                                                    "open": round(float(df.o[j]), 2), "max_open": plan["max_open"],
                                                                    "gap_pct": round(plan["max_gap"] * 100, 1)})
                         continue
-                    signals.append((-SUNRISE.get(sym, -1), rank_value(plan, st.get("rank")), sym, j))
-            for _, _, sym, j in sorted(signals):
+                    signals.append((-OVERALL.get(sym, -1), -SUNRISE.get(sym, -1), rank_value(plan, st.get("rank")), sym, j))
+            for _, _, _, sym, j in sorted(signals):
                 df = frames[sym]
                 base = mine.get(sym)
                 cap = capital_of(st, book)
@@ -813,8 +816,9 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
                               "qty": qty, "amount": round(qty * plan["trigger"], 2), "range_pct": plan["range_pct"],
                               "risk_pct": round((plan["trigger"] - plan["stop"]) / plan["trigger"] * 100, 1),
                               "as_of": df.index[-1], "score": plan["score"], "turnover": turnover(df, len(df) - 1), "_r": rank_value(plan, st.get("rank")),
-                              "sunrise": SUNRISE.get(sym)})
-        ready.sort(key=lambda x: (-(x["sunrise"] if x["sunrise"] is not None else -1), x.pop("_r"), x["symbol"]))
+                              "sunrise": SUNRISE.get(sym), "overall": OVERALL.get(sym)})
+        ready.sort(key=lambda x: (-(x["overall"] if x["overall"] is not None else -1),
+                                  -(x["sunrise"] if x["sunrise"] is not None else -1), x.pop("_r"), x["symbol"]))
         book["setups"][sid] = ready
         events["setups"][sid] = ready
         if st.get("type") == "switch":
