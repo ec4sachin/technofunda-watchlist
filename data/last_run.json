@@ -1,50 +1,8 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [
-  [
-   "ASHIANA",
-   "Ashiana Housing",
-   "close 349.4 < 200 EMA 352.86"
-  ]
- ],
- "to_sp": [
-  [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 713.9 > 20 EMA 712.97"
-  ],
-  [
-   "MAYURUNIQ",
-   "Mayur Uniquoters",
-   "close 701 > 200 EMA 695.16"
-  ],
-  [
-   "ROCKINGDCE",
-   "Rockingdeals Cir",
-   "close 211.7 > 200 EMA 210.27"
-  ],
-  [
-   "RSL",
-   "Rajputana Stain.",
-   "close 170.41 > 20 EMA 164.93"
-  ],
-  [
-   "SOTL",
-   "Savita Oil Tech",
-   "close 582.1 > 200 EMA 581.52"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 910.65 > 20 EMA 889.71"
-  ],
-  [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1319.3 > 20 EMA 1313.21"
-  ]
- ],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -110,7 +68,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 467.15 vs 20 EMA 446.53 → SP"
+   "close 467.15 vs 20 EMA 446.31 → SP"
   ],
   [
    "BPLPHARMA",
@@ -148,6 +106,11 @@
    "close 1019.6 vs 20 EMA 1019.09 → SP"
   ],
   [
+   "KHAZANCHI",
+   "Khazanchi Jewell",
+   "close 713.9 vs 20 EMA 712.97 → SP"
+  ],
+  [
    "KPL",
    "Kwality Pharma",
    "close 4165.5 vs 20 EMA 3991.98 → SP"
@@ -168,6 +131,11 @@
    "close 119.07 vs 20 EMA 118.1 → SP"
   ],
   [
+   "RSL",
+   "Rajputana Stain.",
+   "close 170.41 vs 20 EMA 164.93 → SP"
+  ],
+  [
    "SHUKRAPHAR",
    "Shukra Pharma.",
    "close 104.97 vs 20 EMA 85.69 → SP"
@@ -185,7 +153,12 @@
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 196.98 vs 20 EMA 195.31 → SP"
+   "close 196.98 vs 20 EMA 195.44 → SP"
+  ],
+  [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 910.65 vs 20 EMA 889.71 → SP"
   ],
   [
    "TAMBOLIIN",
@@ -196,6 +169,11 @@
    "TECHNOCRAF",
    "Technocraft Ven.",
    "close 514 vs 20 EMA 497.58 → SP"
+  ],
+  [
+   "TRANSPEK",
+   "Transpek Industry Ltd",
+   "close 1319.3 vs 20 EMA 1313.21 → SP"
   ],
   [
    "544538",
@@ -273,11 +251,6 @@
    "close 158.6 vs 20 EMA 161.18"
   ],
   [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 713.9 vs 20 EMA 712.97"
-  ],
-  [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
    "close 308.8 vs 20 EMA 316.13"
@@ -288,29 +261,14 @@
    "close 311.35 vs 20 EMA 323.69"
   ],
   [
-   "RSL",
-   "Rajputana Stain.",
-   "close 170.41 vs 20 EMA 164.93"
-  ],
-  [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 507.8 vs 20 EMA 522.32"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 910.65 vs 20 EMA 889.71"
+   "close 507.8 vs 20 EMA 521.29"
   ],
   [
    "TEAMTECH",
    "Teamtech Formwork",
    "close 151.5 vs 20 EMA 157.28"
-  ],
-  [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1319.3 vs 20 EMA 1313.21"
   ],
   [
    "UDAYJEW",
@@ -338,5 +296,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "02 Dec 2026, 02:41 PM IST"
+ "run_at": "02 Dec 2026, 03:21 PM IST"
 }

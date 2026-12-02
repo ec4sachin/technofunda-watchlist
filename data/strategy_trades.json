@@ -4802,35 +4802,12 @@
    "VINSYS": "2026-12-01",
    "VINYAS": "2026-12-01",
    "VISHNUINFR": "2026-12-01",
-   "YASHOPTICS": "2026-12-01"
+   "YASHOPTICS": "2026-12-01",
+   "BCSSL": "2026-12-01"
   }
  },
  "setups": {
   "swing": [
-   {
-    "symbol": "DIFFNKG",
-    "name": "Diffusion Eng",
-    "add": false,
-    "buy_above": 449.35,
-    "max_open": 467.14,
-    "gap_pct": 5.0,
-    "stop": 422.39,
-    "qty": 287,
-    "amount": 128963.45,
-    "range_pct": 6.0,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-01",
-    "score": {
-     "tight": 5.99,
-     "strength": 33.76,
-     "near_high": 15.42,
-     "trend": 3.56,
-     "low_risk": 6.0,
-     "volume": 0.33
-    },
-    "turnover": 35743612,
-    "sunrise": 6.2
-   },
    {
     "symbol": "INFINIUM",
     "name": "Infinium Pharmachem Ltd",
@@ -4853,31 +4830,8 @@
      "volume": 1.33
     },
     "turnover": 2883851,
-    "sunrise": 5.9
-   },
-   {
-    "symbol": "SAHANA",
-    "name": "Sahana System",
-    "add": false,
-    "buy_above": 1075.65,
-    "max_open": 1118.25,
-    "gap_pct": 5.0,
-    "stop": 1011.11,
-    "qty": 120,
-    "amount": 129078.0,
-    "range_pct": 5.9,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-01",
-    "score": {
-     "tight": 5.86,
-     "strength": 24.41,
-     "near_high": 15.28,
-     "trend": 5.63,
-     "low_risk": 6.0,
-     "volume": 1.16
-    },
-    "turnover": 44292516,
-    "sunrise": 4.5
+    "sunrise": 5.9,
+    "overall": 81.1
    },
    {
     "symbol": "PROV",
@@ -4901,35 +4855,62 @@
      "volume": 1.55
     },
     "turnover": 1886788,
-    "sunrise": 4.1
+    "sunrise": 4.1,
+    "overall": 77.4
+   },
+   {
+    "symbol": "SAHANA",
+    "name": "Sahana System",
+    "add": false,
+    "buy_above": 1075.65,
+    "max_open": 1118.25,
+    "gap_pct": 5.0,
+    "stop": 1011.11,
+    "qty": 120,
+    "amount": 129078.0,
+    "range_pct": 5.9,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-01",
+    "score": {
+     "tight": 5.86,
+     "strength": 24.41,
+     "near_high": 15.28,
+     "trend": 5.63,
+     "low_risk": 6.0,
+     "volume": 1.16
+    },
+    "turnover": 44292516,
+    "sunrise": 4.5,
+    "overall": 70.6
+   },
+   {
+    "symbol": "DIFFNKG",
+    "name": "Diffusion Eng",
+    "add": false,
+    "buy_above": 449.35,
+    "max_open": 467.14,
+    "gap_pct": 5.0,
+    "stop": 422.39,
+    "qty": 287,
+    "amount": 128963.45,
+    "range_pct": 6.0,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-01",
+    "score": {
+     "tight": 5.99,
+     "strength": 33.76,
+     "near_high": 15.42,
+     "trend": 3.56,
+     "low_risk": 6.0,
+     "volume": 0.33
+    },
+    "turnover": 35743612,
+    "sunrise": 6.2,
+    "overall": 60.0
    }
   ],
   "positional": [
    {
-    "symbol": "DIFFNKG",
-    "name": "Diffusion Eng",
-    "add": false,
-    "buy_above": 449.35,
-    "max_open": 467.14,
-    "gap_pct": 5.0,
-    "stop": 422.39,
-    "qty": 260,
-    "amount": 116831.0,
-    "range_pct": 6.0,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-01",
-    "score": {
-     "tight": 5.99,
-     "strength": 33.76,
-     "near_high": 15.42,
-     "trend": 3.56,
-     "low_risk": 6.0,
-     "volume": 0.33
-    },
-    "turnover": 35743612,
-    "sunrise": 6.2
-   },
-   {
     "symbol": "INFINIUM",
     "name": "Infinium Pharmachem Ltd",
     "add": false,
@@ -4951,31 +4932,8 @@
      "volume": 1.33
     },
     "turnover": 2883851,
-    "sunrise": 5.9
-   },
-   {
-    "symbol": "SAHANA",
-    "name": "Sahana System",
-    "add": false,
-    "buy_above": 1075.65,
-    "max_open": 1118.25,
-    "gap_pct": 5.0,
-    "stop": 1011.11,
-    "qty": 108,
-    "amount": 116170.2,
-    "range_pct": 5.9,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-01",
-    "score": {
-     "tight": 5.86,
-     "strength": 24.41,
-     "near_high": 15.28,
-     "trend": 5.63,
-     "low_risk": 6.0,
-     "volume": 1.16
-    },
-    "turnover": 44292516,
-    "sunrise": 4.5
+    "sunrise": 5.9,
+    "overall": 81.1
    },
    {
     "symbol": "PROV",
@@ -4999,35 +4957,62 @@
      "volume": 1.55
     },
     "turnover": 1886788,
-    "sunrise": 4.1
+    "sunrise": 4.1,
+    "overall": 77.4
+   },
+   {
+    "symbol": "SAHANA",
+    "name": "Sahana System",
+    "add": false,
+    "buy_above": 1075.65,
+    "max_open": 1118.25,
+    "gap_pct": 5.0,
+    "stop": 1011.11,
+    "qty": 108,
+    "amount": 116170.2,
+    "range_pct": 5.9,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-01",
+    "score": {
+     "tight": 5.86,
+     "strength": 24.41,
+     "near_high": 15.28,
+     "trend": 5.63,
+     "low_risk": 6.0,
+     "volume": 1.16
+    },
+    "turnover": 44292516,
+    "sunrise": 4.5,
+    "overall": 70.6
+   },
+   {
+    "symbol": "DIFFNKG",
+    "name": "Diffusion Eng",
+    "add": false,
+    "buy_above": 449.35,
+    "max_open": 467.14,
+    "gap_pct": 5.0,
+    "stop": 422.39,
+    "qty": 260,
+    "amount": 116831.0,
+    "range_pct": 6.0,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-01",
+    "score": {
+     "tight": 5.99,
+     "strength": 33.76,
+     "near_high": 15.42,
+     "trend": 3.56,
+     "low_risk": 6.0,
+     "volume": 0.33
+    },
+    "turnover": 35743612,
+    "sunrise": 6.2,
+    "overall": 60.0
    }
   ],
   "switch": [
    {
-    "symbol": "DIFFNKG",
-    "name": "Diffusion Eng",
-    "add": false,
-    "buy_above": 449.35,
-    "max_open": 467.14,
-    "gap_pct": 5.0,
-    "stop": 422.39,
-    "qty": 260,
-    "amount": 116831.0,
-    "range_pct": 6.0,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-01",
-    "score": {
-     "tight": 5.99,
-     "strength": 33.76,
-     "near_high": 15.42,
-     "trend": 3.56,
-     "low_risk": 6.0,
-     "volume": 0.33
-    },
-    "turnover": 35743612,
-    "sunrise": 6.2
-   },
-   {
     "symbol": "INFINIUM",
     "name": "Infinium Pharmachem Ltd",
     "add": false,
@@ -5049,31 +5034,8 @@
      "volume": 1.33
     },
     "turnover": 2883851,
-    "sunrise": 5.9
-   },
-   {
-    "symbol": "SAHANA",
-    "name": "Sahana System",
-    "add": false,
-    "buy_above": 1075.65,
-    "max_open": 1118.25,
-    "gap_pct": 5.0,
-    "stop": 1011.11,
-    "qty": 108,
-    "amount": 116170.2,
-    "range_pct": 5.9,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-01",
-    "score": {
-     "tight": 5.86,
-     "strength": 24.41,
-     "near_high": 15.28,
-     "trend": 5.63,
-     "low_risk": 6.0,
-     "volume": 1.16
-    },
-    "turnover": 44292516,
-    "sunrise": 4.5
+    "sunrise": 5.9,
+    "overall": 81.1
    },
    {
     "symbol": "PROV",
@@ -5097,7 +5059,58 @@
      "volume": 1.55
     },
     "turnover": 1886788,
-    "sunrise": 4.1
+    "sunrise": 4.1,
+    "overall": 77.4
+   },
+   {
+    "symbol": "SAHANA",
+    "name": "Sahana System",
+    "add": false,
+    "buy_above": 1075.65,
+    "max_open": 1118.25,
+    "gap_pct": 5.0,
+    "stop": 1011.11,
+    "qty": 108,
+    "amount": 116170.2,
+    "range_pct": 5.9,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-01",
+    "score": {
+     "tight": 5.86,
+     "strength": 24.41,
+     "near_high": 15.28,
+     "trend": 5.63,
+     "low_risk": 6.0,
+     "volume": 1.16
+    },
+    "turnover": 44292516,
+    "sunrise": 4.5,
+    "overall": 70.6
+   },
+   {
+    "symbol": "DIFFNKG",
+    "name": "Diffusion Eng",
+    "add": false,
+    "buy_above": 449.35,
+    "max_open": 467.14,
+    "gap_pct": 5.0,
+    "stop": 422.39,
+    "qty": 260,
+    "amount": 116831.0,
+    "range_pct": 6.0,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-01",
+    "score": {
+     "tight": 5.99,
+     "strength": 33.76,
+     "near_high": 15.42,
+     "trend": 3.56,
+     "low_risk": 6.0,
+     "volume": 0.33
+    },
+    "turnover": 35743612,
+    "sunrise": 6.2,
+    "overall": 60.0
    }
   ],
   "growth_switch": [
@@ -5123,7 +5136,8 @@
      "volume": 0.33
     },
     "turnover": 35743612,
-    "sunrise": 6.2
+    "sunrise": 6.2,
+    "overall": 60.0
    },
    {
     "symbol": "526873",
@@ -5147,7 +5161,8 @@
      "volume": 1.2
     },
     "turnover": 13358218,
-    "sunrise": null
+    "sunrise": null,
+    "overall": null
    },
    {
     "symbol": "LUMAXIND",
@@ -5171,7 +5186,8 @@
      "volume": 0.51
     },
     "turnover": 45645704,
-    "sunrise": null
+    "sunrise": null,
+    "overall": null
    },
    {
     "symbol": "NEPHROPLUS",
@@ -5195,7 +5211,8 @@
      "volume": 0.45
     },
     "turnover": 80178740,
-    "sunrise": null
+    "sunrise": null,
+    "overall": null
    },
    {
     "symbol": "506854",
@@ -5219,7 +5236,8 @@
      "volume": 0.6
     },
     "turnover": 45088317,
-    "sunrise": null
+    "sunrise": null,
+    "overall": null
    },
    {
     "symbol": "AMAGI",
@@ -5243,7 +5261,8 @@
      "volume": 0.58
     },
     "turnover": 194424924,
-    "sunrise": null
+    "sunrise": null,
+    "overall": null
    },
    {
     "symbol": "BANCOINDIA",
@@ -5267,7 +5286,8 @@
      "volume": 2.52
     },
     "turnover": 291477846,
-    "sunrise": null
+    "sunrise": null,
+    "overall": null
    },
    {
     "symbol": "CHALET",
@@ -5291,7 +5311,8 @@
      "volume": 0.99
     },
     "turnover": 128914196,
-    "sunrise": null
+    "sunrise": null,
+    "overall": null
    },
    {
     "symbol": "CHOICEIN",
@@ -5315,7 +5336,8 @@
      "volume": 0.95
     },
     "turnover": 444144508,
-    "sunrise": null
+    "sunrise": null,
+    "overall": null
    },
    {
     "symbol": "MBAPL",
@@ -5339,7 +5361,8 @@
      "volume": 0.97
     },
     "turnover": 218965484,
-    "sunrise": null
+    "sunrise": null,
+    "overall": null
    },
    {
     "symbol": "SHEETAL",
@@ -5363,7 +5386,8 @@
      "volume": 2.27
     },
     "turnover": 7185350,
-    "sunrise": null
+    "sunrise": null,
+    "overall": null
    },
    {
     "symbol": "TI",
@@ -5387,7 +5411,8 @@
      "volume": 0.9
     },
     "turnover": 399978822,
-    "sunrise": null
+    "sunrise": null,
+    "overall": null
    }
   ]
  },
