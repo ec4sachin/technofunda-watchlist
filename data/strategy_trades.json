@@ -762,7 +762,7 @@
      "volume": 1.04
     }
    },
-   "ltp": 326.0,
+   "ltp": 330.45,
    "ltp_date": "2026-12-02"
   },
   {
@@ -814,7 +814,7 @@
      "volume": 1.04
     }
    },
-   "ltp": 326.0,
+   "ltp": 330.45,
    "ltp_date": "2026-12-02",
    "below50": 0
   },
@@ -867,7 +867,7 @@
      "volume": 1.04
     }
    },
-   "ltp": 326.0,
+   "ltp": 330.45,
    "ltp_date": "2026-12-02",
    "below50": 0
   },
@@ -3531,7 +3531,8 @@
    "JSIPL": "2026-12-02",
    "513507": "2026-12-02",
    "544810": "2026-12-02",
-   "SMT": "2026-12-02"
+   "SMT": "2026-12-02",
+   "544623": "2026-12-02"
   },
   "positional": {
    "SAAKSHI": "2026-12-01",
@@ -3735,7 +3736,8 @@
    "JSIPL": "2026-12-02",
    "513507": "2026-12-02",
    "544810": "2026-12-02",
-   "SMT": "2026-12-02"
+   "SMT": "2026-12-02",
+   "544623": "2026-12-02"
   },
   "switch": {
    "SAAKSHI": "2026-12-01",
@@ -3939,7 +3941,8 @@
    "JSIPL": "2026-12-02",
    "513507": "2026-12-02",
    "544810": "2026-12-02",
-   "SMT": "2026-12-02"
+   "SMT": "2026-12-02",
+   "544623": "2026-12-02"
   },
   "growth_switch": {
    "540718": "2026-12-01",
@@ -4919,6 +4922,31 @@
     "overall": 76.2
    },
    {
+    "symbol": "USHAFIN",
+    "name": "Usha Financial",
+    "add": false,
+    "buy_above": 61.51,
+    "max_open": 63.95,
+    "gap_pct": 5.0,
+    "stop": 57.82,
+    "qty": 2099,
+    "amount": 129109.49,
+    "range_pct": 4.4,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-02",
+    "score": {
+     "tight": 4.4,
+     "strength": 97.17,
+     "near_high": 2.87,
+     "trend": 8.46,
+     "low_risk": 6.0,
+     "volume": 0.84
+    },
+    "turnover": 1270224,
+    "sunrise": 5.2,
+    "overall": 75.6
+   },
+   {
     "symbol": "SAHANA",
     "name": "Sahana System",
     "add": false,
@@ -5021,6 +5049,31 @@
     "overall": 76.2
    },
    {
+    "symbol": "USHAFIN",
+    "name": "Usha Financial",
+    "add": false,
+    "buy_above": 61.51,
+    "max_open": 63.95,
+    "gap_pct": 5.0,
+    "stop": 57.82,
+    "qty": 1901,
+    "amount": 116930.51,
+    "range_pct": 4.4,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-02",
+    "score": {
+     "tight": 4.4,
+     "strength": 97.17,
+     "near_high": 2.87,
+     "trend": 8.46,
+     "low_risk": 6.0,
+     "volume": 0.84
+    },
+    "turnover": 1270224,
+    "sunrise": 5.2,
+    "overall": 75.6
+   },
+   {
     "symbol": "SAHANA",
     "name": "Sahana System",
     "add": false,
@@ -5121,6 +5174,31 @@
     "turnover": 1886788,
     "sunrise": 4.1,
     "overall": 76.2
+   },
+   {
+    "symbol": "USHAFIN",
+    "name": "Usha Financial",
+    "add": false,
+    "buy_above": 61.51,
+    "max_open": 63.95,
+    "gap_pct": 5.0,
+    "stop": 57.82,
+    "qty": 1901,
+    "amount": 116930.51,
+    "range_pct": 4.4,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-02",
+    "score": {
+     "tight": 4.4,
+     "strength": 97.17,
+     "near_high": 2.87,
+     "trend": 8.46,
+     "low_risk": 6.0,
+     "volume": 0.84
+    },
+    "turnover": 1270224,
+    "sunrise": 5.2,
+    "overall": 75.6
    },
    {
     "symbol": "SAHANA",
@@ -5548,18 +5626,18 @@
  },
  "guard": {
   "swing": {
-   "peak": 1057775.65,
-   "equity": 1057775.65,
+   "peak": 1058834.75,
+   "equity": 1058834.75,
    "fall_pct": 0.0
   },
   "positional": {
-   "peak": 1073184.67,
-   "equity": 1073184.67,
+   "peak": 1074163.67,
+   "equity": 1074163.67,
    "fall_pct": 0.0
   },
   "switch": {
-   "peak": 1073184.67,
-   "equity": 1073184.67,
+   "peak": 1074163.67,
+   "equity": 1074163.67,
    "fall_pct": 0.0
   },
   "growth_switch": {

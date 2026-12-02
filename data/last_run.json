@@ -1,88 +1,12 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [
-  [
-   "543542",
-   "Kesar India",
-   "close 1175.3 < 200 EMA 1187.35"
-  ],
-  [
-   "544091",
-   "Qualitek Labs Ltd",
-   "close 457.8 < 200 EMA 467.76"
-  ],
-  [
-   "544551",
-   "Bhavik Enterpris",
-   "close 147 < 20 EMA 148.43"
-  ],
+ "to_dt": [],
+ "to_sp": [
   [
    "544623",
    "Mother Nutri",
-   "close 153 < 20 EMA 157.04"
-  ],
-  [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 708.45 < 20 EMA 712.5"
-  ],
-  [
-   "KRYSTAL",
-   "Krystal Integrat",
-   "close 594.6 < 200 EMA 604.93"
-  ],
-  [
-   "MAYURUNIQ",
-   "Mayur Uniquoters",
-   "close 682.2 < 200 EMA 695.03"
-  ],
-  [
-   "RAPIDFLEET",
-   "Rapid Fleet",
-   "close 194.25 < 200 EMA 199.13"
-  ],
-  [
-   "SEAMECLTD",
-   "SEAMEC Ltd",
-   "close 1468.4 < 200 EMA 1478.66"
-  ],
-  [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 191.95 < 20 EMA 195.1"
-  ],
-  [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1307.1 < 20 EMA 1312.63"
-  ]
- ],
- "to_sp": [
-  [
-   "513507",
-   "Guj. Containers",
-   "close 167.65 > 200 EMA 164.99"
-  ],
-  [
-   "544810",
-   "Sampark India",
-   "close 133.95 > 20 EMA 132.3"
-  ],
-  [
-   "ANTELOPUS",
-   "Antelopus Selan",
-   "close 844.25 > 200 EMA 834.62"
-  ],
-  [
-   "JSIPL",
-   "Jindal Supreme",
-   "close 166.36 > 20 EMA 161.68"
-  ],
-  [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 524.15 > 20 EMA 521.58"
+   "close 158.05 > 20 EMA 157.52"
   ]
  ],
  "removed": [],
@@ -92,16 +16,6 @@
  "warnings": [],
  "first_marked": [],
  "new_listing": [
-  [
-   "544551",
-   "Bhavik Enterpris",
-   "close 147 vs 20 EMA 148.43 → DT"
-  ],
-  [
-   "544623",
-   "Mother Nutri",
-   "close 153 vs 20 EMA 157.04 → DT"
-  ],
   [
    "544667",
    "Dachepalli Pub.",
@@ -115,17 +29,22 @@
   [
    "544735",
    "Novus Loyalty",
-   "close 206.5 vs 20 EMA 184.86 → SP"
+   "close 205.5 vs 20 EMA 184.77 → SP"
   ],
   [
    "544740",
    "TIPCO Engineering",
-   "close 450 vs 20 EMA 372.77 → SP"
+   "close 449.35 vs 20 EMA 372.71 → SP"
   ],
   [
    "544765",
    "Vegorama Punjabi",
    "close 374.95 vs 20 EMA 307.19 → SP"
+  ],
+  [
+   "544810",
+   "Sampark India",
+   "close 133.95 vs 20 EMA 132.3 → SP"
   ],
   [
    "544812",
@@ -135,7 +54,7 @@
   [
    "544844",
    "Poojaa Precision Engg. Ltd",
-   "close 1048 vs 20 EMA 959.34 → SP"
+   "close 1047.8 vs 20 EMA 959.32 → SP"
   ],
   [
    "544980",
@@ -183,14 +102,14 @@
    "close 161.68 vs 20 EMA 145.31 → SP"
   ],
   [
+   "JSIPL",
+   "Jindal Supreme",
+   "close 166.36 vs 20 EMA 161.68 → SP"
+  ],
+  [
    "KANOHAR",
    "Kanohar Elect.",
    "close 1059.3 vs 20 EMA 1022.94 → SP"
-  ],
-  [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 708.45 vs 20 EMA 712.5 → DT"
   ],
   [
    "KPL",
@@ -228,14 +147,14 @@
    "close 502.95 vs 20 EMA 486.7 → SP"
   ],
   [
+   "SMT",
+   "Sahajanand Medical Technologies Ltd",
+   "close 524.15 vs 20 EMA 521.58 → SP"
+  ],
+  [
    "SONA",
    "Sonaselection India",
    "close 134.39 vs 20 EMA 119.41 → SP"
-  ],
-  [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 191.95 vs 20 EMA 195.1 → DT"
   ],
   [
    "TAALTECH",
@@ -253,14 +172,19 @@
    "close 553.75 vs 20 EMA 502.93 → SP"
   ],
   [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1307.1 vs 20 EMA 1312.63 → DT"
-  ],
-  [
    "544538",
    "Praruh Tech",
    "close 130.2 vs 20 EMA 133.33"
+  ],
+  [
+   "544551",
+   "Bhavik Enterpris",
+   "close 147 vs 20 EMA 148.43"
+  ],
+  [
+   "544623",
+   "Mother Nutri",
+   "close 158.05 vs 20 EMA 157.52"
   ],
   [
    "544682",
@@ -270,27 +194,22 @@
   [
    "544746",
    "Safety Controls & Devices Ltd",
-   "close 64.5 vs 20 EMA 70.81"
+   "close 65.4 vs 20 EMA 70.89"
   ],
   [
    "544755",
    "Recode Studios",
-   "close 306.95 vs 20 EMA 351.74"
+   "close 298.95 vs 20 EMA 350.97"
   ],
   [
    "544773",
    "Merritronix",
-   "close 386 vs 20 EMA 395.6"
+   "close 384.7 vs 20 EMA 395.47"
   ],
   [
    "544774",
    "SMR Jewels",
-   "close 76 vs 20 EMA 85.57"
-  ],
-  [
-   "544810",
-   "Sampark India",
-   "close 133.95 vs 20 EMA 132.3"
+   "close 76.02 vs 20 EMA 85.58"
   ],
   [
    "ACETEC",
@@ -328,9 +247,9 @@
    "close 60.06 vs 20 EMA 60.49"
   ],
   [
-   "JSIPL",
-   "Jindal Supreme",
-   "close 166.36 vs 20 EMA 161.68"
+   "KHAZANCHI",
+   "Khazanchi Jewell",
+   "close 708.45 vs 20 EMA 712.5"
   ],
   [
    "MPIMANIPAL",
@@ -343,14 +262,19 @@
    "close 312.3 vs 20 EMA 322.6"
   ],
   [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 524.15 vs 20 EMA 521.58"
+   "SWASTIKAIN",
+   "Swastika Infra",
+   "close 191.95 vs 20 EMA 195.1"
   ],
   [
    "TEAMTECH",
    "Teamtech Formwork",
    "close 150 vs 20 EMA 156.59"
+  ],
+  [
+   "TRANSPEK",
+   "Transpek Industry Ltd",
+   "close 1307.1 vs 20 EMA 1312.63"
   ],
   [
    "UDAYJEW",
@@ -378,5 +302,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "02 Dec 2026, 03:52 PM IST"
+ "run_at": "02 Dec 2026, 04:59 PM IST"
 }
