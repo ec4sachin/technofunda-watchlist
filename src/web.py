@@ -2124,6 +2124,8 @@ function show(v){
   document.getElementById("v-strategy").hidden = v !== "strategy";
   document.getElementById("v-sector").hidden = v !== "sector";
   document.getElementById("v-tasks").hidden = v !== "tasks";
+  // the 4 count boxes (SP / DT / changes / average marks) only on the SP, DT and Sector Rotation tabs (2 Dec 2026)
+  document.getElementById("strip").hidden = !["sp", "dt", "sector"].includes(v);
   if (v === "tasks") drawTasks();
   if (v === "sp" || v === "dt") drawList();
   if (v === "strategy") drawStrategies();

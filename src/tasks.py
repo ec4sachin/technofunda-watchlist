@@ -25,7 +25,6 @@ def build(sp, dt, snaps, state=None, cat=None, sun=None, robust=None, universe=N
     sun = storage.load_json("sunrise_sectors.json", {}) if sun is None else sun
     robust = storage.load_json("robust_test.json", {}) if robust is None else robust
     universe = storage.load_json("universe_backtest.json", {}) if universe is None else universe
-    index_test = storage.load_json("index_strategy_test.json", {}) if index_test is None else index_test
     listed = list(sp) + list(dt)
     n = len(listed)
     snaps = snaps or {}
@@ -44,8 +43,6 @@ def build(sp, dt, snaps, state=None, cat=None, sun=None, robust=None, universe=N
             k["run"] = AUTO
         elif k["id"] == "alerts":
             k["run"] = {"wf": "alerts.yml", "inputs": {}}
-        elif k["id"] == "indextest":
-            k["run"] = {"wf": "index_test.yml", "inputs": {}}
         elif k["id"] == "catalyst":
             k["ask"] = "run the catalyst daily update now"
         elif k["id"] == "rerank":
@@ -101,6 +98,4 @@ def build(sp, dt, snaps, state=None, cat=None, sun=None, robust=None, universe=N
     add(id="login", group="Your jobs", name="Screener login key", who="You", when="Only when it stops working",
         what="GitHub secret SCREENER_SESSIONID. Renew it (copy sessionid again) after you log out of Screener.",
         login=login, last=login.get("checked", ""))
-    add(id="indextest", group="On request", name="Index strategy comparison", who="Robot (GitHub button)", when="Only when you ask",
-        what="Compares 8 strategies on Smallcap 250 / Midcap 150 stocks.", last=index_test.get("as_of", ""), gh_wf="index_test.yml", on_request=True)
     return T
