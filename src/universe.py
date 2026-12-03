@@ -33,7 +33,7 @@ OUT = "universe_backtest.json"
 CODE_COLS = {"nse": ("nse code", "nse symbol", "nse", "symbol", "nse_code"),
              "bse": ("bse code", "bse", "bse_code", "scrip code", "security code")}
 NAME_COLS = ("name", "company", "company name", "stock")
-VERSION = "19"             # change to run the backtest again with new rules (19 = rule 2b off again, 25 Nov 2026; 18 = body-range tight base rule 2b, 25 Nov 2026; 17 = 15% safety pause test, 16 = Growth list back to 0.5% / 3% + robust test, 15 = 1% buy-stop + 5% gap for all 4, 14 = 5% gap limit for all 4, 13 = 5% for SP strategies, 24 Nov 2026; 12 = gap come-back test, 24 Nov 2026; 8 = entry 0.5% + gap rule, 18 Nov 2026; 9 = pyramiding test; 10 = EMA 50 rule off; 11 = Add 1 live + 1%/0.5% per list, 19 Nov 2026)
+VERSION = "20"             # change to run the backtest again with new rules (20 = old-high exit test, 3 Dec 2026; 19 = rule 2b off again, 25 Nov 2026; 18 = body-range tight base rule 2b, 25 Nov 2026; 17 = 15% safety pause test, 16 = Growth list back to 0.5% / 3% + robust test, 15 = 1% buy-stop + 5% gap for all 4, 14 = 5% gap limit for all 4, 13 = 5% for SP strategies, 24 Nov 2026; 12 = gap come-back test, 24 Nov 2026; 8 = entry 0.5% + gap rule, 18 Nov 2026; 9 = pyramiding test; 10 = EMA 50 rule off; 11 = Add 1 live + 1%/0.5% per list, 19 Nov 2026)
 PCT_TEST = (6, 7, 8, 9, 10, 11, 12, 13, 14, 15)
 MAX_MCAP_CR = 25000        # only companies below ₹25,000 crore market cap (when the file has a market-cap column)
 
@@ -563,6 +563,10 @@ def run(settings, mood, today, now_year, stocks=None, charts=None, missing=None)
                                  "last2y": strategy.pyramid_summary(tp, d2, capital=cap, pct=pct, rank=st.get("rank"))}
                              for k, tp in (("none", strategy.backtest_pyramid(st, charts, names, syms, mood=mood, max_adds=0)),
                                            ("add1", trades))},
+            # old-high exit test (3 Dec 2026, backtest only): rules A + B + C when the buy is below an old high
+            "oldhigh_test": {v: _rank_row(tv, f"{first_year}-01-01", d2, cap, pct, st.get("rank") or strategy.RANK, first_year, now_year)
+                             for v, tv in (("current", trades),
+                                           ("old_high_abc", strategy.backtest_with({"OLD_HIGH_EXIT": True}, st, charts, names, syms, mood=mood)))},
             "pct_test": {str(pc): _rank_row(trades, f"{first_year}-01-01", d2, cap, pc, st.get("rank") or strategy.RANK, first_year, now_year)
                          for pc in PCT_TEST},
         }

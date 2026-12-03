@@ -69,6 +69,14 @@ MAX_RISK = 0.06            # ... but never more than 6% below the buy price
 STOP_MODE = "base"         # "base" = 1% below the base low, capped at MAX_RISK; "fixed" = always MAX_RISK below the buy price (test of 24 Nov 2026)
 GAP_COMEBACK = False       # True = an open above the 3% limit still buys if the price comes back down to the 3% level that day (test of 24 Nov 2026)
 TIME_STOP_DAYS, TIME_STOP_GAIN = 10, 0.03
+# Old-high exits (asked 3 Dec 2026, BACKTEST ONLY until Sacheen decides – live stays OFF):
+# when the buy is NOT at an all-time high (a higher price in the last OLD_HIGH_DAYS candles is above the buy price):
+#  A. the 50% target is 1% under that old high when it is closer than the normal +20% / +30% (but at least +2%)
+#  B. 2 closes above the old high = treated as an all-time high again: normal target / exits
+#  C. after booking at the old high, the rest is sold on 2 closes below EMA 20 (failed at the old high)
+# The stop-loss does not change. At an all-time high all exits stay as they are.
+OLD_HIGH_EXIT = False
+OLD_HIGH_DAYS = 756        # about 3 years of daily candles (less when the stock has less history)
 TARGET, BOOK_FRACTION = 0.20, 0.5
 # Exit rules of each strategy type (entry rules are the same for both)
 RULES = {
@@ -348,6 +356,36 @@ SWITCH_MODE = "daily"   # chosen 4 Nov 2026 (best in both backtest years). Smart
                         # when small caps turn strong, "daily" = follow the index every day
 
 
+def target_for(t, ttype=None):
+    """Target price of a trade: entry + the rule's %, or 1% under the old high when that is closer (rule A)."""
+    normal = round(t["entry"] * (1 + RULES[ttype or t.get("type", "swing")]["target"]), 2)
+    oh = t.get("old_high")
+    if OLD_HIGH_EXIT and oh and oh * 0.99 < normal:
+        t["oh_target"] = True
+        return round(max(oh * 0.99, t["entry"] * 1.02), 2)
+    t["oh_target"] = False
+    return normal
+
+
+def _old_high_rules(t, df, j):
+    """Rules B and C for a trade bought below an old high. Returns a sell (rule C) or None."""
+    oh = t.get("old_high")
+    if not (OLD_HIGH_EXIT and oh):
+        return None
+    c = float(df.c[j])
+    t["above_oh"] = t.get("above_oh", 0) + 1 if c > oh else 0
+    if t["above_oh"] >= 2:                                   # B: broke out above the old high – normal rules again
+        t["old_high"], t["oh_broken"] = None, df.index[j]
+        if not t["booked"]:
+            t["target"] = target_for(t)
+        return None
+    if t["booked"] and t.get("oh_booked") and t["remaining"]:   # C: booked at the old high and turning down
+        t["below20"] = t.get("below20", 0) + 1 if c < float(df.e20[j]) else 0
+        if t["below20"] >= 2:
+            return _sell(t, df.index[j], t["remaining"], c, "Failed at the old high (2 closes below EMA 20)")
+    return None
+
+
 def _apply_switch(t, df, j, mood):
     """Smart Switch during the trade: change the exit rules when the Nifty Smallcap 100 crosses its EMA 50."""
     if not t.get("switch") or mood is None or j < 1 or SWITCH_MODE == "entry":
@@ -363,7 +401,7 @@ def _apply_switch(t, df, j, mood):
         # exit memory of the other mode is not carried over (EMA 10 signal candle, closes below EMA 50)
         t["below50"], t["signal_low"], t["signal_date"] = 0, None, None
         if not t["booked"]:
-            t["target"] = round(t["entry"] * (1 + RULES[want]["target"]), 2)
+            t["target"] = target_for(t, want)
         t.setdefault("switches", []).append(f"{df.index[j]}: → {want}")
 
 
@@ -386,12 +424,17 @@ def manage(t, df, j, mood=None):
     if not t["booked"] and h >= t["target"]:
         booked_today = True
         half = int(t["qty"] * BOOK_FRACTION) or t["qty"]
-        s = _sell(t, day, half, max(o, t["target"]), tgt_txt)
+        s = _sell(t, day, half, max(o, t["target"]), "Old high target (50% booked 1% under the old high)" if t.get("oh_target") else tgt_txt)
         t["booked"] = True
+        t["oh_booked"] = bool(t.get("oh_target") and t.get("old_high"))
         if s:
             done.append(s)
         if t["status"] == "closed":
             return done
+    # old-high rules B and C (only when OLD_HIGH_EXIT is on and the buy was below an old high)
+    s = _old_high_rules(t, df, j)
+    if s:
+        return done + [s]
     # time stop: not moving -> free the money (Swing only)
     ts = rules["time_stop"]
     if ts and not t["booked"] and t["days"] >= ts[0] and c < t["entry"] * (1 + ts[1]):
@@ -635,6 +678,11 @@ def try_entry(st, sym, name, df, j, mode="paper", money=None, mood=None):
          "target": round(entry * (1 + RULES[ttype]["target"]), 2),
          "booked": False, "signal_low": None, "signal_date": None, "exits": [], "pnl": 0.0,
          "status": "open", "mode": mode, "money": round(money, 2), "peak": round(float(df.h[j]), 2), "plan": {k: plan.get(k) for k in ("resistance", "range_pct", "r42", "room", "score", "above_pct")}}
+    if OLD_HIGH_EXIT and j > 0:   # bought below an old high? (highest high of the last ~3 years before today)
+        oh = float(df.h[max(0, j - OLD_HIGH_DAYS):j].max())
+        if oh > t["entry"] * 1.005:
+            t["old_high"] = round(oh, 2)
+            t["target"] = target_for(t)
     sells = []
     if df.l[j] <= t["stop"]:  # fell back to the stop on the same day
         s = _sell(t, df.index[j], t["remaining"], t["stop"], why + " — same day")

@@ -1021,7 +1021,14 @@ def main():
                 tp = strategy.backtest_pyramid(st_, charts, names, syms, mood=mood, max_adds=0)
                 pyr = {"none": strategy.pyramid_summary(tp, d2, capital=cap, pct=pct, rank=st_.get("rank")),
                        "add1": strategy.pyramid_summary(trades, d2, capital=cap, pct=pct, rank=st_.get("rank"))}
-                bt[st_["id"]] = {"entry_test": cmp_, "pyramid_test": pyr, "report": rep, "trades": [{k: t.get(k) for k in ("symbol", "name", "entry_date", "entry", "qty",
+                # old-high exit test (3 Dec 2026, backtest only): rules A + B + C when the buy is below an old high
+                oh_trades = strategy.backtest_with({"OLD_HIGH_EXIT": True}, st_, charts, names, syms, mood=mood)
+                oh_test = {}
+                for v, tv in (("current", trades), ("old_high_abc", oh_trades)):
+                    pv = strategy.portfolio(tv, d2, capital=cap, pct=pct, rank=st_.get("rank"))
+                    oh_test[v] = {k: pv[k] for k in ("return_pct", "trades", "win_rate", "max_drawdown_pct", "skipped")}
+                oh_test["below_old_high"] = sum(1 for t in oh_trades if t.get("entry_date", "") >= d2 and (t.get("old_high") or t.get("oh_broken")))
+                bt[st_["id"]] = {"entry_test": cmp_, "pyramid_test": pyr, "oldhigh_test": oh_test, "report": rep, "trades": [{k: t.get(k) for k in ("symbol", "name", "entry_date", "entry", "qty",
                                  "status", "pnl", "pnl_pct", "hold_days", "closed_on", "exits", "open_pnl", "type", "regime")} for t in keep],
                                  "as_of": today, "stocks": len(syms),
                                  "last2y": strategy.portfolio(trades, d2, capital=cap, pct=pct, rank=st_.get("rank")),
