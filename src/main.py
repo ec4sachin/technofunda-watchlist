@@ -1057,11 +1057,22 @@ def main():
                 print("Robust test of Smart Switch saved")
         except Exception as e:
             report["warnings"].append(f"Robust strategy test failed: {e}")
+    # Paper-trading report card (every run, shown in the Strategy tab): live vs backtest + verdict
+    rc_cards = None
+    try:
+        import report_card
+        rc_cards = report_card.build(strat_cfg, book, storage.load_json("strategy_backtest.json", {}),
+                                     storage.load_json("universe_backtest.json", {}), idx_hist or market.cached(), today)["cards"]
+    except Exception as e:
+        report["warnings"].append(f"Report card failed: {e}")
     # Monthly paper-trading check (first run of each month): live result vs what the backtest expected
     if mode in ("auto", "daily") and str(state.get("last_strategy_check", ""))[:7] != today[:7]:
         try:
             lines = strategy_check(strat_cfg, book, storage.load_json("strategy_backtest.json", {}),
                                    storage.load_json("universe_backtest.json", {}), today)
+            if rc_cards:   # report-card verdicts (3 Dec 2026)
+                icon = {"ready": "🟢", "keep": "🟡", "early": "🟡", "bad": "🔴"}
+                lines = (lines or []) + [f"{icon.get(c['verdict'], '🟡')} {html.escape(c['name'])}: {html.escape(c['why'])}" for c in rc_cards]
             if lines:
                 report["strategy_check"] = lines
             state["last_strategy_check"] = today

@@ -1969,6 +1969,35 @@ function setupRows(list){
       <td class="num ra">${inr2(x.stop)}</td><td class="num ra">${esc(x.risk_pct)}%</td><td class="num ra">${esc(x.qty)}</td><td class="num ra">${inr0(x.amount)}</td><td class="num ra">${esc(x.range_pct)}%</td></tr>`).join("") +
     `</tbody></table></div>`;
 }
+// Paper-trading report card (3 Dec 2026, src/report_card.py): live paper result vs the backtest, and a verdict
+function reportCardHTML(){
+  const R = D.reportcard || {}, cs = R.cards || []; if (!cs.length) return "";
+  const p = v => v == null ? "—" : (v > 0 ? "+" : "") + (+v).toFixed(1) + "%";
+  const n = v => v == null ? "—" : (+v).toFixed(v >= 10 ? 0 : 2);
+  const V = {ready: ["ok", "🟢 Ready for real money"], keep: ["pend", "🟡 Keep testing"], early: ["pend", "🟡 Too early"], bad: ["late", "🔴 Not working"]};
+  const card = c => { const L = c.live || {}, B = c.backtest || {}, [cls, lab] = V[c.verdict] || V.keep;
+    const row = (k, a, b) => `<tr><td>${k}</td><td><b>${a}</b></td><td>${b}</td></tr>`;
+    return `<div class="tk ${cls === "late" ? "late" : cls === "pend" ? "pend" : ""}" style="display:block">
+      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center">
+        <div><b class="n">${esc(c.name)}</b><div class="w">Paper trading since ${esc(L.since || "—")} · ${L.closed} closed · ${L.open} open · ₹${(L.equity || 0).toLocaleString("en-IN")}</div></div>
+        <span class="st ${cls}">${lab}</span></div>
+      <div class="w" style="margin:6px 0">${esc(c.why)}</div>
+      <table style="width:100%;border-collapse:collapse;font:500 12.5px var(--f-mono)">
+        <tr style="text-align:left;color:var(--muted)"><th></th><th>Live (paper)</th><th>Backtest promised</th></tr>
+        ${row("Return", p(L.return_pct) + ` <small>(Smallcap 100 ${p(L.index_pct)})</small>`, B.per_year != null ? p(B.per_year) + " a year" : "—")}
+        ${row("Win rate", L.win_rate == null ? "—" : L.win_rate + "%", B.win_rate == null ? "—" : B.win_rate + "%")}
+        ${row("Avg per trade", p(L.avg_return_pct), p(B.avg_return_pct))}
+        ${row("Avg win / loss", p(L.avg_win_pct) + " / " + p(L.avg_loss_pct), "—")}
+        ${row("Profit factor", n(L.profit_factor), n(B.profit_factor))}
+        ${row("Biggest fall", L.max_drawdown_pct == null ? "—" : "−" + L.max_drawdown_pct + "%", "—")}</table>
+      ${c.unusual_pct != null && L.closed ? `<div class="w" style="margin-top:6px">🎲 How unusual is this start? If the strategy really wins ${B.win_rate}% of trades, ${L.wins} or fewer wins in ${L.closed} trades happens <b>${c.unusual_pct}%</b> of the time${c.unusual_pct < 5 ? " – very rare, something may have changed" : c.unusual_pct < 20 ? " – unlucky but possible" : " – normal"}.</div>` : ""}</div>`; };
+  return `<div class="st-head"><div><h2 style="margin:0">Paper-trading report card</h2>
+      <div class="meta">Live paper result vs what the backtest promised · ${esc(R.as_of || "")} · a fair verdict needs 20+ closed trades</div></div></div>
+    ${cs.map(card).join("")}
+    <p class="src">Profit factor = money won ÷ money lost (above 1 = making money; the backtest's is the target).
+      🟢 Ready = 20+ trades, profit factor 1.3+ and at least 80% of the backtest's, not behind the index. 🔴 Not working = losing and winning 15+ points less often than the backtest.
+      Real orders stay OFF until you decide.</p>`;
+}
 // Does the Overall rank work? (2 Dec 2026, src/rank_check.py): each month the top 20 vs bottom 20 ranked SP stocks
 function rankCheckHTML(){
   const R = D.rankcheck || {}, ps = R.periods || []; if (!ps.length) return "";
@@ -2029,7 +2058,7 @@ function drawStrategies(){
   }).join("");
   const local = LOCAL_ST.length ? `<div class="st-note">📱 ${LOCAL_ST.length} strateg${LOCAL_ST.length > 1 ? "ies were" : "y was"} saved only on this device earlier
       (${LOCAL_ST.map(l => esc(l.name)).join(", ")}). <button class="btn" data-st-migrate>Save to GitHub</button> <button class="btn" data-st-forget>Forget</button></div>` : "";
-  document.getElementById("v-strategy").innerHTML = rankCheckHTML() + `
+  document.getElementById("v-strategy").innerHTML = reportCardHTML() + rankCheckHTML() + `
     <div class="st-head"><div><h2 style="margin:0">Strategies<span class="cnt">${STRAT.length}</span></h2>
       <div class="meta">${on} ON · data of ${esc((D.run || {}).price_date || "—")}</div></div>
       ${f ? "" : `<button class="btn pri" data-st-new>+ Add strategy</button>`}</div>
@@ -2421,6 +2450,15 @@ def _business(sp, dt, snaps):
         return {}
 
 
+def _report_card():
+    try:
+        import storage
+        d = storage.load_json("report_card.json", {})
+        return {"as_of": d.get("as_of"), "cards": d.get("cards") or []}
+    except Exception:
+        return {}
+
+
 def _rank_check():
     """Month-by-month check of the Overall rank (src/rank_check.py), without the long member lists."""
     try:
@@ -2481,6 +2519,7 @@ def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=Non
         "rank": _overall_rank(),
         "action": _action(),
         "rankcheck": _rank_check(),
+        "reportcard": _report_card(),
         "biz": _business(sp, dt, snaps),
         "strat": _strategy_view(strategies, sp, dt),
         "charts": charts,  # None on the live site: the page loads charts/SYMBOL.json instead
