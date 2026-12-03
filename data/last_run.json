@@ -1,53 +1,39 @@
 {
  "added": [],
- "rejected": [],
- "to_dt": [
+ "rejected": [
   [
-   "ANTELOPUS",
-   "Antelopus Selan",
-   "close 814 < 200 EMA 834.52"
+   "PIXTRANS",
+   "Pix Transmission",
+   "7.8/13 · 3-month RS 58 (need above 80)"
   ],
   [
-   "JSIPL",
-   "Jindal Supreme",
-   "close 158.6 < 20 EMA 161.18"
+   "RNFI",
+   "RNFI Services",
+   "8.5/13 · 3-month RS 74 (need above 80)"
   ],
   [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 507.8 < 20 EMA 521.29"
+   "KAMATHOTEL",
+   "Kamat Hotels",
+   "7.8/13 · 3-month RS 54 (need above 80)"
   ]
  ],
- "to_sp": [
+ "to_dt": [
   [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 713.9 > 20 EMA 712.97"
-  ],
-  [
-   "KRYSTAL",
-   "Krystal Integrat",
-   "close 615.65 > 200 EMA 605.03"
-  ],
-  [
-   "MAYURUNIQ",
-   "Mayur Uniquoters",
-   "close 701 > 200 EMA 695.16"
-  ],
-  [
-   "SEAMECLTD",
-   "SEAMEC Ltd",
-   "close 1480.3 > 200 EMA 1478.76"
+   "SHUKRAPHAR",
+   "Shukra Pharma.",
+   "close 83.98 < 20 EMA 85.53"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 196.98 > 20 EMA 195.44"
-  ],
+   "close 191.95 < 20 EMA 195.1"
+  ]
+ ],
+ "to_sp": [
   [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1319.3 > 20 EMA 1313.21"
+   "ANTELOPUS",
+   "Antelopus Selan",
+   "close 844.25 > 200 EMA 834.62"
   ]
  ],
  "removed": [],
@@ -115,7 +101,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 467.15 vs 20 EMA 446.31 → SP"
+   "close 518.65 vs 20 EMA 453.32 → SP"
   ],
   [
    "BPLPHARMA",
@@ -148,14 +134,14 @@
    "close 164.16 vs 20 EMA 143.58 → SP"
   ],
   [
-   "JSIPL",
-   "Jindal Supreme",
-   "close 158.6 vs 20 EMA 161.18 → DT"
-  ],
-  [
    "KANOHAR",
    "Kanohar Elect.",
-   "close 1019.6 vs 20 EMA 1019.09 → SP"
+   "close 1059.3 vs 20 EMA 1022.94 → SP"
+  ],
+  [
+   "KHAZANCHI",
+   "Khazanchi Jewell",
+   "close 713.9 vs 20 EMA 712.97 → SP"
   ],
   [
    "KPL",
@@ -180,12 +166,12 @@
   [
    "RSL",
    "Rajputana Stain.",
-   "close 170.41 vs 20 EMA 164.93 → SP"
+   "close 173.18 vs 20 EMA 165.72 → SP"
   ],
   [
    "SHUKRAPHAR",
    "Shukra Pharma.",
-   "close 104.97 vs 20 EMA 85.69 → SP"
+   "close 83.98 vs 20 EMA 85.53 → DT"
   ],
   [
    "SIMCA",
@@ -193,14 +179,14 @@
    "close 502.95 vs 20 EMA 486.7 → SP"
   ],
   [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 507.8 vs 20 EMA 521.29 → DT"
-  ],
-  [
    "SONA",
    "Sonaselection India",
-   "close 127.44 vs 20 EMA 117.81 → SP"
+   "close 134.39 vs 20 EMA 119.41 → SP"
+  ],
+  [
+   "SWASTIKAIN",
+   "Swastika Infra",
+   "close 191.95 vs 20 EMA 195.1 → DT"
   ],
   [
    "TAALTECH",
@@ -215,7 +201,12 @@
   [
    "TECHNOCRAF",
    "Technocraft Ven.",
-   "close 514 vs 20 EMA 497.58 → SP"
+   "close 553.75 vs 20 EMA 502.93 → SP"
+  ],
+  [
+   "TRANSPEK",
+   "Transpek Industry Ltd",
+   "close 1319.3 vs 20 EMA 1313.21 → SP"
   ],
   [
    "544538",
@@ -275,12 +266,12 @@
   [
    "ESDS",
    "ESDS Software Solution Ltd",
-   "close 1092.9 vs 20 EMA 1175.18"
+   "close 1078.7 vs 20 EMA 1165.97"
   ],
   [
    "FEDDERSHOL",
    "Fedders Holding",
-   "close 54.58 vs 20 EMA 56.32"
+   "close 54.68 vs 20 EMA 56.16"
   ],
   [
    "HEXAGON",
@@ -288,9 +279,9 @@
    "close 60.22 vs 20 EMA 60.53"
   ],
   [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 713.9 vs 20 EMA 712.97"
+   "JSIPL",
+   "Jindal Supreme",
+   "close 158.6 vs 20 EMA 161.18"
   ],
   [
    "MPIMANIPAL",
@@ -303,19 +294,14 @@
    "close 311.35 vs 20 EMA 323.69"
   ],
   [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 196.98 vs 20 EMA 195.44"
+   "SMT",
+   "Sahajanand Medical Technologies Ltd",
+   "close 507.8 vs 20 EMA 521.29"
   ],
   [
    "TEAMTECH",
    "Teamtech Formwork",
    "close 150 vs 20 EMA 156.59"
-  ],
-  [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1319.3 vs 20 EMA 1313.21"
   ],
   [
    "UDAYJEW",
@@ -325,11 +311,11 @@
   [
    "XTRANET",
    "Xtranet Techno.",
-   "close 252.65 vs 20 EMA 262.43"
+   "close 258.3 vs 20 EMA 262.04"
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 0,
+  "TTM Profit > 30%": 13,
   "52W High": 0,
   "Daily Volume Scan": 0,
   "Weekly Volume Scan": 0,
@@ -337,11 +323,11 @@
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 0,
- "already_listed": 0,
+ "email_total": 13,
+ "already_listed": 10,
  "price_date": "02 Dec 2026",
  "monthly_pass": 0,
- "mode": "auto",
+ "mode": "daily",
  "monthly_done": false,
- "run_at": "03 Dec 2026, 04:26 AM IST"
+ "run_at": "03 Dec 2026, 08:52 AM IST"
 }
