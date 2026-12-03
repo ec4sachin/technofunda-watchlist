@@ -1986,12 +1986,17 @@ function reportCardHTML(){
         ${row("Profit factor", n(L.profit_factor), n(B.profit_factor))}
         ${row("Biggest fall", L.max_drawdown_pct == null ? "—" : "−" + L.max_drawdown_pct + "%", "—")}</table>
       ${c.unusual_pct != null && L.closed ? `<div class="w" style="margin-top:6px">🎲 How unusual is this start? If the strategy really wins ${B.win_rate}% of trades, ${L.wins} or fewer wins in ${L.closed} trades happens <b>${c.unusual_pct}%</b> of the time${c.unusual_pct < 5 ? " – very rare, something may have changed" : c.unusual_pct < 20 ? " – unlucky but possible" : " – normal"}.</div>` : ""}</div>`; };
-  return `<div class="st-head"><div><h2 style="margin:0">Paper-trading report card</h2>
-      <div class="meta">Live paper result vs what the backtest promised · ${esc(R.as_of || "")} · a fair verdict needs 20+ closed trades</div></div></div>
+  // closed by default – tap the title bar to open it (3 Dec 2026)
+  const short = c => /growth/i.test(c.name) ? "Growth" : /switch/i.test(c.name) ? "Smart Switch" : c.name.split(" ")[0];
+  const chips = cs.map(c => { const [cls, lab] = V[c.verdict] || V.keep;
+    return `<span class="st ${cls}" style="font-size:11px;padding:2px 8px" title="${esc(c.name)}: ${esc(lab)}">${esc(short(c))} ${lab.split(" ")[0]}</span>`; }).join(" ");
+  return `<details class="explain rcard" style="margin-bottom:16px"><summary>📋 Paper-trading report card <small style="color:var(--muted);font-weight:500">· live paper result vs backtest · tap to open</small>
+      <span style="display:inline-flex;gap:4px;flex-wrap:wrap;margin-left:6px;vertical-align:middle">${chips}</span></summary>
+    <div class="meta" style="margin:0 0 8px">${esc(R.as_of || "")} · a fair verdict needs 20+ closed trades</div>
     ${cs.map(card).join("")}
     <p class="src">Profit factor = money won ÷ money lost (above 1 = making money; the backtest's is the target).
       🟢 Ready = 20+ trades, profit factor 1.3+ and at least 80% of the backtest's, not behind the index. 🔴 Not working = losing and winning 15+ points less often than the backtest.
-      Real orders stay OFF until you decide.</p>`;
+      Real orders stay OFF until you decide.</p></details>`;
 }
 // Does the Overall rank work? (2 Dec 2026, src/rank_check.py): each month the top 20 vs bottom 20 ranked SP stocks
 function rankCheckHTML(){
