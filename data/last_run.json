@@ -2,13 +2,7 @@
  "added": [],
  "rejected": [],
  "to_dt": [],
- "to_sp": [
-  [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 524.15 > 20 EMA 522.51"
-  ]
- ],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -147,6 +141,11 @@
    "close 502.95 vs 20 EMA 486.7 → SP"
   ],
   [
+   "SMT",
+   "Sahajanand Medical Technologies Ltd",
+   "close 524.15 vs 20 EMA 522.51 → SP"
+  ],
+  [
    "SONA",
    "Sonaselection India",
    "close 134.39 vs 20 EMA 119.41 → SP"
@@ -262,11 +261,6 @@
    "close 83.98 vs 20 EMA 85.53"
   ],
   [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 524.15 vs 20 EMA 522.51"
-  ],
-  [
    "SWASTIKAIN",
    "Swastika Infra",
    "close 191.95 vs 20 EMA 194.98"
@@ -302,5 +296,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "03 Dec 2026, 01:26 PM IST"
+ "run_at": "03 Dec 2026, 01:42 PM IST"
 }
