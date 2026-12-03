@@ -134,7 +134,7 @@ def test_daily_gate():
     try:
         import yaml
         cfg = dict(yaml.safe_load(open(os.path.join(HERE, "..", "config", "rules.yaml"))))
-        assert cfg["new_stock_min_rs"] == 0 and cfg["new_stock_min_rs3"] == 80
+        assert cfg["new_stock_min_rs"] == 0 and cfg["new_stock_min_rs3"] == 70
         cfg["new_stock_no_guidance_min_profit_growth"] = 0   # this test checks the RS rule only (no-guidance profit rule has its own test)
         sp, dt, state, rep = {}, {}, {"seen_email_ids": []}, {k: [] for k in ("added", "rejected", "to_dt", "to_sp", "removed",
                                                                               "unchecked", "no_price", "warnings", "first_marked", "new_listing")}
@@ -167,7 +167,7 @@ def test_monthly_and_preview():
     storage.DATA = tempfile.mkdtemp()
     cfg = dict(yaml.safe_load(open(os.path.join(HERE, "..", "config", "rules.yaml"))))
     # 8 Nov 2026: only the 3-month RS is used
-    assert cfg["monthly_min_rs"] == 0 and cfg["monthly_min_rs3"] == 0 and cfg["new_stock_min_rs"] == 0 and cfg["new_stock_min_rs3"] == 80
+    assert cfg["monthly_min_rs"] == 0 and cfg["monthly_min_rs3"] == 0 and cfg["new_stock_min_rs"] == 0 and cfg["new_stock_min_rs3"] == 70
     cfg.update(monthly_min_rs=80)          # both checks tested below
     assert cfg["monthly_rs_lists"] == ["SP"]   # DT not checked (8 Nov 2026)
     cfg["monthly_rs_lists"] = ["SP", "DT"]     # both lists tested here
