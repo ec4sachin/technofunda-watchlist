@@ -8,13 +8,13 @@
   },
   "nse": {
    "days": 1,
-   "rows": 101,
+   "rows": 164,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 75,
    "nse_only_codes": 201,
-   "new": 0
+   "new": 2
   }
  },
  "items": {
@@ -692,6 +692,14 @@
   ],
   "DEEDEV": [
    {
+    "d": "2026-12-03",
+    "t": "DEE Development Engineers Limited has informed the Exchange about Bagging/Receiving of orders/contracts by its Wholly Owned Subsidiary DEE Fabricom India Private Limited its second highest Order in this financial year",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/DDEL_03122026135051_NSEBSESIGNED.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-03"
+   },
+   {
     "d": "2026-11-30",
     "t": "DEE Development Engineers Limited has informed the Exchange about Bagging/Receiving of orders/contracts for supply of Heat Recovery Steam Generator (HRSG) piping worth aggregating USD 3,330,000 (approx. INR 30 Crores)",
     "k": "Order",
@@ -794,6 +802,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/NELCAST_02122026183037_NSEReply02122026.pdf",
     "ex": "NSE",
     "seen": "2026-12-02"
+   }
+  ],
+  "KMEW": [
+   {
+    "d": "2026-12-03",
+    "t": "Knowledge Marine & Engineering Works Limited has informed the Exchange about Receipt of First Motion Order in the Scheme of Amalgamation",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/KMEW_03122026155442_Intimation_First_Motion_Application.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-03"
    }
   ]
  }
