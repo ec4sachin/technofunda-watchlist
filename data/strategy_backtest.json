@@ -6,28 +6,28 @@
     "trades": 181,
     "win_rate": 44.2,
     "max_drawdown_pct": 6.9,
-    "skipped": 48
+    "skipped": 47
    },
    "new": {
     "return_pct": 48.9,
     "trades": 183,
     "win_rate": 43.7,
     "max_drawdown_pct": 6.9,
-    "skipped": 47
+    "skipped": 46
    },
    "gap3": {
-    "return_pct": 41.5,
-    "trades": 180,
-    "win_rate": 43.9,
+    "return_pct": 40.7,
+    "trades": 179,
+    "win_rate": 43.6,
     "max_drawdown_pct": 6.9,
     "skipped": 44
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 40.3,
-    "trades": 158,
-    "win_rate": 43.7,
+    "return_pct": 39.6,
+    "trades": 157,
+    "win_rate": 43.3,
     "max_drawdown_pct": 8.9,
     "skipped": 39,
     "addons": 0,
@@ -40,7 +40,7 @@
     "trades": 183,
     "win_rate": 43.7,
     "max_drawdown_pct": 6.9,
-    "skipped": 47,
+    "skipped": 46,
     "addons": 41,
     "addon_closed": 40,
     "addon_win_rate": 42.5,
@@ -49,12 +49,12 @@
   },
   "report": {
    "trades": 228,
-   "open": 10,
+   "open": 9,
    "wins": 100,
    "losses": 128,
    "win_rate": 43.9,
    "total_pnl": 451947.89,
-   "open_pnl": 66387.65,
+   "open_pnl": 62110.66,
    "avg_win": 10701.75,
    "avg_loss": -4829.9,
    "profit_factor": 1.73,
@@ -1087,22 +1087,6 @@
     "closed_on": null,
     "exits": [],
     "open_pnl": 4871.36,
-    "type": "swing",
-    "regime": ""
-   },
-   {
-    "symbol": "TAURIAN",
-    "name": "Taurian MPS",
-    "entry_date": "2026-11-25",
-    "entry": 737.3,
-    "qty": 135,
-    "status": "open",
-    "pnl": 0.0,
-    "pnl_pct": null,
-    "hold_days": null,
-    "closed_on": null,
-    "exits": [],
-    "open_pnl": 4276.99,
     "type": "swing",
     "regime": ""
    },
@@ -7313,7 +7297,7 @@
    }
   ],
   "as_of": "2026-12-03",
-  "stocks": 203,
+  "stocks": 204,
   "last2y": {
    "start": "2024-12-03",
    "capital": 1000000.0,
@@ -7323,7 +7307,7 @@
    "open_trades": 9,
    "return_pct": 48.9,
    "trades": 183,
-   "skipped": 47,
+   "skipped": 46,
    "wins": 80,
    "pauses": 0,
    "win_rate": 43.7,
@@ -10087,7 +10071,7 @@
    "open_trades": 9,
    "return_pct": 56.4,
    "trades": 112,
-   "skipped": 44,
+   "skipped": 43,
    "wins": 54,
    "pauses": 0,
    "win_rate": 48.2,
@@ -11379,45 +11363,45 @@
  "positional": {
   "entry_test": {
    "old": {
-    "return_pct": 79.4,
+    "return_pct": 79.1,
     "trades": 111,
     "win_rate": 29.7,
     "max_drawdown_pct": 10.2,
-    "skipped": 63
+    "skipped": 62
    },
    "new": {
-    "return_pct": 76.0,
+    "return_pct": 75.6,
     "trades": 113,
     "win_rate": 28.3,
     "max_drawdown_pct": 10.9,
-    "skipped": 60
+    "skipped": 59
    },
    "gap3": {
-    "return_pct": 76.7,
-    "trades": 112,
-    "win_rate": 28.6,
+    "return_pct": 75.8,
+    "trades": 111,
+    "win_rate": 27.9,
     "max_drawdown_pct": 10.9,
     "skipped": 58
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 82.1,
+    "return_pct": 83.2,
     "trades": 96,
     "win_rate": 32.3,
     "max_drawdown_pct": 10.9,
-    "skipped": 50,
+    "skipped": 49,
     "addons": 0,
     "addon_closed": 0,
     "addon_win_rate": null,
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 76.0,
+    "return_pct": 75.6,
     "trades": 113,
     "win_rate": 28.3,
     "max_drawdown_pct": 10.9,
-    "skipped": 60,
+    "skipped": 59,
     "addons": 43,
     "addon_closed": 39,
     "addon_win_rate": 17.9,
@@ -11426,12 +11410,12 @@
   },
   "report": {
    "trades": 168,
-   "open": 20,
+   "open": 19,
    "wins": 40,
    "losses": 128,
    "win_rate": 23.8,
    "total_pnl": 669711.26,
-   "open_pnl": 232909.23,
+   "open_pnl": 228632.24,
    "avg_win": 34677.63,
    "avg_loss": -5604.64,
    "profit_factor": 1.93,
@@ -12190,22 +12174,6 @@
     "closed_on": null,
     "exits": [],
     "open_pnl": 2361.59,
-    "type": "positional",
-    "regime": ""
-   },
-   {
-    "symbol": "TAURIAN",
-    "name": "Taurian MPS",
-    "entry_date": "2026-11-25",
-    "entry": 737.3,
-    "qty": 135,
-    "status": "open",
-    "pnl": 0.0,
-    "pnl_pct": null,
-    "hold_days": null,
-    "closed_on": null,
-    "exits": [],
-    "open_pnl": 4276.99,
     "type": "positional",
     "regime": ""
    },
@@ -17050,17 +17018,17 @@
    }
   ],
   "as_of": "2026-12-03",
-  "stocks": 203,
+  "stocks": 204,
   "last2y": {
    "start": "2024-12-03",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1760295.54,
-   "profit": 760295.54,
+   "final": 1756403.64,
+   "profit": 756403.64,
    "open_trades": 10,
-   "return_pct": 76.0,
+   "return_pct": 75.6,
    "trades": 113,
-   "skipped": 60,
+   "skipped": 59,
    "wins": 32,
    "pauses": 0,
    "win_rate": 28.3,
@@ -17089,7 +17057,7 @@
     "2026-09": 25722.57,
     "2026-10": 65095.0,
     "2026-11": 140681.62,
-    "2026-12": 82919.46
+    "2026-12": 79027.57
    },
    "curve": [
     [
@@ -17186,7 +17154,7 @@
     ],
     [
      "2026-12",
-     1760295.54
+     1756403.65
     ]
    ],
    "first_trade": "2024-12-05",
@@ -17197,19 +17165,9 @@
      "entry_date": "2026-12-01",
      "closed_on": "2026-12-01",
      "open": true,
-     "money": 210298,
-     "pnl": -1345.87,
+     "money": 210870,
+     "pnl": -1349.53,
      "pnl_pct": -0.64
-    },
-    {
-     "name": "Taurian MPS",
-     "symbol": "TAURIAN",
-     "entry_date": "2026-11-25",
-     "closed_on": "2026-12-02",
-     "open": true,
-     "money": 201285,
-     "pnl": 8649.12,
-     "pnl_pct": 4.3
     },
     {
      "name": "Yatharth Hospital & Trauma Care Services Ltd",
@@ -17240,6 +17198,16 @@
      "money": 187091,
      "pnl": 496.89,
      "pnl_pct": 0.27
+    },
+    {
+     "name": "Mega Flex Plast.",
+     "symbol": "MEGAFLEX",
+     "entry_date": "2026-11-27",
+     "closed_on": "2026-12-01",
+     "open": true,
+     "money": 201285,
+     "pnl": 4760.89,
+     "pnl_pct": 2.37
     },
     {
      "name": "Ratnaveer Precision Engineering",
@@ -18944,12 +18912,12 @@
    "start": "2025-12-03",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1560246.72,
-   "profit": 560246.72,
+   "final": 1570388.94,
+   "profit": 570388.94,
    "open_trades": 10,
-   "return_pct": 56.0,
+   "return_pct": 57.0,
    "trades": 60,
-   "skipped": 48,
+   "skipped": 47,
    "wins": 24,
    "pauses": 0,
    "win_rate": 40.0,
@@ -18966,7 +18934,7 @@
     "2026-09": 5255.65,
     "2026-10": 41681.48,
     "2026-11": 153757.42,
-    "2026-12": 41339.6
+    "2026-12": 51481.82
    },
    "curve": [
     [
@@ -19015,7 +18983,7 @@
     ],
     [
      "2026-12",
-     1560246.74
+     1570388.96
     ]
    ],
    "first_trade": "2025-12-03",
@@ -19031,14 +18999,14 @@
      "pnl_pct": -0.64
     },
     {
-     "name": "Taurian MPS",
-     "symbol": "TAURIAN",
-     "entry_date": "2026-11-25",
+     "name": "Indo Count Industries Ltd",
+     "symbol": "ICIL",
+     "entry_date": "2026-11-30",
      "closed_on": "2026-12-02",
      "open": true,
      "money": 182269,
-     "pnl": 7832.0,
-     "pnl_pct": 4.3
+     "pnl": 17974.22,
+     "pnl_pct": 9.86
     },
     {
      "name": "Yatharth Hospital & Trauma Care Services Ltd",
@@ -19697,9 +19665,9 @@
     "max_drawdown_pct": 9.8
    },
    "2026": {
-    "final": 1546687.22,
+    "final": 1543266.16,
     "open_trades": 10,
-    "return_pct": 54.7,
+    "return_pct": 54.3,
     "trades": 57,
     "win_rate": 38.6,
     "max_drawdown_pct": 3.8
@@ -19725,21 +19693,21 @@
     "trades": 149,
     "win_rate": 38.9,
     "max_drawdown_pct": 8.2,
-    "skipped": 53
+    "skipped": 52
    },
    "new": {
     "return_pct": 60.9,
     "trades": 152,
     "win_rate": 37.5,
     "max_drawdown_pct": 8.9,
-    "skipped": 51
+    "skipped": 50
    },
    "gap3": {
-    "return_pct": 60.6,
+    "return_pct": 61.6,
     "trades": 150,
     "win_rate": 38.0,
     "max_drawdown_pct": 8.9,
-    "skipped": 48
+    "skipped": 47
    }
   },
   "pyramid_test": {
@@ -19748,7 +19716,7 @@
     "trades": 129,
     "win_rate": 38.8,
     "max_drawdown_pct": 8.0,
-    "skipped": 45,
+    "skipped": 44,
     "addons": 0,
     "addon_closed": 0,
     "addon_win_rate": null,
@@ -19759,7 +19727,7 @@
     "trades": 152,
     "win_rate": 37.5,
     "max_drawdown_pct": 8.9,
-    "skipped": 51,
+    "skipped": 50,
     "addons": 44,
     "addon_closed": 42,
     "addon_win_rate": 31.0,
@@ -19768,12 +19736,12 @@
   },
   "report": {
    "trades": 203,
-   "open": 14,
+   "open": 13,
    "wins": 73,
    "losses": 130,
    "win_rate": 36.0,
    "total_pnl": 748644.56,
-   "open_pnl": 80256.61,
+   "open_pnl": 75979.62,
    "avg_win": 19531.73,
    "avg_loss": -5209.01,
    "profit_factor": 2.11,
@@ -20706,22 +20674,6 @@
     "closed_on": null,
     "exits": [],
     "open_pnl": 4871.36,
-    "type": "positional",
-    "regime": "Smallcap 100 19,314 above EMA 50 19,215 → Positional exits"
-   },
-   {
-    "symbol": "TAURIAN",
-    "name": "Taurian MPS",
-    "entry_date": "2026-11-25",
-    "entry": 737.3,
-    "qty": 135,
-    "status": "open",
-    "pnl": 0.0,
-    "pnl_pct": null,
-    "hold_days": null,
-    "closed_on": null,
-    "exits": [],
-    "open_pnl": 4276.99,
     "type": "positional",
     "regime": "Smallcap 100 19,314 above EMA 50 19,215 → Positional exits"
    },
@@ -26346,7 +26298,7 @@
    }
   ],
   "as_of": "2026-12-03",
-  "stocks": 203,
+  "stocks": 204,
   "last2y": {
    "start": "2024-12-03",
    "capital": 1000000.0,
@@ -26356,7 +26308,7 @@
    "open_trades": 10,
    "return_pct": 60.9,
    "trades": 152,
-   "skipped": 51,
+   "skipped": 50,
    "wins": 57,
    "pauses": 0,
    "win_rate": 37.5,
@@ -28760,7 +28712,7 @@
    "open_trades": 10,
    "return_pct": 64.3,
    "trades": 86,
-   "skipped": 46,
+   "skipped": 45,
    "wins": 37,
    "pauses": 0,
    "win_rate": 43.0,

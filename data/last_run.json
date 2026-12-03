@@ -1,39 +1,12 @@
 {
  "added": [],
- "rejected": [
-  [
-   "PIXTRANS",
-   "Pix Transmission",
-   "7.8/13 · 3-month RS 58 (need above 80)"
-  ],
-  [
-   "RNFI",
-   "RNFI Services",
-   "8.5/13 · 3-month RS 74 (need above 80)"
-  ],
-  [
-   "KAMATHOTEL",
-   "Kamat Hotels",
-   "7.8/13 · 3-month RS 54 (need above 80)"
-  ]
- ],
- "to_dt": [
-  [
-   "SHUKRAPHAR",
-   "Shukra Pharma.",
-   "close 83.98 < 20 EMA 85.53"
-  ],
-  [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 191.95 < 20 EMA 195.1"
-  ]
- ],
+ "rejected": [],
+ "to_dt": [],
  "to_sp": [
   [
-   "ANTELOPUS",
-   "Antelopus Selan",
-   "close 844.25 > 200 EMA 834.62"
+   "SMT",
+   "Sahajanand Medical Technologies Ltd",
+   "close 524.15 > 20 EMA 522.51"
   ]
  ],
  "removed": [],
@@ -101,7 +74,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 518.65 vs 20 EMA 453.32 → SP"
+   "close 518.65 vs 20 EMA 453.5 → SP"
   ],
   [
    "BPLPHARMA",
@@ -169,11 +142,6 @@
    "close 173.18 vs 20 EMA 165.72 → SP"
   ],
   [
-   "SHUKRAPHAR",
-   "Shukra Pharma.",
-   "close 83.98 vs 20 EMA 85.53 → DT"
-  ],
-  [
    "SIMCA",
    "Simca Advertis.",
    "close 502.95 vs 20 EMA 486.7 → SP"
@@ -182,11 +150,6 @@
    "SONA",
    "Sonaselection India",
    "close 134.39 vs 20 EMA 119.41 → SP"
-  ],
-  [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 191.95 vs 20 EMA 195.1 → DT"
   ],
   [
    "TAALTECH",
@@ -294,9 +257,19 @@
    "close 311.35 vs 20 EMA 323.69"
   ],
   [
+   "SHUKRAPHAR",
+   "Shukra Pharma.",
+   "close 83.98 vs 20 EMA 85.53"
+  ],
+  [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 507.8 vs 20 EMA 521.29"
+   "close 524.15 vs 20 EMA 522.51"
+  ],
+  [
+   "SWASTIKAIN",
+   "Swastika Infra",
+   "close 191.95 vs 20 EMA 194.98"
   ],
   [
    "TEAMTECH",
@@ -315,7 +288,7 @@
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 13,
+  "TTM Profit > 30%": 0,
   "52W High": 0,
   "Daily Volume Scan": 0,
   "Weekly Volume Scan": 0,
@@ -323,11 +296,11 @@
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 13,
- "already_listed": 10,
+ "email_total": 0,
+ "already_listed": 0,
  "price_date": "02 Dec 2026",
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "03 Dec 2026, 08:52 AM IST"
+ "run_at": "03 Dec 2026, 01:26 PM IST"
 }
