@@ -1,117 +1,28 @@
 {
  "added": [],
- "rejected": [],
- "to_dt": [
+ "rejected": [
   [
-   "544810",
-   "Sampark India",
-   "close 130 < 20 EMA 132.08"
-  ],
-  [
-   "544812",
-   "Atharva Poly-Plast",
-   "close 146.65 < 20 EMA 149.23"
-  ],
-  [
-   "BRANDMAN",
-   "Brandman Retail Ltd",
-   "close 140.35 < 20 EMA 146.82"
-  ],
-  [
-   "KRYSTAL",
-   "Krystal Integrat",
-   "close 589.85 < 200 EMA 604.78"
-  ],
-  [
-   "MAYURUNIQ",
-   "Mayur Uniquoters",
-   "close 663.8 < 200 EMA 694.72"
-  ],
-  [
-   "NEOCHEM",
-   "Neochem Bio",
-   "close 95.4 < 200 EMA 96.84"
-  ],
-  [
-   "ROCKINGDCE",
-   "Rockingdeals Cir",
-   "close 196.25 < 200 EMA 210.13"
-  ],
-  [
-   "SEAMECLTD",
-   "SEAMEC Ltd",
-   "close 1445.6 < 200 EMA 1478.33"
-  ],
-  [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 521.35 < 20 EMA 521.56"
-  ],
-  [
-   "SURAKSHA",
-   "Suraksha Diagno.",
-   "close 297.3 < 200 EMA 303.47"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 874.95 < 20 EMA 891.08"
-  ],
-  [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1282.5 < 20 EMA 1309.76"
+   "ASTRAMICRO",
+   "Astra Microwave Products Ltd",
+   "9.8/13 · 3-month RS 75 (need above 80)"
   ]
  ],
- "to_sp": [
-  [
-   "544091",
-   "Qualitek Labs Ltd",
-   "close 481.55 > 200 EMA 468"
-  ],
-  [
-   "544538",
-   "Praruh Tech",
-   "close 135.5 > 20 EMA 133.54"
-  ],
-  [
-   "544773",
-   "Merritronix",
-   "close 395.5 > 20 EMA 395.48"
-  ],
-  [
-   "HEXAGON",
-   "Hexagon Nutri.",
-   "close 62.26 > 20 EMA 60.66"
-  ],
-  [
-   "JSIPL",
-   "Jindal Supreme",
-   "close 167.57 > 20 EMA 162.25"
-  ],
-  [
-   "RAPIDFLEET",
-   "Rapid Fleet",
-   "close 205 > 200 EMA 199.19"
-  ],
-  [
-   "TEAMTECH",
-   "Teamtech Formwork",
-   "close 165 > 20 EMA 157.39"
-  ],
-  [
-   "XTRANET",
-   "Xtranet Techno.",
-   "close 269.85 > 20 EMA 262.78"
-  ]
- ],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
  "no_price": [],
- "warnings": [],
+ "warnings": [
+  "Exchange announcements could not be read today — will try again next run"
+ ],
  "first_marked": [],
  "new_listing": [
+  [
+   "544538",
+   "Praruh Tech",
+   "close 135.5 vs 20 EMA 133.54 → SP"
+  ],
   [
    "544623",
    "Mother Nutri",
@@ -143,14 +54,9 @@
    "close 361.95 vs 20 EMA 312.4 → SP"
   ],
   [
-   "544810",
-   "Sampark India",
-   "close 130 vs 20 EMA 132.08 → DT"
-  ],
-  [
-   "544812",
-   "Atharva Poly-Plast",
-   "close 146.65 vs 20 EMA 149.23 → DT"
+   "544773",
+   "Merritronix",
+   "close 395.5 vs 20 EMA 395.48 → SP"
   ],
   [
    "544844",
@@ -178,11 +84,6 @@
    "close 2475.8 vs 20 EMA 2238.77 → SP"
   ],
   [
-   "BRANDMAN",
-   "Brandman Retail Ltd",
-   "close 140.35 vs 20 EMA 146.82 → DT"
-  ],
-  [
    "DHABRIYA",
    "Dhabriya Poly.",
    "close 495 vs 20 EMA 482.4 → SP"
@@ -201,6 +102,16 @@
    "HALDYNGL",
    "Haldyn Glass",
    "close 160.26 vs 20 EMA 146.73 → SP"
+  ],
+  [
+   "HEXAGON",
+   "Hexagon Nutri.",
+   "close 62.26 vs 20 EMA 60.66 → SP"
+  ],
+  [
+   "JSIPL",
+   "Jindal Supreme",
+   "close 167.57 vs 20 EMA 162.25 → SP"
   ],
   [
    "KANOHAR",
@@ -243,19 +154,9 @@
    "close 488 vs 20 EMA 486.83 → SP"
   ],
   [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 521.35 vs 20 EMA 521.56 → DT"
-  ],
-  [
    "SONA",
    "Sonaselection India",
    "close 137.86 vs 20 EMA 121.18 → SP"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 874.95 vs 20 EMA 891.08 → DT"
   ],
   [
    "TAMBOLIIN",
@@ -263,19 +164,19 @@
    "close 334.8 vs 20 EMA 325.99 → SP"
   ],
   [
+   "TEAMTECH",
+   "Teamtech Formwork",
+   "close 165 vs 20 EMA 157.39 → SP"
+  ],
+  [
    "TECHNOCRAF",
    "Technocraft Ven.",
    "close 551.65 vs 20 EMA 507.57 → SP"
   ],
   [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1282.5 vs 20 EMA 1309.76 → DT"
-  ],
-  [
-   "544538",
-   "Praruh Tech",
-   "close 135.5 vs 20 EMA 133.54"
+   "XTRANET",
+   "Xtranet Techno.",
+   "close 269.85 vs 20 EMA 262.78 → SP"
   ],
   [
    "544551",
@@ -298,14 +199,19 @@
    "close 286 vs 20 EMA 344.79"
   ],
   [
-   "544773",
-   "Merritronix",
-   "close 395.5 vs 20 EMA 395.48"
-  ],
-  [
    "544774",
    "SMR Jewels",
    "close 72.22 vs 20 EMA 84.3"
+  ],
+  [
+   "544810",
+   "Sampark India",
+   "close 130 vs 20 EMA 132.08"
+  ],
+  [
+   "544812",
+   "Atharva Poly-Plast",
+   "close 146.65 vs 20 EMA 149.23"
   ],
   [
    "ACETEC",
@@ -328,6 +234,11 @@
    "close 456.65 vs 20 EMA 501.93"
   ],
   [
+   "BRANDMAN",
+   "Brandman Retail Ltd",
+   "close 140.35 vs 20 EMA 146.82"
+  ],
+  [
    "ESDS",
    "ESDS Software Solution Ltd",
    "close 1101.3 vs 20 EMA 1159.79"
@@ -336,16 +247,6 @@
    "FEDDERSHOL",
    "Fedders Holding",
    "close 53.96 vs 20 EMA 55.95"
-  ],
-  [
-   "HEXAGON",
-   "Hexagon Nutri.",
-   "close 62.26 vs 20 EMA 60.66"
-  ],
-  [
-   "JSIPL",
-   "Jindal Supreme",
-   "close 167.57 vs 20 EMA 162.25"
   ],
   [
    "MPIMANIPAL",
@@ -363,24 +264,29 @@
    "close 83.98 vs 20 EMA 85.53"
   ],
   [
+   "SMT",
+   "Sahajanand Medical Technologies Ltd",
+   "close 521.35 vs 20 EMA 521.56"
+  ],
+  [
    "SWASTIKAIN",
    "Swastika Infra",
    "close 190.09 vs 20 EMA 194.62"
   ],
   [
-   "TEAMTECH",
-   "Teamtech Formwork",
-   "close 165 vs 20 EMA 157.39"
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 874.95 vs 20 EMA 891.08"
+  ],
+  [
+   "TRANSPEK",
+   "Transpek Industry Ltd",
+   "close 1282.5 vs 20 EMA 1309.76"
   ],
   [
    "UDAYJEW",
    "Uday Jewellery",
    "close 202 vs 20 EMA 207.77"
-  ],
-  [
-   "XTRANET",
-   "Xtranet Techno.",
-   "close 269.85 vs 20 EMA 262.78"
   ]
  ],
  "per_alert": {
@@ -398,5 +304,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "03 Dec 2026, 04:12 PM IST"
+ "run_at": "03 Dec 2026, 04:44 PM IST"
 }
