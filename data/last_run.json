@@ -1,12 +1,12 @@
 {
- "added": [],
- "rejected": [
+ "added": [
   [
    "ASTRAMICRO",
    "Astra Microwave Products Ltd",
-   "9.8/13 · 3-month RS 75 (need above 80)"
+   "marks 9.8/13 · 3-month RS 75 (vs 3621 BSE stocks) · Asked by Sacheen"
   ]
  ],
+ "rejected": [],
  "to_dt": [],
  "to_sp": [],
  "removed": [],
@@ -76,7 +76,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 531.55 vs 20 EMA 460.88 → SP"
+   "close 531.55 (too new for any EMA)"
   ],
   [
    "BPLPHARMA",
@@ -266,12 +266,12 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 521.35 vs 20 EMA 521.56"
+   "close 521.35 (too new for any EMA)"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 190.09 vs 20 EMA 194.62"
+   "close 190.09 (too new for any EMA)"
   ],
   [
    "TAALTECH",
@@ -304,5 +304,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "03 Dec 2026, 04:44 PM IST"
+ "run_at": "03 Dec 2026, 05:09 PM IST"
 }
