@@ -1,8 +1,90 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [],
- "to_sp": [],
+ "to_dt": [
+  [
+   "514280",
+   "Sanrhea Tech.",
+   "close 146.5 < 200 EMA 148.19"
+  ],
+  [
+   "544434",
+   "Neetu Yoshi",
+   "close 169.85 < 200 EMA 170.28"
+  ],
+  [
+   "544667",
+   "Dachepalli Pub.",
+   "close 90.05 < 20 EMA 91.24"
+  ],
+  [
+   "544773",
+   "Merritronix",
+   "close 393.75 < 20 EMA 395.4"
+  ],
+  [
+   "FORCAS",
+   "Forcas Studio",
+   "close 171 < 200 EMA 173.12"
+  ],
+  [
+   "KANOHAR",
+   "Kanohar Elect.",
+   "close 1017.9 < 20 EMA 1024.89"
+  ],
+  [
+   "MARUSHIKA",
+   "Marushika Tech.",
+   "close 121.05 < 20 EMA 123.96"
+  ],
+  [
+   "MKJEWELS",
+   "M. K. Sons Fine",
+   "close 160.5 < 20 EMA 162.58"
+  ],
+  [
+   "ORIRAIL",
+   "Oriental Rail Infrastructure Ltd",
+   "close 118.16 < 20 EMA 118.44"
+  ],
+  [
+   "RAPIDFLEET",
+   "Rapid Fleet",
+   "close 194 < 200 EMA 199.13"
+  ],
+  [
+   "SURAKSHA",
+   "Suraksha Diagno.",
+   "close 292.85 < 200 EMA 303.36"
+  ],
+  [
+   "XPROINDIA",
+   "XPRO India Ltd",
+   "close 1145.3 < 200 EMA 1148.83"
+  ],
+  [
+   "XTRANET",
+   "Xtranet Techno.",
+   "close 256.5 < 20 EMA 262.18"
+  ]
+ ],
+ "to_sp": [
+  [
+   "543542",
+   "Kesar India",
+   "close 1200 > 200 EMA 1187.93"
+  ],
+  [
+   "HEXAGON",
+   "Hexagon Nutri.",
+   "close 62.25 > 20 EMA 60.81"
+  ],
+  [
+   "KHAZANCHI",
+   "Khazanchi Jewell",
+   "close 712.65 > 20 EMA 712.54"
+  ]
+ ],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -15,72 +97,72 @@
   [
    "544538",
    "Praruh Tech",
-   "close 135.5 vs 20 EMA 133.54 → SP"
+   "close 140 vs 20 EMA 134.15 → SP"
   ],
   [
    "544623",
    "Mother Nutri",
-   "close 165.15 vs 20 EMA 158.25 → SP"
+   "close 163 vs 20 EMA 158.7 → SP"
   ],
   [
    "544667",
    "Dachepalli Pub.",
-   "close 91.7 vs 20 EMA 91.37 → SP"
+   "close 90.05 vs 20 EMA 91.24 → DT"
   ],
   [
    "544694",
    "Accretion Nutraveda",
-   "close 343.95 vs 20 EMA 332.09 → SP"
+   "close 348 vs 20 EMA 333.6 → SP"
   ],
   [
    "544735",
    "Novus Loyalty",
-   "close 203.05 vs 20 EMA 186.51 → SP"
+   "close 208.5 vs 20 EMA 188.6 → SP"
   ],
   [
    "544740",
    "TIPCO Engineering",
-   "close 466.05 vs 20 EMA 381.6 → SP"
+   "close 477.5 vs 20 EMA 390.73 → SP"
   ],
   [
    "544765",
    "Vegorama Punjabi",
-   "close 361.95 vs 20 EMA 312.4 → SP"
+   "close 347.7 vs 20 EMA 315.77 → SP"
   ],
   [
    "544773",
    "Merritronix",
-   "close 396.5 vs 20 EMA 395.57 → SP"
+   "close 393.75 vs 20 EMA 395.4 → DT"
   ],
   [
    "544844",
    "Poojaa Precision Engg. Ltd",
-   "close 1036.7 vs 20 EMA 966.69 → SP"
+   "close 1043.8 vs 20 EMA 974.03 → SP"
   ],
   [
    "544980",
    "SJP Ultrasonics",
-   "close 95.31 vs 20 EMA 94.93 → SP"
+   "close 96.5 vs 20 EMA 95.08 → SP"
   ],
   [
    "AEROPLANE",
    "A C J K Exports",
-   "close 240.75 vs 20 EMA 234.77 → SP"
+   "close 258.05 vs 20 EMA 237.95 → SP"
   ],
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 531.55 vs 20 EMA 461.03 → SP"
+   "close 538.2 (too new for any EMA)"
   ],
   [
    "BPLPHARMA",
    "Bharat Parenterals Ltd",
-   "close 2568.5 vs 20 EMA 2213.8 → SP"
+   "close 2456.8 vs 20 EMA 2259.55 → SP"
   ],
   [
    "DHABRIYA",
    "Dhabriya Poly.",
-   "close 499.6 vs 20 EMA 481.08 → SP"
+   "close 500.95 vs 20 EMA 484.17 → SP"
   ],
   [
    "DRAGARWQ",
@@ -90,87 +172,87 @@
   [
    "FRONTSP",
    "Frontier Springs",
-   "close 1516.8 vs 20 EMA 1428.83 → SP"
+   "close 1527.6 vs 20 EMA 1446.41 → SP"
   ],
   [
    "HALDYNGL",
    "Haldyn Glass",
-   "close 161.68 vs 20 EMA 145.31 → SP"
+   "close 162.33 vs 20 EMA 148.22 → SP"
   ],
   [
    "JSIPL",
    "Jindal Supreme",
-   "close 166.36 vs 20 EMA 161.68 → SP"
+   "close 165.75 vs 20 EMA 162.58 → SP"
   ],
   [
    "KANOHAR",
    "Kanohar Elect.",
-   "close 1051 vs 20 EMA 1025.63 → SP"
+   "close 1017.9 vs 20 EMA 1024.89 → DT"
   ],
   [
    "KPL",
    "Kwality Pharma",
-   "close 4256.2 vs 20 EMA 4026.03 → SP"
+   "close 4142.4 vs 20 EMA 4037.12 → SP"
   ],
   [
    "MARSONS",
    "Marsons",
-   "close 173.36 vs 20 EMA 152.92 → SP"
+   "close 174.82 vs 20 EMA 155.01 → SP"
   ],
   [
    "MARUSHIKA",
    "Marushika Tech.",
-   "close 127.6 vs 20 EMA 124.27 → SP"
+   "close 121.05 vs 20 EMA 123.96 → DT"
   ],
   [
    "MKJEWELS",
    "M. K. Sons Fine",
-   "close 158.39 (too new for any EMA)"
+   "close 160.5 vs 20 EMA 162.58 → DT"
   ],
   [
    "ORIRAIL",
    "Oriental Rail Infrastructure Ltd",
-   "close 119.5 vs 20 EMA 118.47 → SP"
+   "close 118.16 vs 20 EMA 118.44 → DT"
   ],
   [
    "RSL",
    "Rajputana Stain.",
-   "close 173.18 vs 20 EMA 165.72 → SP"
+   "close 166.93 vs 20 EMA 166.53 → SP"
   ],
   [
    "SIMCA",
    "Simca Advertis.",
-   "close 488 vs 20 EMA 486.83 → SP"
+   "close 490 vs 20 EMA 487.13 → SP"
   ],
   [
    "SONA",
    "Sonaselection India",
-   "close 134.39 vs 20 EMA 119.41 → SP"
+   "close 139.75 vs 20 EMA 122.96 → SP"
   ],
   [
    "TAALTECH",
    "TAAL Tech Ltd",
-   "close 921.9 vs 20 EMA 892.78 → SP"
+   "close 894.6 vs 20 EMA 891.42 → SP"
   ],
   [
    "TAMBOLIIN",
    "Tamboli Industri",
-   "close 345.5 vs 20 EMA 325.06 → SP"
+   "close 326.45 vs 20 EMA 326.03 → SP"
   ],
   [
    "TEAMTECH",
    "Teamtech Formwork",
-   "close 165 vs 20 EMA 157.39 → SP"
+   "close 174.5 vs 20 EMA 159.02 → SP"
   ],
   [
    "TECHNOCRAF",
    "Technocraft Ven.",
-   "close 551.65 vs 20 EMA 507.57 → SP"
+   "close 556.35 vs 20 EMA 512.22 → SP"
   ],
   [
    "XTRANET",
    "Xtranet Techno.",
-   "close 269.85 vs 20 EMA 262.78 → SP"
+   "close 256.5 vs 20 EMA 262.18 → DT"
   ],
   [
    "544551",
@@ -180,22 +262,22 @@
   [
    "544682",
    "GRE Renew",
-   "close 180 vs 20 EMA 205.46"
+   "close 184 vs 20 EMA 203.42"
   ],
   [
    "544746",
    "Safety Controls & Devices Ltd",
-   "close 66.72 vs 20 EMA 70.49"
+   "close 68 vs 20 EMA 70.26"
   ],
   [
    "544755",
    "Recode Studios",
-   "close 286 vs 20 EMA 344.79"
+   "close 298.95 vs 20 EMA 340.42"
   ],
   [
    "544774",
    "SMR Jewels",
-   "close 72.22 vs 20 EMA 84.3"
+   "close 68.61 vs 20 EMA 82.81"
   ],
   [
    "544810",
@@ -205,62 +287,62 @@
   [
    "544812",
    "Atharva Poly-Plast",
-   "close 146.65 vs 20 EMA 149.23"
+   "close 143.75 vs 20 EMA 148.7"
   ],
   [
    "ACETEC",
    "Acetech E-Commerce",
-   "close 126 vs 20 EMA 136.45"
+   "close 134 vs 20 EMA 136.22"
   ],
   [
    "ADISOFT",
    "Adisoft Technol.",
-   "close 267.75 vs 20 EMA 268.98"
+   "close 259.75 vs 20 EMA 268.1"
   ],
   [
    "ANAWIL",
    "Anawil Wire and Engineering Ltd",
-   "close 377.65 vs 20 EMA 394.12"
+   "close 389.45 vs 20 EMA 393.68"
   ],
   [
    "APSISAERO",
    "Apsis Aerocom Ltd",
-   "close 456.65 vs 20 EMA 501.93"
+   "close 479.45 vs 20 EMA 499.79"
   ],
   [
    "BRANDMAN",
    "Brandman Retail Ltd",
-   "close 140.35 vs 20 EMA 146.82"
+   "close 138.95 vs 20 EMA 146.07"
   ],
   [
    "ESDS",
    "ESDS Software Solution Ltd",
-   "close 1101.3 vs 20 EMA 1159.79"
+   "close 1100 vs 20 EMA 1154.09"
   ],
   [
    "FEDDERSHOL",
    "Fedders Holding",
-   "close 53.96 vs 20 EMA 55.95"
+   "close 53.88 vs 20 EMA 55.75"
   ],
   [
    "HEXAGON",
    "Hexagon Nutri.",
-   "close 60.06 vs 20 EMA 60.49"
+   "close 62.25 vs 20 EMA 60.81"
   ],
   [
    "KHAZANCHI",
    "Khazanchi Jewell",
-   "close 708.45 vs 20 EMA 712.5"
+   "close 712.65 vs 20 EMA 712.54"
   ],
   [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
-   "close 306.45 vs 20 EMA 315.2"
+   "close 303.65 vs 20 EMA 313.22"
   ],
   [
    "RAMBHAJO",
    "Advit Jewels",
-   "close 312.3 vs 20 EMA 322.6"
+   "close 309.8 vs 20 EMA 320.63"
   ],
   [
    "SHUKRAPHAR",
@@ -270,22 +352,22 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 521.35 vs 20 EMA 522.39"
+   "close 514.95 (too new for any EMA)"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 190.09 vs 20 EMA 194.51"
+   "close 188.94 (too new for any EMA)"
   ],
   [
    "TRANSPEK",
    "Transpek Industry Ltd",
-   "close 1307.1 vs 20 EMA 1312.63"
+   "close 1276.7 vs 20 EMA 1306.61"
   ],
   [
    "UDAYJEW",
    "Uday Jewellery",
-   "close 201.67 vs 20 EMA 208.38"
+   "close 206.39 vs 20 EMA 207.64"
   ]
  ],
  "per_alert": {
@@ -299,9 +381,9 @@
  },
  "email_total": 0,
  "already_listed": 0,
- "price_date": "03 Dec 2026",
+ "price_date": "04 Dec 2026",
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "04 Dec 2026, 01:42 PM IST"
+ "run_at": "04 Dec 2026, 04:49 PM IST"
 }
