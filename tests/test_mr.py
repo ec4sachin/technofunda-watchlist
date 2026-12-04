@@ -36,3 +36,14 @@ def test_mr_cycle():
 
 if __name__ == "__main__":
     test_mr_cycle(); print("MR OK")
+
+
+def test_delivered_beats_low_guidance():
+    cfg = dict(CFG, monthly_min_revenue_guidance=20)
+    assert main._delivered({"sales_growth_ttm": 24.0}, cfg)
+    assert not main._delivered({"sales_growth_ttm": 15.0}, cfg)
+    assert not main._delivered({}, cfg)
+
+
+if __name__ == "__main__":
+    test_delivered_beats_low_guidance(); print("delivered OK")
