@@ -2,32 +2,32 @@
  "swing": {
   "entry_test": {
    "old": {
-    "return_pct": 52.5,
-    "trades": 179,
-    "win_rate": 42.5,
+    "return_pct": 52.2,
+    "trades": 180,
+    "win_rate": 42.2,
     "max_drawdown_pct": 5.4,
     "skipped": 44
    },
    "new": {
-    "return_pct": 47.5,
-    "trades": 181,
-    "win_rate": 42.0,
+    "return_pct": 47.3,
+    "trades": 182,
+    "win_rate": 41.8,
     "max_drawdown_pct": 5.4,
     "skipped": 43
    },
    "gap3": {
-    "return_pct": 37.5,
-    "trades": 177,
-    "win_rate": 41.2,
+    "return_pct": 37.2,
+    "trades": 178,
+    "win_rate": 41.0,
     "max_drawdown_pct": 5.4,
     "skipped": 41
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 55.5,
-    "trades": 159,
-    "win_rate": 44.0,
+    "return_pct": 55.3,
+    "trades": 160,
+    "win_rate": 43.8,
     "max_drawdown_pct": 7.2,
     "skipped": 36,
     "addons": 0,
@@ -36,9 +36,9 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 47.5,
-    "trades": 181,
-    "win_rate": 42.0,
+    "return_pct": 47.3,
+    "trades": 182,
+    "win_rate": 41.8,
     "max_drawdown_pct": 5.4,
     "skipped": 43,
     "addons": 39,
@@ -49,29 +49,29 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 47.5,
-    "trades": 181,
-    "win_rate": 42.0,
+    "return_pct": 47.3,
+    "trades": 182,
+    "win_rate": 41.8,
     "max_drawdown_pct": 5.4,
     "skipped": 43
    },
    "old_high_abc": {
-    "return_pct": 46.8,
-    "trades": 186,
-    "win_rate": 45.2,
+    "return_pct": 46.6,
+    "trades": 187,
+    "win_rate": 44.9,
     "max_drawdown_pct": 7.9,
     "skipped": 43
    },
-   "below_old_high": 212
+   "below_old_high": 213
   },
   "report": {
    "trades": 223,
-   "open": 11,
+   "open": 12,
    "wins": 95,
    "losses": 128,
    "win_rate": 42.6,
    "total_pnl": 467648.81,
-   "open_pnl": 65299.55,
+   "open_pnl": 64032.7,
    "avg_win": 11437.31,
    "avg_loss": -4835.12,
    "profit_factor": 1.76,
@@ -1008,6 +1008,22 @@
   },
   "trades": [
    {
+    "symbol": "ROTO",
+    "name": "Roto Pumps",
+    "entry_date": "2026-12-03",
+    "entry": 72.52,
+    "qty": 1378,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": -3384.01,
+    "type": "swing",
+    "regime": ""
+   },
+   {
     "symbol": "INFINIUM",
     "name": "Infinium Pharmachem Ltd",
     "entry_date": "2026-12-02",
@@ -1051,7 +1067,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 694.28,
+    "open_pnl": 2517.63,
     "type": "swing",
     "regime": ""
    },
@@ -1131,7 +1147,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 15504.77,
+    "open_pnl": 15798.58,
     "type": "swing",
     "regime": ""
    },
@@ -7201,20 +7217,20 @@
    }
   ],
   "as_of": "2026-12-04",
-  "stocks": 203,
+  "stocks": 205,
   "last2y": {
    "start": "2024-12-04",
    "capital": 1000000.0,
    "pct": 13.0,
-   "final": 1475435.49,
-   "profit": 475435.49,
-   "open_trades": 9,
-   "return_pct": 47.5,
-   "trades": 181,
+   "final": 1472885.1,
+   "profit": 472885.1,
+   "open_trades": 10,
+   "return_pct": 47.3,
+   "trades": 182,
    "skipped": 43,
    "wins": 76,
    "pauses": 0,
-   "win_rate": 42.0,
+   "win_rate": 41.8,
    "max_drawdown_pct": 5.4,
    "months": {
     "2024-12": 2594.39,
@@ -7241,7 +7257,7 @@
     "2026-09": 64948.08,
     "2026-10": 25481.46,
     "2026-11": -19550.87,
-    "2026-12": 99335.08
+    "2026-12": 96784.68
    },
    "curve": [
     [
@@ -7342,30 +7358,50 @@
     ],
     [
      "2026-12",
-     1475435.46
+     1472885.06
     ]
    ],
    "first_trade": "2024-12-04",
    "trades_list": [
+    {
+     "name": "Roto Pumps",
+     "symbol": "ROTO",
+     "entry_date": "2026-12-03",
+     "closed_on": "2026-12-03",
+     "open": true,
+     "money": 192322,
+     "pnl": -6512.58,
+     "pnl_pct": -3.39
+    },
     {
      "name": "Infinium Pharmachem Ltd",
      "symbol": "INFINIUM",
      "entry_date": "2026-12-02",
      "closed_on": "2026-12-02",
      "open": true,
-     "money": 192592,
-     "pnl": -6041.99,
+     "money": 188787,
+     "pnl": -5922.61,
      "pnl_pct": -3.14
     },
     {
      "name": "Astra Microwave Products Ltd",
      "symbol": "ASTRAMICRO",
      "entry_date": "2026-11-30",
-     "closed_on": "2026-12-02",
+     "closed_on": "2026-12-03",
      "open": true,
      "money": 178893,
-     "pnl": 1261.14,
-     "pnl_pct": 0.7
+     "pnl": 4573.19,
+     "pnl_pct": 2.56
+    },
+    {
+     "name": "Ratnaveer Precision Engineering",
+     "symbol": "RATNAVEER",
+     "entry_date": "2026-11-23",
+     "closed_on": "2026-12-03",
+     "open": true,
+     "money": 180357,
+     "pnl": 28539.45,
+     "pnl_pct": 15.82
     },
     {
      "name": "Panache Digilife",
@@ -7396,16 +7432,6 @@
      "money": 178719,
      "pnl": 10647.81,
      "pnl_pct": 5.96
-    },
-    {
-     "name": "Ratnaveer Precision Engineering",
-     "symbol": "RATNAVEER",
-     "entry_date": "2026-11-23",
-     "closed_on": "2026-12-02",
-     "open": true,
-     "money": 180357,
-     "pnl": 28008.7,
-     "pnl_pct": 15.53
     },
     {
      "name": "Lead Reclaim",
@@ -9970,15 +9996,15 @@
    "start": "2025-12-04",
    "capital": 1000000.0,
    "pct": 13.0,
-   "final": 1523613.12,
-   "profit": 523613.12,
-   "open_trades": 9,
-   "return_pct": 52.4,
-   "trades": 109,
+   "final": 1520979.45,
+   "profit": 520979.45,
+   "open_trades": 10,
+   "return_pct": 52.1,
+   "trades": 110,
    "skipped": 42,
    "wins": 50,
    "pauses": 0,
-   "win_rate": 45.9,
+   "win_rate": 45.5,
    "max_drawdown_pct": 1.6,
    "months": {
     "2026-01": -1470.14,
@@ -9992,7 +10018,7 @@
     "2026-09": 67068.84,
     "2026-10": 26313.55,
     "2026-11": -20189.25,
-    "2026-12": 102578.68
+    "2026-12": 99945.01
    },
    "curve": [
     [
@@ -10041,30 +10067,50 @@
     ],
     [
      "2026-12",
-     1523613.16
+     1520979.49
     ]
    ],
    "first_trade": "2025-12-19",
    "trades_list": [
+    {
+     "name": "Roto Pumps",
+     "symbol": "ROTO",
+     "entry_date": "2026-12-03",
+     "closed_on": "2026-12-03",
+     "open": true,
+     "money": 198602,
+     "pnl": -6725.23,
+     "pnl_pct": -3.39
+    },
     {
      "name": "Infinium Pharmachem Ltd",
      "symbol": "INFINIUM",
      "entry_date": "2026-12-02",
      "closed_on": "2026-12-02",
      "open": true,
-     "money": 198881,
-     "pnl": -6239.28,
+     "money": 194951,
+     "pnl": -6116.01,
      "pnl_pct": -3.14
     },
     {
      "name": "Astra Microwave Products Ltd",
      "symbol": "ASTRAMICRO",
      "entry_date": "2026-11-30",
-     "closed_on": "2026-12-02",
+     "closed_on": "2026-12-03",
      "open": true,
      "money": 184734,
-     "pnl": 1302.32,
-     "pnl_pct": 0.7
+     "pnl": 4722.52,
+     "pnl_pct": 2.56
+    },
+    {
+     "name": "Ratnaveer Precision Engineering",
+     "symbol": "RATNAVEER",
+     "entry_date": "2026-11-23",
+     "closed_on": "2026-12-03",
+     "open": true,
+     "money": 186246,
+     "pnl": 29471.36,
+     "pnl_pct": 15.82
     },
     {
      "name": "Panache Digilife",
@@ -10095,16 +10141,6 @@
      "money": 184555,
      "pnl": 10995.49,
      "pnl_pct": 5.96
-    },
-    {
-     "name": "Ratnaveer Precision Engineering",
-     "symbol": "RATNAVEER",
-     "entry_date": "2026-11-23",
-     "closed_on": "2026-12-02",
-     "open": true,
-     "money": 186246,
-     "pnl": 28923.27,
-     "pnl_pct": 15.53
     },
     {
      "name": "Lead Reclaim",
@@ -11213,11 +11249,11 @@
     "max_drawdown_pct": 5.6
    },
    "2026": {
-    "final": 1525856.35,
-    "open_trades": 9,
-    "return_pct": 52.6,
-    "trades": 105,
-    "win_rate": 45.7,
+    "final": 1523218.8,
+    "open_trades": 10,
+    "return_pct": 52.3,
+    "trades": 106,
+    "win_rate": 45.3,
     "max_drawdown_pct": 1.4
    }
   },
@@ -11237,32 +11273,32 @@
  "positional": {
   "entry_test": {
    "old": {
-    "return_pct": 106.1,
-    "trades": 113,
-    "win_rate": 33.6,
+    "return_pct": 105.1,
+    "trades": 114,
+    "win_rate": 32.5,
     "max_drawdown_pct": 7.2,
     "skipped": 59
    },
    "new": {
-    "return_pct": 105.0,
-    "trades": 112,
-    "win_rate": 33.0,
+    "return_pct": 103.9,
+    "trades": 113,
+    "win_rate": 31.9,
     "max_drawdown_pct": 7.1,
     "skipped": 59
    },
    "gap3": {
-    "return_pct": 105.2,
-    "trades": 113,
-    "win_rate": 32.7,
+    "return_pct": 104.5,
+    "trades": 114,
+    "win_rate": 31.6,
     "max_drawdown_pct": 7.1,
     "skipped": 55
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 99.0,
-    "trades": 97,
-    "win_rate": 36.1,
+    "return_pct": 98.4,
+    "trades": 98,
+    "win_rate": 34.7,
     "max_drawdown_pct": 8.0,
     "skipped": 47,
     "addons": 0,
@@ -11271,9 +11307,9 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 105.0,
-    "trades": 112,
-    "win_rate": 33.0,
+    "return_pct": 103.9,
+    "trades": 113,
+    "win_rate": 31.9,
     "max_drawdown_pct": 7.1,
     "skipped": 59,
     "addons": 41,
@@ -11284,29 +11320,29 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 105.0,
-    "trades": 112,
-    "win_rate": 33.0,
+    "return_pct": 103.9,
+    "trades": 113,
+    "win_rate": 31.9,
     "max_drawdown_pct": 7.1,
     "skipped": 59
    },
    "old_high_abc": {
-    "return_pct": 103.1,
-    "trades": 128,
-    "win_rate": 39.1,
+    "return_pct": 102.1,
+    "trades": 129,
+    "win_rate": 38.0,
     "max_drawdown_pct": 9.1,
     "skipped": 54
    },
-   "below_old_high": 178
+   "below_old_high": 179
   },
   "report": {
    "trades": 163,
-   "open": 21,
+   "open": 22,
    "wins": 40,
    "losses": 123,
    "win_rate": 24.5,
    "total_pnl": 719191.58,
-   "open_pnl": 228545.11,
+   "open_pnl": 226018.87,
    "avg_win": 35304.75,
    "avg_loss": -5634.13,
    "profit_factor": 2.04,
@@ -12001,6 +12037,22 @@
   },
   "trades": [
    {
+    "symbol": "ROTO",
+    "name": "Roto Pumps",
+    "entry_date": "2026-12-03",
+    "entry": 72.52,
+    "qty": 1378,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": -3384.01,
+    "type": "positional",
+    "regime": ""
+   },
+   {
     "symbol": "INFINIUM",
     "name": "Infinium Pharmachem Ltd",
     "entry_date": "2026-12-02",
@@ -12044,7 +12096,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 694.28,
+    "open_pnl": 2517.63,
     "type": "positional",
     "regime": ""
    },
@@ -12092,7 +12144,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 15504.77,
+    "open_pnl": 15798.58,
     "type": "positional",
     "regime": ""
    },
@@ -13136,7 +13188,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 762.98,
+    "open_pnl": -1020.96,
     "type": "positional",
     "regime": ""
    },
@@ -14149,7 +14201,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 5318.08,
+    "open_pnl": 5842.63,
     "type": "positional",
     "regime": ""
    },
@@ -16805,20 +16857,20 @@
    }
   ],
   "as_of": "2026-12-04",
-  "stocks": 203,
+  "stocks": 205,
   "last2y": {
    "start": "2024-12-04",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 2049836.12,
-   "profit": 1049836.12,
-   "open_trades": 11,
-   "return_pct": 105.0,
-   "trades": 112,
+   "final": 2039391.43,
+   "profit": 1039391.43,
+   "open_trades": 12,
+   "return_pct": 103.9,
+   "trades": 113,
    "skipped": 59,
-   "wins": 37,
+   "wins": 36,
    "pauses": 0,
-   "win_rate": 33.0,
+   "win_rate": 31.9,
    "max_drawdown_pct": 7.1,
    "months": {
     "2024-12": 15202.97,
@@ -16844,7 +16896,7 @@
     "2026-09": 108834.22,
     "2026-10": 66631.46,
     "2026-11": 171275.97,
-    "2026-12": 183303.08
+    "2026-12": 172858.39
    },
    "curve": [
     [
@@ -16941,20 +16993,40 @@
     ],
     [
      "2026-12",
-     2049836.11
+     2039391.42
     ]
    ],
    "first_trade": "2024-12-05",
    "trades_list": [
+    {
+     "name": "Roto Pumps",
+     "symbol": "ROTO",
+     "entry_date": "2026-12-03",
+     "closed_on": "2026-12-03",
+     "open": true,
+     "money": 245725,
+     "pnl": -8320.99,
+     "pnl_pct": -3.39
+    },
     {
      "name": "Infinium Pharmachem Ltd",
      "symbol": "INFINIUM",
      "entry_date": "2026-12-02",
      "closed_on": "2026-12-02",
      "open": true,
-     "money": 246660,
-     "pnl": -7738.19,
+     "money": 242398,
+     "pnl": -7604.5,
      "pnl_pct": -3.14
+    },
+    {
+     "name": "Ratnaveer Precision Engineering",
+     "symbol": "RATNAVEER",
+     "entry_date": "2026-11-23",
+     "closed_on": "2026-12-03",
+     "open": true,
+     "money": 220659,
+     "pnl": 34916.79,
+     "pnl_pct": 15.82
     },
     {
      "name": "Aptus Pharma",
@@ -16977,6 +17049,16 @@
      "pnl_pct": 1.31
     },
     {
+     "name": "Gandhar Oil Ref.",
+     "symbol": "GANDHAR",
+     "entry_date": "2026-08-17",
+     "closed_on": "2026-12-03",
+     "open": true,
+     "money": 162844,
+     "pnl": -1663.55,
+     "pnl_pct": -1.02
+    },
+    {
      "name": "Mega Flex Plast.",
      "symbol": "MEGAFLEX",
      "entry_date": "2026-11-27",
@@ -16985,16 +17067,6 @@
      "money": 223984,
      "pnl": 4959.93,
      "pnl_pct": 2.21
-    },
-    {
-     "name": "Ratnaveer Precision Engineering",
-     "symbol": "RATNAVEER",
-     "entry_date": "2026-11-23",
-     "closed_on": "2026-12-02",
-     "open": true,
-     "money": 220659,
-     "pnl": 34267.43,
-     "pnl_pct": 15.53
     },
     {
      "name": "Yatharth Hospital & Trauma Care Services Ltd",
@@ -17035,16 +17107,6 @@
      "money": 195435,
      "pnl": 33729.44,
      "pnl_pct": 17.26
-    },
-    {
-     "name": "Gandhar Oil Ref.",
-     "symbol": "GANDHAR",
-     "entry_date": "2026-08-17",
-     "closed_on": "2026-12-02",
-     "open": true,
-     "money": 162844,
-     "pnl": 1243.2,
-     "pnl_pct": 0.76
     },
     {
      "name": "Panache Digilife",
@@ -18689,15 +18751,15 @@
    "start": "2025-12-04",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1682823.2,
-   "profit": 682823.2,
-   "open_trades": 10,
-   "return_pct": 68.3,
-   "trades": 59,
+   "final": 1674857.26,
+   "profit": 674857.26,
+   "open_trades": 11,
+   "return_pct": 67.5,
+   "trades": 60,
    "skipped": 49,
-   "wins": 25,
+   "wins": 24,
    "pauses": 0,
-   "win_rate": 42.4,
+   "win_rate": 40.0,
    "max_drawdown_pct": 3.7,
    "months": {
     "2026-01": -6693.7,
@@ -18711,7 +18773,7 @@
     "2026-09": 100561.69,
     "2026-10": 50363.64,
     "2026-11": 151968.59,
-    "2026-12": 65839.67
+    "2026-12": 57873.72
    },
    "curve": [
     [
@@ -18760,20 +18822,40 @@
     ],
     [
      "2026-12",
-     1682823.19
+     1674857.24
     ]
    ],
    "first_trade": "2025-12-23",
    "trades_list": [
+    {
+     "name": "Roto Pumps",
+     "symbol": "ROTO",
+     "entry_date": "2026-12-03",
+     "closed_on": "2026-12-03",
+     "open": true,
+     "money": 201803,
+     "pnl": -6833.64,
+     "pnl_pct": -3.39
+    },
     {
      "name": "Infinium Pharmachem Ltd",
      "symbol": "INFINIUM",
      "entry_date": "2026-12-02",
      "closed_on": "2026-12-02",
      "open": true,
-     "money": 202485,
-     "pnl": -6352.36,
+     "money": 197952,
+     "pnl": -6210.15,
      "pnl_pct": -3.14
+    },
+    {
+     "name": "Ratnaveer Precision Engineering",
+     "symbol": "RATNAVEER",
+     "entry_date": "2026-11-23",
+     "closed_on": "2026-12-03",
+     "open": true,
+     "money": 192019,
+     "pnl": 30384.93,
+     "pnl_pct": 15.82
     },
     {
      "name": "Aptus Pharma",
@@ -18796,6 +18878,26 @@
      "pnl_pct": 1.31
     },
     {
+     "name": "Gandhar Oil Ref.",
+     "symbol": "GANDHAR",
+     "entry_date": "2026-08-17",
+     "closed_on": "2026-12-03",
+     "open": true,
+     "money": 141077,
+     "pnl": -1441.19,
+     "pnl_pct": -1.02
+    },
+    {
+     "name": "Stove Kraft Ltd",
+     "symbol": "STOVEKRAFT",
+     "entry_date": "2026-06-18",
+     "closed_on": "2026-12-03",
+     "open": true,
+     "money": 128511,
+     "pnl": 7558.66,
+     "pnl_pct": 5.88
+    },
+    {
      "name": "Mega Flex Plast.",
      "symbol": "MEGAFLEX",
      "entry_date": "2026-11-27",
@@ -18804,16 +18906,6 @@
      "money": 194038,
      "pnl": 4296.8,
      "pnl_pct": 2.21
-    },
-    {
-     "name": "Ratnaveer Precision Engineering",
-     "symbol": "RATNAVEER",
-     "entry_date": "2026-11-23",
-     "closed_on": "2026-12-02",
-     "open": true,
-     "money": 192019,
-     "pnl": 29819.86,
-     "pnl_pct": 15.53
     },
     {
      "name": "Yatharth Hospital & Trauma Care Services Ltd",
@@ -18844,26 +18936,6 @@
      "money": 169758,
      "pnl": 29297.95,
      "pnl_pct": 17.26
-    },
-    {
-     "name": "Gandhar Oil Ref.",
-     "symbol": "GANDHAR",
-     "entry_date": "2026-08-17",
-     "closed_on": "2026-12-02",
-     "open": true,
-     "money": 141077,
-     "pnl": 1077.02,
-     "pnl_pct": 0.76
-    },
-    {
-     "name": "Stove Kraft Ltd",
-     "symbol": "STOVEKRAFT",
-     "entry_date": "2026-06-18",
-     "closed_on": "2026-12-02",
-     "open": true,
-     "money": 128511,
-     "pnl": 6880.04,
-     "pnl_pct": 5.35
     },
     {
      "name": "Petro Carbon",
@@ -19432,11 +19504,11 @@
     "max_drawdown_pct": 6.0
    },
    "2026": {
-    "final": 1644629.25,
-    "open_trades": 10,
-    "return_pct": 64.5,
-    "trades": 56,
-    "win_rate": 42.9,
+    "final": 1636846.9,
+    "open_trades": 11,
+    "return_pct": 63.7,
+    "trades": 57,
+    "win_rate": 40.4,
     "max_drawdown_pct": 3.0
    }
   },
@@ -19456,32 +19528,32 @@
  "switch": {
   "entry_test": {
    "old": {
-    "return_pct": 91.4,
-    "trades": 149,
-    "win_rate": 39.6,
+    "return_pct": 90.6,
+    "trades": 150,
+    "win_rate": 39.3,
     "max_drawdown_pct": 5.0,
     "skipped": 51
    },
    "new": {
-    "return_pct": 83.0,
-    "trades": 151,
-    "win_rate": 38.4,
+    "return_pct": 82.2,
+    "trades": 152,
+    "win_rate": 38.2,
     "max_drawdown_pct": 5.0,
     "skipped": 50
    },
    "gap3": {
-    "return_pct": 72.8,
-    "trades": 148,
-    "win_rate": 37.8,
+    "return_pct": 72.5,
+    "trades": 149,
+    "win_rate": 37.6,
     "max_drawdown_pct": 5.0,
     "skipped": 48
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 74.7,
-    "trades": 127,
-    "win_rate": 40.2,
+    "return_pct": 74.0,
+    "trades": 128,
+    "win_rate": 39.8,
     "max_drawdown_pct": 5.1,
     "skipped": 45,
     "addons": 0,
@@ -19490,9 +19562,9 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 83.0,
-    "trades": 151,
-    "win_rate": 38.4,
+    "return_pct": 82.2,
+    "trades": 152,
+    "win_rate": 38.2,
     "max_drawdown_pct": 5.0,
     "skipped": 50,
     "addons": 42,
@@ -19503,29 +19575,29 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 83.0,
-    "trades": 151,
-    "win_rate": 38.4,
+    "return_pct": 82.2,
+    "trades": 152,
+    "win_rate": 38.2,
     "max_drawdown_pct": 5.0,
     "skipped": 50
    },
    "old_high_abc": {
-    "return_pct": 58.4,
-    "trades": 159,
-    "win_rate": 42.1,
+    "return_pct": 58.1,
+    "trades": 160,
+    "win_rate": 41.9,
     "max_drawdown_pct": 7.3,
     "skipped": 47
    },
-   "below_old_high": 193
+   "below_old_high": 194
   },
   "report": {
    "trades": 198,
-   "open": 15,
+   "open": 16,
    "wins": 69,
    "losses": 129,
    "win_rate": 34.8,
    "total_pnl": 775826.77,
-   "open_pnl": 65795.11,
+   "open_pnl": 64528.26,
    "avg_win": 20979.21,
    "avg_loss": -5207.28,
    "profit_factor": 2.15,
@@ -20361,6 +20433,22 @@
   },
   "trades": [
    {
+    "symbol": "ROTO",
+    "name": "Roto Pumps",
+    "entry_date": "2026-12-03",
+    "entry": 72.52,
+    "qty": 1378,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": -3384.01,
+    "type": "positional",
+    "regime": "Smallcap 100 19,732 above EMA 50 19,289 → Positional exits"
+   },
+   {
     "symbol": "INFINIUM",
     "name": "Infinium Pharmachem Ltd",
     "entry_date": "2026-12-02",
@@ -20404,7 +20492,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 694.28,
+    "open_pnl": 2517.63,
     "type": "positional",
     "regime": "Smallcap 100 19,481 above EMA 50 19,232 → Positional exits"
    },
@@ -20484,7 +20572,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 15504.77,
+    "open_pnl": 15798.58,
     "type": "positional",
     "regime": "Smallcap 100 19,444 above EMA 50 19,210 → Positional exits"
    },
@@ -25977,20 +26065,20 @@
    }
   ],
   "as_of": "2026-12-04",
-  "stocks": 203,
+  "stocks": 205,
   "last2y": {
    "start": "2024-12-04",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1829913.15,
-   "profit": 829913.15,
-   "open_trades": 10,
-   "return_pct": 83.0,
-   "trades": 151,
+   "final": 1822477.21,
+   "profit": 822477.21,
+   "open_trades": 11,
+   "return_pct": 82.2,
+   "trades": 152,
    "skipped": 50,
    "wins": 58,
    "pauses": 0,
-   "win_rate": 38.4,
+   "win_rate": 38.2,
    "max_drawdown_pct": 5.0,
    "months": {
     "2024-12": 23585.74,
@@ -26016,7 +26104,7 @@
     "2026-09": 337035.76,
     "2026-10": 82637.09,
     "2026-11": -47952.34,
-    "2026-12": 111244.44
+    "2026-12": 103808.49
    },
    "curve": [
     [
@@ -26113,11 +26201,21 @@
     ],
     [
      "2026-12",
-     1829913.19
+     1822477.24
     ]
    ],
    "first_trade": "2024-12-04",
    "trades_list": [
+    {
+     "name": "Roto Pumps",
+     "symbol": "ROTO",
+     "entry_date": "2026-12-03",
+     "closed_on": "2026-12-03",
+     "open": true,
+     "money": 219590,
+     "pnl": -7435.95,
+     "pnl_pct": -3.39
+    },
     {
      "name": "Infinium Pharmachem Ltd",
      "symbol": "INFINIUM",
@@ -28371,15 +28469,15 @@
    "start": "2025-12-04",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1794626.05,
-   "profit": 794626.05,
-   "open_trades": 10,
-   "return_pct": 79.5,
-   "trades": 86,
+   "final": 1787333.49,
+   "profit": 787333.49,
+   "open_trades": 11,
+   "return_pct": 78.7,
+   "trades": 87,
    "skipped": 45,
    "wins": 37,
    "pauses": 0,
-   "win_rate": 43.0,
+   "win_rate": 42.5,
    "max_drawdown_pct": 2.7,
    "months": {
     "2026-01": -13267.83,
@@ -28392,7 +28490,7 @@
     "2026-09": 330536.54,
     "2026-10": 81043.57,
     "2026-11": -47027.65,
-    "2026-12": 109099.26
+    "2026-12": 101806.7
    },
    "curve": [
     [
@@ -28437,11 +28535,21 @@
     ],
     [
      "2026-12",
-     1794626.09
+     1787333.53
     ]
    ],
    "first_trade": "2025-12-19",
    "trades_list": [
+    {
+     "name": "Roto Pumps",
+     "symbol": "ROTO",
+     "entry_date": "2026-12-03",
+     "closed_on": "2026-12-03",
+     "open": true,
+     "money": 215355,
+     "pnl": -7292.56,
+     "pnl_pct": -3.39
+    },
     {
      "name": "Infinium Pharmachem Ltd",
      "symbol": "INFINIUM",
@@ -29379,11 +29487,11 @@
     "max_drawdown_pct": 5.3
    },
    "2026": {
-    "final": 1818757.0,
-    "open_trades": 10,
-    "return_pct": 81.9,
-    "trades": 82,
-    "win_rate": 43.9,
+    "final": 1811366.39,
+    "open_trades": 11,
+    "return_pct": 81.1,
+    "trades": 83,
+    "win_rate": 43.4,
     "max_drawdown_pct": 2.7
    }
   },

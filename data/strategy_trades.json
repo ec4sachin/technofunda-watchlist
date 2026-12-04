@@ -375,8 +375,8 @@
      "volume": 0.63
     }
    },
-   "ltp": 860.65,
-   "ltp_date": "2026-12-02",
+   "ltp": 868.55,
+   "ltp_date": "2026-12-03",
    "below50": 0,
    "switches": [
     "2026-11-06: → positional",
@@ -1153,8 +1153,8 @@
    },
    "add": 1,
    "base_id": "growth_switch-GCSL-2026-11-05",
-   "ltp": 860.65,
-   "ltp_date": "2026-12-02"
+   "ltp": 868.55,
+   "ltp_date": "2026-12-03"
   },
   {
    "id": "growth_switch-AGARWALEYE-2026-11-23",
@@ -1940,8 +1940,8 @@
     },
     "above_pct": 1.0
    },
-   "ltp": 70.5,
-   "ltp_date": "2026-12-02"
+   "ltp": 70.35,
+   "ltp_date": "2026-12-03"
   },
   {
    "id": "switch-ROTO-2026-12-03",
@@ -1984,8 +1984,8 @@
     },
     "above_pct": 1.0
    },
-   "ltp": 70.5,
-   "ltp_date": "2026-12-02"
+   "ltp": 70.35,
+   "ltp_date": "2026-12-03"
   }
  ],
  "closed": [
@@ -3677,7 +3677,9 @@
    "MKJEWELS": "2026-12-02",
    "TPLPLASTEH": "2026-12-02",
    "SURAKSHA": "2026-12-02",
-   "TAALTECH": "2026-12-02"
+   "TAALTECH": "2026-12-02",
+   "531279": "2026-12-03",
+   "XTRANET": "2026-12-03"
   },
   "positional": {
    "SAAKSHI": "2026-12-02",
@@ -3884,7 +3886,9 @@
    "MKJEWELS": "2026-12-02",
    "TPLPLASTEH": "2026-12-02",
    "SURAKSHA": "2026-12-02",
-   "TAALTECH": "2026-12-02"
+   "TAALTECH": "2026-12-02",
+   "531279": "2026-12-03",
+   "XTRANET": "2026-12-03"
   },
   "switch": {
    "SAAKSHI": "2026-12-02",
@@ -4091,7 +4095,9 @@
    "MKJEWELS": "2026-12-02",
    "TPLPLASTEH": "2026-12-02",
    "SURAKSHA": "2026-12-02",
-   "TAALTECH": "2026-12-02"
+   "TAALTECH": "2026-12-02",
+   "531279": "2026-12-03",
+   "XTRANET": "2026-12-03"
   },
   "growth_switch": {
    "540718": "2026-12-03",
@@ -4996,31 +5002,6 @@
  "setups": {
   "swing": [
    {
-    "symbol": "ROTO",
-    "name": "Roto Pumps",
-    "add": false,
-    "buy_above": 72.52,
-    "max_open": 75.39,
-    "gap_pct": 5.0,
-    "stop": 68.17,
-    "qty": 1780,
-    "amount": 129085.6,
-    "range_pct": 5.7,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-02",
-    "score": {
-     "tight": 5.74,
-     "strength": 26.59,
-     "near_high": 12.72,
-     "trend": 6.83,
-     "low_risk": 6.0,
-     "volume": 2.69
-    },
-    "turnover": 143039370,
-    "sunrise": 6.2,
-    "overall": 80.2
-   },
-   {
     "symbol": "KSHINTL",
     "name": "KSH Internationa",
     "add": false,
@@ -5094,6 +5075,31 @@
     "turnover": 1270724,
     "sunrise": 5.2,
     "overall": 75.2
+   },
+   {
+    "symbol": "ENTERO",
+    "name": "Entero Healthcar",
+    "add": false,
+    "buy_above": 1892.74,
+    "max_open": 1967.7,
+    "gap_pct": 5.0,
+    "stop": 1779.18,
+    "qty": 68,
+    "amount": 128706.32,
+    "range_pct": 5.6,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-03",
+    "score": {
+     "tight": 5.64,
+     "strength": 56.2,
+     "near_high": 15.79,
+     "trend": 2.58,
+     "low_risk": 6.0,
+     "volume": 1.25
+    },
+    "turnover": 567359754,
+    "sunrise": 5.9,
+    "overall": 74.7
    },
    {
     "symbol": "PROV",
@@ -5248,6 +5254,31 @@
     "overall": 75.2
    },
    {
+    "symbol": "ENTERO",
+    "name": "Entero Healthcar",
+    "add": false,
+    "buy_above": 1892.74,
+    "max_open": 1967.7,
+    "gap_pct": 5.0,
+    "stop": 1779.18,
+    "qty": 64,
+    "amount": 121135.36,
+    "range_pct": 5.6,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-03",
+    "score": {
+     "tight": 5.64,
+     "strength": 56.2,
+     "near_high": 15.79,
+     "trend": 2.58,
+     "low_risk": 6.0,
+     "volume": 1.25
+    },
+    "turnover": 567359754,
+    "sunrise": 5.9,
+    "overall": 74.7
+   },
+   {
     "symbol": "PROV",
     "name": "Proventus Agro.",
     "add": false,
@@ -5400,6 +5431,31 @@
     "overall": 75.2
    },
    {
+    "symbol": "ENTERO",
+    "name": "Entero Healthcar",
+    "add": false,
+    "buy_above": 1892.74,
+    "max_open": 1967.7,
+    "gap_pct": 5.0,
+    "stop": 1779.18,
+    "qty": 64,
+    "amount": 121135.36,
+    "range_pct": 5.6,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-03",
+    "score": {
+     "tight": 5.64,
+     "strength": 56.2,
+     "near_high": 15.79,
+     "trend": 2.58,
+     "low_risk": 6.0,
+     "volume": 1.25
+    },
+    "turnover": 567359754,
+    "sunrise": 5.9,
+    "overall": 74.7
+   },
+   {
     "symbol": "PROV",
     "name": "Proventus Agro.",
     "add": false,
@@ -5500,6 +5556,31 @@
     "turnover": 300804537,
     "sunrise": 10.0,
     "overall": 79.0
+   },
+   {
+    "symbol": "ENTERO",
+    "name": "Entero Healthcar",
+    "add": false,
+    "buy_above": 1883.37,
+    "max_open": 1930.22,
+    "gap_pct": 3.0,
+    "stop": 1770.37,
+    "qty": 41,
+    "amount": 77218.17,
+    "range_pct": 5.6,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-03",
+    "score": {
+     "tight": 5.64,
+     "strength": 56.2,
+     "near_high": 15.79,
+     "trend": 2.58,
+     "low_risk": 6.0,
+     "volume": 1.25
+    },
+    "turnover": 567359754,
+    "sunrise": 5.9,
+    "overall": 74.7
    },
    {
     "symbol": "544504",
@@ -5677,6 +5758,31 @@
     "overall": null
    },
    {
+    "symbol": "BALUFORGE",
+    "name": "Balu Forge",
+    "add": false,
+    "buy_above": 542.7,
+    "max_open": 556.2,
+    "gap_pct": 3.0,
+    "stop": 510.14,
+    "qty": 145,
+    "amount": 78691.5,
+    "range_pct": 4.7,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-03",
+    "score": {
+     "tight": 4.75,
+     "strength": 12.25,
+     "near_high": 21.71,
+     "trend": 2.93,
+     "low_risk": 6.0,
+     "volume": 0.76
+    },
+    "turnover": 471444719,
+    "sunrise": null,
+    "overall": null
+   },
+   {
     "symbol": "BANCOINDIA",
     "name": "Banco Products",
     "add": false,
@@ -5802,6 +5908,31 @@
     "overall": null
    },
    {
+    "symbol": "RKFORGE",
+    "name": "Ramkrishna Forg.",
+    "add": false,
+    "buy_above": 826.51,
+    "max_open": 847.07,
+    "gap_pct": 3.0,
+    "stop": 776.92,
+    "qty": 95,
+    "amount": 78518.45,
+    "range_pct": 5.5,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-03",
+    "score": {
+     "tight": 5.53,
+     "strength": 43.72,
+     "near_high": 0.57,
+     "trend": 12.21,
+     "low_risk": 6.0,
+     "volume": 0.75
+    },
+    "turnover": 746913743,
+    "sunrise": null,
+    "overall": null
+   },
+   {
     "symbol": "TI",
     "name": "Tilaknagar Inds.",
     "add": false,
@@ -5813,16 +5944,16 @@
     "amount": 78352.26,
     "range_pct": 5.3,
     "risk_pct": 6.0,
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "score": {
-     "tight": 5.33,
-     "strength": 24.85,
-     "near_high": 10.81,
-     "trend": 3.04,
+     "tight": 5.29,
+     "strength": 27.8,
+     "near_high": 10.14,
+     "trend": 3.66,
      "low_risk": 6.0,
-     "volume": 0.81
+     "volume": 0.79
     },
-    "turnover": 364802724,
+    "turnover": 356636074,
     "sunrise": null,
     "overall": null
    }
@@ -5906,18 +6037,18 @@
   },
   "positional": {
    "peak": 1077484.39,
-   "equity": 1077484.39,
+   "equity": 1077232.84,
    "fall_pct": 0.0
   },
   "switch": {
    "peak": 1077484.39,
-   "equity": 1077484.39,
+   "equity": 1077232.84,
    "fall_pct": 0.0
   },
   "growth_switch": {
    "peak": 1034509.7,
-   "equity": 1028316.38,
-   "fall_pct": 0.6
+   "equity": 1029469.78,
+   "fall_pct": 0.5
   }
  }
 }
