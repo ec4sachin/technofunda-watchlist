@@ -435,7 +435,6 @@ main.wide{max-width:max(1080px,80vw)}
   <section id="v-strategy" hidden></section>
   <section id="v-sector" hidden></section>
   <section id="v-tasks" hidden></section>
-  <section id="v-mr" hidden></section>
 
   <section class="viewer" id="panel" hidden aria-label="Stock chart and details">
     <div class="list" id="p-row"></div>
@@ -829,7 +828,7 @@ function stockRow(r, list){
   const pct = mk == null ? 0 : Math.min(100, mk / FULL * 100);
   return `<article class="row ${list === "DT" ? "dt" : ""}">
     <div><div class="nmline"><button class="nm linkish" data-open="${esc(r.symbol)}" data-tab="chart">${esc(r.name || r.symbol)}</button><span class="px">${c ? fmtINR(c) : "—"}</span>${rankChip(r)}</div>
-      <div class="meta">${codesHTML(r)}${tgtChip(r)}</div></div>
+      <div class="meta">${codesHTML(r)}${tgtChip(r)}</div>${list === "MR" ? mrWhy(r) : ""}</div>
     ${catBox(r)}
     <div class="mk"${r.last_fund_check ? ` title="Marks checked ${esc(r.last_fund_check)}"` : ""}><div class="top"><span>Marks</span><b>${mk == null ? "not marked" : mk + "/" + FULL}</b></div>
       <div class="bar ${mk != null && mk < PASS ? "low" : ""}" role="img" aria-label="${mk == null ? "No marks yet" : mk + " of " + FULL + " marks, pass mark " + PASS}"><i style="width:${pct}%"></i><u style="left:${PASS / FULL * 100}%"></u></div></div>
@@ -839,6 +838,8 @@ function stockRow(r, list){
   </article>`;
 }
 
+// MR list (4 Dec 2026): same card as SP / DT, plus why and when it was removed
+const mrWhy = r => `<div class="mrwhy" style="margin-top:6px;font-size:13px;line-height:1.4;color:var(--down)"><b>Removed ${esc(r.mr_date || "—")}${r.mr_checked && r.mr_checked !== r.mr_date ? ` · checked again ${esc(r.mr_checked)}` : ""}:</b> ${esc(r.mr_reason || "")}</div>`;
 let view = "sp";
 // The stocks of a list in the same order as on screen (search + sort), also used by Prev / Next
 function listRows(key){
@@ -852,10 +853,10 @@ function listRows(key){
   return rows;
 }
 function drawList(){
-  const key = view === "dt" ? "DT" : "SP", q = document.getElementById("q").value.trim().toLowerCase();
+  const key = view === "dt" ? "DT" : view === "mr" ? "MR" : "SP", q = document.getElementById("q").value.trim().toLowerCase();
   const rows = listRows(key);
   document.getElementById("list").innerHTML = rows.length ? rows.map(r => stockRow(r, key)).join("")
-    : `<div class="empty">${q ? "No stock matches “" + esc(q) + "”." : key === "DT" ? "No stock is below its 200 EMA right now." : "SP is empty. Stocks that pass your marks will appear here after the next run."}</div>`;
+    : `<div class="empty">${q ? "No stock matches “" + esc(q) + "”." : key === "DT" ? "No stock is below its 200 EMA right now." : key === "MR" ? "No stocks in MR. Stocks that fail a monthly review will be kept here." : "SP is empty. Stocks that pass your marks will appear here after the next run."}</div>`;
 }
 
 function evBlock(title, pill, cls, items){
@@ -2115,23 +2116,6 @@ async function migrateLocal(){
   showToast("✅ Saved to GitHub."); laterRefreshStrat(); drawStrategies();
 }
 
-// ---------------------------------------------------------------- MR list (Monthly Removed, 4 Dec 2026)
-// Stocks that failed a monthly review are kept here with the reason; every monthly review checks them again with the
-// same rules and moves the ones that pass back to SP (price above the 200 EMA) or DT.
-function drawMR(){
-  const el = document.getElementById("v-mr"), M = (D.MR || []).slice();
-  M.sort((a, b) => (marksOf(b) ?? -1) - (marksOf(a) ?? -1));
-  el.innerHTML = `<div class="st-head"><div><h2 style="margin:0">MR · Monthly Removed<span class="cnt">${M.length}</span></h2>
-      <div class="meta">Stocks that failed a monthly review – kept, not thrown away. Every monthly review (1st of the month) checks them
-        again with the same rules: if they pass, they go back to SP (price above the 200 EMA) or DT.</div></div></div>
-    ${M.map(r => { const mk = marksOf(r);
-      return `<div class="row" style="grid-template-columns:minmax(0,1.2fr) minmax(0,2.4fr)">
-        <div class="nm"><b>${esc(r.name || r.symbol)}</b> <a class="codes" href="${esc(r.screener)}" target="_blank" rel="noopener">${esc(r.nse || r.bse || r.symbol)} ↗</a>
-          <div class="w" style="margin-top:4px">Marks <b>${mk == null ? "—" : mk.toFixed(1) + " / " + FULL}</b> · removed ${esc(r.mr_date || "—")}${r.mr_checked && r.mr_checked !== r.mr_date ? ` · last checked ${esc(r.mr_checked)}` : ""}</div>
-          <div class="w" style="color:var(--down);margin-top:4px">${esc(r.mr_reason || "")}</div></div>
-        ${catBox(r)}</div>`; }).join("") || `<div class="empty">No stocks in MR. Stocks that fail a monthly review will be kept here.</div>`}`;
-}
-
 // ---------------------------------------------------------------- Tasks tab (1 Dec 2026)
 // Every job that keeps your data up to date. The robot saves when each job was last done (src/tasks.py); this page
 // also asks GitHub live for the latest robot runs and data commits, and works out the status against the clock.
@@ -2266,19 +2250,17 @@ function show(v){
   if (cur) { if (chartObj) { chartObj.remove(); chartObj = null; } cur = null; document.getElementById("panel").hidden = true;
     document.getElementById("strip").hidden = false; document.querySelector("main").classList.remove("wide"); document.body.classList.remove("viewing"); }
   document.querySelectorAll(".tabs .tab").forEach(t => t.setAttribute("aria-selected", t.dataset.v === v));
-  document.getElementById("v-list").hidden = !(v === "sp" || v === "dt");
+  document.getElementById("v-list").hidden = !(v === "sp" || v === "dt" || v === "mr");
   document.getElementById("v-today").hidden = v !== "today";
   document.getElementById("v-history").hidden = v !== "history";
   document.getElementById("v-alerts").hidden = v !== "alerts";
   document.getElementById("v-strategy").hidden = v !== "strategy";
   document.getElementById("v-sector").hidden = v !== "sector";
   document.getElementById("v-tasks").hidden = v !== "tasks";
-  document.getElementById("v-mr").hidden = v !== "mr";
-  if (v === "mr") drawMR();
   // the 4 count boxes (SP / DT / changes / average marks) only on the SP, DT and Sector Rotation tabs (2 Dec 2026)
   document.getElementById("strip").hidden = !["sp", "dt", "sector"].includes(v);
   if (v === "tasks") drawTasks();
-  if (v === "sp" || v === "dt") drawList();
+  if (v === "sp" || v === "dt" || v === "mr") drawList();
   if (v === "strategy") drawStrategies();
   if (v === "sector") drawSectors();
 }
