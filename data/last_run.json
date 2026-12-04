@@ -1,90 +1,8 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [
-  [
-   "514280",
-   "Sanrhea Tech.",
-   "close 146.5 < 200 EMA 148.19"
-  ],
-  [
-   "544434",
-   "Neetu Yoshi",
-   "close 169.85 < 200 EMA 170.28"
-  ],
-  [
-   "544667",
-   "Dachepalli Pub.",
-   "close 90.05 < 20 EMA 91.24"
-  ],
-  [
-   "544773",
-   "Merritronix",
-   "close 393.75 < 20 EMA 395.4"
-  ],
-  [
-   "FORCAS",
-   "Forcas Studio",
-   "close 171 < 200 EMA 173.12"
-  ],
-  [
-   "KANOHAR",
-   "Kanohar Elect.",
-   "close 1017.9 < 20 EMA 1024.89"
-  ],
-  [
-   "MARUSHIKA",
-   "Marushika Tech.",
-   "close 121.05 < 20 EMA 123.96"
-  ],
-  [
-   "MKJEWELS",
-   "M. K. Sons Fine",
-   "close 160.5 < 20 EMA 162.58"
-  ],
-  [
-   "ORIRAIL",
-   "Oriental Rail Infrastructure Ltd",
-   "close 118.16 < 20 EMA 118.44"
-  ],
-  [
-   "RAPIDFLEET",
-   "Rapid Fleet",
-   "close 194 < 200 EMA 199.13"
-  ],
-  [
-   "SURAKSHA",
-   "Suraksha Diagno.",
-   "close 292.85 < 200 EMA 303.36"
-  ],
-  [
-   "XPROINDIA",
-   "XPRO India Ltd",
-   "close 1145.3 < 200 EMA 1148.83"
-  ],
-  [
-   "XTRANET",
-   "Xtranet Techno.",
-   "close 256.5 < 20 EMA 262.18"
-  ]
- ],
- "to_sp": [
-  [
-   "543542",
-   "Kesar India",
-   "close 1200 > 200 EMA 1187.93"
-  ],
-  [
-   "HEXAGON",
-   "Hexagon Nutri.",
-   "close 62.25 > 20 EMA 60.81"
-  ],
-  [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 712.65 > 20 EMA 712.54"
-  ]
- ],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -102,42 +20,32 @@
   [
    "544623",
    "Mother Nutri",
-   "close 163 vs 20 EMA 158.7 → SP"
-  ],
-  [
-   "544667",
-   "Dachepalli Pub.",
-   "close 90.05 vs 20 EMA 91.24 → DT"
+   "close 165.55 vs 20 EMA 158.94 → SP"
   ],
   [
    "544694",
    "Accretion Nutraveda",
-   "close 348 vs 20 EMA 333.6 → SP"
+   "close 347.25 vs 20 EMA 333.53 → SP"
   ],
   [
    "544735",
    "Novus Loyalty",
-   "close 208.5 vs 20 EMA 188.6 → SP"
+   "close 207.75 vs 20 EMA 188.53 → SP"
   ],
   [
    "544740",
    "TIPCO Engineering",
-   "close 477.5 vs 20 EMA 390.73 → SP"
+   "close 474.5 vs 20 EMA 390.45 → SP"
   ],
   [
    "544765",
    "Vegorama Punjabi",
-   "close 347.7 vs 20 EMA 315.77 → SP"
-  ],
-  [
-   "544773",
-   "Merritronix",
-   "close 393.75 vs 20 EMA 395.4 → DT"
+   "close 350.65 vs 20 EMA 316.05 → SP"
   ],
   [
    "544844",
    "Poojaa Precision Engg. Ltd",
-   "close 1043.8 vs 20 EMA 974.03 → SP"
+   "close 1043.05 vs 20 EMA 973.96 → SP"
   ],
   [
    "544980",
@@ -180,14 +88,19 @@
    "close 162.33 vs 20 EMA 148.22 → SP"
   ],
   [
+   "HEXAGON",
+   "Hexagon Nutri.",
+   "close 62.25 vs 20 EMA 60.81 → SP"
+  ],
+  [
    "JSIPL",
    "Jindal Supreme",
    "close 165.75 vs 20 EMA 162.58 → SP"
   ],
   [
-   "KANOHAR",
-   "Kanohar Elect.",
-   "close 1017.9 vs 20 EMA 1024.89 → DT"
+   "KHAZANCHI",
+   "Khazanchi Jewell",
+   "close 712.65 vs 20 EMA 712.54 → SP"
   ],
   [
    "KPL",
@@ -198,21 +111,6 @@
    "MARSONS",
    "Marsons",
    "close 174.82 vs 20 EMA 155.01 → SP"
-  ],
-  [
-   "MARUSHIKA",
-   "Marushika Tech.",
-   "close 121.05 vs 20 EMA 123.96 → DT"
-  ],
-  [
-   "MKJEWELS",
-   "M. K. Sons Fine",
-   "close 160.5 vs 20 EMA 162.58 → DT"
-  ],
-  [
-   "ORIRAIL",
-   "Oriental Rail Infrastructure Ltd",
-   "close 118.16 vs 20 EMA 118.44 → DT"
   ],
   [
    "RSL",
@@ -250,14 +148,14 @@
    "close 556.35 vs 20 EMA 512.22 → SP"
   ],
   [
-   "XTRANET",
-   "Xtranet Techno.",
-   "close 256.5 vs 20 EMA 262.18 → DT"
-  ],
-  [
    "544551",
    "Bhavik Enterpris",
    "close 144 vs 20 EMA 148.01"
+  ],
+  [
+   "544667",
+   "Dachepalli Pub.",
+   "close 90.05 vs 20 EMA 91.24"
   ],
   [
    "544682",
@@ -267,12 +165,17 @@
   [
    "544746",
    "Safety Controls & Devices Ltd",
-   "close 68 vs 20 EMA 70.26"
+   "close 67.35 vs 20 EMA 70.2"
   ],
   [
    "544755",
    "Recode Studios",
-   "close 298.95 vs 20 EMA 340.42"
+   "close 297.35 vs 20 EMA 340.27"
+  ],
+  [
+   "544773",
+   "Merritronix",
+   "close 393.75 vs 20 EMA 395.4"
   ],
   [
    "544774",
@@ -325,19 +228,29 @@
    "close 53.88 vs 20 EMA 55.75"
   ],
   [
-   "HEXAGON",
-   "Hexagon Nutri.",
-   "close 62.25 vs 20 EMA 60.81"
+   "KANOHAR",
+   "Kanohar Elect.",
+   "close 1017.9 vs 20 EMA 1024.89"
   ],
   [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 712.65 vs 20 EMA 712.54"
+   "MARUSHIKA",
+   "Marushika Tech.",
+   "close 121.05 vs 20 EMA 123.96"
+  ],
+  [
+   "MKJEWELS",
+   "M. K. Sons Fine",
+   "close 160.5 vs 20 EMA 162.58"
   ],
   [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
    "close 303.65 vs 20 EMA 313.22"
+  ],
+  [
+   "ORIRAIL",
+   "Oriental Rail Infrastructure Ltd",
+   "close 118.16 vs 20 EMA 118.44"
   ],
   [
    "RAMBHAJO",
@@ -368,6 +281,11 @@
    "UDAYJEW",
    "Uday Jewellery",
    "close 206.39 vs 20 EMA 207.64"
+  ],
+  [
+   "XTRANET",
+   "Xtranet Techno.",
+   "close 256.5 vs 20 EMA 262.18"
   ]
  ],
  "per_alert": {
@@ -385,5 +303,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "04 Dec 2026, 04:49 PM IST"
+ "run_at": "04 Dec 2026, 05:26 PM IST"
 }
