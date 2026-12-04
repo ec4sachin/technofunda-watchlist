@@ -1,20 +1,8 @@
 {
- "added": [
-  [
-   "531279",
-   "Trishakti Industries Ltd",
-   "marks 10.4/13 · 3-month RS 96 (vs 3745 BSE stocks) · Asked by Sacheen"
-  ]
- ],
+ "added": [],
  "rejected": [],
  "to_dt": [],
- "to_sp": [
-  [
-   "XTRANET",
-   "Xtranet Techno.",
-   "close 269.85 > 20 EMA 262.78"
-  ]
- ],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -22,13 +10,7 @@
  "warnings": [
   "Exchange announcements could not be read today — will try again next run"
  ],
- "first_marked": [
-  [
-   "MKJEWELS",
-   "M. K. Sons Fine",
-   "6/13 (was 6.5/13)"
-  ]
- ],
+ "first_marked": [],
  "new_listing": [
   [
    "544538",
@@ -88,7 +70,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 531.55 (too new for any EMA)"
+   "close 531.55 vs 20 EMA 460.88 → SP"
   ],
   [
    "BPLPHARMA",
@@ -184,6 +166,11 @@
    "TECHNOCRAF",
    "Technocraft Ven.",
    "close 551.65 vs 20 EMA 507.57 → SP"
+  ],
+  [
+   "XTRANET",
+   "Xtranet Techno.",
+   "close 269.85 vs 20 EMA 262.78 → SP"
   ],
   [
    "544551",
@@ -283,12 +270,12 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 521.35 (too new for any EMA)"
+   "close 521.35 vs 20 EMA 521.56"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 190.09 (too new for any EMA)"
+   "close 191.95 vs 20 EMA 195.1"
   ],
   [
    "TRANSPEK",
@@ -299,11 +286,6 @@
    "UDAYJEW",
    "Uday Jewellery",
    "close 201.67 vs 20 EMA 208.38"
-  ],
-  [
-   "XTRANET",
-   "Xtranet Techno.",
-   "close 269.85 vs 20 EMA 262.78"
   ]
  ],
  "per_alert": {
@@ -321,5 +303,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "04 Dec 2026, 08:09 AM IST"
+ "run_at": "04 Dec 2026, 08:52 AM IST"
 }
