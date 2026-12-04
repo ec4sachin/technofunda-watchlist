@@ -1,14 +1,92 @@
 {
  "added": [
   [
-   "ASTRAMICRO",
-   "Astra Microwave Products Ltd",
-   "marks 9.8/13 · 3-month RS 75 (vs 3621 BSE stocks) · Asked by Sacheen"
+   "MKJEWELS",
+   "M. K. Sons Fine",
+   "marks 6.5/13 · RS: too new (under 3 months of prices) · TTM Profit > 30%"
+  ],
+  [
+   "TPLPLASTEH",
+   "TPL Plastech",
+   "marks 11.7/13 · 3-month RS 87 (vs 3591 BSE stocks) · Ready after 6 Months"
+  ],
+  [
+   "544037",
+   "Amic Forging",
+   "marks 9.1/13 · 3-month RS 71 (vs 3745 BSE stocks) · 52W High"
   ]
  ],
- "rejected": [],
- "to_dt": [],
- "to_sp": [],
+ "rejected": [
+  [
+   "THYROCARE",
+   "Thyrocare Tech.",
+   "7.2/13 · 3-month RS 35 (need above 70)"
+  ],
+  [
+   "GALAXYSURF",
+   "Galaxy Surfact.",
+   "10.4/13 · 3-month RS 58 (need above 70)"
+  ],
+  [
+   "CEIGALL",
+   "Ceigall India",
+   "11.4/13 · revenue guidance +15.0% a year (need 20% or more)"
+  ],
+  [
+   "SKIPPER",
+   "Skipper",
+   "9.1/13 · 3-month RS 50 (need above 70)"
+  ],
+  [
+   "SENORES",
+   "Senores Pharma.",
+   "9.8/13 · 3-month RS 24 (need above 70)"
+  ],
+  [
+   "ADOR",
+   "Ador Welding",
+   "11.7/13 · 3-month RS 24 (need above 70)"
+  ],
+  [
+   "SKMEGGPROD",
+   "SKM Egg Prod.",
+   "4.6/13"
+  ],
+  [
+   "RAMCOSYS",
+   "Ramco Systems",
+   "3.9/13"
+  ]
+ ],
+ "to_dt": [
+  [
+   "HEXAGON",
+   "Hexagon Nutri.",
+   "close 60.06 < 20 EMA 60.49"
+  ],
+  [
+   "KHAZANCHI",
+   "Khazanchi Jewell",
+   "close 708.45 < 20 EMA 712.5"
+  ],
+  [
+   "XTRANET",
+   "Xtranet Techno.",
+   "close 258.3 < 20 EMA 262.04"
+  ]
+ ],
+ "to_sp": [
+  [
+   "SURAKSHA",
+   "Suraksha Diagno.",
+   "close 325.4 > 200 EMA 303.53"
+  ],
+  [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 921.9 > 20 EMA 892.78"
+  ]
+ ],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -41,12 +119,12 @@
   [
    "544735",
    "Novus Loyalty",
-   "close 203 vs 20 EMA 186.51 → SP"
+   "close 203.05 vs 20 EMA 186.51 → SP"
   ],
   [
    "544740",
    "TIPCO Engineering",
-   "close 468 vs 20 EMA 381.79 → SP"
+   "close 466.05 vs 20 EMA 381.6 → SP"
   ],
   [
    "544765",
@@ -56,12 +134,12 @@
   [
    "544773",
    "Merritronix",
-   "close 395.5 vs 20 EMA 395.48 → SP"
+   "close 396.5 vs 20 EMA 395.57 → SP"
   ],
   [
    "544844",
    "Poojaa Precision Engg. Ltd",
-   "close 1034 vs 20 EMA 966.43 → SP"
+   "close 1036.7 vs 20 EMA 966.69 → SP"
   ],
   [
    "544980",
@@ -71,7 +149,7 @@
   [
    "AEROPLANE",
    "A C J K Exports",
-   "close 245.95 vs 20 EMA 235.84 → SP"
+   "close 240.75 vs 20 EMA 234.77 → SP"
   ],
   [
    "AONESTEELS",
@@ -81,12 +159,12 @@
   [
    "BPLPHARMA",
    "Bharat Parenterals Ltd",
-   "close 2475.8 vs 20 EMA 2238.77 → SP"
+   "close 2568.5 vs 20 EMA 2213.8 → SP"
   ],
   [
    "DHABRIYA",
    "Dhabriya Poly.",
-   "close 495 vs 20 EMA 482.4 → SP"
+   "close 499.6 vs 20 EMA 481.08 → SP"
   ],
   [
    "DRAGARWQ",
@@ -96,42 +174,42 @@
   [
    "FRONTSP",
    "Frontier Springs",
-   "close 1523.6 vs 20 EMA 1437.86 → SP"
+   "close 1516.8 vs 20 EMA 1428.83 → SP"
   ],
   [
    "HALDYNGL",
    "Haldyn Glass",
-   "close 160.26 vs 20 EMA 146.73 → SP"
+   "close 161.68 vs 20 EMA 145.31 → SP"
   ],
   [
    "HEXAGON",
    "Hexagon Nutri.",
-   "close 62.26 vs 20 EMA 60.66 → SP"
+   "close 60.06 vs 20 EMA 60.49 → DT"
   ],
   [
    "JSIPL",
    "Jindal Supreme",
-   "close 167.57 vs 20 EMA 162.25 → SP"
+   "close 166.36 vs 20 EMA 161.68 → SP"
   ],
   [
    "KANOHAR",
    "Kanohar Elect.",
-   "close 1051 vs 20 EMA 1025.63 → SP"
+   "close 1059.3 vs 20 EMA 1022.94 → SP"
   ],
   [
    "KHAZANCHI",
    "Khazanchi Jewell",
-   "close 712.75 vs 20 EMA 712.53 → SP"
+   "close 708.45 vs 20 EMA 712.5 → DT"
   ],
   [
    "KPL",
    "Kwality Pharma",
-   "close 4256.2 vs 20 EMA 4026.03 → SP"
+   "close 4094.8 vs 20 EMA 4001.78 → SP"
   ],
   [
    "MARSONS",
    "Marsons",
-   "close 173.36 vs 20 EMA 152.92 → SP"
+   "close 151.59 vs 20 EMA 150.77 → SP"
   ],
   [
    "MARUSHIKA",
@@ -141,12 +219,12 @@
   [
    "ORIRAIL",
    "Oriental Rail Infrastructure Ltd",
-   "close 119.5 vs 20 EMA 118.47 → SP"
+   "close 120.81 vs 20 EMA 118.36 → SP"
   ],
   [
    "RSL",
    "Rajputana Stain.",
-   "close 173.79 vs 20 EMA 166.49 → SP"
+   "close 173.18 vs 20 EMA 165.72 → SP"
   ],
   [
    "SIMCA",
@@ -156,12 +234,12 @@
   [
    "SONA",
    "Sonaselection India",
-   "close 137.86 vs 20 EMA 121.18 → SP"
+   "close 134.39 vs 20 EMA 119.41 → SP"
   ],
   [
    "TAMBOLIIN",
    "Tamboli Industri",
-   "close 334.8 vs 20 EMA 325.99 → SP"
+   "close 345.5 vs 20 EMA 325.06 → SP"
   ],
   [
    "TEAMTECH",
@@ -171,12 +249,17 @@
   [
    "TECHNOCRAF",
    "Technocraft Ven.",
-   "close 551.65 vs 20 EMA 507.57 → SP"
+   "close 553.75 vs 20 EMA 502.93 → SP"
   ],
   [
    "XTRANET",
    "Xtranet Techno.",
-   "close 269.85 vs 20 EMA 262.78 → SP"
+   "close 258.3 vs 20 EMA 262.04 → DT"
+  ],
+  [
+   "MKJEWELS",
+   "M. K. Sons Fine",
+   "close 158.39 (too new for any EMA)"
   ],
   [
    "544551",
@@ -191,7 +274,7 @@
   [
    "544746",
    "Safety Controls & Devices Ltd",
-   "close 67 vs 20 EMA 70.52"
+   "close 66.72 vs 20 EMA 70.49"
   ],
   [
    "544755",
@@ -241,22 +324,22 @@
   [
    "ESDS",
    "ESDS Software Solution Ltd",
-   "close 1101.3 vs 20 EMA 1159.79"
+   "close 1078.7 vs 20 EMA 1165.97"
   ],
   [
    "FEDDERSHOL",
    "Fedders Holding",
-   "close 53.96 vs 20 EMA 55.95"
+   "close 54.68 vs 20 EMA 56.16"
   ],
   [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
-   "close 305.15 vs 20 EMA 314.24"
+   "close 306.45 vs 20 EMA 315.2"
   ],
   [
    "RAMBHAJO",
    "Advit Jewels",
-   "close 313.85 vs 20 EMA 321.77"
+   "close 312.3 vs 20 EMA 322.6"
   ],
   [
    "SHUKRAPHAR",
@@ -276,33 +359,33 @@
   [
    "TAALTECH",
    "TAAL Tech Ltd",
-   "close 874.95 vs 20 EMA 891.08"
+   "close 921.9 vs 20 EMA 892.78"
   ],
   [
    "TRANSPEK",
    "Transpek Industry Ltd",
-   "close 1282.5 vs 20 EMA 1309.76"
+   "close 1307.1 vs 20 EMA 1312.63"
   ],
   [
    "UDAYJEW",
    "Uday Jewellery",
-   "close 202 vs 20 EMA 207.77"
+   "close 201.67 vs 20 EMA 208.38"
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 0,
-  "52W High": 0,
-  "Daily Volume Scan": 0,
-  "Weekly Volume Scan": 0,
-  "Ready after 6 Months": 0,
+  "TTM Profit > 30%": 15,
+  "52W High": 15,
+  "Daily Volume Scan": 6,
+  "Weekly Volume Scan": 7,
+  "Ready after 6 Months": 2,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 0,
- "already_listed": 0,
+ "email_total": 25,
+ "already_listed": 14,
  "price_date": "03 Dec 2026",
  "monthly_pass": 0,
- "mode": "daily",
+ "mode": "auto",
  "monthly_done": false,
- "run_at": "03 Dec 2026, 05:09 PM IST"
+ "run_at": "04 Dec 2026, 07:40 AM IST"
 }

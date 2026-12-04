@@ -4,11 +4,19 @@
    [
     "2026-12-03",
     993184.83
+   ],
+   [
+    "2026-12-04",
+    993184.83
    ]
   ],
   "positional": [
    [
     "2026-12-03",
+    1013988.74
+   ],
+   [
+    "2026-12-04",
     1013988.74
    ]
   ],
@@ -16,16 +24,24 @@
    [
     "2026-12-03",
     1013988.74
+   ],
+   [
+    "2026-12-04",
+    1013988.74
    ]
   ],
   "growth_switch": [
    [
     "2026-12-03",
     987771.07
+   ],
+   [
+    "2026-12-04",
+    983959.82
    ]
   ]
  },
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "cards": [
   {
    "id": "swing",
@@ -47,14 +63,14 @@
     "index_pct": 3.3
    },
    "backtest": {
-    "win_rate": 43.0,
-    "profit_factor": 1.79,
-    "avg_return_pct": 2.35,
-    "trades": 221,
-    "per_year": 22.3,
+    "win_rate": 42.6,
+    "profit_factor": 1.76,
+    "avg_return_pct": 2.27,
+    "trades": 223,
+    "per_year": 21.5,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 7.8,
+   "unusual_pct": 8.2,
    "verdict": "early",
    "why": "Too early – 8 of 20 closed trades needed for a fair verdict"
   },
@@ -78,14 +94,14 @@
     "index_pct": 3.3
    },
    "backtest": {
-    "win_rate": 24.8,
-    "profit_factor": 2.08,
-    "avg_return_pct": 4.6,
-    "trades": 161,
-    "per_year": 43.3,
+    "win_rate": 24.5,
+    "profit_factor": 2.04,
+    "avg_return_pct": 4.46,
+    "trades": 163,
+    "per_year": 43.2,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 18.1,
+   "unusual_pct": 18.5,
    "verdict": "early",
    "why": "Too early – 6 of 20 closed trades needed for a fair verdict"
   },
@@ -109,14 +125,14 @@
     "index_pct": 3.3
    },
    "backtest": {
-    "win_rate": 35.2,
-    "profit_factor": 2.2,
-    "avg_return_pct": 4.38,
-    "trades": 196,
-    "per_year": 35.8,
+    "win_rate": 34.8,
+    "profit_factor": 2.15,
+    "avg_return_pct": 4.27,
+    "trades": 198,
+    "per_year": 35.3,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 7.4,
+   "unusual_pct": 7.7,
    "verdict": "early",
    "why": "Too early – 6 of 20 closed trades needed for a fair verdict"
   },
@@ -126,17 +142,17 @@
    "list": "GROWTH",
    "live": {
     "since": "2026-11-05",
-    "return_pct": -1.22,
-    "equity": 987771,
-    "closed": 6,
+    "return_pct": -1.6,
+    "equity": 983960,
+    "closed": 7,
     "wins": 0,
     "win_rate": 0.0,
     "avg_win_pct": null,
-    "avg_loss_pct": -5.73,
-    "avg_return_pct": -5.73,
+    "avg_loss_pct": -5.61,
+    "avg_return_pct": -5.61,
     "profit_factor": 0.0,
-    "max_drawdown_pct": 1.2,
-    "open": 14,
+    "max_drawdown_pct": 1.6,
+    "open": 13,
     "index_pct": 3.3
    },
    "backtest": {
@@ -147,9 +163,9 @@
     "per_year": 19.6,
     "source": "growth list, all years"
    },
-   "unusual_pct": 8.8,
+   "unusual_pct": 5.9,
    "verdict": "early",
-   "why": "Too early – 6 of 20 closed trades needed for a fair verdict"
+   "why": "Too early – 7 of 20 closed trades needed for a fair verdict"
   }
  ]
 }
