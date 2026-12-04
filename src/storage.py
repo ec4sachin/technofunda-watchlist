@@ -27,7 +27,8 @@ def screener_answer(status):
 DATA = os.path.join(os.path.dirname(__file__), "..", "data")
 FIELDS = ["symbol", "name", "added_on", "source", "last_close", "ema200",
           "last_fund_check", "fund_result", "yahoo_override", "consolidated", "marks_detail",
-          "screener_id", "ema_basis", "nse", "bse", "codes_checked", "rs_dt"]
+          "screener_id", "ema_basis", "nse", "bse", "codes_checked", "rs_dt",
+          "mr_reason", "mr_date", "mr_checked"]   # MR list (Monthly Removed, 4 Dec 2026): why / when it left SP or DT
 HISTORY_FIELDS = ["date", "symbol", "name", "action", "reason"]
 
 

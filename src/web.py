@@ -379,6 +379,7 @@ main.wide{max-width:max(1080px,80vw)}
   <nav class="tabs" role="tablist" aria-label="Lists">
     <button class="tab" role="tab" data-v="sp" id="t-sp">SP<b id="c-sp">0</b></button>
     <button class="tab" role="tab" data-v="dt" id="t-dt">DT<b id="c-dt">0</b></button>
+    <button class="tab" role="tab" data-v="mr" id="t-mr" title="Monthly Removed – checked again every monthly review">MR<b id="c-mr">0</b></button>
     <button class="tab" role="tab" data-v="today" id="t-today">Today<b id="c-today">0</b></button>
     <button class="tab" role="tab" data-v="history" id="t-history">History</button>
     <button class="tab" role="tab" data-v="alerts" id="t-alerts">Alerts<b id="c-alerts">0</b></button>
@@ -434,6 +435,7 @@ main.wide{max-width:max(1080px,80vw)}
   <section id="v-strategy" hidden></section>
   <section id="v-sector" hidden></section>
   <section id="v-tasks" hidden></section>
+  <section id="v-mr" hidden></section>
 
   <section class="viewer" id="panel" hidden aria-label="Stock chart and details">
     <div class="list" id="p-row"></div>
@@ -934,7 +936,7 @@ function loadChart(sym){
     .then(r => r.ok ? r.json() : null).catch(() => { delete chartCache[sym]; throw new Error("net"); });
   return chartCache[sym];
 }
-const findRow = sym => { for (const k of ["SP", "DT"]) { const r = D[k].find(x => x.symbol === sym); if (r) return [r, k]; } return [null, null]; };
+const findRow = sym => { for (const k of ["SP", "DT", "MR"]) { const r = (D[k] || []).find(x => x.symbol === sym); if (r) return [r, k]; } return [null, null]; };
 const tok = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const alpha = (hex, a) => /^#[0-9a-f]{6}$/i.test(hex) ? hex + Math.round(a * 255).toString(16).padStart(2, "0") : hex;
 const fmtN = (v, d = 2) => v == null || !isFinite(v) ? "—" : Number(v).toLocaleString("en-IN", {maximumFractionDigits: d});
@@ -2113,6 +2115,23 @@ async function migrateLocal(){
   showToast("✅ Saved to GitHub."); laterRefreshStrat(); drawStrategies();
 }
 
+// ---------------------------------------------------------------- MR list (Monthly Removed, 4 Dec 2026)
+// Stocks that failed a monthly review are kept here with the reason; every monthly review checks them again with the
+// same rules and moves the ones that pass back to SP (price above the 200 EMA) or DT.
+function drawMR(){
+  const el = document.getElementById("v-mr"), M = (D.MR || []).slice();
+  M.sort((a, b) => (marksOf(b) ?? -1) - (marksOf(a) ?? -1));
+  el.innerHTML = `<div class="st-head"><div><h2 style="margin:0">MR · Monthly Removed<span class="cnt">${M.length}</span></h2>
+      <div class="meta">Stocks that failed a monthly review – kept, not thrown away. Every monthly review (1st of the month) checks them
+        again with the same rules: if they pass, they go back to SP (price above the 200 EMA) or DT.</div></div></div>
+    ${M.map(r => { const mk = marksOf(r);
+      return `<div class="row" style="grid-template-columns:minmax(0,1.2fr) minmax(0,2.4fr)">
+        <div class="nm"><b>${esc(r.name || r.symbol)}</b> <a class="codes" href="${esc(r.screener)}" target="_blank" rel="noopener">${esc(r.nse || r.bse || r.symbol)} ↗</a>
+          <div class="w" style="margin-top:4px">Marks <b>${mk == null ? "—" : mk.toFixed(1) + " / " + FULL}</b> · removed ${esc(r.mr_date || "—")}${r.mr_checked && r.mr_checked !== r.mr_date ? ` · last checked ${esc(r.mr_checked)}` : ""}</div>
+          <div class="w" style="color:var(--down);margin-top:4px">${esc(r.mr_reason || "")}</div></div>
+        ${catBox(r)}</div>`; }).join("") || `<div class="empty">No stocks in MR. Stocks that fail a monthly review will be kept here.</div>`}`;
+}
+
 // ---------------------------------------------------------------- Tasks tab (1 Dec 2026)
 // Every job that keeps your data up to date. The robot saves when each job was last done (src/tasks.py); this page
 // also asks GitHub live for the latest robot runs and data commits, and works out the status against the clock.
@@ -2242,7 +2261,7 @@ async function refreshTasks(){
 
 document.addEventListener("click", e => { const b = e.target.closest("[data-v-go]"); if (b) { location.hash = b.dataset.vGo; show(b.dataset.vGo); } });
 function show(v){
-  if (!["sp", "dt", "today", "history", "alerts", "strategy", "sector", "tasks"].includes(v)) v = "sp";
+  if (!["sp", "dt", "mr", "today", "history", "alerts", "strategy", "sector", "tasks"].includes(v)) v = "sp";
   view = v;
   if (cur) { if (chartObj) { chartObj.remove(); chartObj = null; } cur = null; document.getElementById("panel").hidden = true;
     document.getElementById("strip").hidden = false; document.querySelector("main").classList.remove("wide"); document.body.classList.remove("viewing"); }
@@ -2254,6 +2273,8 @@ function show(v){
   document.getElementById("v-strategy").hidden = v !== "strategy";
   document.getElementById("v-sector").hidden = v !== "sector";
   document.getElementById("v-tasks").hidden = v !== "tasks";
+  document.getElementById("v-mr").hidden = v !== "mr";
+  if (v === "mr") drawMR();
   // the 4 count boxes (SP / DT / changes / average marks) only on the SP, DT and Sector Rotation tabs (2 Dec 2026)
   document.getElementById("strip").hidden = !["sp", "dt", "sector"].includes(v);
   if (v === "tasks") drawTasks();
@@ -2268,6 +2289,7 @@ let drawStrip = () => {};
   const changes = ["added", "to_dt", "to_sp", "removed"].reduce((n, k) => n + ((r[k] || []).length), 0);
   document.getElementById("c-sp").textContent = D.SP.length;
   document.getElementById("c-dt").textContent = D.DT.length;
+  document.getElementById("c-mr").textContent = (D.MR || []).length;
   document.getElementById("c-today").textContent = changes;
   document.getElementById("runline").textContent = r.run_at ? "Last run " + r.run_at + (r.price_date ? " · prices of " + r.price_date : "") : "Waiting for first run";
   const stat = (k, v, sub, cls) => `<div class="stat"><div class="k">${k}</div><div class="v ${cls || ""}">${v}${sub ? `<small>${sub}</small>` : ""}</div></div>`;
@@ -2346,7 +2368,8 @@ def _catalysts(sp, dt):
         cat = storage.load_json("catalysts.json", {}) or {}
     except Exception:
         return {}
-    return {k: v for k, v in cat.items() if (k in sp or k in dt) and isinstance(v, dict) and v.get("text")}
+    mr = _mr_list()
+    return {k: v for k, v in cat.items() if (k in sp or k in dt or k in mr) and isinstance(v, dict) and v.get("text")}
 
 
 def _business(sp, dt, snaps):
@@ -2387,6 +2410,15 @@ def _action():
         return {}
 
 
+def _mr_list():
+    """MR list (Monthly Removed, 4 Dec 2026)."""
+    try:
+        import storage
+        return storage.load_list("MR")
+    except Exception:
+        return {}
+
+
 def _overall_rank():
     try:
         import storage
@@ -2414,12 +2446,14 @@ def _announcements(sp, dt):
 
 
 def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=None, alerts=None, strategies=None):
+    mr_ = _mr_list()
+
     def rows(items):
         return [{**items[s], "symbol": s, "chart": chart_url(s),
                  "screener": screener_url(s, items[s].get("consolidated", "yes"))} for s in sorted(items)]
     return {
-        "SP": rows(sp), "DT": rows(dt), "run": run or {}, "history": history or [],
-        "fund": {k: v for k, v in (snaps or {}).items() if k in sp or k in dt},
+        "SP": rows(sp), "DT": rows(dt), "MR": rows(mr_), "run": run or {}, "history": history or [],
+        "fund": {k: v for k, v in (snaps or {}).items() if k in sp or k in dt or k in mr_},
         "alerts": _alerts_view(alerts),
         "catalysts": _catalysts(sp, dt),
         "ann": _announcements(sp, dt),

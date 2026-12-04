@@ -537,7 +537,22 @@ def rs_lists(rules_cfg):
             {str(x).upper() for x in lists})
 
 
-def monthly(sp, dt, rules_cfg, today, report, history, snaps, charts=None):
+def _price_side(sym, row):
+    """SP (price above its 200 EMA) or DT for a stock coming back from MR; DT when the price is not known."""
+    try:
+        tick = (row.get("yahoo_override") or "").strip() or (f"{row['nse']}.NS" if row.get("nse") else f"{row.get('bse') or sym}.BO")
+        got = prices.close_and_ema([tick]).get(tick)
+        if got:
+            row["last_close"], row["ema200"] = f"{got[0]:.2f}", f"{got[1]:.2f}"
+            return "SP" if got[0] > got[1] else "DT"
+    except Exception:
+        pass
+    return "DT"
+
+
+def monthly(sp, dt, rules_cfg, today, report, history, snaps, charts=None, mr=None):
+    """Monthly review. A stock that fails goes to the MR list (Monthly Removed, 4 Dec 2026) instead of being thrown
+    away; MR stocks are checked with the same rules and come back to SP (price above the 200 EMA) or DT when they pass."""
     need = float(rules_cfg.get("monthly_pass", 7))
     min_rs, min_rs3, rs_in = rs_lists(rules_cfg)
     rs_skip = 0
@@ -548,10 +563,12 @@ def monthly(sp, dt, rules_cfg, today, report, history, snaps, charts=None):
     except Exception:
         cats = {}
     moved = set()
-    for list_name, items in (("SP", sp), ("DT", dt)):
+    lists = [("SP", sp), ("DT", dt)] + ([("MR", mr)] if mr is not None else [])
+    mr_before = set(mr or {})
+    for list_name, items in lists:
         for sym in list(items):
-            if sym in moved:
-                continue        # moved SP -> DT a moment ago (weak RS): already checked
+            if sym in moved or (list_name == "MR" and sym not in mr_before):
+                continue        # moved a moment ago (SP -> DT for weak RS, or just put into MR): already checked
             moved.add(sym)
             row = items[sym]
             m = fx.fetch_metrics(sym, row.get("consolidated", "yes") != "no")
@@ -583,7 +600,7 @@ def monthly(sp, dt, rules_cfg, today, report, history, snaps, charts=None):
                 reason = f"marks {mk} OK, but {slow}"
             elif _low_guidance(sym, snaps[sym], rules_cfg, "monthly_min_revenue_guidance", cats):   # rule of 13 Nov 2026
                 reason = f"marks {mk} OK, but " + _low_guidance(sym, snaps[sym], rules_cfg, "monthly_min_revenue_guidance", cats)
-            elif (min_rs or min_rs3) and (list_name in rs_in or row.get("rs_dt")):   # RS (12-month and 3-month) must be above the levels
+            elif list_name != "MR" and (min_rs or min_rs3) and (list_name in rs_in or row.get("rs_dt")):   # RS (12-month and 3-month) must be above the levels
                 try:
                     status, _, note = rs.check(sym, m, min_rs, chart=(charts or {}).get(sym), min_rs3=min_rs3)
                 except Exception as e_:
@@ -604,13 +621,29 @@ def monthly(sp, dt, rules_cfg, today, report, history, snaps, charts=None):
                 elif status == "retry":
                     rs_skip += 1   # RS not known today: never removed for that
                     report["unchecked"].append((sym, row["name"], f"{list_name}: {note} — kept"))
+            if list_name == "MR":
+                row["mr_checked"] = today
+                if reason is None:          # passes again: back to SP or DT by its price vs the 200 EMA
+                    to = _price_side(sym, row)
+                    items.pop(sym)
+                    row["mr_reason"], row["mr_date"], row["added_on"] = "", "", today
+                    (sp if to == "SP" else dt)[sym] = row
+                    report.setdefault("mr_back", []).append((sym, row["name"], f"MR -> {to}: marks {mk}, all monthly rules passed"))
+                    history.append({"date": today, "symbol": sym, "name": row["name"], "action": f"MR -> {to}",
+                                    "reason": f"passed the monthly review again (marks {mk})"})
+                else:
+                    row["mr_reason"] = reason
+                continue
             if reason is None:
                 report["monthly_pass"] += 1
             else:
                 items.pop(sym)
                 report["removed"].append((sym, row["name"], f"{list_name}: {reason}"))
                 history.append({"date": today, "symbol": sym, "name": row["name"],
-                                "action": f"REMOVED from {list_name}", "reason": reason})
+                                "action": f"{list_name} -> MR" if mr is not None else f"REMOVED from {list_name}", "reason": reason})
+                if mr is not None:          # kept in MR: checked again at every monthly review
+                    row.update(mr_reason=f"{list_name}: {reason}", mr_date=today, mr_checked=today, rs_dt="")
+                    mr[sym] = row
     report["monthly_done"] = True
 
 
@@ -838,7 +871,8 @@ def build_message(r, sp, dt, today_label, dashboard_url=""):
     block("🔼 <b>Moved DT → SP</b> (back above 200 EMA / 20 EMA)", r["to_sp"])
     if r.get("monthly_done"):
         L += ["", f"🗓 <b>Monthly fundamental review</b>: {r['monthly_pass']} passed, {len(r['removed'])} removed"]
-        block("❌ <b>Removed</b> (below monthly pass marks, TTM profit growth below 20%, or revenue guidance below 20%)", r["removed"])
+        block("📤 <b>Moved to MR</b> (failed the monthly review: marks below 5.9/13, TTM profit growth below 20% or revenue guidance below 20% – checked again every month)", r["removed"])
+        block("♻️ <b>Back from MR</b> (passed the monthly review again)", r.get("mr_back") or [])
         block("🔻 <b>Moved SP → DT for weak 3-month RS</b> (stay in DT until a later monthly review finds RS above 80)", r.get("rs_to_dt") or [])
         block("✅ <b>3-month RS strong again</b> (can go back to SP when above the 200 EMA)", r.get("rs_ok_again") or [])
     block("🆕 <b>Marks updated</b> (added by hand, or data was missing before)", r["first_marked"])
@@ -906,6 +940,7 @@ def main():
     now = datetime.now(IST)
     today = now.strftime("%Y-%m-%d")
     sp, dt = storage.load_list("SP"), storage.load_list("DT")
+    mr = storage.load_list("MR")          # Monthly Removed (4 Dec 2026): checked again at each monthly review
     state, history = storage.load_state(), []
     both = set(sp) & set(dt)
     snaps = storage.load_json("fundamentals.json", {})
@@ -1101,13 +1136,16 @@ def main():
         state["last_monthly"] = today  # first run ever: the first review is on the next review day
         is_review_day = False
     if mode == "monthly" or (mode == "auto" and is_review_day):
-        monthly(sp, dt, rules_cfg, today, report, history, snaps, charts=charts)
+        monthly(sp, dt, rules_cfg, today, report, history, snaps, charts=charts, mr=mr)
         if storage.screener_blocked():   # Screener blocked us (or out of time): the review runs again tomorrow
             report["warnings"].append("Screener blocked the monthly review part-way — it will run again on the next run")
         else:
             state["last_monthly"] = today
 
+    for sym in [s for s in mr if s in sp or s in dt]:   # came back another way (e.g. a new email): not in MR any more
+        mr.pop(sym)
     storage.save_list("SP", sp)
+    storage.save_list("MR", mr)
     storage.save_list("DT", dt)
     listed = set(sp) | set(dt)
     snaps = {k: v for k, v in snaps.items() if k in listed}
