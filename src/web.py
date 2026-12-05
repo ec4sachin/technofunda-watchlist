@@ -2477,12 +2477,13 @@ def build(sp, dt, run, history, rules_cfg, out=None, snaps=None, charts=None, al
         # one file per stock (docs/charts/SYMBOL.json), loaded only when that stock's chart is opened
         folder = os.path.join(os.path.dirname(out), "charts")
         os.makedirs(folder, exist_ok=True)
+        mr = _mr_list()   # MR stocks keep their chart too (5 Dec 2026)
         for sym, hist in charts.items():
-            if sym in sp or sym in dt:
+            if sym in sp or sym in dt or sym in mr:
                 with open(os.path.join(folder, f"{sym}.json"), "w", encoding="utf-8") as f:
                     json.dump(hist, f, separators=(",", ":"))
         for name in os.listdir(folder):  # remove charts of stocks no longer in SP or DT
-            if name.endswith(".json") and name[:-5] not in sp and name[:-5] not in dt:
+            if name.endswith(".json") and name[:-5] not in sp and name[:-5] not in dt and name[:-5] not in mr:
                 os.remove(os.path.join(folder, name))
         old = os.path.join(os.path.dirname(out), "charts.json")
         if os.path.exists(old):

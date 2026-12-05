@@ -58,7 +58,7 @@ def detail_json(items):
 
 
 # ----------------------------------------------------------------- Steps 1-4
-def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, charts):
+def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, charts, mr=None, mr_charts=None):
     need = float(rules_cfg.get("new_stock_pass", 7))
     full = rules_cfg.get("full_marks", 11)
 
@@ -218,10 +218,11 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
 
     # Step 4 - price vs 200 EMA
     period = int(settings.get("ema_period", 200))
+    mr = {} if mr is None else mr     # MR stocks (5 Dec 2026): prices and charts kept fresh too, no list moves
     tick = {sym: prices.yahoo_ticker(sym, row.get("yahoo_override", ""))
-            for sym, row in list(sp.items()) + list(dt.items())}
+            for sym, row in list(sp.items()) + list(dt.items()) + list(mr.items())}
     # older BSE history for stocks that also have a BSE code (joined in front of the NSE prices)
-    older = {tick[sym]: f"{row['bse']}.BO" for sym, row in list(sp.items()) + list(dt.items())
+    older = {tick[sym]: f"{row['bse']}.BO" for sym, row in list(sp.items()) + list(dt.items()) + list(mr.items())
              if row.get("bse") and tick.get(sym, "").endswith(".NS")}
     try:
         px = prices.close_and_ema(sorted(set(tick.values())), period, older=older)
@@ -234,7 +235,7 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
     for sym, res in res_by.items():
         if res:
             continue
-        row = sp.get(sym) or dt.get(sym)
+        row = sp.get(sym) or dt.get(sym) or mr.get(sym)
         if not row.get("screener_id"):
             m = fx.fetch_metrics(sym, row.get("consolidated", "yes") != "no")
             if m and m.get("_company_id"):
@@ -246,7 +247,7 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
     need = {}
     for sym, res in res_by.items():
         if res and len(res) > 3 and res[3] and "o" not in res[3]:
-            row = sp.get(sym) or dt.get(sym)
+            row = sp.get(sym) or dt.get(sym) or mr.get(sym)
             need[sym] = {"nse": row.get("nse", ""), "bse": row.get("bse", "")}
     if need:
         try:
@@ -256,7 +257,7 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
         except Exception as e:  # never stop the run for this
             report["warnings"].append(f"Exchange price files failed: {e}")
     try:
-        bhav.remove_unused(set(sp) | set(dt))
+        bhav.remove_unused(set(sp) | set(dt) | set(mr))
     except OSError:
         pass
 
@@ -305,6 +306,14 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
             report["to_sp"].append((sym, sp[sym]["name"], f"close {close:g} > {basis} EMA {ema:g}"))
             history.append({"date": today, "symbol": sym, "name": sp[sym]["name"], "action": "DT -> SP",
                             "reason": f"close {close:g} back above {basis} EMA {ema:g}" + (" (new listing)" if basis != period else "")})
+    for sym in list(mr):          # MR: only the price, 200 EMA and chart are updated (moves happen at the monthly review)
+        res = res_by.get(sym)
+        if not res:
+            continue
+        if len(res) > 3 and res[3] and mr_charts is not None:
+            mr_charts[sym] = res[3]
+        close, ema, basis = judge(res, period, short)
+        mr[sym].update(last_close=close, ema200=ema if ema is not None else "", ema_basis=basis or "")
     report["price_date"] = max((v[2] for v in res_by.values() if v),
                                key=lambda d: _DT.strptime(d, "%d %b %Y"), default="")
 
@@ -955,7 +964,7 @@ def main():
     state, history = storage.load_state(), []
     both = set(sp) & set(dt)
     snaps = storage.load_json("fundamentals.json", {})
-    charts = {}
+    charts, mr_charts = {}, {}
     report = {k: [] for k in ("added", "rejected", "to_dt", "to_sp", "removed", "unchecked", "no_price",
                               "warnings", "first_marked", "new_listing")}
     report["monthly_pass"] = 0
@@ -965,7 +974,7 @@ def main():
         report["warnings"].append(f"{sym} was in both SP and DT — kept it in SP only")
 
     if mode in ("auto", "daily"):
-        daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, charts)
+        daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, charts, mr=mr, mr_charts=mr_charts)
     # Strategies (paper trading until a broker is connected)
     strat_cfg, book = strategy.load_settings(), storage.load_json("strategy_trades.json", {})
     mood, idx_hist = None, None
@@ -1185,7 +1194,7 @@ def main():
         except Exception as e:   # the rest of the page is still built
             sec = None
             report["warnings"].append(f"Sector Rotation not updated: {e}")
-        web.build(sp, dt, summary, storage.load_history(), rules_cfg, snaps=snaps, charts=charts or None, alerts=alert_store, sectors=sec,
+        web.build(sp, dt, summary, storage.load_history(), rules_cfg, snaps=snaps, charts={**mr_charts, **charts} or None, alerts=alert_store, sectors=sec,
                   strategies={"settings": strat_cfg, "book": book, "backtest": storage.load_json("strategy_backtest.json", {}),
                               "universe": storage.load_json("universe_backtest.json", None),
                               "log": storage.load_trade_log()})
