@@ -1,15 +1,51 @@
 {
  "added": [],
- "rejected": [],
- "to_dt": [],
- "to_sp": [],
+ "rejected": [
+  [
+   "UNIPARTS",
+   "Uniparts India",
+   "13/13 · 3-month RS 22 (need above 70)"
+  ],
+  [
+   "FOODLINK",
+   "Foodlink F&B",
+   "4.6/13"
+  ],
+  [
+   "CANTABIL",
+   "Cantabil Retail",
+   "3.9/13"
+  ]
+ ],
+ "to_dt": [
+  [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 874.95 < 20 EMA 891.08"
+  ]
+ ],
+ "to_sp": [
+  [
+   "ORIRAIL",
+   "Oriental Rail Infrastructure Ltd",
+   "close 119.5 > 20 EMA 118.47"
+  ],
+  [
+   "XPROINDIA",
+   "XPRO India Ltd",
+   "close 1184.7 > 200 EMA 1148.87"
+  ],
+  [
+   "XTRANET",
+   "Xtranet Techno.",
+   "close 269.85 > 20 EMA 262.78"
+  ]
+ ],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
  "no_price": [],
- "warnings": [
-  "Exchange announcements could not be read today — will try again next run"
- ],
+ "warnings": [],
  "first_marked": [],
  "new_listing": [
   [
@@ -60,17 +96,17 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 538.2 (too new for any EMA)"
+   "close 531 (too new for any EMA)"
   ],
   [
    "BPLPHARMA",
    "Bharat Parenterals Ltd",
-   "close 2456.8 vs 20 EMA 2259.55 → SP"
+   "close 2475.8 vs 20 EMA 2238.77 → SP"
   ],
   [
    "DHABRIYA",
    "Dhabriya Poly.",
-   "close 500.95 vs 20 EMA 484.17 → SP"
+   "close 495 vs 20 EMA 482.4 → SP"
   ],
   [
    "DRAGARWQ",
@@ -80,7 +116,7 @@
   [
    "FRONTSP",
    "Frontier Springs",
-   "close 1527.6 vs 20 EMA 1446.41 → SP"
+   "close 1523.6 vs 20 EMA 1437.86 → SP"
   ],
   [
    "HALDYNGL",
@@ -95,17 +131,17 @@
   [
    "JSIPL",
    "Jindal Supreme",
-   "close 165.75 vs 20 EMA 162.58 → SP"
+   "close 167.57 vs 20 EMA 162.25 → SP"
   ],
   [
    "KHAZANCHI",
    "Khazanchi Jewell",
-   "close 712.65 vs 20 EMA 712.54 → SP"
+   "close 712.75 vs 20 EMA 712.53 → SP"
   ],
   [
    "KPL",
    "Kwality Pharma",
-   "close 4142.4 vs 20 EMA 4037.12 → SP"
+   "close 4256.2 vs 20 EMA 4026.03 → SP"
   ],
   [
    "MARSONS",
@@ -115,7 +151,7 @@
   [
    "RSL",
    "Rajputana Stain.",
-   "close 166.93 vs 20 EMA 166.53 → SP"
+   "close 173.79 vs 20 EMA 166.49 → SP"
   ],
   [
    "SIMCA",
@@ -125,17 +161,17 @@
   [
    "SONA",
    "Sonaselection India",
-   "close 139.75 vs 20 EMA 122.96 → SP"
+   "close 137.86 vs 20 EMA 121.18 → SP"
   ],
   [
    "TAALTECH",
    "TAAL Tech Ltd",
-   "close 894.6 vs 20 EMA 891.42 → SP"
+   "close 874.95 vs 20 EMA 891.08 → DT"
   ],
   [
    "TAMBOLIIN",
    "Tamboli Industri",
-   "close 326.45 vs 20 EMA 326.03 → SP"
+   "close 334.8 vs 20 EMA 325.99 → SP"
   ],
   [
    "TEAMTECH",
@@ -145,7 +181,7 @@
   [
    "TECHNOCRAF",
    "Technocraft Ven.",
-   "close 556.35 vs 20 EMA 512.22 → SP"
+   "close 551.65 vs 20 EMA 507.57 → SP"
   ],
   [
    "544551",
@@ -220,12 +256,12 @@
   [
    "ESDS",
    "ESDS Software Solution Ltd",
-   "close 1100 vs 20 EMA 1154.09"
+   "close 1101.3 vs 20 EMA 1159.79"
   ],
   [
    "FEDDERSHOL",
    "Fedders Holding",
-   "close 53.88 vs 20 EMA 55.75"
+   "close 53.96 vs 20 EMA 55.95"
   ],
   [
    "KANOHAR",
@@ -245,63 +281,63 @@
   [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
-   "close 303.65 vs 20 EMA 313.22"
+   "close 305.15 vs 20 EMA 314.24"
   ],
   [
    "ORIRAIL",
    "Oriental Rail Infrastructure Ltd",
-   "close 118.16 vs 20 EMA 118.44"
+   "close 119.5 vs 20 EMA 118.47"
   ],
   [
    "RAMBHAJO",
    "Advit Jewels",
-   "close 309.8 vs 20 EMA 320.63"
+   "close 313.85 vs 20 EMA 321.77"
   ],
   [
    "SHUKRAPHAR",
    "Shukra Pharma.",
-   "close 85.26 vs 20 EMA 85.5"
+   "close 85.45 vs 20 EMA 85.5"
   ],
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 514.95 (too new for any EMA)"
+   "close 512.8 (too new for any EMA)"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 188.94 (too new for any EMA)"
+   "close 189.9 (too new for any EMA)"
   ],
   [
    "TRANSPEK",
    "Transpek Industry Ltd",
-   "close 1276.7 vs 20 EMA 1306.61"
+   "close 1282.5 vs 20 EMA 1309.76"
   ],
   [
    "UDAYJEW",
    "Uday Jewellery",
-   "close 206.39 vs 20 EMA 207.64"
+   "close 202 vs 20 EMA 207.77"
   ],
   [
    "XTRANET",
    "Xtranet Techno.",
-   "close 256.5 vs 20 EMA 262.18"
+   "close 269.85 vs 20 EMA 262.78"
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 0,
-  "52W High": 0,
-  "Daily Volume Scan": 0,
-  "Weekly Volume Scan": 0,
+  "TTM Profit > 30%": 5,
+  "52W High": 4,
+  "Daily Volume Scan": 6,
+  "Weekly Volume Scan": 1,
   "Ready after 6 Months": 0,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 0,
- "already_listed": 0,
+ "email_total": 11,
+ "already_listed": 8,
  "price_date": "04 Dec 2026",
  "monthly_pass": 0,
- "mode": "daily",
+ "mode": "auto",
  "monthly_done": false,
- "run_at": "04 Dec 2026, 05:26 PM IST"
+ "run_at": "05 Dec 2026, 10:24 AM IST"
 }

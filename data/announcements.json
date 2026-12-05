@@ -1,20 +1,20 @@
 {
- "last": "2026-12-03",
+ "last": "2026-12-05",
  "status": {
   "bse": {
-   "days": 2,
+   "days": 3,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 2,
-   "rows": 0,
-   "last_error": "HTTP 403"
+   "days": 3,
+   "rows": 887,
+   "last_error": ""
   },
   "matched": {
    "bse_codes": 77,
    "nse_only_codes": 206,
-   "new": 0
+   "new": 5
   }
  },
  "items": {
@@ -468,6 +468,14 @@
   ],
   "KRYSTAL": [
    {
+    "d": "2026-12-04",
+    "t": "Krystal Integrated Services Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/KISL123_04122026154622_Reg_30_intimation.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-05"
+   },
+   {
     "d": "2026-11-23",
     "t": "Krystal Integrated Services Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
     "k": "Order",
@@ -664,6 +672,14 @@
   ],
   "OBSCP": [
    {
+    "d": "2026-12-04",
+    "t": "OBSC Perfection Limited has informed the Exchange about Bagging/Receiving of orders/contracts amounting to INR 70.8 crores for supply of machined part over a period of 4.5 years.",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/OBSCPERFECTION_04122026125720_OBSCP_Disclosure_Receipt_of_Nomination_Letter.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-05"
+   },
+   {
     "d": "2026-11-27",
     "t": "OBSC Perfection Limited has informed the Exchange about Bagging/Receiving of orders/contracts from US-based Auto Components Manufacturer",
     "k": "Order",
@@ -812,6 +828,36 @@
     "url": "https://nsearchives.nseindia.in/corporate/KMEW_03122026155442_Intimation_First_Motion_Application.pdf",
     "ex": "NSE",
     "seen": "2026-12-03"
+   }
+  ],
+  "DPABHUSHAN": [
+   {
+    "d": "2026-12-03",
+    "t": "D. P. Abhushan Limited has informed the Exchange regarding a press release dated December 03, 2026, titled \"D.P. Abhushan Strengthens its Presence in Rajasthan with the Inauguration of Its Jodhpur Showroom\".",
+    "k": "Business update",
+    "url": "https://nsearchives.nseindia.in/corporate/DPABHUSHAN_03122026173935_press_release.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-05"
+   }
+  ],
+  "KSHINTL": [
+   {
+    "d": "2026-12-03",
+    "t": "KSH International Limited has informed the Exchange about securing order for supply of specialized magnet winding wires.",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/INTERNATIONAL_03122026161228_KSHIntimationofSuppyAgreementwithVTC_03122026signed.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-05"
+   }
+  ],
+  "VMARCIND": [
+   {
+    "d": "2026-12-03",
+    "t": "V Marc India Limited has informed the Exchange about Action(s) taken or orders passed-SETTLEMENT ORDER dated December 03, 2026 passed by the Securities and Exchange Board of India (SEBI)",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/Ranjan_03122026184314_VIL.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-05"
    }
   ]
  }
