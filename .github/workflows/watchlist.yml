@@ -3,6 +3,7 @@ name: Watchlist Robot
 on:
   schedule:
     - cron: "30 1 * * *"     # every day 7:00 AM India time (01:30 UTC)
+    - cron: "40 10 * * 1-5"  # backup of the 3:50 PM chart update (Google timer): 4:10 PM Mon-Fri, skips if already done
   workflow_dispatch:          # "Run workflow" button in GitHub (also works in the GitHub phone app)
     inputs:
       mode:
@@ -14,6 +15,7 @@ on:
           - daily      # only Steps 1-4
           - monthly    # only the fundamental review of SP and DT
           - list       # just send me the full SP and DT list on Telegram
+          - charts     # same-day chart update (3:50 PM): prices + charts only
 
 permissions:
   contents: write   # save the updated watchlists
@@ -46,7 +48,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SCREENER_SESSIONID: ${{ secrets.SCREENER_SESSIONID }}
-        run: python src/main.py ${{ github.event.inputs.mode || 'auto' }}
+        run: python src/main.py ${{ github.event.inputs.mode || (github.event.schedule == '40 10 * * 1-5' && 'charts') || 'auto' }}
 
       - name: Save updated watchlists
         id: save

@@ -41,6 +41,8 @@ def build(sp, dt, snaps, state=None, cat=None, sun=None, robust=None, universe=N
             k["run"] = DAILY
         elif k["id"] in ("monthly", "papercheck"):
             k["run"] = AUTO
+        elif k["id"] == "charts":
+            k["run"] = {"wf": "watchlist.yml", "inputs": {"mode": "charts"}}
         elif k["id"] == "alerts":
             k["run"] = {"wf": "alerts.yml", "inputs": {}}
         elif k["id"] == "catalyst":
@@ -61,6 +63,9 @@ def build(sp, dt, snaps, state=None, cat=None, sun=None, robust=None, universe=N
     add(id="robot", group="Daily", name="Watchlist robot (daily run)", who="Robot (GitHub)", when="Every day 7:00 AM (GitHub can start it late)",
         what="New stocks from emails, marks, SP ↔ DT by 200 EMA, paper trading, charts, Sector Rotation, dashboard.",
         last=state.get("last_run", ""), gh_wf="watchlist.yml", every_h=30, nxt="daily 07:00")
+    add(id="charts", group="Daily", name="Chart update (same day)", who="Google timer → Robot (GitHub)", when="Mon–Fri 3:50 PM",
+        what="Today's candle, price and 200 EMA for every SP, DT and MR stock, and the dashboard. No list moves or messages "
+             "(those stay with the 7 AM run).", last=state.get("last_charts", ""), every_h=80, nxt="dow 1-5 15:50")
     add(id="results", group="Daily", name="New quarterly results from Screener", who="Robot (GitHub)", when="Every daily run, 40 stocks",
         what="Reads the Screener page again when a newer quarter may be out (marks, numbers, expected numbers).",
         last=state.get("last_run", ""), every_h=30, nxt="daily 07:00",

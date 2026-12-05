@@ -2273,7 +2273,7 @@ let drawStrip = () => {};
   document.getElementById("c-dt").textContent = D.DT.length;
   document.getElementById("c-mr").textContent = (D.MR || []).length;
   document.getElementById("c-today").textContent = changes;
-  document.getElementById("runline").textContent = r.run_at ? "Last run " + r.run_at + (r.price_date ? " · prices of " + r.price_date : "") : "Waiting for first run";
+  document.getElementById("runline").textContent = r.run_at ? "Last run " + r.run_at + (r.price_date ? " · prices of " + r.price_date : "") + (r.charts_at ? " · charts " + r.charts_at : "") : "Waiting for first run";
   const stat = (k, v, sub, cls) => `<div class="stat"><div class="k">${k}</div><div class="v ${cls || ""}">${v}${sub ? `<small>${sub}</small>` : ""}</div></div>`;
   const avg = l => { const m = l.map(marksOf).filter(x => x != null); return m.length ? (m.reduce((a, b) => a + b, 0) / m.length).toFixed(1) : "—"; };
   drawStrip = () => { document.getElementById("strip").innerHTML =

@@ -217,6 +217,12 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
             report["warnings"].append(f"Announcements reading failed: {e}")
 
     # Step 4 - price vs 200 EMA
+    price_step(sp, dt, mr, settings, report, history, today, charts, mr_charts)
+
+
+def price_step(sp, dt, mr, settings, report, history, today, charts, mr_charts, moves=True):
+    """Step 4: newest prices, 200 EMA and chart data of SP, DT and MR. moves=False (3:50 PM chart update, 5 Dec 2026):
+    only prices and charts are refreshed - SP <-> DT moves and messages stay with the 7 AM run."""
     period = int(settings.get("ema_period", 200))
     mr = {} if mr is None else mr     # MR stocks (5 Dec 2026): prices and charts kept fresh too, no list moves
     tick = {sym: prices.yahoo_ticker(sym, row.get("yahoo_override", ""))
@@ -275,7 +281,7 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
             report["new_listing"].append((sym, sp[sym]["name"], f"close {close:g}" +
                                           (f" vs {short} EMA {ema:g} → SP" if ema is not None and close >= ema else
                                            f" vs {short} EMA {ema:g} → DT" if ema is not None else " (too new for any EMA)")))
-        if ema is None:
+        if ema is None or not moves:
             continue
         if close < ema:
             dt[sym] = sp.pop(sym)
@@ -298,6 +304,8 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
             report["new_listing"].append((sym, dt[sym]["name"], f"close {close:g}" +
                                           (f" vs {short} EMA {ema:g}" if ema is not None else " (too new for any EMA)")))
         if ema is None:
+            continue
+        if not moves:
             continue
         if dt[sym].get("rs_dt"):   # moved to DT for weak 3-month RS: waits for a monthly review with RS above 80 (30 Nov 2026)
             continue
@@ -975,6 +983,12 @@ def main():
 
     if mode in ("auto", "daily"):
         daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, charts, mr=mr, mr_charts=mr_charts)
+    if mode == "charts" and str(state.get("last_charts", ""))[:10] == today and now.hour * 60 + now.minute >= 15 * 60 + 45 \
+            and str(state.get("last_charts", ""))[11:16] >= "15:45":
+        print("Charts already updated after the market closed today - nothing to do")   # backup timer, already done
+        return
+    if mode == "charts":   # 3:50 PM Mon-Fri (5 Dec 2026): today's candle in every chart, nothing else
+        price_step(sp, dt, mr, settings, report, history, today, charts, mr_charts, moves=False)
     # Strategies (paper trading until a broker is connected)
     strat_cfg, book = strategy.load_settings(), storage.load_json("strategy_trades.json", {})
     mood, idx_hist = None, None
@@ -1171,7 +1185,10 @@ def main():
     snaps = {k: v for k, v in snaps.items() if k in listed}
     storage.save_json("fundamentals.json", snaps)
     storage.log(history)
-    state["last_run"] = now.isoformat(timespec="minutes")
+    if mode == "charts":
+        state["last_charts"] = now.isoformat(timespec="minutes")
+    else:
+        state["last_run"] = now.isoformat(timespec="minutes")
     if fx.logged_in() and fx.LOGIN_SEEN["pages"]:      # Tasks tab: is the Screener login key still working?
         state["screener_login"] = {"checked": today, "ok": fx.LOGIN_SEEN["ok"] > 0,
                                    "pages": fx.LOGIN_SEEN["pages"], "logged": fx.LOGIN_SEEN["ok"]}
@@ -1183,9 +1200,12 @@ def main():
                                           "already_listed", "price_date", "monthly_pass")}
     summary.update(mode=mode, monthly_done=bool(report.get("monthly_done")),
                    run_at=now.strftime("%d %b %Y, %I:%M %p IST"))
+    if mode == "charts":   # keep the morning run's report; only the price date and chart time change
+        summary = {**storage.load_json("last_run.json", {}), "price_date": report.get("price_date") or "",
+                   "charts_at": now.strftime("%d %b %Y, %I:%M %p IST")}
     storage.save_json("last_run.json", summary)
     alert_store = storage.load_json("alerts.json", {})
-    alert_store["as_of"] = summary["run_at"]
+    alert_store["as_of"] = summary.get("run_at", "")
     rules_cfg = {**rules_cfg, "_repo": os.getenv("GITHUB_REPOSITORY", "")}
     # the lists and data above are already saved: a problem in the page or the message must not lose them
     try:
@@ -1201,6 +1221,9 @@ def main():
     except Exception as e:
         print("Dashboard build failed:", e)
         report["warnings"].append(f"Dashboard could not be updated today: {e}")
+    if mode == "charts":
+        print(f"Charts updated: prices of {report.get('price_date')} for SP {len(sp)}, DT {len(dt)}, MR {len(mr)}")
+        return
     try:
         msg = build_message(report, sp, dt, now.strftime("%d %b %Y"), str(settings.get("dashboard_url") or "").strip())
     except Exception as e:
