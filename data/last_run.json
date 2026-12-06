@@ -1,30 +1,8 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [
-  [
-   "ORIRAIL",
-   "Oriental Rail Infrastructure Ltd",
-   "close 118.16 < 20 EMA 118.44"
-  ],
-  [
-   "XPROINDIA",
-   "XPRO India Ltd",
-   "close 1145.3 < 200 EMA 1148.83"
-  ],
-  [
-   "XTRANET",
-   "Xtranet Techno.",
-   "close 256.5 < 20 EMA 262.18"
-  ]
- ],
- "to_sp": [
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 894.6 > 20 EMA 891.42"
-  ]
- ],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -80,7 +58,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 538.2 vs 20 EMA 468.34 → SP"
+   "close 531 (too new for any EMA)"
   ],
   [
    "BPLPHARMA",
@@ -133,11 +111,6 @@
    "close 174.82 vs 20 EMA 155.01 → SP"
   ],
   [
-   "ORIRAIL",
-   "Oriental Rail Infrastructure Ltd",
-   "close 118.16 vs 20 EMA 118.44 → DT"
-  ],
-  [
    "RSL",
    "Rajputana Stain.",
    "close 166.93 vs 20 EMA 166.53 → SP"
@@ -153,6 +126,11 @@
    "close 139.75 vs 20 EMA 122.96 → SP"
   ],
   [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 894.6 vs 20 EMA 891.42 → SP"
+  ],
+  [
    "TAMBOLIIN",
    "Tamboli Industri",
    "close 326.45 vs 20 EMA 326.03 → SP"
@@ -166,11 +144,6 @@
    "TECHNOCRAF",
    "Technocraft Ven.",
    "close 556.35 vs 20 EMA 512.22 → SP"
-  ],
-  [
-   "XTRANET",
-   "Xtranet Techno.",
-   "close 256.5 vs 20 EMA 262.18 → DT"
   ],
   [
    "544551",
@@ -273,6 +246,11 @@
    "close 303.65 vs 20 EMA 313.22"
   ],
   [
+   "ORIRAIL",
+   "Oriental Rail Infrastructure Ltd",
+   "close 118.16 vs 20 EMA 118.44"
+  ],
+  [
    "RAMBHAJO",
    "Advit Jewels",
    "close 309.8 vs 20 EMA 320.63"
@@ -285,17 +263,12 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 514.95 vs 20 EMA 520.89"
+   "close 512.8 (too new for any EMA)"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 188.94 vs 20 EMA 194.07"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 894.6 vs 20 EMA 891.42"
+   "close 189.9 (too new for any EMA)"
   ],
   [
    "TRANSPEK",
@@ -306,6 +279,11 @@
    "UDAYJEW",
    "Uday Jewellery",
    "close 206.39 vs 20 EMA 207.64"
+  ],
+  [
+   "XTRANET",
+   "Xtranet Techno.",
+   "close 256.5 vs 20 EMA 262.18"
   ]
  ],
  "per_alert": {
@@ -313,16 +291,15 @@
   "52W High": 0,
   "Daily Volume Scan": 0,
   "Weekly Volume Scan": 0,
-  "Ready after 6 Months": 0,
+  "Ready after 6 Months": 1,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 0,
- "already_listed": 0,
+ "email_total": 1,
+ "already_listed": 1,
  "price_date": "04 Dec 2026",
  "monthly_pass": 0,
  "mode": "auto",
  "monthly_done": false,
- "run_at": "05 Dec 2026, 02:52 PM IST",
- "charts_at": "05 Dec 2026, 06:56 PM IST"
+ "run_at": "06 Dec 2026, 10:24 AM IST"
 }

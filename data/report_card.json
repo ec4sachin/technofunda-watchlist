@@ -12,6 +12,10 @@
    [
     "2026-12-05",
     1002972.48
+   ],
+   [
+    "2026-12-06",
+    1002972.48
    ]
   ],
   "positional": [
@@ -25,6 +29,10 @@
    ],
    [
     "2026-12-05",
+    1013988.74
+   ],
+   [
+    "2026-12-06",
     1013988.74
    ]
   ],
@@ -40,6 +48,10 @@
    [
     "2026-12-05",
     1013988.74
+   ],
+   [
+    "2026-12-06",
+    1013988.74
    ]
   ],
   "growth_switch": [
@@ -54,10 +66,14 @@
    [
     "2026-12-05",
     983959.82
+   ],
+   [
+    "2026-12-06",
+    983959.82
    ]
   ]
  },
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "cards": [
   {
    "id": "swing",
@@ -79,14 +95,14 @@
     "index_pct": 3.1
    },
    "backtest": {
-    "win_rate": 43.6,
-    "profit_factor": 1.83,
-    "avg_return_pct": 2.38,
-    "trades": 220,
-    "per_year": 25.0,
+    "win_rate": 43.8,
+    "profit_factor": 1.85,
+    "avg_return_pct": 2.42,
+    "trades": 219,
+    "per_year": 25.5,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 17.0,
+   "unusual_pct": 16.7,
    "verdict": "early",
    "why": "Too early – 9 of 20 closed trades needed for a fair verdict"
   },
@@ -110,14 +126,14 @@
     "index_pct": 3.1
    },
    "backtest": {
-    "win_rate": 25.5,
-    "profit_factor": 2.13,
-    "avg_return_pct": 4.77,
-    "trades": 161,
-    "per_year": 45.2,
+    "win_rate": 25.6,
+    "profit_factor": 2.15,
+    "avg_return_pct": 4.84,
+    "trades": 160,
+    "per_year": 45.7,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 17.1,
+   "unusual_pct": 17.0,
    "verdict": "early",
    "why": "Too early – 6 of 20 closed trades needed for a fair verdict"
   },
@@ -141,14 +157,14 @@
     "index_pct": 3.1
    },
    "backtest": {
-    "win_rate": 35.4,
-    "profit_factor": 2.23,
-    "avg_return_pct": 4.42,
-    "trades": 195,
-    "per_year": 27.5,
+    "win_rate": 35.6,
+    "profit_factor": 2.26,
+    "avg_return_pct": 4.48,
+    "trades": 194,
+    "per_year": 28.0,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 7.3,
+   "unusual_pct": 7.1,
    "verdict": "early",
    "why": "Too early – 6 of 20 closed trades needed for a fair verdict"
   },
