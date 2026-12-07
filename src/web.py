@@ -2161,6 +2161,10 @@ function nextTime(t, st){
     const doneToday = last && istParts(last).d === p.d && last >= c;
     if (c <= now && (doneToday || !last || last >= c)) c = istDate(p.y, p.m, p.d + 1, +m[1], +m[2]);
     return c; }
+  if ((m = /^times ([\d:,]+)$/.exec(r))) {   // several fixed times every day, e.g. "times 06:00,15:40"
+    const ts = m[1].split(",").map(x => x.split(":").map(Number));
+    for (let k = 0; k < 2; k++) for (const [h, mi] of ts) { const c = istDate(p.y, p.m, p.d + k, h, mi); if (c > now) return c; }
+    return null; }
   if ((m = /^dow (\d)-(\d) (\d+):(\d+)$/.exec(r))) { for (let k = 0; k < 8; k++) { const c = istDate(p.y, p.m, p.d + k, +m[3], +m[4]);
       const wd = istParts(c).wd; if (wd >= +m[1] && wd <= +m[2] && c > now) return c; } return null; }
   if (r === "weekly") return last ? new Date(last.getTime() + 7 * 86400e3) : now;

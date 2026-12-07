@@ -57,7 +57,7 @@ def _drop_unfinished_day(df):
         return df
     now = _now()
     last = pd.Timestamp(df.index[-1])
-    if last.date() == now.date() and now.hour * 60 + now.minute < 15 * 60 + 45:
+    if last.date() == now.date() and now.hour * 60 + now.minute < 15 * 60 + 35:   # market closes 3:30 PM (3:40 PM chart update)
         return df.iloc[:-1]
     return df
 

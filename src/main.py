@@ -188,9 +188,10 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
         classify(sp, dt, snaps)
     except Exception as e:   # never stop the run for this
         report["warnings"].append(f"Sub-sector reading failed: {e}")
-    # Business Overview text ("About" + "Key Points" of the Screener page), read once per stock, 60 stocks a run
+    # Business Overview text ("About" + "Key Points" of the Screener page): 60 stocks a run until every stock has it,
+    # then refreshed weekly (7 Dec 2026: each stock read again when its text is 7+ days old)
     try:
-        read_about(sp, dt, snaps)
+        read_about(sp, dt, snaps, today=today)
     except Exception as e:   # never stop the run for this
         report["warnings"].append(f"Business overview reading failed: {e}")
 
@@ -366,21 +367,33 @@ def classify(sp, dt, snaps, limit=CLASSIFY_PER_RUN, override=None):
     return n
 
 
-def read_about(sp, dt, snaps, limit=CLASSIFY_PER_RUN):
+ABOUT_REFRESH_DAYS = 7
+
+
+def read_about(sp, dt, snaps, limit=CLASSIFY_PER_RUN, today=None):
     """Stocks whose saved Screener data has no "about" text yet (read before 30 Nov 2026): read their page once
-    (max `limit` a run, SP first). A page without the text saves "" so it is not asked again."""
+    (max `limit` a run, SP first). A page without the text saves "" so it is not asked again.
+    7 Dec 2026 (Sacheen): once every stock has the text, it is refreshed weekly - stocks whose text is 7+ days old
+    are read again (oldest first, same limit a run)."""
+    missing = any("about" not in snaps[s] for s in list(sp) + list(dt) if snaps.get(s) is not None)
+    old = (_DT.strptime(today, "%Y-%m-%d") - timedelta(days=ABOUT_REFRESH_DAYS)).strftime("%Y-%m-%d") if today else None
+    order = [(sym, row) for items in (sp, dt) for sym, row in items.items()]
+    if not missing and old:   # weekly refresh: oldest text first
+        order.sort(key=lambda x: (snaps.get(x[0]) or {}).get("about_at", ""))
     n = 0
-    for items in (sp, dt):
-        for sym, row in items.items():
+    for sym, row in order:
             snap = snaps.get(sym)
             # with Sacheen's Screener login: also read once for Screener's "Expected quarterly" numbers
             need_exq = fx.logged_in() and "exq_read" not in snap if snap is not None else False
-            if snap is None or ("about" in snap and not need_exq) or n >= limit or storage.screener_blocked():
+            stale = bool(not missing and old and snap is not None and snap.get("about_at", "") <= old)
+            if snap is None or ("about" in snap and not need_exq and not stale) or n >= limit or storage.screener_blocked():
                 continue
             n += 1
             m = fx.fetch_metrics(sym, row.get("consolidated", "yes") != "no")
             if m:
                 snap["about"] = m.get("about", "")
+                if today:
+                    snap["about_at"] = today
                 for k_ in ("exq_sales_g", "exq_profit_g", "exq_op", "exq_profit", "exq_eps", "exq_sales"):
                     if m.get(k_) is not None:
                         snap[k_] = m[k_]
@@ -983,8 +996,8 @@ def main():
 
     if mode in ("auto", "daily"):
         daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, charts, mr=mr, mr_charts=mr_charts)
-    if mode == "charts" and str(state.get("last_charts", ""))[:10] == today and now.hour * 60 + now.minute >= 15 * 60 + 45 \
-            and str(state.get("last_charts", ""))[11:16] >= "15:45":
+    if mode == "charts" and str(state.get("last_charts", ""))[:10] == today and now.hour * 60 + now.minute >= 15 * 60 + 35 \
+            and str(state.get("last_charts", ""))[11:16] >= "15:35":
         print("Charts already updated after the market closed today - nothing to do")   # backup timer, already done
         return
     if mode == "charts":   # 3:50 PM Mon-Fri (5 Dec 2026): today's candle in every chart, nothing else
