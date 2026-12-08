@@ -2,32 +2,32 @@
  "swing": {
   "entry_test": {
    "old": {
-    "return_pct": 61.6,
-    "trades": 181,
-    "win_rate": 43.1,
+    "return_pct": 60.7,
+    "trades": 182,
+    "win_rate": 44.5,
     "max_drawdown_pct": 4.5,
     "skipped": 46
    },
    "new": {
-    "return_pct": 56.4,
-    "trades": 183,
-    "win_rate": 42.6,
+    "return_pct": 55.5,
+    "trades": 184,
+    "win_rate": 44.0,
     "max_drawdown_pct": 4.5,
     "skipped": 45
    },
    "gap3": {
-    "return_pct": 47.5,
-    "trades": 182,
-    "win_rate": 41.8,
+    "return_pct": 47.0,
+    "trades": 181,
+    "win_rate": 42.5,
     "max_drawdown_pct": 4.5,
-    "skipped": 41
+    "skipped": 43
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 63.9,
-    "trades": 162,
-    "win_rate": 44.4,
+    "return_pct": 62.8,
+    "trades": 163,
+    "win_rate": 46.0,
     "max_drawdown_pct": 6.6,
     "skipped": 37,
     "addons": 0,
@@ -36,9 +36,9 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 56.4,
-    "trades": 183,
-    "win_rate": 42.6,
+    "return_pct": 55.5,
+    "trades": 184,
+    "win_rate": 44.0,
     "max_drawdown_pct": 4.5,
     "skipped": 45,
     "addons": 37,
@@ -49,29 +49,29 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 56.4,
-    "trades": 183,
-    "win_rate": 42.6,
+    "return_pct": 55.5,
+    "trades": 184,
+    "win_rate": 44.0,
     "max_drawdown_pct": 4.5,
     "skipped": 45
    },
    "old_high_abc": {
-    "return_pct": 49.2,
-    "trades": 191,
-    "win_rate": 44.5,
+    "return_pct": 49.4,
+    "trades": 190,
+    "win_rate": 45.8,
     "max_drawdown_pct": 7.1,
-    "skipped": 42
+    "skipped": 44
    },
-   "below_old_high": 214
+   "below_old_high": 215
   },
   "report": {
    "trades": 222,
-   "open": 14,
+   "open": 15,
    "wins": 96,
    "losses": 126,
    "win_rate": 43.2,
    "total_pnl": 476413.71,
-   "open_pnl": 61966.49,
+   "open_pnl": 59926.54,
    "avg_win": 11248.51,
    "avg_loss": -4789.23,
    "profit_factor": 1.79,
@@ -1005,6 +1005,22 @@
   },
   "trades": [
    {
+    "symbol": "UNITEDPOLY",
+    "name": "United Polyfab",
+    "entry_date": "2026-12-08",
+    "entry": 55.55,
+    "qty": 1800,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": 821.59,
+    "type": "swing",
+    "regime": ""
+   },
+   {
     "symbol": "AEROENTER",
     "name": "Aeroflex Enter.",
     "entry_date": "2026-12-07",
@@ -1016,7 +1032,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -693.09,
+    "open_pnl": 307.72,
     "type": "swing",
     "regime": ""
    },
@@ -1032,7 +1048,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -2056.32,
+    "open_pnl": -2477.78,
     "type": "swing",
     "regime": ""
    },
@@ -1048,7 +1064,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -204.5,
+    "open_pnl": 1120.2,
     "type": "swing",
     "regime": ""
    },
@@ -1064,7 +1080,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -4731.75,
+    "open_pnl": -743.54,
     "type": "swing",
     "regime": ""
    },
@@ -1080,7 +1096,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1537.1,
+    "open_pnl": 368.68,
     "type": "swing",
     "regime": ""
    },
@@ -1096,7 +1112,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 287.17,
+    "open_pnl": -739.07,
     "type": "swing",
     "regime": ""
    },
@@ -1112,7 +1128,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1395.33,
+    "open_pnl": 335.4,
     "type": "swing",
     "regime": ""
    },
@@ -1128,7 +1144,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 13535.95,
+    "open_pnl": 11749.28,
     "type": "swing",
     "regime": ""
    },
@@ -1144,7 +1160,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 4925.06,
+    "open_pnl": 3851.31,
     "type": "swing",
     "regime": ""
    },
@@ -1176,7 +1192,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 6508.08,
+    "open_pnl": -657.56,
     "type": "swing",
     "regime": ""
    },
@@ -1201,7 +1217,7 @@
       "charges": 219.65
      }
     ],
-    "open_pnl": 10671.33,
+    "open_pnl": 10703.27,
     "type": "swing",
     "regime": ""
    },
@@ -1401,7 +1417,7 @@
       "charges": 220.85
      }
     ],
-    "open_pnl": 19589.55,
+    "open_pnl": 18219.6,
     "type": "swing",
     "regime": ""
    },
@@ -7222,20 +7238,20 @@
    }
   ],
   "as_of": "2026-12-08",
-  "stocks": 196,
+  "stocks": 198,
   "last2y": {
    "start": "2024-12-08",
    "capital": 1000000.0,
    "pct": 13.0,
-   "final": 1563666.67,
-   "profit": 563666.67,
-   "open_trades": 10,
-   "return_pct": 56.4,
-   "trades": 183,
+   "final": 1554556.96,
+   "profit": 554556.96,
+   "open_trades": 11,
+   "return_pct": 55.5,
+   "trades": 184,
    "skipped": 45,
-   "wins": 78,
+   "wins": 81,
    "pauses": 0,
-   "win_rate": 42.6,
+   "win_rate": 44.0,
    "max_drawdown_pct": 4.5,
    "months": {
     "2024-12": 10830.33,
@@ -7262,7 +7278,7 @@
     "2026-09": 66511.19,
     "2026-10": 47346.96,
     "2026-11": -20460.62,
-    "2026-12": 123532.49
+    "2026-12": 114422.77
    },
    "curve": [
     [
@@ -7363,60 +7379,100 @@
     ],
     [
      "2026-12",
-     1563666.68
+     1554556.96
     ]
    ],
    "first_trade": "2024-12-09",
    "trades_list": [
     {
+     "name": "United Polyfab",
+     "symbol": "UNITEDPOLY",
+     "entry_date": "2026-12-08",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 201877,
+     "pnl": 1658.77,
+     "pnl_pct": 0.82
+    },
+    {
      "name": "Sambhv Steel",
      "symbol": "SAMBHV",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 203331,
-     "pnl": -415.86,
-     "pnl_pct": -0.2
+     "money": 194156,
+     "pnl": 2175.21,
+     "pnl_pct": 1.12
     },
     {
      "name": "Patel Retail",
      "symbol": "PATELRMART",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 203877,
-     "pnl": -4201.36,
-     "pnl_pct": -2.06
+     "money": 194156,
+     "pnl": -4821.09,
+     "pnl_pct": -2.48
     },
     {
      "name": "Aeroflex Enter.",
      "symbol": "AEROENTER",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 204061,
-     "pnl": -1415.67,
-     "pnl_pct": -0.69
+     "money": 194156,
+     "pnl": 598.02,
+     "pnl_pct": 0.31
     },
     {
      "name": "Astra Microwave Products Ltd",
      "symbol": "ASTRAMICRO",
      "entry_date": "2026-11-30",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
      "money": 187217,
-     "pnl": -2652.51,
-     "pnl_pct": -1.42
+     "pnl": 637.59,
+     "pnl_pct": 0.34
     },
     {
      "name": "Panache Digilife",
      "symbol": "PANACHE",
      "entry_date": "2026-11-30",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
      "money": 94150,
-     "pnl": 9382.96,
-     "pnl_pct": 9.97
+     "pnl": 7337.31,
+     "pnl_pct": 7.79
+    },
+    {
+     "name": "PTC Industries Ltd",
+     "symbol": "PTCIL",
+     "entry_date": "2026-11-25",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 187036,
+     "pnl": -1235.8,
+     "pnl_pct": -0.66
+    },
+    {
+     "name": "Ratnaveer Precision Engineering",
+     "symbol": "RATNAVEER",
+     "entry_date": "2026-11-23",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 188749,
+     "pnl": 38694.37,
+     "pnl_pct": 20.5
+    },
+    {
+     "name": "Panache Digilife",
+     "symbol": "PANACHE",
+     "entry_date": "2026-11-05",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 188300,
+     "pnl": 54630.7,
+     "pnl_pct": 29.01
     },
     {
      "name": "Mega Flex Plast.",
@@ -7429,26 +7485,6 @@
      "pnl_pct": 5.36
     },
     {
-     "name": "PTC Industries Ltd",
-     "symbol": "PTCIL",
-     "entry_date": "2026-11-25",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 187036,
-     "pnl": 12231.14,
-     "pnl_pct": 6.54
-    },
-    {
-     "name": "Ratnaveer Precision Engineering",
-     "symbol": "RATNAVEER",
-     "entry_date": "2026-11-23",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 188749,
-     "pnl": 38633.99,
-     "pnl_pct": 20.47
-    },
-    {
      "name": "Lead Reclaim",
      "symbol": "LRRPL",
      "entry_date": "2026-11-19",
@@ -7457,16 +7493,6 @@
      "money": 188749,
      "pnl": 2650.4,
      "pnl_pct": 1.4
-    },
-    {
-     "name": "Panache Digilife",
-     "symbol": "PANACHE",
-     "entry_date": "2026-11-05",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 188300,
-     "pnl": 57222.12,
-     "pnl_pct": 30.39
     },
     {
      "name": "Proventus Agro.",
@@ -10011,15 +10037,15 @@
    "start": "2025-12-08",
    "capital": 1000000.0,
    "pct": 13.0,
-   "final": 1588067.86,
-   "profit": 588067.86,
-   "open_trades": 10,
-   "return_pct": 58.8,
-   "trades": 111,
+   "final": 1578815.99,
+   "profit": 578815.99,
+   "open_trades": 11,
+   "return_pct": 57.9,
+   "trades": 112,
    "skipped": 42,
-   "wins": 51,
+   "wins": 54,
    "pauses": 0,
-   "win_rate": 45.9,
+   "win_rate": 48.2,
    "max_drawdown_pct": 1.6,
    "months": {
     "2026-01": -1470.14,
@@ -10033,7 +10059,7 @@
     "2026-09": 67549.13,
     "2026-10": 48085.81,
     "2026-11": -20779.91,
-    "2026-12": 125460.24
+    "2026-12": 116208.36
    },
    "curve": [
     [
@@ -10082,60 +10108,100 @@
     ],
     [
      "2026-12",
-     1588067.91
+     1578816.03
     ]
    ],
    "first_trade": "2025-12-19",
    "trades_list": [
     {
+     "name": "United Polyfab",
+     "symbol": "UNITEDPOLY",
+     "entry_date": "2026-12-08",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 205027,
+     "pnl": 1684.65,
+     "pnl_pct": 0.82
+    },
+    {
      "name": "Sambhv Steel",
      "symbol": "SAMBHV",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 206504,
-     "pnl": -422.35,
-     "pnl_pct": -0.2
+     "money": 197186,
+     "pnl": 2209.16,
+     "pnl_pct": 1.12
     },
     {
      "name": "Patel Retail",
      "symbol": "PATELRMART",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 207058,
-     "pnl": -4266.92,
-     "pnl_pct": -2.06
+     "money": 197186,
+     "pnl": -4896.32,
+     "pnl_pct": -2.48
     },
     {
      "name": "Aeroflex Enter.",
      "symbol": "AEROENTER",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 207245,
-     "pnl": -1437.76,
-     "pnl_pct": -0.69
+     "money": 197186,
+     "pnl": 607.36,
+     "pnl_pct": 0.31
     },
     {
      "name": "Astra Microwave Products Ltd",
      "symbol": "ASTRAMICRO",
      "entry_date": "2026-11-30",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
      "money": 190139,
-     "pnl": -2693.91,
-     "pnl_pct": -1.42
+     "pnl": 647.54,
+     "pnl_pct": 0.34
     },
     {
      "name": "Panache Digilife",
      "symbol": "PANACHE",
      "entry_date": "2026-11-30",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
      "money": 95619,
-     "pnl": 9529.38,
-     "pnl_pct": 9.97
+     "pnl": 7451.81,
+     "pnl_pct": 7.79
+    },
+    {
+     "name": "PTC Industries Ltd",
+     "symbol": "PTCIL",
+     "entry_date": "2026-11-25",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 189954,
+     "pnl": -1255.09,
+     "pnl_pct": -0.66
+    },
+    {
+     "name": "Ratnaveer Precision Engineering",
+     "symbol": "RATNAVEER",
+     "entry_date": "2026-11-23",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 191695,
+     "pnl": 39298.2,
+     "pnl_pct": 20.5
+    },
+    {
+     "name": "Panache Digilife",
+     "symbol": "PANACHE",
+     "entry_date": "2026-11-05",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 191239,
+     "pnl": 55483.22,
+     "pnl_pct": 29.01
     },
     {
      "name": "Mega Flex Plast.",
@@ -10148,26 +10214,6 @@
      "pnl_pct": 5.36
     },
     {
-     "name": "PTC Industries Ltd",
-     "symbol": "PTCIL",
-     "entry_date": "2026-11-25",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 189954,
-     "pnl": 12422.01,
-     "pnl_pct": 6.54
-    },
-    {
-     "name": "Ratnaveer Precision Engineering",
-     "symbol": "RATNAVEER",
-     "entry_date": "2026-11-23",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 191695,
-     "pnl": 39236.88,
-     "pnl_pct": 20.47
-    },
-    {
      "name": "Lead Reclaim",
      "symbol": "LRRPL",
      "entry_date": "2026-11-19",
@@ -10176,16 +10222,6 @@
      "money": 191695,
      "pnl": 2691.76,
      "pnl_pct": 1.4
-    },
-    {
-     "name": "Panache Digilife",
-     "symbol": "PANACHE",
-     "entry_date": "2026-11-05",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 191239,
-     "pnl": 58115.08,
-     "pnl_pct": 30.39
     },
     {
      "name": "Proventus Agro.",
@@ -11202,11 +11238,11 @@
   "index_from": "2018-04-02",
   "by_year": {
    "2017": {
-    "final": 1321166.63,
+    "final": 1310702.02,
     "open_trades": 0,
-    "return_pct": 32.1,
-    "trades": 88,
-    "win_rate": 42.0,
+    "return_pct": 31.1,
+    "trades": 89,
+    "win_rate": 41.6,
     "max_drawdown_pct": 5.7
    },
    "2018": {
@@ -11274,56 +11310,56 @@
     "max_drawdown_pct": 4.8
    },
    "2026": {
-    "final": 1590405.97,
-    "open_trades": 10,
-    "return_pct": 59.0,
-    "trades": 107,
-    "win_rate": 45.8,
+    "final": 1581140.49,
+    "open_trades": 11,
+    "return_pct": 58.1,
+    "trades": 108,
+    "win_rate": 48.1,
     "max_drawdown_pct": 1.4
    }
   },
   "stocks_with_history": {
-   "2017": 33,
-   "2018": 35,
-   "2019": 42,
-   "2020": 47,
-   "2021": 48,
-   "2022": 49,
-   "2023": 55,
-   "2024": 66,
-   "2025": 83,
-   "2026": 96
+   "2017": 34,
+   "2018": 36,
+   "2019": 43,
+   "2020": 48,
+   "2021": 49,
+   "2022": 50,
+   "2023": 56,
+   "2024": 67,
+   "2025": 84,
+   "2026": 98
   }
  },
  "positional": {
   "entry_test": {
    "old": {
-    "return_pct": 110.0,
-    "trades": 114,
-    "win_rate": 30.7,
+    "return_pct": 110.4,
+    "trades": 115,
+    "win_rate": 33.9,
     "max_drawdown_pct": 7.1,
     "skipped": 59
    },
    "new": {
-    "return_pct": 107.4,
-    "trades": 114,
-    "win_rate": 29.8,
+    "return_pct": 107.8,
+    "trades": 115,
+    "win_rate": 33.0,
     "max_drawdown_pct": 7.1,
     "skipped": 58
    },
    "gap3": {
     "return_pct": 109.3,
-    "trades": 115,
-    "win_rate": 29.6,
+    "trades": 116,
+    "win_rate": 32.8,
     "max_drawdown_pct": 7.1,
     "skipped": 54
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 109.5,
-    "trades": 97,
-    "win_rate": 33.0,
+    "return_pct": 109.4,
+    "trades": 98,
+    "win_rate": 36.7,
     "max_drawdown_pct": 5.7,
     "skipped": 47,
     "addons": 0,
@@ -11332,9 +11368,9 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 107.4,
-    "trades": 114,
-    "win_rate": 29.8,
+    "return_pct": 107.8,
+    "trades": 115,
+    "win_rate": 33.0,
     "max_drawdown_pct": 7.1,
     "skipped": 58,
     "addons": 42,
@@ -11345,40 +11381,40 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 107.4,
-    "trades": 114,
-    "win_rate": 29.8,
+    "return_pct": 107.8,
+    "trades": 115,
+    "win_rate": 33.0,
     "max_drawdown_pct": 7.1,
     "skipped": 58
    },
    "old_high_abc": {
-    "return_pct": 96.2,
-    "trades": 130,
-    "win_rate": 34.6,
+    "return_pct": 96.7,
+    "trades": 131,
+    "win_rate": 36.6,
     "max_drawdown_pct": 9.1,
     "skipped": 53
    },
-   "below_old_high": 178
+   "below_old_high": 179
   },
   "report": {
-   "trades": 162,
+   "trades": 163,
    "open": 23,
    "wins": 41,
-   "losses": 121,
-   "win_rate": 25.3,
-   "total_pnl": 756258.6,
-   "open_pnl": 232141.01,
+   "losses": 122,
+   "win_rate": 25.2,
+   "total_pnl": 749876.24,
+   "open_pnl": 239990.57,
    "avg_win": 34932.06,
-   "avg_loss": -5586.41,
-   "profit_factor": 2.12,
-   "expectancy": 4668.26,
-   "avg_return_pct": 4.7,
+   "avg_loss": -5592.94,
+   "profit_factor": 2.1,
+   "expectancy": 4600.47,
+   "avg_return_pct": 4.63,
    "best": 121351.25,
    "worst": -14274.04,
    "max_drawdown": 161698.01,
-   "avg_hold_days": 41.2,
+   "avg_hold_days": 41.1,
    "first": "2024-12-09",
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "curve": [
     [
      "2024-12-17",
@@ -12027,6 +12063,10 @@
     [
      "2026-12-07",
      756258.6
+    ],
+    [
+     "2026-12-08",
+     749876.24
     ]
    ],
    "months": {
@@ -12052,12 +12092,28 @@
     "2026-09": 36538.9,
     "2026-10": 315354.64,
     "2026-11": 172650.69,
-    "2026-12": -3166.66
+    "2026-12": -9549.02
    },
-   "without_best": 634907.35,
+   "without_best": 628524.99,
    "best_trade": "MTAR Technologies 2025-10-03"
   },
   "trades": [
+   {
+    "symbol": "UNITEDPOLY",
+    "name": "United Polyfab",
+    "entry_date": "2026-12-08",
+    "entry": 55.55,
+    "qty": 1800,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": 821.59,
+    "type": "positional",
+    "regime": ""
+   },
    {
     "symbol": "AEROENTER",
     "name": "Aeroflex Enter.",
@@ -12070,7 +12126,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -693.09,
+    "open_pnl": 307.72,
     "type": "positional",
     "regime": ""
    },
@@ -12086,7 +12142,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -2056.32,
+    "open_pnl": -2477.78,
     "type": "positional",
     "regime": ""
    },
@@ -12102,7 +12158,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -102.25,
+    "open_pnl": 560.1,
     "type": "positional",
     "regime": ""
    },
@@ -12118,7 +12174,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -4731.75,
+    "open_pnl": -743.54,
     "type": "positional",
     "regime": ""
    },
@@ -12134,7 +12190,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1537.1,
+    "open_pnl": 368.68,
     "type": "positional",
     "regime": ""
    },
@@ -12150,7 +12206,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 287.17,
+    "open_pnl": -739.07,
     "type": "positional",
     "regime": ""
    },
@@ -12166,7 +12222,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1395.33,
+    "open_pnl": 335.4,
     "type": "positional",
     "regime": ""
    },
@@ -12182,7 +12238,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 13535.95,
+    "open_pnl": 11749.28,
     "type": "positional",
     "regime": ""
    },
@@ -12214,7 +12270,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 21342.67,
+    "open_pnl": 21406.54,
     "type": "positional",
     "regime": ""
    },
@@ -12230,7 +12286,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 1144.81,
+    "open_pnl": 1007.09,
     "type": "positional",
     "regime": ""
    },
@@ -12290,13 +12346,22 @@
     "entry_date": "2026-11-05",
     "entry": 339.87,
     "qty": 294,
-    "status": "open",
-    "pnl": 0.0,
-    "pnl_pct": null,
-    "hold_days": null,
-    "closed_on": null,
-    "exits": [],
-    "open_pnl": -4483.98,
+    "status": "closed",
+    "pnl": -6382.36,
+    "pnl_pct": -6.39,
+    "hold_days": 33,
+    "closed_on": "2026-12-08",
+    "exits": [
+     {
+      "date": "2026-12-08",
+      "qty": 294,
+      "price": 319.48,
+      "reason": "Stop loss (6% max risk)",
+      "pnl": -6382.36,
+      "charges": 387.7
+     }
+    ],
+    "open_pnl": null,
     "type": "positional",
     "regime": ""
    },
@@ -12321,7 +12386,7 @@
       "charges": 115.37
      }
     ],
-    "open_pnl": 9794.78,
+    "open_pnl": 9109.8,
     "type": "positional",
     "regime": ""
    },
@@ -12337,7 +12402,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -2446.9,
+    "open_pnl": 264.67,
     "type": "positional",
     "regime": ""
    },
@@ -12935,7 +13000,7 @@
       "charges": 229.62
      }
     ],
-    "open_pnl": 31335.38,
+    "open_pnl": 34670.7,
     "type": "positional",
     "regime": ""
    },
@@ -13217,7 +13282,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -2761.1,
+    "open_pnl": -2992.06,
     "type": "positional",
     "regime": ""
    },
@@ -13242,7 +13307,7 @@
       "charges": 90.69
      }
     ],
-    "open_pnl": 6802.15,
+    "open_pnl": 5010.74,
     "type": "positional",
     "regime": ""
    },
@@ -13574,7 +13639,7 @@
       "charges": 229.51
      }
     ],
-    "open_pnl": 25791.64,
+    "open_pnl": 26797.34,
     "type": "positional",
     "regime": ""
    },
@@ -13657,7 +13722,7 @@
       "charges": 168.15
      }
     ],
-    "open_pnl": 24729.8,
+    "open_pnl": 19355.57,
     "type": "positional",
     "regime": ""
    },
@@ -14214,7 +14279,7 @@
       "charges": 229.51
      }
     ],
-    "open_pnl": 72033.17,
+    "open_pnl": 69626.49,
     "type": "positional",
     "regime": ""
    },
@@ -16878,20 +16943,20 @@
    }
   ],
   "as_of": "2026-12-08",
-  "stocks": 196,
+  "stocks": 198,
   "last2y": {
    "start": "2024-12-08",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 2073880.12,
-   "profit": 1073880.12,
+   "final": 2077988.18,
+   "profit": 1077988.18,
    "open_trades": 11,
-   "return_pct": 107.4,
-   "trades": 114,
+   "return_pct": 107.8,
+   "trades": 115,
    "skipped": 58,
-   "wins": 34,
+   "wins": 38,
    "pauses": 0,
-   "win_rate": 29.8,
+   "win_rate": 33.0,
    "max_drawdown_pct": 7.1,
    "months": {
     "2024-12": 22810.27,
@@ -16917,7 +16982,7 @@
     "2026-09": 145206.12,
     "2026-10": 150894.98,
     "2026-11": 152606.01,
-    "2026-12": 137890.36
+    "2026-12": 141998.43
    },
    "curve": [
     [
@@ -17014,40 +17079,110 @@
     ],
     [
      "2026-12",
-     2073880.16
+     2077988.23
     ]
    ],
    "first_trade": "2024-12-09",
    "trades_list": [
     {
+     "name": "United Polyfab",
+     "symbol": "UNITEDPOLY",
+     "entry_date": "2026-12-08",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 249113,
+     "pnl": 2046.89,
+     "pnl_pct": 0.82
+    },
+    {
      "name": "Patel Retail",
      "symbol": "PATELRMART",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 249483,
-     "pnl": -5141.17,
-     "pnl_pct": -2.06
+     "money": 237802,
+     "pnl": -5904.85,
+     "pnl_pct": -2.48
     },
     {
      "name": "Aeroflex Enter.",
      "symbol": "AEROENTER",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 249690,
-     "pnl": -1732.22,
-     "pnl_pct": -0.69
+     "money": 237802,
+     "pnl": 732.46,
+     "pnl_pct": 0.31
     },
     {
      "name": "Astra Microwave Products Ltd",
      "symbol": "ASTRAMICRO",
      "entry_date": "2026-11-30",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
      "money": 232319,
-     "pnl": -3291.51,
-     "pnl_pct": -1.42
+     "pnl": 791.19,
+     "pnl_pct": 0.34
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-11-13",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 231131,
+     "pnl": 2341.17,
+     "pnl_pct": 1.01
+    },
+    {
+     "name": "DC Infotech",
+     "symbol": "DCI",
+     "entry_date": "2026-11-05",
+     "closed_on": "2026-12-08",
+     "open": false,
+     "money": 231131,
+     "pnl": -14763.15,
+     "pnl_pct": -6.39
+    },
+    {
+     "name": "Panache Digilife",
+     "symbol": "PANACHE",
+     "entry_date": "2026-11-05",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 73028,
+     "pnl": 24803.63,
+     "pnl_pct": 33.96
+    },
+    {
+     "name": "Aptus Pharma",
+     "symbol": "544529",
+     "entry_date": "2026-11-03",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 216319,
+     "pnl": 574.51,
+     "pnl_pct": 0.27
+    },
+    {
+     "name": "Gandhar Oil Ref.",
+     "symbol": "GANDHAR",
+     "entry_date": "2026-08-17",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 159908,
+     "pnl": -4787.34,
+     "pnl_pct": -2.99
+    },
+    {
+     "name": "Panache Digilife",
+     "symbol": "PANACHE",
+     "entry_date": "2026-06-17",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 146056,
+     "pnl": 123481.78,
+     "pnl_pct": 84.54
     },
     {
      "name": "Mega Flex Plast.",
@@ -17060,16 +17195,6 @@
      "pnl_pct": 5.36
     },
     {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-11-13",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 231131,
-     "pnl": 2661.33,
-     "pnl_pct": 1.15
-    },
-    {
      "name": "Aptus Pharma",
      "symbol": "544529",
      "entry_date": "2026-11-12",
@@ -17080,36 +17205,6 @@
      "pnl_pct": -6.39
     },
     {
-     "name": "DC Infotech",
-     "symbol": "DCI",
-     "entry_date": "2026-11-05",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 231131,
-     "pnl": -10371.98,
-     "pnl_pct": -4.49
-    },
-    {
-     "name": "Panache Digilife",
-     "symbol": "PANACHE",
-     "entry_date": "2026-11-05",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 73028,
-     "pnl": 25808.66,
-     "pnl_pct": 35.34
-    },
-    {
-     "name": "Aptus Pharma",
-     "symbol": "544529",
-     "entry_date": "2026-11-03",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 216319,
-     "pnl": -5311.41,
-     "pnl_pct": -2.46
-    },
-    {
      "name": "Lead Reclaim",
      "symbol": "LRRPL",
      "entry_date": "2026-09-21",
@@ -17118,26 +17213,6 @@
      "money": 197392,
      "pnl": 28719.07,
      "pnl_pct": 14.55
-    },
-    {
-     "name": "Gandhar Oil Ref.",
-     "symbol": "GANDHAR",
-     "entry_date": "2026-08-17",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 159908,
-     "pnl": -4417.8,
-     "pnl_pct": -2.76
-    },
-    {
-     "name": "Panache Digilife",
-     "symbol": "PANACHE",
-     "entry_date": "2026-06-17",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 146056,
-     "pnl": 127004.34,
-     "pnl_pct": 86.96
     },
     {
      "name": "Gayatri Rubbers",
@@ -18782,15 +18857,15 @@
    "start": "2025-12-08",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1631965.4,
-   "profit": 631965.4,
+   "final": 1638831.75,
+   "profit": 638831.75,
    "open_trades": 10,
-   "return_pct": 63.2,
-   "trades": 61,
+   "return_pct": 63.9,
+   "trades": 62,
    "skipped": 49,
-   "wins": 23,
+   "wins": 27,
    "pauses": 0,
-   "win_rate": 37.7,
+   "win_rate": 43.5,
    "max_drawdown_pct": 3.7,
    "months": {
     "2026-01": -6693.7,
@@ -18804,7 +18879,7 @@
     "2026-09": 79922.72,
     "2026-10": 97352.15,
     "2026-11": 156318.09,
-    "2026-12": 45890.26
+    "2026-12": 52756.6
    },
    "curve": [
     [
@@ -18853,40 +18928,100 @@
     ],
     [
      "2026-12",
-     1631965.42
+     1638831.76
     ]
    ],
    "first_trade": "2025-12-23",
    "trades_list": [
     {
+     "name": "United Polyfab",
+     "symbol": "UNITEDPOLY",
+     "entry_date": "2026-12-08",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 196466,
+     "pnl": 1614.31,
+     "pnl_pct": 0.82
+    },
+    {
      "name": "Patel Retail",
      "symbol": "PATELRMART",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 196321,
-     "pnl": -4045.66,
-     "pnl_pct": -2.06
+     "money": 193700,
+     "pnl": -4809.76,
+     "pnl_pct": -2.48
     },
     {
      "name": "Aeroflex Enter.",
      "symbol": "AEROENTER",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 196485,
-     "pnl": -1363.11,
-     "pnl_pct": -0.69
+     "money": 193700,
+     "pnl": 596.62,
+     "pnl_pct": 0.31
     },
     {
      "name": "Astra Microwave Products Ltd",
      "symbol": "ASTRAMICRO",
      "entry_date": "2026-11-30",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
      "money": 190329,
-     "pnl": -2696.6,
-     "pnl_pct": -1.42
+     "pnl": 648.19,
+     "pnl_pct": 0.34
+    },
+    {
+     "name": "Ratnaveer Precision Engineering",
+     "symbol": "RATNAVEER",
+     "entry_date": "2026-11-23",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 187602,
+     "pnl": 40223.36,
+     "pnl_pct": 21.44
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-11-13",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 187602,
+     "pnl": 1900.25,
+     "pnl_pct": 1.01
+    },
+    {
+     "name": "DC Infotech",
+     "symbol": "DCI",
+     "entry_date": "2026-11-05",
+     "closed_on": "2026-12-08",
+     "open": false,
+     "money": 187602,
+     "pnl": -11982.78,
+     "pnl_pct": -6.39
+    },
+    {
+     "name": "Aptus Pharma",
+     "symbol": "544529",
+     "entry_date": "2026-11-03",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 173590,
+     "pnl": 461.03,
+     "pnl_pct": 0.27
+    },
+    {
+     "name": "Gandhar Oil Ref.",
+     "symbol": "GANDHAR",
+     "entry_date": "2026-08-17",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 133122,
+     "pnl": -3985.42,
+     "pnl_pct": -2.99
     },
     {
      "name": "Mega Flex Plast.",
@@ -18899,26 +19034,6 @@
      "pnl_pct": 5.36
     },
     {
-     "name": "Ratnaveer Precision Engineering",
-     "symbol": "RATNAVEER",
-     "entry_date": "2026-11-23",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 187602,
-     "pnl": 40103.35,
-     "pnl_pct": 21.38
-    },
-    {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-11-13",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 187602,
-     "pnl": 2160.12,
-     "pnl_pct": 1.15
-    },
-    {
      "name": "Aptus Pharma",
      "symbol": "544529",
      "entry_date": "2026-11-12",
@@ -18929,26 +19044,6 @@
      "pnl_pct": -6.39
     },
     {
-     "name": "DC Infotech",
-     "symbol": "DCI",
-     "entry_date": "2026-11-05",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 187602,
-     "pnl": -8418.6,
-     "pnl_pct": -4.49
-    },
-    {
-     "name": "Aptus Pharma",
-     "symbol": "544529",
-     "entry_date": "2026-11-03",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 173590,
-     "pnl": -4262.26,
-     "pnl_pct": -2.46
-    },
-    {
      "name": "Lead Reclaim",
      "symbol": "LRRPL",
      "entry_date": "2026-09-21",
@@ -18957,16 +19052,6 @@
      "money": 161107,
      "pnl": 23439.86,
      "pnl_pct": 14.55
-    },
-    {
-     "name": "Gandhar Oil Ref.",
-     "symbol": "GANDHAR",
-     "entry_date": "2026-08-17",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 133122,
-     "pnl": -3677.78,
-     "pnl_pct": -2.76
     },
     {
      "name": "Petro Carbon",
@@ -19473,12 +19558,12 @@
   "index_from": "2018-04-02",
   "by_year": {
    "2017": {
-    "final": 1384657.63,
+    "final": 1375020.97,
     "open_trades": 0,
-    "return_pct": 38.5,
-    "trades": 45,
-    "win_rate": 35.6,
-    "max_drawdown_pct": 3.9
+    "return_pct": 37.5,
+    "trades": 46,
+    "win_rate": 34.8,
+    "max_drawdown_pct": 4.7
    },
    "2018": {
     "final": 859342.65,
@@ -19545,67 +19630,67 @@
     "max_drawdown_pct": 6.0
    },
    "2026": {
-    "final": 1642764.51,
+    "final": 1649676.28,
     "open_trades": 10,
-    "return_pct": 64.3,
-    "trades": 61,
-    "win_rate": 37.7,
+    "return_pct": 65.0,
+    "trades": 62,
+    "win_rate": 43.5,
     "max_drawdown_pct": 3.0
    }
   },
   "stocks_with_history": {
-   "2017": 33,
-   "2018": 35,
-   "2019": 42,
-   "2020": 47,
-   "2021": 48,
-   "2022": 49,
-   "2023": 55,
-   "2024": 66,
-   "2025": 83,
-   "2026": 96
+   "2017": 34,
+   "2018": 36,
+   "2019": 43,
+   "2020": 48,
+   "2021": 49,
+   "2022": 50,
+   "2023": 56,
+   "2024": 67,
+   "2025": 84,
+   "2026": 98
   }
  },
  "switch": {
   "entry_test": {
    "old": {
-    "return_pct": 67.9,
-    "trades": 147,
-    "win_rate": 36.7,
+    "return_pct": 66.7,
+    "trades": 148,
+    "win_rate": 38.5,
     "max_drawdown_pct": 5.0,
     "skipped": 57
    },
    "new": {
-    "return_pct": 60.5,
-    "trades": 149,
-    "win_rate": 35.6,
+    "return_pct": 59.4,
+    "trades": 150,
+    "win_rate": 37.3,
     "max_drawdown_pct": 5.0,
     "skipped": 56
    },
    "gap3": {
-    "return_pct": 60.1,
+    "return_pct": 59.1,
     "trades": 148,
-    "win_rate": 35.1,
+    "win_rate": 37.2,
     "max_drawdown_pct": 5.0,
-    "skipped": 52
+    "skipped": 53
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 73.1,
+    "return_pct": 72.0,
     "trades": 128,
-    "win_rate": 39.1,
+    "win_rate": 40.6,
     "max_drawdown_pct": 4.6,
-    "skipped": 48,
+    "skipped": 49,
     "addons": 0,
     "addon_closed": 0,
     "addon_win_rate": null,
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 60.5,
-    "trades": 149,
-    "win_rate": 35.6,
+    "return_pct": 59.4,
+    "trades": 150,
+    "win_rate": 37.3,
     "max_drawdown_pct": 5.0,
     "skipped": 56,
     "addons": 40,
@@ -19616,40 +19701,40 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 60.5,
-    "trades": 149,
-    "win_rate": 35.6,
+    "return_pct": 59.4,
+    "trades": 150,
+    "win_rate": 37.3,
     "max_drawdown_pct": 5.0,
     "skipped": 56
    },
    "old_high_abc": {
-    "return_pct": 56.7,
+    "return_pct": 55.9,
     "trades": 161,
-    "win_rate": 40.4,
+    "win_rate": 42.2,
     "max_drawdown_pct": 7.3,
-    "skipped": 49
+    "skipped": 50
    },
-   "below_old_high": 195
+   "below_old_high": 196
   },
   "report": {
-   "trades": 197,
+   "trades": 198,
    "open": 18,
    "wins": 69,
-   "losses": 128,
-   "win_rate": 35.0,
-   "total_pnl": 780747.52,
-   "open_pnl": 69204.34,
+   "losses": 129,
+   "win_rate": 34.8,
+   "total_pnl": 774365.16,
+   "open_pnl": 74254.15,
    "avg_win": 20872.48,
-   "avg_loss": -5151.98,
-   "profit_factor": 2.18,
-   "expectancy": 3963.19,
-   "avg_return_pct": 4.25,
+   "avg_loss": -5161.52,
+   "profit_factor": 2.16,
+   "expectancy": 3910.94,
+   "avg_return_pct": 4.2,
    "best": 82214.12,
    "worst": -14274.04,
    "max_drawdown": 114698.66,
-   "avg_hold_days": 28.6,
+   "avg_hold_days": 28.7,
    "first": "2024-12-09",
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "curve": [
     [
      "2024-12-17",
@@ -20438,6 +20523,10 @@
     [
      "2026-12-07",
      780747.52
+    ],
+    [
+     "2026-12-08",
+     774365.16
     ]
    ],
    "months": {
@@ -20464,12 +20553,28 @@
     "2026-09": 337355.38,
     "2026-10": 339464.21,
     "2026-11": -22709.78,
-    "2026-12": -3166.66
+    "2026-12": -9549.02
    },
-   "without_best": 698533.4,
+   "without_best": 692151.04,
    "best_trade": "Hoac Foods 2026-03-24"
   },
   "trades": [
+   {
+    "symbol": "UNITEDPOLY",
+    "name": "United Polyfab",
+    "entry_date": "2026-12-08",
+    "entry": 55.55,
+    "qty": 1800,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": 821.59,
+    "type": "positional",
+    "regime": "Smallcap 100 19,918 above EMA 50 19,347 → Positional exits"
+   },
    {
     "symbol": "AEROENTER",
     "name": "Aeroflex Enter.",
@@ -20482,7 +20587,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -693.09,
+    "open_pnl": 307.72,
     "type": "positional",
     "regime": "Smallcap 100 19,719 above EMA 50 19,323 → Positional exits"
    },
@@ -20498,7 +20603,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -2056.32,
+    "open_pnl": -2477.78,
     "type": "positional",
     "regime": "Smallcap 100 19,719 above EMA 50 19,323 → Positional exits"
    },
@@ -20514,7 +20619,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -204.5,
+    "open_pnl": 1120.2,
     "type": "positional",
     "regime": "Smallcap 100 19,719 above EMA 50 19,323 → Positional exits"
    },
@@ -20530,7 +20635,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -4731.75,
+    "open_pnl": -743.54,
     "type": "positional",
     "regime": "Smallcap 100 19,732 above EMA 50 19,289 → Positional exits"
    },
@@ -20546,7 +20651,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1537.1,
+    "open_pnl": 368.68,
     "type": "positional",
     "regime": "Smallcap 100 19,816 above EMA 50 19,271 → Positional exits"
    },
@@ -20562,7 +20667,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 287.17,
+    "open_pnl": -739.07,
     "type": "positional",
     "regime": "Smallcap 100 19,661 above EMA 50 19,248 → Positional exits"
    },
@@ -20578,7 +20683,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1395.33,
+    "open_pnl": 335.4,
     "type": "positional",
     "regime": "Smallcap 100 19,481 above EMA 50 19,232 → Positional exits"
    },
@@ -20594,7 +20699,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 13535.95,
+    "open_pnl": 11749.28,
     "type": "positional",
     "regime": "Smallcap 100 19,481 above EMA 50 19,232 → Positional exits"
    },
@@ -20610,7 +20715,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 4925.06,
+    "open_pnl": 3851.31,
     "type": "positional",
     "regime": "Smallcap 100 19,481 above EMA 50 19,232 → Positional exits"
    },
@@ -20642,7 +20747,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 6508.08,
+    "open_pnl": -657.56,
     "type": "positional",
     "regime": "Smallcap 100 19,314 above EMA 50 19,215 → Positional exits"
    },
@@ -20658,7 +20763,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 21342.67,
+    "open_pnl": 21406.54,
     "type": "positional",
     "regime": "Smallcap 100 19,444 above EMA 50 19,210 → Positional exits"
    },
@@ -20740,7 +20845,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 1144.81,
+    "open_pnl": 1007.09,
     "type": "positional",
     "regime": "Smallcap 100 19,707 above EMA 50 19,145 → Positional exits"
    },
@@ -20800,13 +20905,22 @@
     "entry_date": "2026-11-05",
     "entry": 339.87,
     "qty": 294,
-    "status": "open",
-    "pnl": 0.0,
-    "pnl_pct": null,
-    "hold_days": null,
-    "closed_on": null,
-    "exits": [],
-    "open_pnl": -4483.98,
+    "status": "closed",
+    "pnl": -6382.36,
+    "pnl_pct": -6.39,
+    "hold_days": 33,
+    "closed_on": "2026-12-08",
+    "exits": [
+     {
+      "date": "2026-12-08",
+      "qty": 294,
+      "price": 319.48,
+      "reason": "Stop loss (6% max risk)",
+      "pnl": -6382.36,
+      "charges": 387.7
+     }
+    ],
+    "open_pnl": null,
     "type": "positional",
     "regime": "Smallcap 100 19,026 below EMA 50 19,108 → Swing exits"
    },
@@ -20831,7 +20945,7 @@
       "charges": 230.73
      }
     ],
-    "open_pnl": 19589.55,
+    "open_pnl": 18219.6,
     "type": "positional",
     "regime": "Smallcap 100 19,026 below EMA 50 19,108 → Swing exits"
    },
@@ -20847,7 +20961,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -2446.9,
+    "open_pnl": 264.67,
     "type": "positional",
     "regime": "Smallcap 100 18,595 below EMA 50 19,130 → Swing exits"
    },
@@ -26102,20 +26216,20 @@
    }
   ],
   "as_of": "2026-12-08",
-  "stocks": 196,
+  "stocks": 198,
   "last2y": {
    "start": "2024-12-08",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1605263.26,
-   "profit": 605263.26,
+   "final": 1594180.08,
+   "profit": 594180.08,
    "open_trades": 11,
-   "return_pct": 60.5,
-   "trades": 149,
+   "return_pct": 59.4,
+   "trades": 150,
    "skipped": 56,
-   "wins": 53,
+   "wins": 56,
    "pauses": 0,
-   "win_rate": 35.6,
+   "win_rate": 37.3,
    "max_drawdown_pct": 5.0,
    "months": {
     "2024-12": 31193.04,
@@ -26141,7 +26255,7 @@
     "2026-09": 173027.71,
     "2026-10": 122737.93,
     "2026-11": -44921.55,
-    "2026-12": 90600.17
+    "2026-12": 79517.0
    },
    "curve": [
     [
@@ -26238,60 +26352,110 @@
     ],
     [
      "2026-12",
-     1605263.2
+     1594180.03
     ]
    ],
    "first_trade": "2024-12-09",
    "trades_list": [
     {
+     "name": "United Polyfab",
+     "symbol": "UNITEDPOLY",
+     "entry_date": "2026-12-08",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 191113,
+     "pnl": 1570.32,
+     "pnl_pct": 0.82
+    },
+    {
      "name": "Sambhv Steel",
      "symbol": "SAMBHV",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 192679,
-     "pnl": -394.08,
-     "pnl_pct": -0.2
+     "money": 187689,
+     "pnl": 2102.76,
+     "pnl_pct": 1.12
     },
     {
      "name": "Patel Retail",
      "symbol": "PATELRMART",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 193157,
-     "pnl": -3980.44,
-     "pnl_pct": -2.06
+     "money": 187689,
+     "pnl": -4660.5,
+     "pnl_pct": -2.48
     },
     {
      "name": "Aeroflex Enter.",
      "symbol": "AEROENTER",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 193317,
-     "pnl": -1341.14,
-     "pnl_pct": -0.69
+     "money": 187689,
+     "pnl": 578.11,
+     "pnl_pct": 0.31
     },
     {
      "name": "Panache Digilife",
      "symbol": "PANACHE",
      "entry_date": "2026-11-30",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
      "money": 92858,
-     "pnl": 9254.15,
-     "pnl_pct": 9.97
+     "pnl": 7236.58,
+     "pnl_pct": 7.79
     },
     {
      "name": "PTC Industries Ltd",
      "symbol": "PTCIL",
      "entry_date": "2026-11-25",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
      "money": 181760,
-     "pnl": 11886.11,
-     "pnl_pct": 6.54
+     "pnl": -1200.94,
+     "pnl_pct": -0.66
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-11-13",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 183321,
+     "pnl": 1856.9,
+     "pnl_pct": 1.01
+    },
+    {
+     "name": "DC Infotech",
+     "symbol": "DCI",
+     "entry_date": "2026-11-05",
+     "closed_on": "2026-12-08",
+     "open": false,
+     "money": 185715,
+     "pnl": -11862.31,
+     "pnl_pct": -6.39
+    },
+    {
+     "name": "Panache Digilife",
+     "symbol": "PANACHE",
+     "entry_date": "2026-11-05",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 185715,
+     "pnl": 63077.67,
+     "pnl_pct": 33.96
+    },
+    {
+     "name": "Aptus Pharma",
+     "symbol": "544529",
+     "entry_date": "2026-11-03",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 185715,
+     "pnl": 493.23,
+     "pnl_pct": 0.27
     },
     {
      "name": "Lead Reclaim",
@@ -26304,16 +26468,6 @@
      "pnl_pct": 2.35
     },
     {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-11-13",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 183321,
-     "pnl": 2110.83,
-     "pnl_pct": 1.15
-    },
-    {
      "name": "Aptus Pharma",
      "symbol": "544529",
      "entry_date": "2026-11-12",
@@ -26322,36 +26476,6 @@
      "money": 92858,
      "pnl": -5931.75,
      "pnl_pct": -6.39
-    },
-    {
-     "name": "DC Infotech",
-     "symbol": "DCI",
-     "entry_date": "2026-11-05",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 185715,
-     "pnl": -8333.96,
-     "pnl_pct": -4.49
-    },
-    {
-     "name": "Panache Digilife",
-     "symbol": "PANACHE",
-     "entry_date": "2026-11-05",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 185715,
-     "pnl": 65633.51,
-     "pnl_pct": 35.34
-    },
-    {
-     "name": "Aptus Pharma",
-     "symbol": "544529",
-     "entry_date": "2026-11-03",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 185715,
-     "pnl": -4559.99,
-     "pnl_pct": -2.46
     },
     {
      "name": "Proventus Agro.",
@@ -28476,15 +28600,15 @@
    "start": "2025-12-08",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1561264.87,
-   "profit": 561264.87,
+   "final": 1550485.47,
+   "profit": 550485.47,
    "open_trades": 11,
-   "return_pct": 56.1,
-   "trades": 84,
+   "return_pct": 55.0,
+   "trades": 85,
    "skipped": 49,
-   "wins": 31,
+   "wins": 34,
    "pauses": 0,
-   "win_rate": 36.9,
+   "win_rate": 40.0,
    "max_drawdown_pct": 2.9,
    "months": {
     "2026-01": -13267.83,
@@ -28497,7 +28621,7 @@
     "2026-09": 168285.24,
     "2026-10": 119373.83,
     "2026-11": -43690.3,
-    "2026-12": 88116.94
+    "2026-12": 77337.53
    },
    "curve": [
     [
@@ -28542,60 +28666,110 @@
     ],
     [
      "2026-12",
-     1561264.88
+     1550485.47
     ]
    ],
    "first_trade": "2025-12-19",
    "trades_list": [
     {
+     "name": "United Polyfab",
+     "symbol": "UNITEDPOLY",
+     "entry_date": "2026-12-08",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 185875,
+     "pnl": 1527.28,
+     "pnl_pct": 0.82
+    },
+    {
      "name": "Sambhv Steel",
      "symbol": "SAMBHV",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 187398,
-     "pnl": -383.28,
-     "pnl_pct": -0.2
+     "money": 182545,
+     "pnl": 2045.13,
+     "pnl_pct": 1.12
     },
     {
      "name": "Patel Retail",
      "symbol": "PATELRMART",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 187862,
-     "pnl": -3871.34,
-     "pnl_pct": -2.06
+     "money": 182545,
+     "pnl": -4532.76,
+     "pnl_pct": -2.48
     },
     {
      "name": "Aeroflex Enter.",
      "symbol": "AEROENTER",
      "entry_date": "2026-12-07",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
-     "money": 188019,
-     "pnl": -1304.38,
-     "pnl_pct": -0.69
+     "money": 182545,
+     "pnl": 562.26,
+     "pnl_pct": 0.31
     },
     {
      "name": "Panache Digilife",
      "symbol": "PANACHE",
      "entry_date": "2026-11-30",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
      "money": 90313,
-     "pnl": 9000.51,
-     "pnl_pct": 9.97
+     "pnl": 7038.24,
+     "pnl_pct": 7.79
     },
     {
      "name": "PTC Industries Ltd",
      "symbol": "PTCIL",
      "entry_date": "2026-11-25",
-     "closed_on": "2026-12-07",
+     "closed_on": "2026-12-08",
      "open": true,
      "money": 176778,
-     "pnl": 11560.33,
-     "pnl_pct": 6.54
+     "pnl": -1168.03,
+     "pnl_pct": -0.66
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-11-13",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 178297,
+     "pnl": 1806.0,
+     "pnl_pct": 1.01
+    },
+    {
+     "name": "DC Infotech",
+     "symbol": "DCI",
+     "entry_date": "2026-11-05",
+     "closed_on": "2026-12-08",
+     "open": false,
+     "money": 180625,
+     "pnl": -11537.18,
+     "pnl_pct": -6.39
+    },
+    {
+     "name": "Panache Digilife",
+     "symbol": "PANACHE",
+     "entry_date": "2026-11-05",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 180625,
+     "pnl": 61348.78,
+     "pnl_pct": 33.96
+    },
+    {
+     "name": "Aptus Pharma",
+     "symbol": "544529",
+     "entry_date": "2026-11-03",
+     "closed_on": "2026-12-08",
+     "open": true,
+     "money": 180625,
+     "pnl": 479.71,
+     "pnl_pct": 0.27
     },
     {
      "name": "Lead Reclaim",
@@ -28608,16 +28782,6 @@
      "pnl_pct": 2.35
     },
     {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-11-13",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 178297,
-     "pnl": 2052.97,
-     "pnl_pct": 1.15
-    },
-    {
      "name": "Aptus Pharma",
      "symbol": "544529",
      "entry_date": "2026-11-12",
@@ -28626,36 +28790,6 @@
      "money": 90313,
      "pnl": -5769.17,
      "pnl_pct": -6.39
-    },
-    {
-     "name": "DC Infotech",
-     "symbol": "DCI",
-     "entry_date": "2026-11-05",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 180625,
-     "pnl": -8105.54,
-     "pnl_pct": -4.49
-    },
-    {
-     "name": "Panache Digilife",
-     "symbol": "PANACHE",
-     "entry_date": "2026-11-05",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 180625,
-     "pnl": 63834.57,
-     "pnl_pct": 35.34
-    },
-    {
-     "name": "Aptus Pharma",
-     "symbol": "544529",
-     "entry_date": "2026-11-03",
-     "closed_on": "2026-12-07",
-     "open": true,
-     "money": 180625,
-     "pnl": -4435.0,
-     "pnl_pct": -2.46
     },
     {
      "name": "Proventus Agro.",
@@ -29392,11 +29526,11 @@
   "index_from": "2018-04-02",
   "by_year": {
    "2017": {
-    "final": 1296759.85,
+    "final": 1287246.45,
     "open_trades": 0,
-    "return_pct": 29.7,
-    "trades": 89,
-    "win_rate": 42.7,
+    "return_pct": 28.7,
+    "trades": 90,
+    "win_rate": 42.2,
     "max_drawdown_pct": 5.3
    },
    "2018": {
@@ -29464,1133 +29598,1085 @@
     "max_drawdown_pct": 5.3
    },
    "2026": {
-    "final": 1582257.99,
+    "final": 1571333.65,
     "open_trades": 11,
-    "return_pct": 58.2,
-    "trades": 80,
-    "win_rate": 37.5,
+    "return_pct": 57.1,
+    "trades": 81,
+    "win_rate": 40.7,
     "max_drawdown_pct": 2.9
    }
   },
   "stocks_with_history": {
-   "2017": 33,
-   "2018": 35,
-   "2019": 42,
-   "2020": 47,
-   "2021": 48,
-   "2022": 49,
-   "2023": 55,
-   "2024": 66,
-   "2025": 83,
-   "2026": 96
+   "2017": 34,
+   "2018": 36,
+   "2019": 43,
+   "2020": 48,
+   "2021": 49,
+   "2022": 50,
+   "2023": 56,
+   "2024": 67,
+   "2025": 84,
+   "2026": 98
   }
  },
  "weekly": {
   "entry_test": {
    "old": {
-    "return_pct": 43.4,
-    "trades": 147,
-    "win_rate": 23.1,
-    "max_drawdown_pct": 25.3,
-    "skipped": 107
+    "return_pct": 54.3,
+    "trades": 140,
+    "win_rate": 25.0,
+    "max_drawdown_pct": 21.4,
+    "skipped": 102
    },
    "new": {
-    "return_pct": 43.4,
-    "trades": 147,
-    "win_rate": 23.1,
-    "max_drawdown_pct": 25.3,
-    "skipped": 107
+    "return_pct": 54.3,
+    "trades": 140,
+    "win_rate": 25.0,
+    "max_drawdown_pct": 21.4,
+    "skipped": 102
    },
    "gap3": {
-    "return_pct": 43.4,
-    "trades": 147,
-    "win_rate": 23.1,
-    "max_drawdown_pct": 25.3,
-    "skipped": 107
+    "return_pct": 54.3,
+    "trades": 140,
+    "win_rate": 25.0,
+    "max_drawdown_pct": 21.4,
+    "skipped": 102
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 38.2,
-    "trades": 123,
-    "win_rate": 22.8,
-    "max_drawdown_pct": 24.7,
-    "skipped": 101,
+    "return_pct": 42.3,
+    "trades": 120,
+    "win_rate": 23.3,
+    "max_drawdown_pct": 21.8,
+    "skipped": 94,
     "addons": 0,
     "addon_closed": 0,
     "addon_win_rate": null,
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 43.4,
-    "trades": 147,
-    "win_rate": 23.1,
-    "max_drawdown_pct": 25.3,
-    "skipped": 107,
-    "addons": 58,
-    "addon_closed": 50,
-    "addon_win_rate": 32.0,
-    "addon_avg_return_pct": 7.8
+    "return_pct": 54.3,
+    "trades": 140,
+    "win_rate": 25.0,
+    "max_drawdown_pct": 21.4,
+    "skipped": 102,
+    "addons": 54,
+    "addon_closed": 47,
+    "addon_win_rate": 34.0,
+    "addon_avg_return_pct": 8.98
    }
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 43.4,
-    "trades": 147,
-    "win_rate": 23.1,
-    "max_drawdown_pct": 25.3,
-    "skipped": 107
-   },
-   "old_high_abc": {
-    "return_pct": 42.2,
+    "return_pct": 54.3,
     "trades": 140,
     "win_rate": 25.0,
-    "max_drawdown_pct": 24.6,
-    "skipped": 113
+    "max_drawdown_pct": 21.4,
+    "skipped": 102
    },
-   "below_old_high": 273
+   "old_high_abc": {
+    "return_pct": 21.0,
+    "trades": 138,
+    "win_rate": 22.5,
+    "max_drawdown_pct": 23.1,
+    "skipped": 102
+   },
+   "below_old_high": 266
   },
   "report": {
-   "trades": 248,
-   "open": 34,
+   "trades": 236,
+   "open": 32,
    "wins": 57,
-   "losses": 191,
-   "win_rate": 23.0,
-   "total_pnl": 518959.93,
-   "open_pnl": 598694.69,
-   "avg_win": 33218.9,
-   "avg_loss": -7196.43,
-   "profit_factor": 1.38,
-   "expectancy": 2092.58,
-   "avg_return_pct": 2.9,
-   "best": 148107.3,
+   "losses": 179,
+   "win_rate": 24.2,
+   "total_pnl": 618197.66,
+   "open_pnl": 569836.27,
+   "avg_win": 33146.06,
+   "avg_loss": -7101.27,
+   "profit_factor": 1.49,
+   "expectancy": 2619.48,
+   "avg_return_pct": 3.55,
+   "best": 143955.29,
    "worst": -10548.9,
-   "max_drawdown": 492776.22,
-   "avg_hold_days": 40.1,
-   "first": "2024-12-13",
+   "max_drawdown": 456161.17,
+   "avg_hold_days": 40.5,
+   "first": "2024-12-20",
    "last": "2026-12-04",
    "curve": [
     [
      "2024-12-20",
-     -7638.29
+     -6542.32
     ],
     [
      "2024-12-20",
-     -14152.02
+     -14180.61
     ],
     [
      "2024-12-20",
-     -19955.01
+     -20694.34
     ],
     [
      "2024-12-20",
-     28529.81
+     -26497.33
+    ],
+    [
+     "2024-12-20",
+     21987.49
     ],
     [
      "2025-01-03",
-     19554.61
-    ],
-    [
-     "2025-01-03",
-     10884.08
+     13012.29
     ],
     [
      "2025-01-10",
-     6309.58
+     8437.79
     ],
     [
      "2025-01-10",
-     -2642.56
+     -514.35
     ],
     [
      "2025-01-10",
-     -11990.78
+     -9862.57
+    ],
+    [
+     "2025-01-10",
+     -15066.36
     ],
     [
      "2025-01-17",
-     -22371.53
+     -25447.11
     ],
     [
      "2025-01-17",
-     -30445.95
+     -33521.53
     ],
     [
      "2025-01-17",
-     -38791.64
+     -41867.22
     ],
     [
      "2025-01-17",
-     -48570.98
-    ],
-    [
-     "2025-01-17",
-     -55456.83
+     -51646.56
     ],
     [
      "2025-01-24",
-     -62294.9
+     -58484.63
     ],
     [
      "2025-02-01",
-     -71159.02
+     -67348.75
     ],
     [
      "2025-02-14",
-     -63021.04
+     -59210.77
     ],
     [
      "2025-02-21",
-     -67523.62
+     -63713.35
     ],
     [
      "2025-02-28",
-     -76027.03
-    ],
-    [
-     "2025-04-04",
-     -86194.07
+     -72216.76
     ],
     [
      "2025-04-25",
-     -90018.3
+     -76040.99
     ],
     [
      "2025-04-25",
-     -99729.75
+     -85752.44
     ],
     [
      "2025-05-09",
-     -106976.46
+     -92999.15
     ],
     [
      "2025-05-30",
-     -115863.34
+     -101886.03
     ],
     [
      "2025-06-13",
-     -126240.37
+     -112263.06
     ],
     [
      "2025-06-13",
-     -134015.93
+     -120038.62
     ],
     [
      "2025-06-13",
-     -142265.51
+     -128288.2
     ],
     [
      "2025-06-20",
-     -148677.36
-    ],
-    [
-     "2025-06-20",
-     -155780.0
+     -135390.84
     ],
     [
      "2025-06-27",
-     -163726.9
+     -143337.74
     ],
     [
      "2025-07-04",
-     -169084.37
+     -148695.21
     ],
     [
      "2025-07-18",
-     -176811.98
+     -156422.82
     ],
     [
      "2025-07-18",
-     -184084.47
+     -163695.31
     ],
     [
      "2025-07-25",
-     -191944.37
+     -171555.21
     ],
     [
      "2025-08-01",
-     -200785.98
+     -180396.82
     ],
     [
      "2025-08-01",
-     -208712.52
+     -188323.36
     ],
     [
      "2025-08-01",
-     -211892.18
+     -191503.02
     ],
     [
      "2025-08-01",
-     -219358.76
+     -198969.6
     ],
     [
      "2025-08-01",
-     -225586.85
+     -205197.69
     ],
     [
      "2025-08-08",
-     -233053.41
+     -212664.25
     ],
     [
      "2025-08-08",
-     -242454.3
+     -222065.14
     ],
     [
      "2025-08-08",
-     -247640.09
+     -229126.77
     ],
     [
      "2025-08-08",
-     -254701.72
+     -236282.61
     ],
     [
      "2025-08-08",
-     -261857.56
+     -246658.12
     ],
     [
      "2025-08-08",
-     -272228.45
+     -250704.12
     ],
     [
      "2025-08-08",
-     -282603.96
+     -257814.51
     ],
     [
      "2025-08-08",
-     -286649.96
-    ],
-    [
-     "2025-08-08",
-     -293760.35
-    ],
-    [
-     "2025-08-08",
-     -298272.5
+     -262326.66
     ],
     [
      "2025-08-14",
-     -286271.5
+     -250325.66
     ],
     [
      "2025-08-14",
-     -296033.32
+     -260087.48
     ],
     [
      "2025-08-14",
-     -305381.88
+     -269436.04
     ],
     [
      "2025-08-14",
-     -315759.14
+     -279813.3
     ],
     [
      "2025-08-14",
-     -321007.62
+     -285061.78
     ],
     [
      "2025-08-14",
-     -324005.86
+     -288060.02
     ],
     [
      "2025-08-22",
-     -329537.75
+     -293591.91
     ],
     [
      "2025-08-29",
-     -339543.93
+     -303598.09
     ],
     [
      "2025-08-29",
-     -346013.92
+     -310068.08
     ],
     [
      "2025-08-29",
-     -356247.54
+     -320301.7
     ],
     [
      "2025-09-05",
-     -364887.52
+     -328941.68
     ],
     [
      "2025-09-05",
-     -373780.36
+     -337834.52
     ],
     [
      "2025-09-05",
-     -381690.47
+     -345744.63
     ],
     [
      "2025-09-05",
-     -384739.28
+     -348793.44
     ],
     [
      "2025-09-05",
-     -395070.35
+     -359124.51
     ],
     [
      "2025-09-05",
-     -398714.02
+     -362768.18
     ],
     [
      "2025-09-12",
-     -404578.53
+     -368632.69
     ],
     [
      "2025-09-26",
-     -407583.39
+     -371637.55
     ],
     [
      "2025-09-26",
-     -412936.03
+     -376990.19
     ],
     [
      "2025-09-26",
-     -419808.71
+     -383862.87
     ],
     [
      "2025-09-26",
-     -378719.39
+     -342773.55
     ],
     [
      "2025-09-26",
-     -384840.55
+     -348894.71
     ],
     [
      "2025-09-26",
-     -388006.96
+     -352061.12
     ],
     [
      "2025-09-26",
-     -352077.55
+     -316131.71
     ],
     [
      "2025-10-03",
-     -332409.49
+     -296463.65
     ],
     [
      "2025-10-03",
-     -339664.63
+     -303718.79
     ],
     [
      "2025-10-03",
-     -350030.72
+     -314084.88
     ],
     [
      "2025-10-03",
-     -358436.63
+     -322490.79
     ],
     [
      "2025-10-03",
-     -368772.01
+     -332826.17
+    ],
+    [
+     "2025-10-10",
+     -337298.17
     ],
     [
      "2025-10-17",
-     -379119.75
+     -347645.91
     ],
     [
      "2025-10-24",
-     -389498.71
+     -358024.87
     ],
     [
      "2025-10-24",
-     -394712.43
+     -363238.59
     ],
     [
      "2025-10-31",
-     -399179.69
+     -372173.12
     ],
     [
      "2025-10-31",
-     -406623.65
+     -379617.08
     ],
     [
      "2025-11-07",
-     -416963.59
+     -389957.02
     ],
     [
      "2025-11-07",
-     -420532.24
+     -393525.67
     ],
     [
      "2025-11-14",
-     -426365.07
+     -399358.5
     ],
     [
      "2025-11-14",
-     -430032.24
+     -403025.67
     ],
     [
      "2025-11-14",
-     -434327.54
+     -407320.97
     ],
     [
      "2025-11-14",
-     -438125.79
+     -411119.22
     ],
     [
      "2025-11-14",
-     -446000.02
+     -418993.45
     ],
     [
      "2025-11-14",
-     -454422.85
+     -427416.28
     ],
     [
      "2025-11-14",
-     -461180.25
+     -434173.68
     ],
     [
      "2025-11-14",
-     -405152.98
+     -378146.41
     ],
     [
      "2025-11-21",
-     -391605.52
+     -364598.95
     ],
     [
      "2025-11-21",
-     -386271.32
-    ],
-    [
-     "2025-11-21",
-     -396622.8
+     -359264.75
     ],
     [
      "2025-11-28",
-     -401811.18
+     -364453.13
     ],
     [
      "2025-11-28",
-     -406129.42
+     -368771.37
     ],
     [
      "2025-11-28",
-     -386028.3
+     -348670.25
     ],
     [
      "2025-12-05",
-     -392283.59
+     -354925.54
     ],
     [
      "2025-12-05",
-     -379604.14
+     -342246.09
     ],
     [
      "2025-12-12",
-     -389094.36
+     -351736.31
     ],
     [
      "2026-01-02",
-     -393753.97
+     -356395.92
     ],
     [
      "2026-01-02",
-     -371864.49
+     -334506.44
     ],
     [
      "2026-01-09",
-     -381132.99
+     -343774.94
     ],
     [
      "2026-01-09",
-     -385950.3
+     -348592.25
     ],
     [
      "2026-01-09",
-     -393576.06
+     -356218.01
     ],
     [
      "2026-01-09",
-     -401272.51
+     -363914.46
     ],
     [
      "2026-01-09",
-     -410610.75
+     -373252.7
     ],
     [
      "2026-01-23",
-     -416286.85
+     -378928.8
     ],
     [
      "2026-01-23",
-     -424912.03
+     -387910.43
     ],
     [
      "2026-01-23",
-     -430093.95
-    ],
-    [
-     "2026-01-23",
-     -439075.58
-    ],
-    [
-     "2026-01-23",
-     -447053.19
-    ],
-    [
-     "2026-01-23",
-     -456083.05
+     -395888.04
     ],
     [
      "2026-01-30",
-     -463743.76
+     -403548.75
     ],
     [
      "2026-02-20",
-     -445489.48
+     -385294.47
     ],
     [
      "2026-03-06",
-     -453282.57
+     -393087.56
     ],
     [
      "2026-03-06",
-     -457598.43
+     -397403.42
     ],
     [
      "2026-03-20",
-     -464246.41
+     -404051.4
     ],
     [
      "2026-03-20",
-     -443135.8
+     -382940.79
     ],
     [
      "2026-03-20",
-     -447741.73
+     -387546.72
     ],
     [
      "2026-04-02",
-     -453739.28
+     -393544.27
     ],
     [
      "2026-04-30",
-     -305631.98
+     -249588.98
     ],
     [
      "2026-04-30",
-     -253865.09
+     -197822.09
     ],
     [
      "2026-05-15",
-     -260004.07
+     -203961.07
     ],
     [
      "2026-05-22",
-     -266098.81
+     -210055.81
     ],
     [
      "2026-05-22",
-     -272691.25
+     -216648.25
     ],
     [
      "2026-05-22",
-     -283017.28
+     -226974.28
     ],
     [
      "2026-05-22",
-     -288530.16
+     -232487.16
     ],
     [
      "2026-05-22",
-     -296842.3
+     -240799.3
     ],
     [
      "2026-05-22",
-     -301805.52
+     -245762.52
     ],
     [
      "2026-05-22",
-     -254732.65
+     -198689.65
     ],
     [
      "2026-05-29",
-     -263646.64
+     -207603.64
     ],
     [
      "2026-06-05",
-     -272319.81
+     -216276.81
     ],
     [
      "2026-06-05",
-     -279808.98
+     -223765.98
     ],
     [
      "2026-06-05",
-     -285640.82
-    ],
-    [
-     "2026-06-05",
-     -293305.86
+     -231431.02
     ],
     [
      "2026-06-12",
-     -301175.06
+     -239300.22
     ],
     [
      "2026-06-12",
-     -307932.6
+     -246057.76
     ],
     [
      "2026-06-12",
-     -312409.33
+     -250534.49
     ],
     [
      "2026-07-03",
-     -315274.76
+     -253399.92
     ],
     [
      "2026-07-03",
-     -325645.81
+     -263770.97
     ],
     [
      "2026-07-03",
-     -333733.18
+     -271858.34
     ],
     [
      "2026-07-03",
-     -338730.63
+     -276855.79
     ],
     [
      "2026-07-10",
-     -346191.12
-    ],
-    [
-     "2026-07-10",
-     -353677.06
+     -284316.28
     ],
     [
      "2026-07-17",
-     -361058.63
+     -291697.85
     ],
     [
      "2026-07-17",
-     -369310.48
+     -299949.7
     ],
     [
      "2026-07-24",
-     -346794.8
+     -277434.02
     ],
     [
      "2026-07-24",
-     -351070.56
+     -281709.78
     ],
     [
      "2026-07-24",
-     -316452.92
+     -247092.14
     ],
     [
      "2026-07-24",
-     -324438.66
+     -255077.88
     ],
     [
      "2026-07-24",
-     -332778.31
+     -263417.53
     ],
     [
      "2026-07-24",
-     -336393.5
+     -267032.72
     ],
     [
      "2026-07-24",
-     -339541.56
+     -270180.78
     ],
     [
      "2026-07-31",
-     -349919.72
+     -280558.94
     ],
     [
      "2026-07-31",
-     -360238.85
+     -287231.37
     ],
     [
      "2026-07-31",
-     -366911.28
+     -291262.63
     ],
     [
      "2026-07-31",
-     -370942.54
-    ],
-    [
-     "2026-07-31",
-     -374497.05
+     -294817.14
     ],
     [
      "2026-08-14",
-     -383055.82
+     -303375.91
     ],
     [
      "2026-08-14",
-     -311685.68
+     -232005.77
     ],
     [
      "2026-08-14",
-     -276894.3
+     -197214.39
     ],
     [
      "2026-08-14",
-     -285519.95
+     -205840.04
     ],
     [
      "2026-08-14",
-     -295883.12
+     -216203.21
     ],
     [
      "2026-08-14",
-     -303237.69
+     -223557.78
     ],
     [
      "2026-08-14",
-     -307042.06
+     -227362.15
     ],
     [
      "2026-08-21",
-     -265906.5
+     -186226.59
     ],
     [
      "2026-08-21",
-     -214058.48
+     -134378.57
     ],
     [
      "2026-08-21",
-     -191823.08
+     -112143.17
     ],
     [
      "2026-08-28",
-     -200336.56
+     -120656.65
     ],
     [
      "2026-09-04",
-     -154012.81
+     -74332.9
     ],
     [
      "2026-09-04",
-     -158770.59
+     -79090.68
     ],
     [
      "2026-09-04",
-     -168243.1
+     -88563.19
     ],
     [
      "2026-09-04",
-     -157537.57
+     -77857.66
     ],
     [
      "2026-09-11",
-     -167453.14
+     -87773.23
     ],
     [
      "2026-09-11",
-     -120857.62
+     -41177.71
     ],
     [
      "2026-09-11",
-     -130030.64
+     19182.62
     ],
     [
      "2026-09-11",
-     -69670.31
+     47145.75
     ],
     [
      "2026-09-11",
-     -41707.18
+     89924.0
     ],
     [
      "2026-09-11",
-     1071.07
+     108744.83
     ],
     [
      "2026-09-11",
-     19891.9
+     101325.71
     ],
     [
      "2026-09-11",
-     12472.78
-    ],
-    [
-     "2026-09-11",
-     56481.42
+     145334.35
     ],
     [
      "2026-09-18",
-     95035.77
+     183888.7
     ],
     [
      "2026-09-18",
-     113870.99
+     202723.92
     ],
     [
      "2026-09-18",
-     118376.54
+     207229.47
     ],
     [
      "2026-09-18",
-     111339.94
+     200192.87
     ],
     [
      "2026-09-18",
-     105752.05
+     194604.98
     ],
     [
      "2026-09-18",
-     98591.92
+     187444.85
     ],
     [
      "2026-09-18",
-     91339.33
+     180192.26
     ],
     [
      "2026-09-18",
-     84865.93
+     173718.86
     ],
     [
      "2026-09-18",
-     75530.52
+     164383.45
     ],
     [
      "2026-09-18",
-     68098.44
+     156951.37
     ],
     [
      "2026-09-18",
-     58903.36
+     147756.29
     ],
     [
      "2026-09-18",
-     52917.37
+     141770.3
     ],
     [
      "2026-09-25",
-     95136.52
+     183989.45
     ],
     [
      "2026-09-25",
-     91831.19
+     180684.12
     ],
     [
      "2026-10-01",
-     83971.94
+     172824.87
     ],
     [
      "2026-10-09",
-     77093.94
+     165946.87
     ],
     [
      "2026-10-16",
-     96787.3
+     185640.23
     ],
     [
      "2026-10-16",
-     88308.56
+     177161.49
     ],
     [
      "2026-10-16",
-     81640.32
+     170493.25
     ],
     [
      "2026-10-16",
-     76872.5
+     165725.43
     ],
     [
      "2026-10-16",
-     96570.58
+     185423.51
     ],
     [
      "2026-10-16",
-     91861.21
+     180714.14
     ],
     [
      "2026-10-23",
-     83572.13
+     172425.06
     ],
     [
      "2026-10-23",
-     77650.62
+     166503.55
     ],
     [
      "2026-10-23",
-     68688.49
+     157541.42
     ],
     [
      "2026-10-23",
-     58329.74
+     147182.67
     ],
     [
      "2026-10-23",
-     86655.91
+     175508.84
     ],
     [
      "2026-10-23",
-     99521.57
+     188374.5
     ],
     [
      "2026-10-23",
-     89901.1
+     178754.03
     ],
     [
      "2026-10-23",
-     84695.63
+     173548.56
     ],
     [
      "2026-10-23",
-     74861.2
+     163714.13
     ],
     [
      "2026-10-23",
-     65078.92
+     153931.85
     ],
     [
      "2026-10-23",
-     57933.06
+     146785.99
     ],
     [
      "2026-10-23",
-     76199.42
+     165052.35
     ],
     [
      "2026-10-23",
-     138412.44
+     227265.37
     ],
     [
      "2026-10-23",
-     130644.49
+     219497.42
     ],
     [
      "2026-10-23",
-     124820.47
+     213673.4
     ],
     [
      "2026-10-23",
-     140342.1
+     229195.03
     ],
     [
      "2026-10-23",
-     146716.55
+     235569.48
     ],
     [
      "2026-10-30",
-     139531.74
+     228384.67
     ],
     [
      "2026-10-30",
-     128982.84
+     217835.77
     ],
     [
      "2026-10-30",
-     118598.04
-    ],
-    [
-     "2026-10-30",
-     111339.56
+     210577.29
     ],
     [
      "2026-11-13",
-     105863.11
+     205100.84
     ],
     [
      "2026-11-13",
-     140432.79
+     239670.52
     ],
     [
      "2026-11-13",
-     150785.76
+     250023.49
     ],
     [
      "2026-11-20",
-     209876.23
+     309113.96
     ],
     [
      "2026-11-20",
-     237351.28
+     336589.01
     ],
     [
      "2026-11-20",
-     344325.39
+     443563.12
     ],
     [
      "2026-11-20",
-     391527.34
+     490765.07
     ],
     [
      "2026-11-20",
-     383797.16
+     483034.89
     ],
     [
      "2026-11-20",
-     429496.28
+     528734.01
     ],
     [
      "2026-11-27",
-     444664.53
+     543902.26
     ],
     [
      "2026-11-27",
-     438363.9
+     537601.63
     ],
     [
      "2026-11-27",
-     434552.42
+     533790.15
     ],
     [
      "2026-11-27",
-     430692.13
+     529929.86
     ],
     [
      "2026-11-27",
-     447579.05
+     546816.78
     ],
     [
      "2026-11-27",
-     455065.4
+     554303.13
     ],
     [
      "2026-11-27",
-     449420.8
+     548658.53
     ],
     [
      "2026-11-27",
-     440731.54
+     539969.27
     ],
     [
      "2026-12-04",
-     476403.38
+     575641.11
     ],
     [
      "2026-12-04",
-     486835.07
+     586072.8
     ],
     [
      "2026-12-04",
-     518959.93
+     618197.66
     ]
    ],
    "months": {
-    "2024-12": 28529.81,
-    "2025-01": -90824.71,
+    "2024-12": 21987.49,
+    "2025-01": -80472.12,
     "2025-02": -13732.13,
-    "2025-04": -23702.72,
+    "2025-04": -13535.68,
     "2025-05": -16133.59,
-    "2025-06": -47863.56,
+    "2025-06": -41451.71,
     "2025-07": -28217.47,
-    "2025-08": -164303.17,
+    "2025-08": -148746.49,
     "2025-09": 4169.99,
-    "2025-10": -54546.1,
-    "2025-11": 20595.35,
+    "2025-10": -63485.37,
+    "2025-11": 30946.83,
     "2025-12": -3066.06,
-    "2026-01": -74649.4,
+    "2026-01": -51812.44,
     "2026-02": 18254.28,
     "2026-03": -2252.25,
-    "2026-04": 193876.64,
+    "2026-04": 189724.63,
     "2026-05": -9781.55,
-    "2026-06": -48762.69,
-    "2026-07": -62087.72,
+    "2026-06": -42930.85,
+    "2026-07": -44282.65,
     "2026-08": 174160.49,
-    "2026-09": 292167.75,
-    "2026-10": 19508.37,
+    "2026-09": 301340.77,
+    "2026-10": 29893.17,
     "2026-11": 329391.98,
     "2026-12": 78228.39
    },
-   "without_best": 370852.63,
-   "best_trade": "MTAR Technologies 2025-10-10"
+   "without_best": 474242.37,
+   "best_trade": "MTAR Technologies 2025-10-17"
   },
   "trades": [
    {
@@ -30670,22 +30756,6 @@
     "closed_on": null,
     "exits": [],
     "open_pnl": 2849.65,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
-    "symbol": "PANACHE",
-    "name": "Panache Digilife",
-    "entry_date": "2026-12-04",
-    "entry": 852.05,
-    "qty": 58,
-    "status": "open",
-    "pnl": 0.0,
-    "pnl_pct": null,
-    "hold_days": null,
-    "closed_on": null,
-    "exits": [],
-    "open_pnl": 3859.99,
     "type": "weekly",
     "regime": ""
    },
@@ -30907,31 +30977,6 @@
      }
     ],
     "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
-    "symbol": "PANACHE",
-    "name": "Panache Digilife",
-    "entry_date": "2026-11-06",
-    "entry": 676.25,
-    "qty": 147,
-    "status": "open",
-    "pnl": 8789.41,
-    "pnl_pct": null,
-    "hold_days": null,
-    "closed_on": null,
-    "exits": [
-     {
-      "date": "2026-12-04",
-      "qty": 44,
-      "price": 879.12,
-      "reason": "Target +30% (30% booked)",
-      "pnl": 8789.41,
-      "charges": 136.87
-     }
-    ],
-    "open_pnl": 24998.43,
     "type": "weekly",
     "regime": ""
    },
@@ -31643,31 +31688,6 @@
     "regime": ""
    },
    {
-    "symbol": "FCL",
-    "name": "Fineotex Chemical Ltd",
-    "entry_date": "2026-09-11",
-    "entry": 52.25,
-    "qty": 1913,
-    "status": "closed",
-    "pnl": -10384.8,
-    "pnl_pct": -10.39,
-    "hold_days": 49,
-    "closed_on": "2026-10-30",
-    "exits": [
-     {
-      "date": "2026-10-30",
-      "qty": 1913,
-      "price": 47.02,
-      "reason": "Stop loss (10% below the buy price)",
-      "pnl": -10384.8,
-      "charges": 379.81
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
     "symbol": "FONEBOX",
     "name": "Fonebox Retail",
     "entry_date": "2026-09-11",
@@ -31844,31 +31864,6 @@
       "reason": "Stop loss (1% below the 2-week base low)",
       "pnl": -9195.08,
       "charges": 376.76
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
-    "symbol": "CNL",
-    "name": "Creative Newtech",
-    "entry_date": "2026-09-04",
-    "entry": 1269.57,
-    "qty": 78,
-    "status": "closed",
-    "pnl": -9173.02,
-    "pnl_pct": -9.26,
-    "hold_days": 7,
-    "closed_on": "2026-09-11",
-    "exits": [
-     {
-      "date": "2026-09-11",
-      "qty": 78,
-      "price": 1156.82,
-      "reason": "Stop loss (1% below the 2-week base low)",
-      "pnl": -9173.02,
-      "charges": 378.52
      }
     ],
     "open_pnl": null,
@@ -33069,31 +33064,6 @@
     "regime": ""
    },
    {
-    "symbol": "GRCL",
-    "name": "Gayatri Rubbers",
-    "entry_date": "2026-07-17",
-    "entry": 629.2,
-    "qty": 158,
-    "status": "closed",
-    "pnl": -10319.13,
-    "pnl_pct": -10.38,
-    "hold_days": 14,
-    "closed_on": "2026-07-31",
-    "exits": [
-     {
-      "date": "2026-07-31",
-      "qty": 158,
-      "price": 566.28,
-      "reason": "Stop loss (10% below the buy price)",
-      "pnl": -10319.13,
-      "charges": 377.77
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
     "symbol": "KANPRPLA",
     "name": "Kanpur Plastipa.",
     "entry_date": "2026-07-17",
@@ -33303,31 +33273,6 @@
       "reason": "Stop loss (1% below the 2-week base low)",
       "pnl": -3804.37,
       "charges": 191.95
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
-    "symbol": "VMARCIND",
-    "name": "V-Marc India",
-    "entry_date": "2026-07-10",
-    "entry": 270.16,
-    "qty": 370,
-    "status": "closed",
-    "pnl": -7485.94,
-    "pnl_pct": -7.49,
-    "hold_days": 0,
-    "closed_on": "2026-07-10",
-    "exits": [
-     {
-      "date": "2026-07-10",
-      "qty": 370,
-      "price": 250.97,
-      "reason": "Stop loss (1% below the 2-week base low) — same day",
-      "pnl": -7485.94,
-      "charges": 385.64
      }
     ],
     "open_pnl": null,
@@ -34587,31 +34532,6 @@
     "regime": ""
    },
    {
-    "symbol": "MEGAFLEX",
-    "name": "Mega Flex Plast.",
-    "entry_date": "2026-03-13",
-    "entry": 143.12,
-    "qty": 349,
-    "status": "closed",
-    "pnl": -5831.84,
-    "pnl_pct": -11.68,
-    "hold_days": 84,
-    "closed_on": "2026-06-05",
-    "exits": [
-     {
-      "date": "2026-06-05",
-      "qty": 349,
-      "price": 126.95,
-      "reason": "Stop loss (10% below the buy price)",
-      "pnl": -5831.84,
-      "charges": 188.51
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
     "symbol": "ACCENTMIC",
     "name": "Accent Microcell",
     "entry_date": "2026-02-27",
@@ -34903,31 +34823,6 @@
     "regime": ""
    },
    {
-    "symbol": "MEGAFLEX",
-    "name": "Mega Flex Plast.",
-    "entry_date": "2025-12-26",
-    "entry": 116.05,
-    "qty": 430,
-    "status": "closed",
-    "pnl": -5181.92,
-    "pnl_pct": -10.38,
-    "hold_days": 28,
-    "closed_on": "2026-01-23",
-    "exits": [
-     {
-      "date": "2026-01-23",
-      "qty": 430,
-      "price": 104.44,
-      "reason": "Stop loss (10% below the buy price)",
-      "pnl": -5181.92,
-      "charges": 189.62
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
     "symbol": "MTARTECH",
     "name": "MTAR Technologies",
     "entry_date": "2025-12-26",
@@ -35012,31 +34907,6 @@
       "reason": "Climax exit (1.45× EMA 10 = ₹275.91)",
       "pnl": 62526.26,
       "charges": 406.08
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
-    "symbol": "MEGAFLEX",
-    "name": "Mega Flex Plast.",
-    "entry_date": "2025-12-19",
-    "entry": 112.21,
-    "qty": 891,
-    "status": "closed",
-    "pnl": -8625.18,
-    "pnl_pct": -8.63,
-    "hold_days": 35,
-    "closed_on": "2026-01-23",
-    "exits": [
-     {
-      "date": "2026-01-23",
-      "qty": 891,
-      "price": 102.96,
-      "reason": "Stop loss (1% below the 2-week base low)",
-      "pnl": -8625.18,
-      "charges": 383.43
      }
     ],
     "open_pnl": null,
@@ -35152,49 +35022,24 @@
     "regime": ""
    },
    {
-    "symbol": "PANACHE",
-    "name": "Panache Digilife",
-    "entry_date": "2025-11-07",
-    "entry": 445.25,
-    "qty": 224,
-    "status": "closed",
-    "pnl": -10351.48,
-    "pnl_pct": -10.38,
-    "hold_days": 14,
-    "closed_on": "2025-11-21",
-    "exits": [
-     {
-      "date": "2025-11-21",
-      "qty": 224,
-      "price": 400.73,
-      "reason": "Stop loss (10% below the buy price)",
-      "pnl": -10351.48,
-      "charges": 379.0
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
     "symbol": "SHAILY",
     "name": "Shaily Engineering Plastics Ltd",
     "entry_date": "2025-10-31",
     "entry": 2485.21,
-    "qty": 20,
+    "qty": 40,
     "status": "closed",
-    "pnl": -4467.26,
+    "pnl": -8934.53,
     "pnl_pct": -8.99,
     "hold_days": 0,
     "closed_on": "2025-10-31",
     "exits": [
      {
       "date": "2025-10-31",
-      "qty": 20,
+      "qty": 40,
       "price": 2271.36,
       "reason": "Stop loss (1% below the 2-week base low) — same day",
-      "pnl": -4467.26,
-      "charges": 190.26
+      "pnl": -8934.53,
+      "charges": 380.53
      }
     ],
     "open_pnl": null,
@@ -35285,6 +35130,39 @@
     "regime": ""
    },
    {
+    "symbol": "MTARTECH",
+    "name": "MTAR Technologies",
+    "entry_date": "2025-10-17",
+    "entry": 1964.55,
+    "qty": 50,
+    "status": "closed",
+    "pnl": 143955.29,
+    "pnl_pct": 146.55,
+    "hold_days": 195,
+    "closed_on": "2026-04-30",
+    "exits": [
+     {
+      "date": "2025-10-31",
+      "qty": 15,
+      "price": 2553.91,
+      "reason": "Target +30% (30% booked)",
+      "pnl": 8704.85,
+      "charges": 135.55
+     },
+     {
+      "date": "2026-04-30",
+      "qty": 35,
+      "price": 5844.47,
+      "reason": "Climax exit (1.45× EMA 10 = ₹5,844.47)",
+      "pnl": 135250.44,
+      "charges": 546.63
+     }
+    ],
+    "open_pnl": null,
+    "type": "weekly",
+    "regime": ""
+   },
+   {
     "symbol": "TATVA",
     "name": "Tatva Chintan Pharma Chem Ltd",
     "entry_date": "2025-10-17",
@@ -35336,39 +35214,6 @@
       "reason": "Stop loss (10% below the buy price)",
       "pnl": -10339.94,
       "charges": 378.56
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
-    "symbol": "MTARTECH",
-    "name": "MTAR Technologies",
-    "entry_date": "2025-10-10",
-    "entry": 1955.46,
-    "qty": 51,
-    "status": "closed",
-    "pnl": 148107.3,
-    "pnl_pct": 148.51,
-    "hold_days": 202,
-    "closed_on": "2026-04-30",
-    "exits": [
-     {
-      "date": "2025-10-31",
-      "qty": 15,
-      "price": 2542.1,
-      "reason": "Target +30% (30% booked)",
-      "pnl": 8664.67,
-      "charges": 134.93
-     },
-     {
-      "date": "2026-04-30",
-      "qty": 36,
-      "price": 5844.47,
-      "reason": "Climax exit (1.45× EMA 10 = ₹5,844.47)",
-      "pnl": 139442.63,
-      "charges": 561.59
      }
     ],
     "open_pnl": null,
@@ -35527,6 +35372,31 @@
       "reason": "Stop loss (10% below the buy price)",
       "pnl": -10378.96,
       "charges": 379.96
+     }
+    ],
+    "open_pnl": null,
+    "type": "weekly",
+    "regime": ""
+   },
+   {
+    "symbol": "LRRPL",
+    "name": "Lead Reclaim",
+    "entry_date": "2025-09-26",
+    "entry": 85.0,
+    "qty": 588,
+    "status": "closed",
+    "pnl": -4472.0,
+    "pnl_pct": -8.95,
+    "hold_days": 14,
+    "closed_on": "2025-10-10",
+    "exits": [
+     {
+      "date": "2025-10-10",
+      "qty": 588,
+      "price": 77.72,
+      "reason": "Stop loss (1% below the 2-week base low)",
+      "pnl": -4472.0,
+      "charges": 191.36
      }
     ],
     "open_pnl": null,
@@ -35760,31 +35630,6 @@
       "reason": "Trailing weekly EMA 10 exit (1% below the low of the week that closed below it)",
       "pnl": 12748.35,
       "charges": 309.2
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
-    "symbol": "SHAILY",
-    "name": "Shaily Engineering Plastics Ltd",
-    "entry_date": "2025-09-12",
-    "entry": 2254.32,
-    "qty": 44,
-    "status": "closed",
-    "pnl": -9029.86,
-    "pnl_pct": -9.1,
-    "hold_days": 133,
-    "closed_on": "2026-01-23",
-    "exits": [
-     {
-      "date": "2026-01-23",
-      "qty": 44,
-      "price": 2057.72,
-      "reason": "Stop loss (1% below the 2-week base low)",
-      "pnl": -9029.86,
-      "charges": 379.46
      }
     ],
     "open_pnl": null,
@@ -36291,31 +36136,6 @@
     "regime": ""
    },
    {
-    "symbol": "LRRPL",
-    "name": "Lead Reclaim",
-    "entry_date": "2025-08-08",
-    "entry": 94.79,
-    "qty": 527,
-    "status": "closed",
-    "pnl": -5185.79,
-    "pnl_pct": -10.38,
-    "hold_days": 0,
-    "closed_on": "2025-08-08",
-    "exits": [
-     {
-      "date": "2025-08-08",
-      "qty": 527,
-      "price": 85.31,
-      "reason": "Stop loss (10% below the buy price) — same day",
-      "pnl": -5185.79,
-      "charges": 189.83
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
     "symbol": "PTCIL",
     "name": "PTC Industries Ltd",
     "entry_date": "2025-08-08",
@@ -36334,31 +36154,6 @@
       "reason": "Stop loss (1% below the 2-week base low)",
       "pnl": -2998.24,
       "charges": 173.74
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
-    "symbol": "VMARCIND",
-    "name": "V-Marc India",
-    "entry_date": "2025-08-08",
-    "entry": 78.33,
-    "qty": 1276,
-    "status": "closed",
-    "pnl": -10370.89,
-    "pnl_pct": -10.38,
-    "hold_days": 0,
-    "closed_on": "2025-08-08",
-    "exits": [
-     {
-      "date": "2025-08-08",
-      "qty": 1276,
-      "price": 70.5,
-      "reason": "Stop loss (10% below the buy price) — same day",
-      "pnl": -10370.89,
-      "charges": 379.81
      }
     ],
     "open_pnl": null,
@@ -37107,31 +36902,6 @@
     "regime": ""
    },
    {
-    "symbol": "ASTRAMICRO",
-    "name": "Astra Microwave Products Ltd",
-    "entry_date": "2025-06-20",
-    "entry": 1154.13,
-    "qty": 86,
-    "status": "closed",
-    "pnl": -6411.85,
-    "pnl_pct": -6.46,
-    "hold_days": 0,
-    "closed_on": "2025-06-20",
-    "exits": [
-     {
-      "date": "2025-06-20",
-      "qty": 86,
-      "price": 1084.05,
-      "reason": "Stop loss (1% below the 2-week base low) — same day",
-      "pnl": -6411.85,
-      "charges": 384.97
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
     "symbol": "MEGAFLEX",
     "name": "Mega Flex Plast.",
     "entry_date": "2025-06-20",
@@ -37365,31 +37135,6 @@
     "regime": ""
    },
    {
-    "symbol": "SHAILY",
-    "name": "Shaily Engineering Plastics Ltd",
-    "entry_date": "2025-03-28",
-    "entry": 1877.59,
-    "qty": 53,
-    "status": "closed",
-    "pnl": -10167.04,
-    "pnl_pct": -10.22,
-    "hold_days": 7,
-    "closed_on": "2025-04-04",
-    "exits": [
-     {
-      "date": "2025-04-04",
-      "qty": 53,
-      "price": 1692.9,
-      "reason": "Stop loss (1% below the 2-week base low)",
-      "pnl": -10167.04,
-      "charges": 378.47
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
     "symbol": "GRCL",
     "name": "Gayatri Rubbers",
     "entry_date": "2025-02-21",
@@ -37615,6 +37360,31 @@
     "regime": ""
    },
    {
+    "symbol": "UNITEDPOLY",
+    "name": "United Polyfab",
+    "entry_date": "2025-01-10",
+    "entry": 16.41,
+    "qty": 6093,
+    "status": "closed",
+    "pnl": -5203.79,
+    "pnl_pct": -5.2,
+    "hold_days": 0,
+    "closed_on": "2025-01-10",
+    "exits": [
+     {
+      "date": "2025-01-10",
+      "qty": 6093,
+      "price": 15.62,
+      "reason": "Stop loss (1% below the 2-week base low) — same day",
+      "pnl": -5203.79,
+      "charges": 390.32
+     }
+    ],
+    "open_pnl": null,
+    "type": "weekly",
+    "regime": ""
+   },
+   {
     "symbol": "BHAGERIA",
     "name": "Bhageria Indust.",
     "entry_date": "2025-01-03",
@@ -37665,31 +37435,6 @@
     "regime": ""
    },
    {
-    "symbol": "SHAILY",
-    "name": "Shaily Engineering Plastics Ltd",
-    "entry_date": "2025-01-03",
-    "entry": 1505.71,
-    "qty": 66,
-    "status": "closed",
-    "pnl": -8670.53,
-    "pnl_pct": -8.72,
-    "hold_days": 0,
-    "closed_on": "2025-01-03",
-    "exits": [
-     {
-      "date": "2025-01-03",
-      "qty": 66,
-      "price": 1380.11,
-      "reason": "Stop loss (1% below the 2-week base low) — same day",
-      "pnl": -8670.53,
-      "charges": 380.93
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
     "symbol": "TIMETECHNO",
     "name": "Time Technoplast",
     "entry_date": "2025-01-03",
@@ -37708,31 +37453,6 @@
       "reason": "Stop loss (1% below the 2-week base low)",
       "pnl": -8952.14,
       "charges": 382.77
-     }
-    ],
-    "open_pnl": null,
-    "type": "weekly",
-    "regime": ""
-   },
-   {
-    "symbol": "UNITEDPOLY",
-    "name": "United Polyfab",
-    "entry_date": "2025-01-03",
-    "entry": 16.31,
-    "qty": 6131,
-    "status": "closed",
-    "pnl": -6885.85,
-    "pnl_pct": -6.89,
-    "hold_days": 14,
-    "closed_on": "2025-01-17",
-    "exits": [
-     {
-      "date": "2025-01-17",
-      "qty": 6131,
-      "price": 15.25,
-      "reason": "Stop loss (1% below the 2-week base low)",
-      "pnl": -6885.85,
-      "charges": 386.99
      }
     ],
     "open_pnl": null,
@@ -37791,6 +37511,31 @@
       "reason": "Trailing weekly EMA 10 exit (1% below the low of the week that closed below it)",
       "pnl": -708.11,
       "charges": 279.11
+     }
+    ],
+    "open_pnl": null,
+    "type": "weekly",
+    "regime": ""
+   },
+   {
+    "symbol": "ARROWGREEN",
+    "name": "Arrow Greentech",
+    "entry_date": "2024-12-20",
+    "entry": 876.68,
+    "qty": 114,
+    "status": "closed",
+    "pnl": -6542.32,
+    "pnl_pct": -6.55,
+    "hold_days": 0,
+    "closed_on": "2024-12-20",
+    "exits": [
+     {
+      "date": "2024-12-20",
+      "qty": 114,
+      "price": 822.69,
+      "reason": "Stop loss (1% below the 2-week base low) — same day",
+      "pnl": -6542.32,
+      "charges": 387.46
      }
     ],
     "open_pnl": null,
@@ -37932,143 +37677,143 @@
    }
   ],
   "as_of": "2026-12-08",
-  "stocks": 196,
+  "stocks": 198,
   "last2y": {
    "start": "2024-12-08",
    "capital": 1000000.0,
    "pct": 10.0,
-   "final": 1434316.58,
-   "profit": 434316.58,
+   "final": 1542845.09,
+   "profit": 542845.09,
    "open_trades": 15,
-   "return_pct": 43.4,
-   "trades": 147,
-   "skipped": 107,
-   "wins": 34,
+   "return_pct": 54.3,
+   "trades": 140,
+   "skipped": 102,
+   "wins": 35,
    "pauses": 0,
-   "win_rate": 23.1,
-   "max_drawdown_pct": 25.3,
+   "win_rate": 25.0,
+   "max_drawdown_pct": 21.4,
    "months": {
-    "2024-12": 28074.59,
-    "2025-01": -78154.1,
-    "2025-02": -17249.89,
-    "2025-04": -22112.64,
-    "2025-05": -14889.04,
-    "2025-06": -42978.77,
-    "2025-07": -3705.66,
-    "2025-08": -71370.95,
-    "2025-09": 11332.06,
-    "2025-10": 9679.0,
-    "2025-11": 11890.91,
-    "2025-12": 1868.91,
-    "2026-01": -44756.15,
-    "2026-02": 21733.96,
-    "2026-03": -18345.53,
-    "2026-04": 150197.37,
-    "2026-05": 36673.02,
-    "2026-06": -14249.69,
-    "2026-07": -3478.83,
-    "2026-08": 92240.72,
-    "2026-09": 52713.42,
-    "2026-10": -10051.71,
-    "2026-11": 156248.72,
-    "2026-12": 203006.89
+    "2024-12": 21344.66,
+    "2025-01": -67383.67,
+    "2025-02": -17315.4,
+    "2025-05": -15036.94,
+    "2025-04": -12730.23,
+    "2025-06": -37939.24,
+    "2025-07": -3835.39,
+    "2025-08": -64449.46,
+    "2025-09": 11786.6,
+    "2025-10": 2671.29,
+    "2025-11": 20777.83,
+    "2025-12": 1920.61,
+    "2026-01": -34726.86,
+    "2026-02": 22413.42,
+    "2026-03": -19231.82,
+    "2026-04": 154662.78,
+    "2026-05": 38378.27,
+    "2026-06": -6025.29,
+    "2026-07": 4956.37,
+    "2026-08": 95751.06,
+    "2026-09": 51820.74,
+    "2026-10": 4028.96,
+    "2026-11": 163130.33,
+    "2026-12": 227876.39
    },
    "curve": [
     [
      "2024-12",
-     1028074.59
+     1021344.66
     ],
     [
      "2025-01",
-     949920.49
+     953960.99
     ],
     [
      "2025-02",
-     932670.6
+     936645.59
     ],
     [
      "2025-04",
-     910557.96
+     923915.36
     ],
     [
      "2025-05",
-     895668.92
+     908878.42
     ],
     [
      "2025-06",
-     852690.15
+     870939.18
     ],
     [
      "2025-07",
-     848984.49
+     867103.79
     ],
     [
      "2025-08",
-     777613.54
+     802654.33
     ],
     [
      "2025-09",
-     788945.6
+     814440.93
     ],
     [
      "2025-10",
-     798624.6
+     817112.22
     ],
     [
      "2025-11",
-     810515.51
+     837890.05
     ],
     [
      "2025-12",
-     812384.42
+     839810.66
     ],
     [
      "2026-01",
-     767628.27
+     805083.8
     ],
     [
      "2026-02",
-     789362.23
+     827497.22
     ],
     [
      "2026-03",
-     771016.7
+     808265.4
     ],
     [
      "2026-04",
-     921214.07
+     962928.18
     ],
     [
      "2026-05",
-     957887.09
+     1001306.45
     ],
     [
      "2026-06",
-     943637.4
+     995281.16
     ],
     [
      "2026-07",
-     940158.57
+     1000237.53
     ],
     [
      "2026-08",
-     1032399.29
+     1095988.59
     ],
     [
      "2026-09",
-     1085112.71
+     1147809.33
     ],
     [
      "2026-10",
-     1075061.0
+     1151838.29
     ],
     [
      "2026-11",
-     1231309.72
+     1314968.62
     ],
     [
      "2026-12",
-     1434316.61
+     1542845.01
     ]
    ],
    "first_trade": "2024-12-13",
@@ -38079,8 +37824,8 @@
      "entry_date": "2026-12-04",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 143158,
-     "pnl": 2733.64,
+     "money": 153990,
+     "pnl": 2940.48,
      "pnl_pct": 1.91
     },
     {
@@ -38089,8 +37834,8 @@
      "entry_date": "2026-12-04",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 143166,
-     "pnl": -78.66,
+     "money": 153999,
+     "pnl": -84.62,
      "pnl_pct": -0.05
     },
     {
@@ -38099,8 +37844,8 @@
      "entry_date": "2026-12-04",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 143427,
-     "pnl": -2603.56,
+     "money": 154279,
+     "pnl": -2800.56,
      "pnl_pct": -1.82
     },
     {
@@ -38109,8 +37854,8 @@
      "entry_date": "2026-12-04",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 143581,
-     "pnl": -1544.42,
+     "money": 154445,
+     "pnl": -1661.28,
      "pnl_pct": -1.08
     },
     {
@@ -38119,8 +37864,8 @@
      "entry_date": "2026-12-04",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 143710,
-     "pnl": -1293.89,
+     "money": 154584,
+     "pnl": -1391.8,
      "pnl_pct": -0.9
     },
     {
@@ -38129,8 +37874,8 @@
      "entry_date": "2026-11-27",
      "closed_on": "2026-11-27",
      "open": false,
-     "money": 124214,
-     "pnl": -10828.69,
+     "money": 132653,
+     "pnl": -11564.42,
      "pnl_pct": -8.72
     },
     {
@@ -38139,8 +37884,8 @@
      "entry_date": "2026-11-27",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 124214,
-     "pnl": 4130.89,
+     "money": 132653,
+     "pnl": 4411.55,
      "pnl_pct": 3.33
     },
     {
@@ -38149,8 +37894,8 @@
      "entry_date": "2026-11-27",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 53753,
-     "pnl": 5712.17,
+     "money": 57592,
+     "pnl": 6120.12,
      "pnl_pct": 10.63
     },
     {
@@ -38159,8 +37904,8 @@
      "entry_date": "2026-11-20",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 127100,
-     "pnl": -4943.81,
+     "money": 135733,
+     "pnl": -5279.61,
      "pnl_pct": -3.89
     },
     {
@@ -38169,9 +37914,19 @@
      "entry_date": "2026-10-30",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 107506,
-     "pnl": 34599.53,
+     "money": 115184,
+     "pnl": 37070.52,
      "pnl_pct": 32.18
+    },
+    {
+     "name": "U. Y. Fincorp",
+     "symbol": "UYFINCORP",
+     "entry_date": "2026-10-01",
+     "closed_on": "2026-12-04",
+     "open": true,
+     "money": 114880,
+     "pnl": 46404.24,
+     "pnl_pct": 40.39
     },
     {
      "name": "Lead Reclaim",
@@ -38179,8 +37934,8 @@
      "entry_date": "2026-09-04",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 108010,
-     "pnl": 26610.85,
+     "money": 114237,
+     "pnl": 28145.14,
      "pnl_pct": 24.64
     },
     {
@@ -38189,19 +37944,9 @@
      "entry_date": "2026-08-28",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 103240,
-     "pnl": -4237.99,
+     "money": 109599,
+     "pnl": -4499.03,
      "pnl_pct": -4.1
-    },
-    {
-     "name": "Prizor Viztech",
-     "symbol": "PRIZOR",
-     "entry_date": "2026-07-31",
-     "closed_on": "2026-12-04",
-     "open": true,
-     "money": 47362,
-     "pnl": 25661.98,
-     "pnl_pct": 54.18
     },
     {
      "name": "Prizor Viztech",
@@ -38209,8 +37954,8 @@
      "entry_date": "2026-07-24",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 94724,
-     "pnl": 54600.16,
+     "money": 100422,
+     "pnl": 57884.57,
      "pnl_pct": 57.64
     },
     {
@@ -38219,8 +37964,8 @@
      "entry_date": "2026-06-19",
      "closed_on": "2026-12-04",
      "open": false,
-     "money": 94364,
-     "pnl": 30339.19,
+     "money": 99528,
+     "pnl": 31999.6,
      "pnl_pct": 32.15
     },
     {
@@ -38229,8 +37974,8 @@
      "entry_date": "2026-05-22",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 96651,
-     "pnl": 22639.99,
+     "money": 101032,
+     "pnl": 23666.22,
      "pnl_pct": 23.42
     },
     {
@@ -38239,8 +37984,8 @@
      "entry_date": "2026-04-30",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 92121,
-     "pnl": 49223.56,
+     "money": 96293,
+     "pnl": 51452.49,
      "pnl_pct": 53.43
     },
     {
@@ -38249,8 +37994,8 @@
      "entry_date": "2026-11-27",
      "closed_on": "2026-11-27",
      "open": false,
-     "money": 125003,
-     "pnl": -7886.67,
+     "money": 133496,
+     "pnl": -8422.52,
      "pnl_pct": -6.31
     },
     {
@@ -38259,8 +38004,8 @@
      "entry_date": "2026-11-27",
      "closed_on": "2026-11-27",
      "open": false,
-     "money": 125722,
-     "pnl": -7196.95,
+     "money": 134264,
+     "pnl": -7685.93,
      "pnl_pct": -5.72
     },
     {
@@ -38269,8 +38014,8 @@
      "entry_date": "2026-11-20",
      "closed_on": "2026-11-20",
      "open": false,
-     "money": 127100,
-     "pnl": -9844.96,
+     "money": 135733,
+     "pnl": -10513.66,
      "pnl_pct": -7.75
     },
     {
@@ -38279,8 +38024,8 @@
      "entry_date": "2026-09-04",
      "closed_on": "2026-11-27",
      "open": false,
-     "money": 51620,
-     "pnl": -3935.54,
+     "money": 54799,
+     "pnl": -4177.94,
      "pnl_pct": -7.62
     },
     {
@@ -38289,8 +38034,8 @@
      "entry_date": "2026-10-30",
      "closed_on": "2026-11-13",
      "open": false,
-     "money": 107506,
-     "pnl": -5893.33,
+     "money": 115184,
+     "pnl": -6314.22,
      "pnl_pct": -5.48
     },
     {
@@ -38299,8 +38044,8 @@
      "entry_date": "2026-06-19",
      "closed_on": "2026-11-20",
      "open": false,
-     "money": 94364,
-     "pnl": 43144.13,
+     "money": 99528,
+     "pnl": 45505.34,
      "pnl_pct": 45.72
     },
     {
@@ -38309,8 +38054,8 @@
      "entry_date": "2026-04-10",
      "closed_on": "2026-11-20",
      "open": false,
-     "money": 38551,
-     "pnl": 36663.77,
+     "money": 40413,
+     "pnl": 38435.05,
      "pnl_pct": 95.11
     },
     {
@@ -38319,8 +38064,8 @@
      "entry_date": "2026-03-27",
      "closed_on": "2026-11-20",
      "open": false,
-     "money": 77102,
-     "pnl": 82513.52,
+     "money": 80827,
+     "pnl": 86499.86,
      "pnl_pct": 107.02
     },
     {
@@ -38329,8 +38074,8 @@
      "entry_date": "2026-03-13",
      "closed_on": "2026-11-20",
      "open": false,
-     "money": 39468,
-     "pnl": 21721.45,
+     "money": 41375,
+     "pnl": 22770.84,
      "pnl_pct": 55.04
     },
     {
@@ -38339,8 +38084,8 @@
      "entry_date": "2026-02-27",
      "closed_on": "2026-11-20",
      "open": false,
-     "money": 78936,
-     "pnl": 46727.8,
+     "money": 82750,
+     "pnl": 48985.28,
      "pnl_pct": 59.2
     },
     {
@@ -38349,8 +38094,8 @@
      "entry_date": "2026-10-23",
      "closed_on": "2026-10-30",
      "open": false,
-     "money": 108657,
-     "pnl": -11504.56,
+     "money": 116416,
+     "pnl": -12326.17,
      "pnl_pct": -10.59
     },
     {
@@ -38359,8 +38104,8 @@
      "entry_date": "2026-10-23",
      "closed_on": "2026-10-23",
      "open": false,
-     "money": 109796,
-     "pnl": -11396.02,
+     "money": 117637,
+     "pnl": -12209.88,
      "pnl_pct": -10.38
     },
     {
@@ -38369,19 +38114,9 @@
      "entry_date": "2026-10-23",
      "closed_on": "2026-10-23",
      "open": false,
-     "money": 110441,
-     "pnl": -6444.51,
+     "money": 118328,
+     "pnl": -6904.76,
      "pnl_pct": -5.84
-    },
-    {
-     "name": "Shaily Engineering Plastics Ltd",
-     "symbol": "SHAILY",
-     "entry_date": "2026-10-16",
-     "closed_on": "2026-10-23",
-     "open": false,
-     "money": 107708,
-     "pnl": -8483.45,
-     "pnl_pct": -7.88
     },
     {
      "name": "Indo Count Industries Ltd",
@@ -38389,8 +38124,8 @@
      "entry_date": "2026-10-16",
      "closed_on": "2026-10-23",
      "open": false,
-     "money": 107708,
-     "pnl": -5607.81,
+     "money": 114582,
+     "pnl": -5965.74,
      "pnl_pct": -5.21
     },
     {
@@ -38399,8 +38134,8 @@
      "entry_date": "2026-04-17",
      "closed_on": "2026-10-23",
      "open": false,
-     "money": 77329,
-     "pnl": 48214.68,
+     "money": 81065,
+     "pnl": 50543.99,
      "pnl_pct": 62.35
     },
     {
@@ -38409,19 +38144,9 @@
      "entry_date": "2026-10-16",
      "closed_on": "2026-10-16",
      "open": false,
-     "money": 108218,
-     "pnl": -5101.01,
+     "money": 115125,
+     "pnl": -5426.59,
      "pnl_pct": -4.71
-    },
-    {
-     "name": "Eimco Elecon (India)",
-     "symbol": "EIMCOELECO",
-     "entry_date": "2026-09-18",
-     "closed_on": "2026-10-16",
-     "open": false,
-     "money": 53627,
-     "pnl": -5183.76,
-     "pnl_pct": -9.67
     },
     {
      "name": "Eimco Elecon (India)",
@@ -38429,19 +38154,39 @@
      "entry_date": "2026-09-11",
      "closed_on": "2026-10-16",
      "open": false,
-     "money": 107254,
-     "pnl": -7304.72,
+     "money": 113435,
+     "pnl": -7725.68,
      "pnl_pct": -6.81
     },
     {
-     "name": "Sheetal Cool",
-     "symbol": "SCPL",
-     "entry_date": "2026-09-25",
-     "closed_on": "2026-09-25",
+     "name": "Network People",
+     "symbol": "NPST",
+     "entry_date": "2026-09-18",
+     "closed_on": "2026-10-01",
      "open": false,
-     "money": 38665,
-     "pnl": -2574.08,
-     "pnl_pct": -6.66
+     "money": 114781,
+     "pnl": -9116.51,
+     "pnl_pct": -7.94
+    },
+    {
+     "name": "Matrimony.com Ltd",
+     "symbol": "MATRIMONY",
+     "entry_date": "2026-09-18",
+     "closed_on": "2026-09-18",
+     "open": false,
+     "money": 115620,
+     "pnl": -8392.04,
+     "pnl_pct": -7.26
+    },
+    {
+     "name": "GNA Axles",
+     "symbol": "GNA",
+     "entry_date": "2026-09-18",
+     "closed_on": "2026-09-18",
+     "open": false,
+     "money": 116457,
+     "pnl": -8369.18,
+     "pnl_pct": -7.19
     },
     {
      "name": "Orbit Exports",
@@ -38449,8 +38194,8 @@
      "entry_date": "2026-09-18",
      "closed_on": "2026-09-18",
      "open": false,
-     "money": 109478,
-     "pnl": -7090.92,
+     "money": 117216,
+     "pnl": -7592.15,
      "pnl_pct": -6.48
     },
     {
@@ -38459,9 +38204,19 @@
      "entry_date": "2026-09-18",
      "closed_on": "2026-09-18",
      "open": false,
-     "money": 110098,
-     "pnl": -6197.95,
+     "money": 117880,
+     "pnl": -6636.06,
      "pnl_pct": -5.63
+    },
+    {
+     "name": "Astra Microwave Products Ltd",
+     "symbol": "ASTRAMICRO",
+     "entry_date": "2026-05-15",
+     "closed_on": "2026-09-18",
+     "open": false,
+     "money": 49823,
+     "pnl": 18832.06,
+     "pnl_pct": 37.8
     },
     {
      "name": "Astra Microwave Products Ltd",
@@ -38469,8 +38224,8 @@
      "entry_date": "2026-05-08",
      "closed_on": "2026-09-18",
      "open": false,
-     "money": 95322,
-     "pnl": 36852.78,
+     "money": 99646,
+     "pnl": 38524.33,
      "pnl_pct": 38.66
     },
     {
@@ -38479,8 +38234,8 @@
      "entry_date": "2026-08-14",
      "closed_on": "2026-09-11",
      "open": false,
-     "money": 101567,
-     "pnl": -7557.3,
+     "money": 107830,
+     "pnl": -8023.3,
      "pnl_pct": -7.44
     },
     {
@@ -38489,8 +38244,8 @@
      "entry_date": "2026-07-31",
      "closed_on": "2026-09-04",
      "open": false,
-     "money": 94016,
-     "pnl": 43595.16,
+     "money": 100024,
+     "pnl": 46381.03,
      "pnl_pct": 46.37
     },
     {
@@ -38499,8 +38254,8 @@
      "entry_date": "2026-01-02",
      "closed_on": "2026-08-14",
      "open": false,
-     "money": 40619,
-     "pnl": 28291.33,
+     "money": 41991,
+     "pnl": 29246.46,
      "pnl_pct": 69.65
     },
     {
@@ -38509,19 +38264,9 @@
      "entry_date": "2025-12-19",
      "closed_on": "2026-08-14",
      "open": false,
-     "money": 81238,
-     "pnl": 57983.51,
+     "money": 83981,
+     "pnl": 59941.05,
      "pnl_pct": 71.37
-    },
-    {
-     "name": "Raymond Ltd",
-     "symbol": "RAYMOND",
-     "entry_date": "2026-07-10",
-     "closed_on": "2026-07-31",
-     "open": false,
-     "money": 46529,
-     "pnl": -3325.53,
-     "pnl_pct": -7.15
     },
     {
      "name": "Raymond Ltd",
@@ -38529,8 +38274,8 @@
      "entry_date": "2026-07-03",
      "closed_on": "2026-07-31",
      "open": false,
-     "money": 93057,
-     "pnl": -3755.04,
+     "money": 98670,
+     "pnl": -3981.5,
      "pnl_pct": -4.04
     },
     {
@@ -38539,8 +38284,8 @@
      "entry_date": "2026-04-10",
      "closed_on": "2026-07-24",
      "open": false,
-     "money": 76634,
-     "pnl": 17280.72,
+     "money": 80337,
+     "pnl": 18115.58,
      "pnl_pct": 22.55
     },
     {
@@ -38549,19 +38294,9 @@
      "entry_date": "2026-07-03",
      "closed_on": "2026-07-03",
      "open": false,
-     "money": 38317,
-     "pnl": -2204.88,
+     "money": 40168,
+     "pnl": -2311.4,
      "pnl_pct": -5.75
-    },
-    {
-     "name": "Tips Music",
-     "symbol": "TIPSMUSIC",
-     "entry_date": "2026-06-05",
-     "closed_on": "2026-07-03",
-     "open": false,
-     "money": 48325,
-     "pnl": -4873.08,
-     "pnl_pct": -10.08
     },
     {
      "name": "Mega Flex Plast.",
@@ -38569,8 +38304,8 @@
      "entry_date": "2026-02-20",
      "closed_on": "2026-07-03",
      "open": false,
-     "money": 78936,
-     "pnl": -8190.34,
+     "money": 82750,
+     "pnl": -8586.02,
      "pnl_pct": -10.38
     },
     {
@@ -38579,8 +38314,8 @@
      "entry_date": "2026-06-05",
      "closed_on": "2026-06-12",
      "open": false,
-     "money": 94587,
-     "pnl": -6392.38,
+     "money": 99356,
+     "pnl": -6714.69,
      "pnl_pct": -6.76
     },
     {
@@ -38589,8 +38324,8 @@
      "entry_date": "2026-06-05",
      "closed_on": "2026-06-12",
      "open": false,
-     "money": 94587,
-     "pnl": -4253.72,
+     "money": 99356,
+     "pnl": -4468.2,
      "pnl_pct": -4.5
     },
     {
@@ -38599,8 +38334,8 @@
      "entry_date": "2026-05-29",
      "closed_on": "2026-05-29",
      "open": false,
-     "money": 96651,
-     "pnl": -8619.68,
+     "money": 101032,
+     "pnl": -9010.39,
      "pnl_pct": -8.92
     },
     {
@@ -38609,19 +38344,9 @@
      "entry_date": "2026-05-29",
      "closed_on": "2026-06-05",
      "open": false,
-     "money": 96651,
-     "pnl": -7410.43,
+     "money": 101032,
+     "pnl": -7746.33,
      "pnl_pct": -7.67
-    },
-    {
-     "name": "Mega Flex Plast.",
-     "symbol": "MEGAFLEX",
-     "entry_date": "2026-03-13",
-     "closed_on": "2026-06-05",
-     "open": false,
-     "money": 39468,
-     "pnl": -4608.15,
-     "pnl_pct": -11.68
     },
     {
      "name": "AYM Syntex Ltd",
@@ -38629,8 +38354,8 @@
      "entry_date": "2026-05-22",
      "closed_on": "2026-05-22",
      "open": false,
-     "money": 97244,
-     "pnl": -5928.41,
+     "money": 101651,
+     "pnl": -6197.13,
      "pnl_pct": -6.1
     },
     {
@@ -38639,8 +38364,8 @@
      "entry_date": "2026-05-22",
      "closed_on": "2026-05-22",
      "open": false,
-     "money": 97783,
-     "pnl": -5393.8,
+     "money": 102215,
+     "pnl": -5638.3,
      "pnl_pct": -5.52
     },
     {
@@ -38649,8 +38374,8 @@
      "entry_date": "2026-05-15",
      "closed_on": "2026-05-22",
      "open": false,
-     "money": 95866,
-     "pnl": -6338.08,
+     "money": 100215,
+     "pnl": -6625.62,
      "pnl_pct": -6.61
     },
     {
@@ -38659,8 +38384,8 @@
      "entry_date": "2026-04-30",
      "closed_on": "2026-05-22",
      "open": false,
-     "money": 92121,
-     "pnl": 43696.91,
+     "money": 96293,
+     "pnl": 45675.59,
      "pnl_pct": 47.43
     },
     {
@@ -38669,8 +38394,8 @@
      "entry_date": "2026-04-10",
      "closed_on": "2026-05-22",
      "open": false,
-     "money": 38381,
-     "pnl": -3825.75,
+     "money": 40254,
+     "pnl": -4012.42,
      "pnl_pct": -9.97
     },
     {
@@ -38679,8 +38404,8 @@
      "entry_date": "2026-01-30",
      "closed_on": "2026-05-22",
      "open": false,
-     "money": 76763,
-     "pnl": -6380.63,
+     "money": 80508,
+     "pnl": -6691.97,
      "pnl_pct": -8.31
     },
     {
@@ -38689,8 +38414,8 @@
      "entry_date": "2026-05-08",
      "closed_on": "2026-05-15",
      "open": false,
-     "money": 95322,
-     "pnl": -5892.59,
+     "money": 99646,
+     "pnl": -6159.86,
      "pnl_pct": -6.18
     },
     {
@@ -38699,19 +38424,19 @@
      "entry_date": "2025-12-26",
      "closed_on": "2026-04-30",
      "open": false,
-     "money": 39247,
-     "pnl": 41648.92,
+     "money": 40864,
+     "pnl": 43365.7,
      "pnl_pct": 106.12
     },
     {
      "name": "MTAR Technologies",
      "symbol": "MTARTECH",
-     "entry_date": "2025-10-10",
+     "entry_date": "2025-10-17",
      "closed_on": "2026-04-30",
      "open": false,
-     "money": 78493,
-     "pnl": 116570.79,
-     "pnl_pct": 148.51
+     "money": 81729,
+     "pnl": 119775.91,
+     "pnl_pct": 146.55
     },
     {
      "name": "Proventus Agro.",
@@ -38719,8 +38444,8 @@
      "entry_date": "2026-03-27",
      "closed_on": "2026-04-02",
      "open": false,
-     "money": 77102,
-     "pnl": -4672.34,
+     "money": 80827,
+     "pnl": -4898.07,
      "pnl_pct": -6.06
     },
     {
@@ -38729,8 +38454,8 @@
      "entry_date": "2026-03-20",
      "closed_on": "2026-03-20",
      "open": false,
-     "money": 77618,
-     "pnl": -5160.76,
+     "money": 81368,
+     "pnl": -5410.08,
      "pnl_pct": -6.65
     },
     {
@@ -38739,8 +38464,8 @@
      "entry_date": "2026-03-20",
      "closed_on": "2026-03-20",
      "open": false,
-     "money": 77977,
-     "pnl": -3596.48,
+     "money": 81745,
+     "pnl": -3770.23,
      "pnl_pct": -4.61
     },
     {
@@ -38749,8 +38474,8 @@
      "entry_date": "2026-02-27",
      "closed_on": "2026-03-06",
      "open": false,
-     "money": 78936,
-     "pnl": -6174.62,
+     "money": 82750,
+     "pnl": -6472.92,
      "pnl_pct": -7.82
     },
     {
@@ -38759,8 +38484,8 @@
      "entry_date": "2026-02-20",
      "closed_on": "2026-03-06",
      "open": false,
-     "money": 78936,
-     "pnl": -3413.67,
+     "money": 82750,
+     "pnl": -3578.59,
      "pnl_pct": -4.32
     },
     {
@@ -38769,8 +38494,8 @@
      "entry_date": "2025-11-07",
      "closed_on": "2026-02-20",
      "open": false,
-     "money": 79048,
-     "pnl": 14455.62,
+     "money": 80870,
+     "pnl": 14788.93,
      "pnl_pct": 18.29
     },
     {
@@ -38779,8 +38504,8 @@
      "entry_date": "2026-01-23",
      "closed_on": "2026-01-23",
      "open": false,
-     "money": 77459,
-     "pnl": -6960.97,
+     "money": 81238,
+     "pnl": -7300.62,
      "pnl_pct": -8.99
     },
     {
@@ -38789,8 +38514,8 @@
      "entry_date": "2026-01-09",
      "closed_on": "2026-01-09",
      "open": false,
-     "money": 79622,
-     "pnl": -3846.75,
+     "money": 82314,
+     "pnl": -3976.81,
      "pnl_pct": -4.83
     },
     {
@@ -38799,29 +38524,9 @@
      "entry_date": "2026-01-02",
      "closed_on": "2026-01-23",
      "open": false,
-     "money": 81238,
-     "pnl": -6559.18,
+     "money": 83981,
+     "pnl": -6780.62,
      "pnl_pct": -8.07
-    },
-    {
-     "name": "Mega Flex Plast.",
-     "symbol": "MEGAFLEX",
-     "entry_date": "2025-12-26",
-     "closed_on": "2026-01-23",
-     "open": false,
-     "money": 40619,
-     "pnl": -4218.02,
-     "pnl_pct": -10.38
-    },
-    {
-     "name": "Mega Flex Plast.",
-     "symbol": "MEGAFLEX",
-     "entry_date": "2025-12-19",
-     "closed_on": "2026-01-23",
-     "open": false,
-     "money": 81238,
-     "pnl": -7008.43,
-     "pnl_pct": -8.63
     },
     {
      "name": "Accent Microcell",
@@ -38829,8 +38534,8 @@
      "entry_date": "2026-01-02",
      "closed_on": "2026-01-02",
      "open": false,
-     "money": 39524,
-     "pnl": -3705.75,
+     "money": 40435,
+     "pnl": -3791.2,
      "pnl_pct": -9.38
     },
     {
@@ -38839,8 +38544,8 @@
      "entry_date": "2026-01-02",
      "closed_on": "2026-01-09",
      "open": false,
-     "money": 81238,
-     "pnl": -6260.26,
+     "money": 83981,
+     "pnl": -6471.61,
      "pnl_pct": -7.71
     },
     {
@@ -38849,8 +38554,8 @@
      "entry_date": "2025-12-26",
      "closed_on": "2026-01-09",
      "open": false,
-     "money": 81238,
-     "pnl": -6196.79,
+     "money": 83981,
+     "pnl": -6406.0,
      "pnl_pct": -7.63
     },
     {
@@ -38859,19 +38564,9 @@
      "entry_date": "2025-11-14",
      "closed_on": "2025-11-14",
      "open": false,
-     "money": 81375,
-     "pnl": -5509.58,
+     "money": 83278,
+     "pnl": -5638.41,
      "pnl_pct": -6.77
-    },
-    {
-     "name": "Panache Digilife",
-     "symbol": "PANACHE",
-     "entry_date": "2025-11-07",
-     "closed_on": "2025-11-21",
-     "open": false,
-     "money": 79048,
-     "pnl": -8204.27,
-     "pnl_pct": -10.38
     },
     {
      "name": "Bhageria Indust.",
@@ -38879,8 +38574,8 @@
      "entry_date": "2025-10-17",
      "closed_on": "2025-11-21",
      "open": false,
-     "money": 38881,
-     "pnl": 4160.56,
+     "money": 40133,
+     "pnl": 4294.54,
      "pnl_pct": 10.7
     },
     {
@@ -38889,8 +38584,8 @@
      "entry_date": "2025-08-29",
      "closed_on": "2025-11-21",
      "open": false,
-     "money": 77761,
-     "pnl": 10538.51,
+     "money": 80265,
+     "pnl": 10877.87,
      "pnl_pct": 13.55
     },
     {
@@ -38899,8 +38594,8 @@
      "entry_date": "2025-08-22",
      "closed_on": "2025-11-28",
      "open": false,
-     "money": 40483,
-     "pnl": -3509.93,
+     "money": 41348,
+     "pnl": -3584.92,
      "pnl_pct": -8.67
     },
     {
@@ -38909,8 +38604,8 @@
      "entry_date": "2025-08-08",
      "closed_on": "2025-12-05",
      "open": false,
-     "money": 80967,
-     "pnl": -5091.19,
+     "money": 82697,
+     "pnl": -5199.97,
      "pnl_pct": -6.29
     },
     {
@@ -38919,8 +38614,8 @@
      "entry_date": "2025-08-01",
      "closed_on": "2025-11-28",
      "open": false,
-     "money": 83395,
-     "pnl": 16847.64,
+     "money": 85177,
+     "pnl": 17207.6,
      "pnl_pct": 20.2
     },
     {
@@ -38929,8 +38624,8 @@
      "entry_date": "2025-11-07",
      "closed_on": "2025-11-14",
      "open": false,
-     "money": 79048,
-     "pnl": -6229.52,
+     "money": 80870,
+     "pnl": -6373.16,
      "pnl_pct": -7.88
     },
     {
@@ -38939,8 +38634,8 @@
      "entry_date": "2025-11-07",
      "closed_on": "2025-11-14",
      "open": false,
-     "money": 39721,
-     "pnl": -2915.9,
+     "money": 41004,
+     "pnl": -3010.13,
      "pnl_pct": -7.34
     },
     {
@@ -38949,8 +38644,8 @@
      "entry_date": "2025-10-10",
      "closed_on": "2025-11-14",
      "open": false,
-     "money": 78493,
-     "pnl": 44003.37,
+     "money": 81012,
+     "pnl": 45415.3,
      "pnl_pct": 56.06
     },
     {
@@ -38959,9 +38654,19 @@
      "entry_date": "2025-09-26",
      "closed_on": "2025-11-14",
      "open": false,
-     "money": 79442,
-     "pnl": -4638.79,
+     "money": 82009,
+     "pnl": -4788.7,
      "pnl_pct": -5.84
+    },
+    {
+     "name": "Shaily Engineering Plastics Ltd",
+     "symbol": "SHAILY",
+     "entry_date": "2025-10-31",
+     "closed_on": "2025-10-31",
+     "open": false,
+     "money": 82452,
+     "pnl": -7410.56,
+     "pnl_pct": -8.99
     },
     {
      "name": "Krishna Defence",
@@ -38969,8 +38674,8 @@
      "entry_date": "2025-10-10",
      "closed_on": "2025-11-07",
      "open": false,
-     "money": 78493,
-     "pnl": -8147.14,
+     "money": 81012,
+     "pnl": -8408.56,
      "pnl_pct": -10.38
     },
     {
@@ -38979,8 +38684,8 @@
      "entry_date": "2025-09-05",
      "closed_on": "2025-10-24",
      "open": false,
-     "money": 77077,
-     "pnl": -4019.0,
+     "money": 79559,
+     "pnl": -4148.42,
      "pnl_pct": -5.21
     },
     {
@@ -38989,8 +38694,8 @@
      "entry_date": "2025-06-27",
      "closed_on": "2025-10-31",
      "open": false,
-     "money": 85269,
-     "pnl": -6348.52,
+     "money": 87094,
+     "pnl": -6484.39,
      "pnl_pct": -7.45
     },
     {
@@ -38999,8 +38704,8 @@
      "entry_date": "2025-10-03",
      "closed_on": "2025-10-03",
      "open": false,
-     "money": 78337,
-     "pnl": -5697.57,
+     "money": 80858,
+     "pnl": -5880.96,
      "pnl_pct": -7.27
     },
     {
@@ -39009,8 +38714,8 @@
      "entry_date": "2025-09-26",
      "closed_on": "2025-10-03",
      "open": false,
-     "money": 78895,
-     "pnl": -6637.51,
+     "money": 81444,
+     "pnl": -6852.0,
      "pnl_pct": -8.41
     },
     {
@@ -39019,8 +38724,8 @@
      "entry_date": "2025-08-22",
      "closed_on": "2025-10-03",
      "open": false,
-     "money": 79079,
-     "pnl": -8208.12,
+     "money": 81625,
+     "pnl": -8472.46,
      "pnl_pct": -10.38
     },
     {
@@ -39029,8 +38734,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-10-03",
      "open": false,
-     "money": 85572,
-     "pnl": 16832.7,
+     "money": 87398,
+     "pnl": 17191.95,
      "pnl_pct": 19.67
     },
     {
@@ -39039,8 +38744,8 @@
      "entry_date": "2025-09-26",
      "closed_on": "2025-09-26",
      "open": false,
-     "money": 79442,
-     "pnl": -5471.15,
+     "money": 82009,
+     "pnl": -5647.96,
      "pnl_pct": -6.89
     },
     {
@@ -39049,8 +38754,8 @@
      "entry_date": "2025-09-19",
      "closed_on": "2025-09-26",
      "open": false,
-     "money": 42786,
-     "pnl": -2574.89,
+     "money": 43699,
+     "pnl": -2629.84,
      "pnl_pct": -6.02
     },
     {
@@ -39059,8 +38764,8 @@
      "entry_date": "2025-08-29",
      "closed_on": "2025-09-26",
      "open": false,
-     "money": 77761,
-     "pnl": 31978.71,
+     "money": 80265,
+     "pnl": 33008.5,
      "pnl_pct": 41.12
     },
     {
@@ -39069,8 +38774,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-09-26",
      "open": false,
-     "money": 42635,
-     "pnl": -2703.16,
+     "money": 43547,
+     "pnl": -2761.02,
      "pnl_pct": -6.34
     },
     {
@@ -39079,8 +38784,8 @@
      "entry_date": "2025-09-05",
      "closed_on": "2025-09-05",
      "open": false,
-     "money": 41698,
-     "pnl": -3055.5,
+     "money": 42589,
+     "pnl": -3120.78,
      "pnl_pct": -7.33
     },
     {
@@ -39089,8 +38794,8 @@
      "entry_date": "2025-08-22",
      "closed_on": "2025-09-05",
      "open": false,
-     "money": 79079,
-     "pnl": -6841.96,
+     "money": 81625,
+     "pnl": -7062.3,
      "pnl_pct": -8.65
     },
     {
@@ -39099,8 +38804,8 @@
      "entry_date": "2025-08-14",
      "closed_on": "2025-08-29",
      "open": false,
-     "money": 78768,
-     "pnl": -8066.37,
+     "money": 81313,
+     "pnl": -8326.98,
      "pnl_pct": -10.24
     },
     {
@@ -39109,8 +38814,8 @@
      "entry_date": "2025-08-14",
      "closed_on": "2025-08-29",
      "open": false,
-     "money": 78768,
-     "pnl": -5106.08,
+     "money": 81313,
+     "pnl": -5271.05,
      "pnl_pct": -6.48
     },
     {
@@ -39119,19 +38824,9 @@
      "entry_date": "2025-08-22",
      "closed_on": "2025-08-22",
      "open": false,
-     "money": 79525,
-     "pnl": -4461.25,
+     "money": 82086,
+     "pnl": -4604.92,
      "pnl_pct": -5.61
-    },
-    {
-     "name": "V-Marc India",
-     "symbol": "VMARCIND",
-     "entry_date": "2025-08-08",
-     "closed_on": "2025-08-08",
-     "open": false,
-     "money": 80967,
-     "pnl": -8401.26,
-     "pnl_pct": -10.38
     },
     {
      "name": "PTC Industries Ltd",
@@ -39139,8 +38834,8 @@
      "entry_date": "2025-08-08",
      "closed_on": "2025-08-14",
      "open": false,
-     "money": 41698,
-     "pnl": -2787.69,
+     "money": 42589,
+     "pnl": -2847.25,
      "pnl_pct": -6.69
     },
     {
@@ -39149,8 +38844,8 @@
      "entry_date": "2025-08-01",
      "closed_on": "2025-08-14",
      "open": false,
-     "money": 83395,
-     "pnl": -4937.28,
+     "money": 85177,
+     "pnl": -5042.77,
      "pnl_pct": -5.92
     },
     {
@@ -39159,8 +38854,8 @@
      "entry_date": "2025-06-13",
      "closed_on": "2025-08-14",
      "open": false,
-     "money": 87167,
-     "pnl": -9049.69,
+     "money": 88452,
+     "pnl": -9183.16,
      "pnl_pct": -10.38
     },
     {
@@ -39169,8 +38864,8 @@
      "entry_date": "2025-05-30",
      "closed_on": "2025-08-14",
      "open": false,
-     "money": 90372,
-     "pnl": 10867.17,
+     "money": 91705,
+     "pnl": 11027.44,
      "pnl_pct": 12.02
     },
     {
@@ -39179,8 +38874,8 @@
      "entry_date": "2025-08-01",
      "closed_on": "2025-08-08",
      "open": false,
-     "money": 83395,
-     "pnl": -6231.16,
+     "money": 85177,
+     "pnl": -6364.29,
      "pnl_pct": -7.47
     },
     {
@@ -39189,8 +38884,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-08-08",
      "open": false,
-     "money": 85572,
-     "pnl": -8090.79,
+     "money": 87398,
+     "pnl": -8263.47,
      "pnl_pct": -9.45
     },
     {
@@ -39199,8 +38894,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-08-08",
      "open": false,
-     "money": 42635,
-     "pnl": -3883.35,
+     "money": 43547,
+     "pnl": -3966.46,
      "pnl_pct": -9.11
     },
     {
@@ -39209,8 +38904,8 @@
      "entry_date": "2025-06-27",
      "closed_on": "2025-08-08",
      "open": false,
-     "money": 85269,
-     "pnl": -6079.01,
+     "money": 87094,
+     "pnl": -6209.11,
      "pnl_pct": -7.13
     },
     {
@@ -39219,8 +38914,8 @@
      "entry_date": "2025-07-25",
      "closed_on": "2025-08-01",
      "open": false,
-     "money": 84898,
-     "pnl": -5303.83,
+     "money": 86710,
+     "pnl": -5417.03,
      "pnl_pct": -6.25
     },
     {
@@ -39229,8 +38924,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-08-01",
      "open": false,
-     "money": 85572,
-     "pnl": -6795.31,
+     "money": 87398,
+     "pnl": -6940.34,
      "pnl_pct": -7.94
     },
     {
@@ -39239,8 +38934,8 @@
      "entry_date": "2025-06-27",
      "closed_on": "2025-08-01",
      "open": false,
-     "money": 45186,
-     "pnl": -2932.16,
+     "money": 45852,
+     "pnl": -2975.41,
      "pnl_pct": -6.49
     },
     {
@@ -39249,8 +38944,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-07-25",
      "open": false,
-     "money": 85572,
-     "pnl": -6731.79,
+     "money": 87398,
+     "pnl": -6875.46,
      "pnl_pct": -7.87
     },
     {
@@ -39259,8 +38954,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-07-04",
      "open": false,
-     "money": 86037,
-     "pnl": -4653.48,
+     "money": 87873,
+     "pnl": -4752.8,
      "pnl_pct": -5.41
     },
     {
@@ -39269,8 +38964,8 @@
      "entry_date": "2025-06-20",
      "closed_on": "2025-06-20",
      "open": false,
-     "money": 86604,
-     "pnl": -6152.44,
+     "money": 88452,
+     "pnl": -6283.77,
      "pnl_pct": -7.1
     },
     {
@@ -39279,19 +38974,9 @@
      "entry_date": "2025-05-16",
      "closed_on": "2025-06-27",
      "open": false,
-     "money": 90372,
-     "pnl": -7195.77,
+     "money": 91705,
+     "pnl": -7301.9,
      "pnl_pct": -7.96
-    },
-    {
-     "name": "Astra Microwave Products Ltd",
-     "symbol": "ASTRAMICRO",
-     "entry_date": "2025-06-20",
-     "closed_on": "2025-06-20",
-     "open": false,
-     "money": 87167,
-     "pnl": -5630.95,
-     "pnl_pct": -6.46
     },
     {
      "name": "One Point One Solutions",
@@ -39299,8 +38984,8 @@
      "entry_date": "2025-06-13",
      "closed_on": "2025-06-13",
      "open": false,
-     "money": 88081,
-     "pnl": -9141.53,
+     "money": 89380,
+     "pnl": -9276.35,
      "pnl_pct": -10.38
     },
     {
@@ -39309,8 +38994,8 @@
      "entry_date": "2025-06-13",
      "closed_on": "2025-06-13",
      "open": false,
-     "money": 88820,
-     "pnl": -7389.26,
+     "money": 90130,
+     "pnl": -7498.24,
      "pnl_pct": -8.32
     },
     {
@@ -39319,8 +39004,8 @@
      "entry_date": "2025-06-06",
      "closed_on": "2025-06-13",
      "open": false,
-     "money": 89567,
-     "pnl": -7468.82,
+     "money": 90888,
+     "pnl": -7578.98,
      "pnl_pct": -8.34
     },
     {
@@ -39329,8 +39014,8 @@
      "entry_date": "2025-05-30",
      "closed_on": "2025-05-30",
      "open": false,
-     "money": 90372,
-     "pnl": -8052.73,
+     "money": 91705,
+     "pnl": -8171.49,
      "pnl_pct": -8.91
     },
     {
@@ -39339,8 +39024,8 @@
      "entry_date": "2025-04-17",
      "closed_on": "2025-04-25",
      "open": false,
-     "money": 92314,
-     "pnl": -8965.2,
+     "money": 93665,
+     "pnl": -9096.34,
      "pnl_pct": -9.71
     },
     {
@@ -39349,8 +39034,8 @@
      "entry_date": "2025-02-21",
      "closed_on": "2025-04-25",
      "open": false,
-     "money": 47037,
-     "pnl": -3618.47,
+     "money": 47238,
+     "pnl": -3633.89,
      "pnl_pct": -7.69
     },
     {
@@ -39359,19 +39044,9 @@
      "entry_date": "2025-02-14",
      "closed_on": "2025-05-09",
      "open": false,
-     "money": 94075,
-     "pnl": -6836.31,
+     "money": 94476,
+     "pnl": -6865.45,
      "pnl_pct": -7.27
-    },
-    {
-     "name": "Shaily Engineering Plastics Ltd",
-     "symbol": "SHAILY",
-     "entry_date": "2025-03-28",
-     "closed_on": "2025-04-04",
-     "open": false,
-     "money": 93267,
-     "pnl": -9528.97,
-     "pnl_pct": -10.22
     },
     {
      "name": "United Polyfab",
@@ -39379,8 +39054,8 @@
      "entry_date": "2025-01-24",
      "closed_on": "2025-02-28",
      "open": false,
-     "money": 94992,
-     "pnl": -8077.57,
+     "money": 95396,
+     "pnl": -8111.93,
      "pnl_pct": -8.5
     },
     {
@@ -39389,8 +39064,8 @@
      "entry_date": "2024-12-27",
      "closed_on": "2025-02-14",
      "open": false,
-     "money": 102807,
-     "pnl": 8371.35,
+     "money": 102134,
+     "pnl": 8316.55,
      "pnl_pct": 8.14
     },
     {
@@ -39399,8 +39074,8 @@
      "entry_date": "2025-01-24",
      "closed_on": "2025-02-01",
      "open": false,
-     "money": 94992,
-     "pnl": -8443.9,
+     "money": 95396,
+     "pnl": -8479.82,
      "pnl_pct": -8.89
     },
     {
@@ -39409,8 +39084,8 @@
      "entry_date": "2025-01-10",
      "closed_on": "2025-01-17",
      "open": false,
-     "money": 99166,
-     "pnl": -9701.17,
+     "money": 98861,
+     "pnl": -9671.32,
      "pnl_pct": -9.78
     },
     {
@@ -39419,8 +39094,8 @@
      "entry_date": "2025-01-10",
      "closed_on": "2025-01-17",
      "open": false,
-     "money": 100102,
-     "pnl": -8090.85,
+     "money": 99794,
+     "pnl": -8065.96,
      "pnl_pct": -8.08
     },
     {
@@ -39429,8 +39104,8 @@
      "entry_date": "2025-01-03",
      "closed_on": "2025-01-17",
      "open": false,
-     "money": 101007,
-     "pnl": -10485.47,
+     "money": 101223,
+     "pnl": -10507.9,
      "pnl_pct": -10.38
     },
     {
@@ -39439,19 +39114,9 @@
      "entry_date": "2025-01-03",
      "closed_on": "2025-01-17",
      "open": false,
-     "money": 101896,
-     "pnl": -8509.67,
+     "money": 101223,
+     "pnl": -8453.46,
      "pnl_pct": -8.35
-    },
-    {
-     "name": "United Polyfab",
-     "symbol": "UNITEDPOLY",
-     "entry_date": "2025-01-03",
-     "closed_on": "2025-01-17",
-     "open": false,
-     "money": 101896,
-     "pnl": -7016.64,
-     "pnl_pct": -6.89
     },
     {
      "name": "Gufic BioScience",
@@ -39459,8 +39124,8 @@
      "entry_date": "2024-12-27",
      "closed_on": "2025-01-24",
      "open": false,
-     "money": 102807,
-     "pnl": -7036.14,
+     "money": 102134,
+     "pnl": -6990.09,
      "pnl_pct": -6.84
     },
     {
@@ -39469,9 +39134,19 @@
      "entry_date": "2025-01-10",
      "closed_on": "2025-01-10",
      "open": false,
-     "money": 100102,
-     "pnl": -9363.6,
+     "money": 99794,
+     "pnl": -9334.79,
      "pnl_pct": -9.35
+    },
+    {
+     "name": "United Polyfab",
+     "symbol": "UNITEDPOLY",
+     "entry_date": "2025-01-10",
+     "closed_on": "2025-01-10",
+     "open": false,
+     "money": 100317,
+     "pnl": -5220.99,
+     "pnl_pct": -5.2
     },
     {
      "name": "Time Technoplast",
@@ -39479,19 +39154,9 @@
      "entry_date": "2025-01-03",
      "closed_on": "2025-01-10",
      "open": false,
-     "money": 101007,
-     "pnl": -9044.33,
+     "money": 101223,
+     "pnl": -9063.67,
      "pnl_pct": -8.95
-    },
-    {
-     "name": "Shaily Engineering Plastics Ltd",
-     "symbol": "SHAILY",
-     "entry_date": "2025-01-03",
-     "closed_on": "2025-01-03",
-     "open": false,
-     "money": 101896,
-     "pnl": -8890.31,
-     "pnl_pct": -8.72
     },
     {
      "name": "D.P. Abhushan",
@@ -39502,6 +39167,16 @@
      "money": 100000,
      "pnl": -9115.68,
      "pnl_pct": -9.12
+    },
+    {
+     "name": "Arrow Greentech",
+     "symbol": "ARROWGREEN",
+     "entry_date": "2024-12-20",
+     "closed_on": "2024-12-20",
+     "open": false,
+     "money": 102807,
+     "pnl": -6729.93,
+     "pnl_pct": -6.55
     },
     {
      "name": "Network People",
@@ -39549,88 +39224,88 @@
    "start": "2024-12-08",
    "capital": 1000000.0,
    "pct": 10.0,
-   "final": 929631.0,
-   "profit": -70369.0,
+   "final": 960012.23,
+   "profit": -39987.77,
    "open_trades": 0,
-   "return_pct": -7.0,
-   "trades": 71,
-   "skipped": 30,
+   "return_pct": -4.0,
+   "trades": 68,
+   "skipped": 29,
    "wins": 11,
    "pauses": 0,
-   "win_rate": 15.5,
-   "max_drawdown_pct": 24.4,
+   "win_rate": 16.2,
+   "max_drawdown_pct": 21.4,
    "months": {
-    "2024-12": 28074.59,
-    "2025-01": -78154.1,
-    "2025-02": -17249.89,
-    "2025-04": -22112.64,
-    "2025-05": -14889.04,
-    "2025-06": -42978.77,
-    "2025-07": -3705.66,
-    "2025-08": -71370.95,
-    "2025-09": 11332.06,
-    "2025-10": 9679.0,
-    "2025-11": 11890.91,
-    "2025-12": 1868.91,
-    "2026-04": 109751.09,
-    "2026-02": 7495.52
+    "2024-12": 21344.66,
+    "2025-01": -67383.67,
+    "2025-02": -17315.4,
+    "2025-05": -15036.94,
+    "2025-04": -12730.23,
+    "2025-06": -37939.24,
+    "2025-07": -3835.39,
+    "2025-08": -64449.46,
+    "2025-09": 11786.6,
+    "2025-10": 2671.29,
+    "2025-11": 20777.83,
+    "2025-12": 1920.61,
+    "2026-04": 112533.17,
+    "2026-02": 7668.35
    },
    "curve": [
     [
      "2024-12",
-     1028074.59
+     1021344.66
     ],
     [
      "2025-01",
-     949920.49
+     953960.99
     ],
     [
      "2025-02",
-     932670.6
+     936645.59
     ],
     [
      "2025-04",
-     910557.96
+     923915.36
     ],
     [
      "2025-05",
-     895668.92
+     908878.42
     ],
     [
      "2025-06",
-     852690.15
+     870939.18
     ],
     [
      "2025-07",
-     848984.49
+     867103.79
     ],
     [
      "2025-08",
-     777613.54
+     802654.33
     ],
     [
      "2025-09",
-     788945.6
+     814440.93
     ],
     [
      "2025-10",
-     798624.6
+     817112.22
     ],
     [
      "2025-11",
-     810515.51
+     837890.05
     ],
     [
      "2025-12",
-     812384.42
+     839810.66
     ],
     [
      "2026-02",
-     819879.94
+     847479.01
     ],
     [
      "2026-04",
-     929631.03
+     960012.18
     ]
    ],
    "first_trade": "2024-12-13",
@@ -39641,19 +39316,9 @@
      "entry_date": "2025-11-14",
      "closed_on": "2025-11-14",
      "open": false,
-     "money": 81375,
-     "pnl": -5509.58,
+     "money": 83278,
+     "pnl": -5638.41,
      "pnl_pct": -6.77
-    },
-    {
-     "name": "Panache Digilife",
-     "symbol": "PANACHE",
-     "entry_date": "2025-11-07",
-     "closed_on": "2025-11-21",
-     "open": false,
-     "money": 79048,
-     "pnl": -8204.27,
-     "pnl_pct": -10.38
     },
     {
      "name": "Accent Microcell",
@@ -39661,8 +39326,8 @@
      "entry_date": "2025-11-07",
      "closed_on": "2026-02-20",
      "open": false,
-     "money": 79048,
-     "pnl": 14455.62,
+     "money": 80870,
+     "pnl": 14788.93,
      "pnl_pct": 18.29
     },
     {
@@ -39671,19 +39336,19 @@
      "entry_date": "2025-10-17",
      "closed_on": "2025-11-21",
      "open": false,
-     "money": 38881,
-     "pnl": 4160.56,
+     "money": 40133,
+     "pnl": 4294.54,
      "pnl_pct": 10.7
     },
     {
      "name": "MTAR Technologies",
      "symbol": "MTARTECH",
-     "entry_date": "2025-10-10",
+     "entry_date": "2025-10-17",
      "closed_on": "2026-04-30",
      "open": false,
-     "money": 78493,
-     "pnl": 116570.79,
-     "pnl_pct": 148.51
+     "money": 81729,
+     "pnl": 119775.91,
+     "pnl_pct": 146.55
     },
     {
      "name": "Bhageria Indust.",
@@ -39691,8 +39356,8 @@
      "entry_date": "2025-08-29",
      "closed_on": "2025-11-21",
      "open": false,
-     "money": 77761,
-     "pnl": 10538.51,
+     "money": 80265,
+     "pnl": 10877.87,
      "pnl_pct": 13.55
     },
     {
@@ -39701,8 +39366,8 @@
      "entry_date": "2025-08-22",
      "closed_on": "2025-11-28",
      "open": false,
-     "money": 40483,
-     "pnl": -3509.93,
+     "money": 41348,
+     "pnl": -3584.92,
      "pnl_pct": -8.67
     },
     {
@@ -39711,8 +39376,8 @@
      "entry_date": "2025-08-08",
      "closed_on": "2025-12-05",
      "open": false,
-     "money": 80967,
-     "pnl": -5091.19,
+     "money": 82697,
+     "pnl": -5199.97,
      "pnl_pct": -6.29
     },
     {
@@ -39721,8 +39386,8 @@
      "entry_date": "2025-08-01",
      "closed_on": "2025-11-28",
      "open": false,
-     "money": 83395,
-     "pnl": 16847.64,
+     "money": 85177,
+     "pnl": 17207.6,
      "pnl_pct": 20.2
     },
     {
@@ -39731,8 +39396,8 @@
      "entry_date": "2025-11-07",
      "closed_on": "2025-11-14",
      "open": false,
-     "money": 79048,
-     "pnl": -6229.52,
+     "money": 80870,
+     "pnl": -6373.16,
      "pnl_pct": -7.88
     },
     {
@@ -39741,8 +39406,8 @@
      "entry_date": "2025-11-07",
      "closed_on": "2025-11-14",
      "open": false,
-     "money": 39721,
-     "pnl": -2915.9,
+     "money": 41004,
+     "pnl": -3010.13,
      "pnl_pct": -7.34
     },
     {
@@ -39751,8 +39416,8 @@
      "entry_date": "2025-10-10",
      "closed_on": "2025-11-14",
      "open": false,
-     "money": 78493,
-     "pnl": 44003.37,
+     "money": 81012,
+     "pnl": 45415.3,
      "pnl_pct": 56.06
     },
     {
@@ -39761,9 +39426,19 @@
      "entry_date": "2025-09-26",
      "closed_on": "2025-11-14",
      "open": false,
-     "money": 79442,
-     "pnl": -4638.79,
+     "money": 82009,
+     "pnl": -4788.7,
      "pnl_pct": -5.84
+    },
+    {
+     "name": "Shaily Engineering Plastics Ltd",
+     "symbol": "SHAILY",
+     "entry_date": "2025-10-31",
+     "closed_on": "2025-10-31",
+     "open": false,
+     "money": 82452,
+     "pnl": -7410.56,
+     "pnl_pct": -8.99
     },
     {
      "name": "Krishna Defence",
@@ -39771,8 +39446,8 @@
      "entry_date": "2025-10-10",
      "closed_on": "2025-11-07",
      "open": false,
-     "money": 78493,
-     "pnl": -8147.14,
+     "money": 81012,
+     "pnl": -8408.56,
      "pnl_pct": -10.38
     },
     {
@@ -39781,8 +39456,8 @@
      "entry_date": "2025-09-05",
      "closed_on": "2025-10-24",
      "open": false,
-     "money": 77077,
-     "pnl": -4019.0,
+     "money": 79559,
+     "pnl": -4148.42,
      "pnl_pct": -5.21
     },
     {
@@ -39791,8 +39466,8 @@
      "entry_date": "2025-06-27",
      "closed_on": "2025-10-31",
      "open": false,
-     "money": 85269,
-     "pnl": -6348.52,
+     "money": 87094,
+     "pnl": -6484.39,
      "pnl_pct": -7.45
     },
     {
@@ -39801,8 +39476,8 @@
      "entry_date": "2025-10-03",
      "closed_on": "2025-10-03",
      "open": false,
-     "money": 78337,
-     "pnl": -5697.57,
+     "money": 80858,
+     "pnl": -5880.96,
      "pnl_pct": -7.27
     },
     {
@@ -39811,8 +39486,8 @@
      "entry_date": "2025-09-26",
      "closed_on": "2025-10-03",
      "open": false,
-     "money": 78895,
-     "pnl": -6637.51,
+     "money": 81444,
+     "pnl": -6852.0,
      "pnl_pct": -8.41
     },
     {
@@ -39821,8 +39496,8 @@
      "entry_date": "2025-08-22",
      "closed_on": "2025-10-03",
      "open": false,
-     "money": 79079,
-     "pnl": -8208.12,
+     "money": 81625,
+     "pnl": -8472.46,
      "pnl_pct": -10.38
     },
     {
@@ -39831,8 +39506,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-10-03",
      "open": false,
-     "money": 85572,
-     "pnl": 16832.7,
+     "money": 87398,
+     "pnl": 17191.95,
      "pnl_pct": 19.67
     },
     {
@@ -39841,8 +39516,8 @@
      "entry_date": "2025-09-26",
      "closed_on": "2025-09-26",
      "open": false,
-     "money": 79442,
-     "pnl": -5471.15,
+     "money": 82009,
+     "pnl": -5647.96,
      "pnl_pct": -6.89
     },
     {
@@ -39851,8 +39526,8 @@
      "entry_date": "2025-09-19",
      "closed_on": "2025-09-26",
      "open": false,
-     "money": 42786,
-     "pnl": -2574.89,
+     "money": 43699,
+     "pnl": -2629.84,
      "pnl_pct": -6.02
     },
     {
@@ -39861,8 +39536,8 @@
      "entry_date": "2025-08-29",
      "closed_on": "2025-09-26",
      "open": false,
-     "money": 77761,
-     "pnl": 31978.71,
+     "money": 80265,
+     "pnl": 33008.5,
      "pnl_pct": 41.12
     },
     {
@@ -39871,8 +39546,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-09-26",
      "open": false,
-     "money": 42635,
-     "pnl": -2703.16,
+     "money": 43547,
+     "pnl": -2761.02,
      "pnl_pct": -6.34
     },
     {
@@ -39881,8 +39556,8 @@
      "entry_date": "2025-09-05",
      "closed_on": "2025-09-05",
      "open": false,
-     "money": 41698,
-     "pnl": -3055.5,
+     "money": 42589,
+     "pnl": -3120.78,
      "pnl_pct": -7.33
     },
     {
@@ -39891,8 +39566,8 @@
      "entry_date": "2025-08-22",
      "closed_on": "2025-09-05",
      "open": false,
-     "money": 79079,
-     "pnl": -6841.96,
+     "money": 81625,
+     "pnl": -7062.3,
      "pnl_pct": -8.65
     },
     {
@@ -39901,8 +39576,8 @@
      "entry_date": "2025-08-14",
      "closed_on": "2025-08-29",
      "open": false,
-     "money": 78768,
-     "pnl": -8066.37,
+     "money": 81313,
+     "pnl": -8326.98,
      "pnl_pct": -10.24
     },
     {
@@ -39911,8 +39586,8 @@
      "entry_date": "2025-08-14",
      "closed_on": "2025-08-29",
      "open": false,
-     "money": 78768,
-     "pnl": -5106.08,
+     "money": 81313,
+     "pnl": -5271.05,
      "pnl_pct": -6.48
     },
     {
@@ -39921,19 +39596,9 @@
      "entry_date": "2025-08-22",
      "closed_on": "2025-08-22",
      "open": false,
-     "money": 79525,
-     "pnl": -4461.25,
+     "money": 82086,
+     "pnl": -4604.92,
      "pnl_pct": -5.61
-    },
-    {
-     "name": "V-Marc India",
-     "symbol": "VMARCIND",
-     "entry_date": "2025-08-08",
-     "closed_on": "2025-08-08",
-     "open": false,
-     "money": 80967,
-     "pnl": -8401.26,
-     "pnl_pct": -10.38
     },
     {
      "name": "PTC Industries Ltd",
@@ -39941,8 +39606,8 @@
      "entry_date": "2025-08-08",
      "closed_on": "2025-08-14",
      "open": false,
-     "money": 41698,
-     "pnl": -2787.69,
+     "money": 42589,
+     "pnl": -2847.25,
      "pnl_pct": -6.69
     },
     {
@@ -39951,8 +39616,8 @@
      "entry_date": "2025-08-01",
      "closed_on": "2025-08-14",
      "open": false,
-     "money": 83395,
-     "pnl": -4937.28,
+     "money": 85177,
+     "pnl": -5042.77,
      "pnl_pct": -5.92
     },
     {
@@ -39961,8 +39626,8 @@
      "entry_date": "2025-06-13",
      "closed_on": "2025-08-14",
      "open": false,
-     "money": 87167,
-     "pnl": -9049.69,
+     "money": 88452,
+     "pnl": -9183.16,
      "pnl_pct": -10.38
     },
     {
@@ -39971,8 +39636,8 @@
      "entry_date": "2025-05-30",
      "closed_on": "2025-08-14",
      "open": false,
-     "money": 90372,
-     "pnl": 10867.17,
+     "money": 91705,
+     "pnl": 11027.44,
      "pnl_pct": 12.02
     },
     {
@@ -39981,8 +39646,8 @@
      "entry_date": "2025-08-01",
      "closed_on": "2025-08-08",
      "open": false,
-     "money": 83395,
-     "pnl": -6231.16,
+     "money": 85177,
+     "pnl": -6364.29,
      "pnl_pct": -7.47
     },
     {
@@ -39991,8 +39656,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-08-08",
      "open": false,
-     "money": 85572,
-     "pnl": -8090.79,
+     "money": 87398,
+     "pnl": -8263.47,
      "pnl_pct": -9.45
     },
     {
@@ -40001,8 +39666,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-08-08",
      "open": false,
-     "money": 42635,
-     "pnl": -3883.35,
+     "money": 43547,
+     "pnl": -3966.46,
      "pnl_pct": -9.11
     },
     {
@@ -40011,8 +39676,8 @@
      "entry_date": "2025-06-27",
      "closed_on": "2025-08-08",
      "open": false,
-     "money": 85269,
-     "pnl": -6079.01,
+     "money": 87094,
+     "pnl": -6209.11,
      "pnl_pct": -7.13
     },
     {
@@ -40021,8 +39686,8 @@
      "entry_date": "2025-07-25",
      "closed_on": "2025-08-01",
      "open": false,
-     "money": 84898,
-     "pnl": -5303.83,
+     "money": 86710,
+     "pnl": -5417.03,
      "pnl_pct": -6.25
     },
     {
@@ -40031,8 +39696,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-08-01",
      "open": false,
-     "money": 85572,
-     "pnl": -6795.31,
+     "money": 87398,
+     "pnl": -6940.34,
      "pnl_pct": -7.94
     },
     {
@@ -40041,8 +39706,8 @@
      "entry_date": "2025-06-27",
      "closed_on": "2025-08-01",
      "open": false,
-     "money": 45186,
-     "pnl": -2932.16,
+     "money": 45852,
+     "pnl": -2975.41,
      "pnl_pct": -6.49
     },
     {
@@ -40051,8 +39716,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-07-25",
      "open": false,
-     "money": 85572,
-     "pnl": -6731.79,
+     "money": 87398,
+     "pnl": -6875.46,
      "pnl_pct": -7.87
     },
     {
@@ -40061,8 +39726,8 @@
      "entry_date": "2025-07-04",
      "closed_on": "2025-07-04",
      "open": false,
-     "money": 86037,
-     "pnl": -4653.48,
+     "money": 87873,
+     "pnl": -4752.8,
      "pnl_pct": -5.41
     },
     {
@@ -40071,8 +39736,8 @@
      "entry_date": "2025-06-20",
      "closed_on": "2025-06-20",
      "open": false,
-     "money": 86604,
-     "pnl": -6152.44,
+     "money": 88452,
+     "pnl": -6283.77,
      "pnl_pct": -7.1
     },
     {
@@ -40081,19 +39746,9 @@
      "entry_date": "2025-05-16",
      "closed_on": "2025-06-27",
      "open": false,
-     "money": 90372,
-     "pnl": -7195.77,
+     "money": 91705,
+     "pnl": -7301.9,
      "pnl_pct": -7.96
-    },
-    {
-     "name": "Astra Microwave Products Ltd",
-     "symbol": "ASTRAMICRO",
-     "entry_date": "2025-06-20",
-     "closed_on": "2025-06-20",
-     "open": false,
-     "money": 87167,
-     "pnl": -5630.95,
-     "pnl_pct": -6.46
     },
     {
      "name": "One Point One Solutions",
@@ -40101,8 +39756,8 @@
      "entry_date": "2025-06-13",
      "closed_on": "2025-06-13",
      "open": false,
-     "money": 88081,
-     "pnl": -9141.53,
+     "money": 89380,
+     "pnl": -9276.35,
      "pnl_pct": -10.38
     },
     {
@@ -40111,8 +39766,8 @@
      "entry_date": "2025-06-13",
      "closed_on": "2025-06-13",
      "open": false,
-     "money": 88820,
-     "pnl": -7389.26,
+     "money": 90130,
+     "pnl": -7498.24,
      "pnl_pct": -8.32
     },
     {
@@ -40121,8 +39776,8 @@
      "entry_date": "2025-06-06",
      "closed_on": "2025-06-13",
      "open": false,
-     "money": 89567,
-     "pnl": -7468.82,
+     "money": 90888,
+     "pnl": -7578.98,
      "pnl_pct": -8.34
     },
     {
@@ -40131,8 +39786,8 @@
      "entry_date": "2025-05-30",
      "closed_on": "2025-05-30",
      "open": false,
-     "money": 90372,
-     "pnl": -8052.73,
+     "money": 91705,
+     "pnl": -8171.49,
      "pnl_pct": -8.91
     },
     {
@@ -40141,8 +39796,8 @@
      "entry_date": "2025-04-17",
      "closed_on": "2025-04-25",
      "open": false,
-     "money": 92314,
-     "pnl": -8965.2,
+     "money": 93665,
+     "pnl": -9096.34,
      "pnl_pct": -9.71
     },
     {
@@ -40151,8 +39806,8 @@
      "entry_date": "2025-02-21",
      "closed_on": "2025-04-25",
      "open": false,
-     "money": 47037,
-     "pnl": -3618.47,
+     "money": 47238,
+     "pnl": -3633.89,
      "pnl_pct": -7.69
     },
     {
@@ -40161,19 +39816,9 @@
      "entry_date": "2025-02-14",
      "closed_on": "2025-05-09",
      "open": false,
-     "money": 94075,
-     "pnl": -6836.31,
+     "money": 94476,
+     "pnl": -6865.45,
      "pnl_pct": -7.27
-    },
-    {
-     "name": "Shaily Engineering Plastics Ltd",
-     "symbol": "SHAILY",
-     "entry_date": "2025-03-28",
-     "closed_on": "2025-04-04",
-     "open": false,
-     "money": 93267,
-     "pnl": -9528.97,
-     "pnl_pct": -10.22
     },
     {
      "name": "United Polyfab",
@@ -40181,8 +39826,8 @@
      "entry_date": "2025-01-24",
      "closed_on": "2025-02-28",
      "open": false,
-     "money": 94992,
-     "pnl": -8077.57,
+     "money": 95396,
+     "pnl": -8111.93,
      "pnl_pct": -8.5
     },
     {
@@ -40191,8 +39836,8 @@
      "entry_date": "2024-12-27",
      "closed_on": "2025-02-14",
      "open": false,
-     "money": 102807,
-     "pnl": 8371.35,
+     "money": 102134,
+     "pnl": 8316.55,
      "pnl_pct": 8.14
     },
     {
@@ -40201,8 +39846,8 @@
      "entry_date": "2025-01-24",
      "closed_on": "2025-02-01",
      "open": false,
-     "money": 94992,
-     "pnl": -8443.9,
+     "money": 95396,
+     "pnl": -8479.82,
      "pnl_pct": -8.89
     },
     {
@@ -40211,8 +39856,8 @@
      "entry_date": "2025-01-10",
      "closed_on": "2025-01-17",
      "open": false,
-     "money": 99166,
-     "pnl": -9701.17,
+     "money": 98861,
+     "pnl": -9671.32,
      "pnl_pct": -9.78
     },
     {
@@ -40221,8 +39866,8 @@
      "entry_date": "2025-01-10",
      "closed_on": "2025-01-17",
      "open": false,
-     "money": 100102,
-     "pnl": -8090.85,
+     "money": 99794,
+     "pnl": -8065.96,
      "pnl_pct": -8.08
     },
     {
@@ -40231,8 +39876,8 @@
      "entry_date": "2025-01-03",
      "closed_on": "2025-01-17",
      "open": false,
-     "money": 101007,
-     "pnl": -10485.47,
+     "money": 101223,
+     "pnl": -10507.9,
      "pnl_pct": -10.38
     },
     {
@@ -40241,19 +39886,9 @@
      "entry_date": "2025-01-03",
      "closed_on": "2025-01-17",
      "open": false,
-     "money": 101896,
-     "pnl": -8509.67,
+     "money": 101223,
+     "pnl": -8453.46,
      "pnl_pct": -8.35
-    },
-    {
-     "name": "United Polyfab",
-     "symbol": "UNITEDPOLY",
-     "entry_date": "2025-01-03",
-     "closed_on": "2025-01-17",
-     "open": false,
-     "money": 101896,
-     "pnl": -7016.64,
-     "pnl_pct": -6.89
     },
     {
      "name": "Gufic BioScience",
@@ -40261,8 +39896,8 @@
      "entry_date": "2024-12-27",
      "closed_on": "2025-01-24",
      "open": false,
-     "money": 102807,
-     "pnl": -7036.14,
+     "money": 102134,
+     "pnl": -6990.09,
      "pnl_pct": -6.84
     },
     {
@@ -40271,9 +39906,19 @@
      "entry_date": "2025-01-10",
      "closed_on": "2025-01-10",
      "open": false,
-     "money": 100102,
-     "pnl": -9363.6,
+     "money": 99794,
+     "pnl": -9334.79,
      "pnl_pct": -9.35
+    },
+    {
+     "name": "United Polyfab",
+     "symbol": "UNITEDPOLY",
+     "entry_date": "2025-01-10",
+     "closed_on": "2025-01-10",
+     "open": false,
+     "money": 100317,
+     "pnl": -5220.99,
+     "pnl_pct": -5.2
     },
     {
      "name": "Time Technoplast",
@@ -40281,19 +39926,9 @@
      "entry_date": "2025-01-03",
      "closed_on": "2025-01-10",
      "open": false,
-     "money": 101007,
-     "pnl": -9044.33,
+     "money": 101223,
+     "pnl": -9063.67,
      "pnl_pct": -8.95
-    },
-    {
-     "name": "Shaily Engineering Plastics Ltd",
-     "symbol": "SHAILY",
-     "entry_date": "2025-01-03",
-     "closed_on": "2025-01-03",
-     "open": false,
-     "money": 101896,
-     "pnl": -8890.31,
-     "pnl_pct": -8.72
     },
     {
      "name": "D.P. Abhushan",
@@ -40304,6 +39939,16 @@
      "money": 100000,
      "pnl": -9115.68,
      "pnl_pct": -9.12
+    },
+    {
+     "name": "Arrow Greentech",
+     "symbol": "ARROWGREEN",
+     "entry_date": "2024-12-20",
+     "closed_on": "2024-12-20",
+     "open": false,
+     "money": 102807,
+     "pnl": -6729.93,
+     "pnl_pct": -6.55
     },
     {
      "name": "Network People",
@@ -40351,78 +39996,78 @@
    "start": "2025-12-08",
    "capital": 1000000.0,
    "pct": 10.0,
-   "final": 1418706.01,
-   "profit": 418706.01,
-   "open_trades": 14,
-   "return_pct": 41.9,
-   "trades": 74,
-   "skipped": 75,
-   "wins": 20,
+   "final": 1492013.14,
+   "profit": 492013.14,
+   "open_trades": 15,
+   "return_pct": 49.2,
+   "trades": 72,
+   "skipped": 71,
+   "wins": 22,
    "pauses": 0,
-   "win_rate": 27.0,
-   "max_drawdown_pct": 6.0,
+   "win_rate": 30.6,
+   "max_drawdown_pct": 4.6,
    "months": {
-    "2026-01": -50593.6,
+    "2026-01": -36898.66,
     "2026-02": 13245.43,
-    "2026-03": -22372.95,
-    "2026-04": 2774.94,
-    "2026-05": 32483.34,
-    "2026-06": -31207.89,
-    "2026-07": -464.06,
-    "2026-08": 100860.7,
-    "2026-09": 6159.37,
-    "2026-10": 257.5,
-    "2026-11": 196567.53,
-    "2026-12": 170995.71
+    "2026-03": -22691.23,
+    "2026-04": 2814.42,
+    "2026-05": 32943.0,
+    "2026-06": -26516.75,
+    "2026-07": 7556.28,
+    "2026-08": 109483.36,
+    "2026-09": 61418.8,
+    "2026-10": 5275.27,
+    "2026-11": 192816.1,
+    "2026-12": 152567.11
    },
    "curve": [
     [
      "2026-01",
-     949406.4
+     963101.34
     ],
     [
      "2026-02",
-     962651.83
+     976346.77
     ],
     [
      "2026-03",
-     940278.88
+     953655.54
     ],
     [
      "2026-04",
-     943053.82
+     956469.96
     ],
     [
      "2026-05",
-     975537.16
+     989412.96
     ],
     [
      "2026-06",
-     944329.27
+     962896.21
     ],
     [
      "2026-07",
-     943865.21
+     970452.49
     ],
     [
      "2026-08",
-     1044725.91
+     1079935.85
     ],
     [
      "2026-09",
-     1050885.28
+     1141354.65
     ],
     [
      "2026-10",
-     1051142.78
+     1146629.92
     ],
     [
      "2026-11",
-     1247710.31
+     1339446.02
     ],
     [
      "2026-12",
-     1418706.02
+     1492013.13
     ]
    ],
    "first_trade": "2025-12-19",
@@ -40433,8 +40078,8 @@
      "entry_date": "2026-12-04",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 141600,
-     "pnl": 2703.89,
+     "money": 148917,
+     "pnl": 2843.6,
      "pnl_pct": 1.91
     },
     {
@@ -40443,8 +40088,8 @@
      "entry_date": "2026-12-04",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 141608,
-     "pnl": -77.81,
+     "money": 148925,
+     "pnl": -81.83,
      "pnl_pct": -0.05
     },
     {
@@ -40453,8 +40098,8 @@
      "entry_date": "2026-12-04",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 141866,
-     "pnl": -2575.22,
+     "money": 149196,
+     "pnl": -2708.29,
      "pnl_pct": -1.82
     },
     {
@@ -40463,9 +40108,19 @@
      "entry_date": "2026-12-04",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 142018,
-     "pnl": -1527.61,
+     "money": 149357,
+     "pnl": -1606.54,
      "pnl_pct": -1.08
+    },
+    {
+     "name": "Diffusion Eng",
+     "symbol": "DIFFNKG",
+     "entry_date": "2026-12-04",
+     "closed_on": "2026-12-04",
+     "open": true,
+     "money": 57331,
+     "pnl": -1141.02,
+     "pnl_pct": -1.99
     },
     {
      "name": "Infinium Pharmachem Ltd",
@@ -40473,8 +40128,8 @@
      "entry_date": "2026-12-04",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 142146,
-     "pnl": -1279.81,
+     "money": 149605,
+     "pnl": -1346.97,
      "pnl_pct": -0.9
     },
     {
@@ -40483,8 +40138,8 @@
      "entry_date": "2026-11-27",
      "closed_on": "2026-11-27",
      "open": false,
-     "money": 125868,
-     "pnl": -10972.92,
+     "money": 135123,
+     "pnl": -11779.69,
      "pnl_pct": -8.72
     },
     {
@@ -40493,8 +40148,8 @@
      "entry_date": "2026-11-27",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 125868,
-     "pnl": 4185.91,
+     "money": 135123,
+     "pnl": 4493.67,
      "pnl_pct": 3.33
     },
     {
@@ -40503,8 +40158,8 @@
      "entry_date": "2026-11-27",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 52557,
-     "pnl": 5585.09,
+     "money": 57331,
+     "pnl": 6092.44,
      "pnl_pct": 10.63
     },
     {
@@ -40513,9 +40168,19 @@
      "entry_date": "2026-11-20",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 128391,
-     "pnl": -4994.03,
+     "money": 138246,
+     "pnl": -5377.34,
      "pnl_pct": -3.89
+    },
+    {
+     "name": "Diffusion Eng",
+     "symbol": "DIFFNKG",
+     "entry_date": "2026-11-06",
+     "closed_on": "2026-12-04",
+     "open": true,
+     "money": 114663,
+     "pnl": 7644.8,
+     "pnl_pct": 6.67
     },
     {
      "name": "PDS Ltd",
@@ -40523,8 +40188,8 @@
      "entry_date": "2026-10-30",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 105114,
-     "pnl": 33829.75,
+     "money": 114663,
+     "pnl": 36902.89,
      "pnl_pct": 32.18
     },
     {
@@ -40533,8 +40198,8 @@
      "entry_date": "2026-09-04",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 109677,
-     "pnl": 27021.74,
+     "money": 113449,
+     "pnl": 27951.04,
      "pnl_pct": 24.64
     },
     {
@@ -40543,8 +40208,8 @@
      "entry_date": "2026-08-28",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 104473,
-     "pnl": -4288.59,
+     "money": 107994,
+     "pnl": -4433.13,
      "pnl_pct": -4.1
     },
     {
@@ -40553,19 +40218,9 @@
      "entry_date": "2026-07-24",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 94764,
-     "pnl": 54623.01,
+     "money": 97430,
+     "pnl": 56159.82,
      "pnl_pct": 57.64
-    },
-    {
-     "name": "AVT Natural Prod",
-     "symbol": "AVTNPL",
-     "entry_date": "2026-07-17",
-     "closed_on": "2026-12-04",
-     "open": true,
-     "money": 93481,
-     "pnl": 39086.08,
-     "pnl_pct": 41.81
     },
     {
      "name": "Sh.Pushkar Chem.",
@@ -40573,8 +40228,8 @@
      "entry_date": "2026-06-19",
      "closed_on": "2026-12-04",
      "open": false,
-     "money": 94433,
-     "pnl": 30361.43,
+     "money": 96290,
+     "pnl": 30958.38,
      "pnl_pct": 32.15
     },
     {
@@ -40583,8 +40238,8 @@
      "entry_date": "2026-05-22",
      "closed_on": "2026-12-04",
      "open": true,
-     "money": 98432,
-     "pnl": 23057.15,
+     "money": 99832,
+     "pnl": 23385.11,
      "pnl_pct": 23.42
     },
     {
@@ -40593,8 +40248,8 @@
      "entry_date": "2026-11-27",
      "closed_on": "2026-11-27",
      "open": false,
-     "money": 126667,
-     "pnl": -7991.72,
+     "money": 135981,
+     "pnl": -8579.3,
      "pnl_pct": -6.31
     },
     {
@@ -40603,8 +40258,8 @@
      "entry_date": "2026-11-27",
      "closed_on": "2026-11-27",
      "open": false,
-     "money": 127397,
-     "pnl": -7292.81,
+     "money": 136763,
+     "pnl": -7829.0,
      "pnl_pct": -5.72
     },
     {
@@ -40613,9 +40268,19 @@
      "entry_date": "2026-11-20",
      "closed_on": "2026-11-20",
      "open": false,
-     "money": 128391,
-     "pnl": -9944.96,
+     "money": 138246,
+     "pnl": -10708.28,
      "pnl_pct": -7.75
+    },
+    {
+     "name": "Gandhar Oil Ref.",
+     "symbol": "GANDHAR",
+     "entry_date": "2026-09-04",
+     "closed_on": "2026-11-27",
+     "open": false,
+     "money": 53997,
+     "pnl": -4116.75,
+     "pnl_pct": -7.62
     },
     {
      "name": "Srivari Spices &",
@@ -40623,8 +40288,8 @@
      "entry_date": "2026-10-30",
      "closed_on": "2026-11-13",
      "open": false,
-     "money": 105114,
-     "pnl": -5762.22,
+     "money": 114663,
+     "pnl": -6285.67,
      "pnl_pct": -5.48
     },
     {
@@ -40633,8 +40298,8 @@
      "entry_date": "2026-06-19",
      "closed_on": "2026-11-20",
      "open": false,
-     "money": 94433,
-     "pnl": 43175.76,
+     "money": 96290,
+     "pnl": 44024.66,
      "pnl_pct": 45.72
     },
     {
@@ -40643,8 +40308,8 @@
      "entry_date": "2026-04-10",
      "closed_on": "2026-11-20",
      "open": false,
-     "money": 47014,
-     "pnl": 44712.62,
+     "money": 47683,
+     "pnl": 45348.71,
      "pnl_pct": 95.11
     },
     {
@@ -40653,8 +40318,8 @@
      "entry_date": "2026-03-27",
      "closed_on": "2026-11-20",
      "open": false,
-     "money": 94028,
-     "pnl": 100627.82,
+     "money": 95366,
+     "pnl": 102059.38,
      "pnl_pct": 107.02
     },
     {
@@ -40663,8 +40328,8 @@
      "entry_date": "2026-03-13",
      "closed_on": "2026-11-20",
      "open": false,
-     "money": 48133,
-     "pnl": 26489.99,
+     "money": 48817,
+     "pnl": 26866.84,
      "pnl_pct": 55.04
     },
     {
@@ -40673,8 +40338,8 @@
      "entry_date": "2026-02-27",
      "closed_on": "2026-11-20",
      "open": false,
-     "money": 96265,
-     "pnl": 56986.01,
+     "money": 97635,
+     "pnl": 57796.71,
      "pnl_pct": 59.2
     },
     {
@@ -40683,8 +40348,8 @@
      "entry_date": "2026-10-23",
      "closed_on": "2026-10-30",
      "open": false,
-     "money": 106239,
-     "pnl": -11248.6,
+     "money": 115890,
+     "pnl": -12270.44,
      "pnl_pct": -10.59
     },
     {
@@ -40693,8 +40358,8 @@
      "entry_date": "2026-10-23",
      "closed_on": "2026-10-23",
      "open": false,
-     "money": 107353,
-     "pnl": -11142.48,
+     "money": 117106,
+     "pnl": -12154.67,
      "pnl_pct": -10.38
     },
     {
@@ -40703,8 +40368,8 @@
      "entry_date": "2026-10-23",
      "closed_on": "2026-10-23",
      "open": false,
-     "money": 107983,
-     "pnl": -6301.13,
+     "money": 117793,
+     "pnl": -6873.53,
      "pnl_pct": -5.84
     },
     {
@@ -40713,8 +40378,8 @@
      "entry_date": "2026-10-16",
      "closed_on": "2026-10-23",
      "open": false,
-     "money": 104296,
-     "pnl": -8214.78,
+     "money": 113243,
+     "pnl": -8919.46,
      "pnl_pct": -7.88
     },
     {
@@ -40723,9 +40388,19 @@
      "entry_date": "2026-10-16",
      "closed_on": "2026-10-23",
      "open": false,
-     "money": 104296,
-     "pnl": -5430.21,
+     "money": 113243,
+     "pnl": -5896.02,
      "pnl_pct": -5.21
+    },
+    {
+     "name": "Rolex Rings",
+     "symbol": "ROLEXRINGS",
+     "entry_date": "2026-06-19",
+     "closed_on": "2026-10-23",
+     "open": false,
+     "money": 96290,
+     "pnl": 17600.13,
+     "pnl_pct": 18.28
     },
     {
      "name": "Sheetal Cool",
@@ -40733,8 +40408,8 @@
      "entry_date": "2026-04-17",
      "closed_on": "2026-10-23",
      "open": false,
-     "money": 94305,
-     "pnl": 58799.3,
+     "money": 95647,
+     "pnl": 59635.8,
      "pnl_pct": 62.35
     },
     {
@@ -40743,8 +40418,8 @@
      "entry_date": "2026-10-16",
      "closed_on": "2026-10-16",
      "open": false,
-     "money": 104790,
-     "pnl": -4939.46,
+     "money": 113779,
+     "pnl": -5363.17,
      "pnl_pct": -4.71
     },
     {
@@ -40753,8 +40428,8 @@
      "entry_date": "2026-09-18",
      "closed_on": "2026-10-16",
      "open": false,
-     "money": 54453,
-     "pnl": -5263.6,
+     "money": 58371,
+     "pnl": -5642.38,
      "pnl_pct": -9.67
     },
     {
@@ -40763,8 +40438,8 @@
      "entry_date": "2026-09-11",
      "closed_on": "2026-10-16",
      "open": false,
-     "money": 108906,
-     "pnl": -7417.24,
+     "money": 116743,
+     "pnl": -7951.0,
      "pnl_pct": -6.81
     },
     {
@@ -40773,29 +40448,9 @@
      "entry_date": "2026-09-25",
      "closed_on": "2026-09-25",
      "open": false,
-     "money": 47153,
-     "pnl": -3139.17,
+     "money": 47823,
+     "pnl": -3183.83,
      "pnl_pct": -6.66
-    },
-    {
-     "name": "Matrimony.com Ltd",
-     "symbol": "MATRIMONY",
-     "entry_date": "2026-09-18",
-     "closed_on": "2026-09-18",
-     "open": false,
-     "money": 106173,
-     "pnl": -7706.34,
-     "pnl_pct": -7.26
-    },
-    {
-     "name": "GNA Axles",
-     "symbol": "GNA",
-     "entry_date": "2026-09-18",
-     "closed_on": "2026-09-18",
-     "open": false,
-     "money": 106942,
-     "pnl": -7685.35,
-     "pnl_pct": -7.19
     },
     {
      "name": "Orbit Exports",
@@ -40803,8 +40458,8 @@
      "entry_date": "2026-09-18",
      "closed_on": "2026-09-18",
      "open": false,
-     "money": 107639,
-     "pnl": -6971.81,
+     "money": 115200,
+     "pnl": -7461.55,
      "pnl_pct": -6.48
     },
     {
@@ -40813,19 +40468,29 @@
      "entry_date": "2026-09-18",
      "closed_on": "2026-09-18",
      "open": false,
-     "money": 108248,
-     "pnl": -6093.84,
+     "money": 115852,
+     "pnl": -6521.91,
      "pnl_pct": -5.63
     },
     {
-     "name": "VRL Logistics",
-     "symbol": "VRLLOG",
-     "entry_date": "2026-09-04",
+     "name": "Shaily Engineering Plastics Ltd",
+     "symbol": "SHAILY",
+     "entry_date": "2026-09-11",
      "closed_on": "2026-09-18",
      "open": false,
-     "money": 109677,
-     "pnl": -6576.06,
-     "pnl_pct": -6.0
+     "money": 116743,
+     "pnl": -8907.4,
+     "pnl_pct": -7.63
+    },
+    {
+     "name": "Bhageria Indust.",
+     "symbol": "BHAGERIA",
+     "entry_date": "2026-08-28",
+     "closed_on": "2026-09-11",
+     "open": false,
+     "money": 107994,
+     "pnl": 50406.06,
+     "pnl_pct": 46.68
     },
     {
      "name": "Swaraj Suiting",
@@ -40833,8 +40498,8 @@
      "entry_date": "2026-08-14",
      "closed_on": "2026-09-11",
      "open": false,
-     "money": 103682,
-     "pnl": -7714.64,
+     "money": 106341,
+     "pnl": -7912.47,
      "pnl_pct": -7.44
     },
     {
@@ -40843,8 +40508,8 @@
      "entry_date": "2026-07-31",
      "closed_on": "2026-09-04",
      "open": false,
-     "money": 94387,
-     "pnl": 43767.04,
+     "money": 97045,
+     "pnl": 44999.89,
      "pnl_pct": 46.37
     },
     {
@@ -40853,8 +40518,8 @@
      "entry_date": "2026-08-21",
      "closed_on": "2026-08-28",
      "open": false,
-     "money": 103682,
-     "pnl": -8829.28,
+     "money": 107193,
+     "pnl": -9128.26,
      "pnl_pct": -8.52
     },
     {
@@ -40883,8 +40548,8 @@
      "entry_date": "2026-07-03",
      "closed_on": "2026-07-31",
      "open": false,
-     "money": 93434,
-     "pnl": -3770.24,
+     "money": 95277,
+     "pnl": -3844.59,
      "pnl_pct": -4.04
     },
     {
@@ -40893,19 +40558,9 @@
      "entry_date": "2026-04-10",
      "closed_on": "2026-07-24",
      "open": false,
-     "money": 93458,
-     "pnl": 21074.38,
+     "money": 94788,
+     "pnl": 21374.19,
      "pnl_pct": 22.55
-    },
-    {
-     "name": "Nelcast",
-     "symbol": "NELCAST",
-     "entry_date": "2026-06-05",
-     "closed_on": "2026-07-17",
-     "open": false,
-     "money": 95516,
-     "pnl": -7889.97,
-     "pnl_pct": -8.26
     },
     {
      "name": "Mega Flex Plast.",
@@ -40913,8 +40568,8 @@
      "entry_date": "2026-02-20",
      "closed_on": "2026-07-03",
      "open": false,
-     "money": 96265,
-     "pnl": -9988.37,
+     "money": 97635,
+     "pnl": -10130.47,
      "pnl_pct": -10.38
     },
     {
@@ -40923,8 +40578,8 @@
      "entry_date": "2026-06-05",
      "closed_on": "2026-06-12",
      "open": false,
-     "money": 96237,
-     "pnl": -6503.91,
+     "money": 98176,
+     "pnl": -6634.94,
      "pnl_pct": -6.76
     },
     {
@@ -40933,19 +40588,19 @@
      "entry_date": "2026-06-05",
      "closed_on": "2026-06-12",
      "open": false,
-     "money": 96237,
-     "pnl": -4327.93,
+     "money": 98176,
+     "pnl": -4415.12,
      "pnl_pct": -4.5
     },
     {
-     "name": "Kross Ltd",
-     "symbol": "KROSS",
-     "entry_date": "2026-06-05",
-     "closed_on": "2026-06-05",
+     "name": "Durlax Top",
+     "symbol": "DURLAX",
+     "entry_date": "2026-05-15",
+     "closed_on": "2026-06-12",
      "open": false,
-     "money": 96237,
-     "pnl": -7209.3,
-     "pnl_pct": -7.49
+     "money": 99230,
+     "pnl": -7812.37,
+     "pnl_pct": -7.87
     },
     {
      "name": "Aries Agro",
@@ -40953,8 +40608,8 @@
      "entry_date": "2026-05-29",
      "closed_on": "2026-05-29",
      "open": false,
-     "money": 98432,
-     "pnl": -8778.5,
+     "money": 99832,
+     "pnl": -8903.37,
      "pnl_pct": -8.92
     },
     {
@@ -40963,19 +40618,9 @@
      "entry_date": "2026-05-29",
      "closed_on": "2026-06-05",
      "open": false,
-     "money": 98432,
-     "pnl": -7546.97,
+     "money": 99832,
+     "pnl": -7654.32,
      "pnl_pct": -7.67
-    },
-    {
-     "name": "Mega Flex Plast.",
-     "symbol": "MEGAFLEX",
-     "entry_date": "2026-03-13",
-     "closed_on": "2026-06-05",
-     "open": false,
-     "money": 48133,
-     "pnl": -5619.78,
-     "pnl_pct": -11.68
     },
     {
      "name": "AYM Syntex Ltd",
@@ -40983,8 +40628,8 @@
      "entry_date": "2026-05-22",
      "closed_on": "2026-05-22",
      "open": false,
-     "money": 99035,
-     "pnl": -6037.65,
+     "money": 100444,
+     "pnl": -6123.53,
      "pnl_pct": -6.1
     },
     {
@@ -40993,8 +40638,8 @@
      "entry_date": "2026-05-22",
      "closed_on": "2026-05-22",
      "open": false,
-     "money": 99585,
-     "pnl": -5493.19,
+     "money": 101001,
+     "pnl": -5571.32,
      "pnl_pct": -5.52
     },
     {
@@ -41003,8 +40648,8 @@
      "entry_date": "2026-05-15",
      "closed_on": "2026-05-22",
      "open": false,
-     "money": 97838,
-     "pnl": -6468.44,
+     "money": 99230,
+     "pnl": -6560.47,
      "pnl_pct": -6.61
     },
     {
@@ -41013,8 +40658,8 @@
      "entry_date": "2026-04-30",
      "closed_on": "2026-05-22",
      "open": false,
-     "money": 94305,
-     "pnl": 44732.86,
+     "money": 95647,
+     "pnl": 45369.25,
      "pnl_pct": 47.43
     },
     {
@@ -41023,8 +40668,8 @@
      "entry_date": "2026-04-10",
      "closed_on": "2026-05-22",
      "open": false,
-     "money": 47470,
-     "pnl": -4731.7,
+     "money": 48155,
+     "pnl": -4799.96,
      "pnl_pct": -9.97
     },
     {
@@ -41033,8 +40678,8 @@
      "entry_date": "2026-01-30",
      "closed_on": "2026-05-22",
      "open": false,
-     "money": 94941,
-     "pnl": -7891.6,
+     "money": 96310,
+     "pnl": -8005.43,
      "pnl_pct": -8.31
     },
     {
@@ -41043,8 +40688,8 @@
      "entry_date": "2026-05-08",
      "closed_on": "2026-05-15",
      "open": false,
-     "money": 97214,
-     "pnl": -6009.5,
+     "money": 98597,
+     "pnl": -6094.99,
      "pnl_pct": -6.18
     },
     {
@@ -41053,8 +40698,8 @@
      "entry_date": "2026-03-27",
      "closed_on": "2026-04-02",
      "open": false,
-     "money": 94028,
-     "pnl": -5698.07,
+     "money": 95366,
+     "pnl": -5779.13,
      "pnl_pct": -6.06
     },
     {
@@ -41063,8 +40708,8 @@
      "entry_date": "2026-03-20",
      "closed_on": "2026-03-20",
      "open": false,
-     "money": 94657,
-     "pnl": -6293.71,
+     "money": 96004,
+     "pnl": -6383.25,
      "pnl_pct": -6.65
     },
     {
@@ -41073,8 +40718,8 @@
      "entry_date": "2026-03-20",
      "closed_on": "2026-03-20",
      "open": false,
-     "money": 95096,
-     "pnl": -4386.02,
+     "money": 96449,
+     "pnl": -4448.42,
      "pnl_pct": -4.61
     },
     {
@@ -41083,8 +40728,8 @@
      "entry_date": "2026-02-27",
      "closed_on": "2026-03-06",
      "open": false,
-     "money": 96265,
-     "pnl": -7530.14,
+     "money": 97635,
+     "pnl": -7637.26,
      "pnl_pct": -7.82
     },
     {
@@ -41093,8 +40738,8 @@
      "entry_date": "2026-02-20",
      "closed_on": "2026-03-06",
      "open": false,
-     "money": 96265,
-     "pnl": -4163.08,
+     "money": 97635,
+     "pnl": -4222.3,
      "pnl_pct": -4.32
     },
     {
@@ -41103,8 +40748,8 @@
      "entry_date": "2026-01-23",
      "closed_on": "2026-01-23",
      "open": false,
-     "money": 95802,
-     "pnl": -8609.36,
+     "money": 97183,
+     "pnl": -8733.55,
      "pnl_pct": -8.99
     },
     {
@@ -41126,26 +40771,6 @@
      "money": 100000,
      "pnl": -8073.99,
      "pnl_pct": -8.07
-    },
-    {
-     "name": "Mega Flex Plast.",
-     "symbol": "MEGAFLEX",
-     "entry_date": "2025-12-26",
-     "closed_on": "2026-01-23",
-     "open": false,
-     "money": 50000,
-     "pnl": -5192.15,
-     "pnl_pct": -10.38
-    },
-    {
-     "name": "Mega Flex Plast.",
-     "symbol": "MEGAFLEX",
-     "entry_date": "2025-12-19",
-     "closed_on": "2026-01-23",
-     "open": false,
-     "money": 100000,
-     "pnl": -8626.98,
-     "pnl_pct": -8.63
     },
     {
      "name": "Sh.Pushkar Chem.",
@@ -41172,12 +40797,12 @@
   "index_from": "2018-04-02",
   "by_year": {
    "2017": {
-    "final": 1506956.34,
+    "final": 1480656.83,
     "open_trades": 0,
-    "return_pct": 50.7,
-    "trades": 54,
-    "win_rate": 46.3,
-    "max_drawdown_pct": 3.3
+    "return_pct": 48.1,
+    "trades": 59,
+    "win_rate": 42.4,
+    "max_drawdown_pct": 3.6
    },
    "2018": {
     "final": 818708.3,
@@ -41196,73 +40821,73 @@
     "max_drawdown_pct": 3.4
    },
    "2020": {
-    "final": 1306331.04,
+    "final": 1314514.75,
     "open_trades": 0,
-    "return_pct": 30.6,
-    "trades": 25,
-    "win_rate": 52.0,
-    "max_drawdown_pct": 2.1
+    "return_pct": 31.5,
+    "trades": 26,
+    "win_rate": 50.0,
+    "max_drawdown_pct": 1.8
    },
    "2021": {
-    "final": 2063164.29,
+    "final": 1965979.2,
     "open_trades": 0,
-    "return_pct": 106.3,
+    "return_pct": 96.6,
     "trades": 66,
-    "win_rate": 39.4,
-    "max_drawdown_pct": 5.1
+    "win_rate": 36.4,
+    "max_drawdown_pct": 4.5
    },
    "2022": {
-    "final": 1292007.47,
+    "final": 1094577.72,
     "open_trades": 0,
-    "return_pct": 29.2,
-    "trades": 64,
-    "win_rate": 26.6,
-    "max_drawdown_pct": 7.5
+    "return_pct": 9.5,
+    "trades": 65,
+    "win_rate": 24.6,
+    "max_drawdown_pct": 9.0
    },
    "2023": {
-    "final": 1399723.05,
+    "final": 1489847.2,
     "open_trades": 0,
-    "return_pct": 40.0,
-    "trades": 54,
-    "win_rate": 24.1,
-    "max_drawdown_pct": 11.8
+    "return_pct": 49.0,
+    "trades": 58,
+    "win_rate": 27.6,
+    "max_drawdown_pct": 13.8
    },
    "2024": {
-    "final": 1083373.91,
+    "final": 1015691.04,
     "open_trades": 0,
-    "return_pct": 8.3,
-    "trades": 88,
-    "win_rate": 21.6,
-    "max_drawdown_pct": 16.4
+    "return_pct": 1.6,
+    "trades": 91,
+    "win_rate": 19.8,
+    "max_drawdown_pct": 17.6
    },
    "2025": {
-    "final": 991630.44,
+    "final": 1042705.29,
     "open_trades": 0,
-    "return_pct": -0.8,
-    "trades": 69,
-    "win_rate": 15.9,
-    "max_drawdown_pct": 23.8
+    "return_pct": 4.3,
+    "trades": 63,
+    "win_rate": 17.5,
+    "max_drawdown_pct": 20.8
    },
    "2026": {
-    "final": 1469905.24,
-    "open_trades": 15,
-    "return_pct": 47.0,
-    "trades": 61,
-    "win_rate": 32.8,
+    "final": 1497853.68,
+    "open_trades": 14,
+    "return_pct": 49.8,
+    "trades": 63,
+    "win_rate": 31.7,
     "max_drawdown_pct": 5.2
    }
   },
   "stocks_with_history": {
-   "2017": 33,
-   "2018": 35,
-   "2019": 42,
-   "2020": 47,
-   "2021": 48,
-   "2022": 49,
-   "2023": 55,
-   "2024": 66,
-   "2025": 83,
-   "2026": 96
+   "2017": 34,
+   "2018": 36,
+   "2019": 43,
+   "2020": 48,
+   "2021": 49,
+   "2022": 50,
+   "2023": 56,
+   "2024": 67,
+   "2025": 84,
+   "2026": 98
   }
  },
  "_market": {

@@ -49,7 +49,7 @@
    ],
    [
     "2026-12-08",
-    1013988.74
+    1006325.57
    ]
   ],
   "switch": [
@@ -75,7 +75,7 @@
    ],
    [
     "2026-12-08",
-    1013988.74
+    1006325.57
    ]
   ],
   "growth_switch": [
@@ -101,7 +101,7 @@
    ],
    [
     "2026-12-08",
-    978958.32
+    973856.78
    ]
   ],
   "weekly": [
@@ -137,7 +137,7 @@
     "profit_factor": 1.79,
     "avg_return_pct": 2.29,
     "trades": 222,
-    "per_year": 25.0,
+    "per_year": 24.7,
     "source": "SP list, last 2 years"
    },
    "unusual_pct": 17.6,
@@ -150,30 +150,30 @@
    "list": "SP",
    "live": {
     "since": "2026-11-05",
-    "return_pct": 1.4,
-    "equity": 1013989,
-    "closed": 6,
+    "return_pct": 0.63,
+    "equity": 1006326,
+    "closed": 7,
     "wins": 0,
     "win_rate": 0.0,
     "avg_win_pct": null,
-    "avg_loss_pct": -6.03,
-    "avg_return_pct": -6.03,
+    "avg_loss_pct": -6.08,
+    "avg_return_pct": -6.08,
     "profit_factor": 0.0,
-    "max_drawdown_pct": 0.0,
+    "max_drawdown_pct": 0.8,
     "open": 10,
     "index_pct": 4.1
    },
    "backtest": {
-    "win_rate": 25.3,
-    "profit_factor": 2.12,
-    "avg_return_pct": 4.7,
-    "trades": 162,
-    "per_year": 44.0,
+    "win_rate": 25.2,
+    "profit_factor": 2.1,
+    "avg_return_pct": 4.63,
+    "trades": 163,
+    "per_year": 44.2,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 17.4,
+   "unusual_pct": 13.1,
    "verdict": "early",
-   "why": "Too early – 6 of 20 closed trades needed for a fair verdict"
+   "why": "Too early – 7 of 20 closed trades needed for a fair verdict"
   },
   {
    "id": "switch",
@@ -181,30 +181,30 @@
    "list": "SP",
    "live": {
     "since": "2026-11-05",
-    "return_pct": 1.4,
-    "equity": 1013989,
-    "closed": 6,
+    "return_pct": 0.63,
+    "equity": 1006326,
+    "closed": 7,
     "wins": 0,
     "win_rate": 0.0,
     "avg_win_pct": null,
-    "avg_loss_pct": -6.03,
-    "avg_return_pct": -6.03,
+    "avg_loss_pct": -6.08,
+    "avg_return_pct": -6.08,
     "profit_factor": 0.0,
-    "max_drawdown_pct": 0.0,
+    "max_drawdown_pct": 0.8,
     "open": 10,
     "index_pct": 4.1
    },
    "backtest": {
-    "win_rate": 35.0,
-    "profit_factor": 2.18,
-    "avg_return_pct": 4.25,
-    "trades": 197,
-    "per_year": 26.7,
+    "win_rate": 34.8,
+    "profit_factor": 2.16,
+    "avg_return_pct": 4.2,
+    "trades": 198,
+    "per_year": 26.3,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 7.5,
+   "unusual_pct": 5.0,
    "verdict": "early",
-   "why": "Too early – 6 of 20 closed trades needed for a fair verdict"
+   "why": "Too early – 7 of 20 closed trades needed for a fair verdict"
   },
   {
    "id": "growth_switch",
@@ -212,16 +212,16 @@
    "list": "GROWTH",
    "live": {
     "since": "2026-11-05",
-    "return_pct": -2.1,
-    "equity": 978958,
-    "closed": 8,
+    "return_pct": -2.61,
+    "equity": 973857,
+    "closed": 9,
     "wins": 0,
     "win_rate": 0.0,
     "avg_win_pct": null,
-    "avg_loss_pct": -5.7,
-    "avg_return_pct": -5.7,
+    "avg_loss_pct": -5.78,
+    "avg_return_pct": -5.78,
     "profit_factor": 0.0,
-    "max_drawdown_pct": 2.1,
+    "max_drawdown_pct": 2.6,
     "open": 13,
     "index_pct": 4.1
    },
@@ -233,9 +233,9 @@
     "per_year": 19.6,
     "source": "growth list, all years"
    },
-   "unusual_pct": 3.9,
+   "unusual_pct": 2.6,
    "verdict": "early",
-   "why": "Too early – 8 of 20 closed trades needed for a fair verdict"
+   "why": "Too early – 9 of 20 closed trades needed for a fair verdict"
   },
   {
    "id": "weekly",
@@ -257,11 +257,11 @@
     "index_pct": null
    },
    "backtest": {
-    "win_rate": 23.0,
-    "profit_factor": 1.38,
-    "avg_return_pct": 2.9,
-    "trades": 248,
-    "per_year": 19.8,
+    "win_rate": 24.2,
+    "profit_factor": 1.49,
+    "avg_return_pct": 3.55,
+    "trades": 236,
+    "per_year": 24.2,
     "source": "SP list, last 2 years"
    },
    "unusual_pct": null,

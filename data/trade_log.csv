@@ -109,3 +109,9 @@ date,strategy,mode,action,symbol,name,qty,price,value,reason,pnl,pnl_pct,hold_da
 2026-12-07,Swing Strategy,paper,BUY,PATELRMART,Patel Retail,535,243.38,130208.3,"Breakout above ₹240.97 + 1% (stop ₹228.78, target ₹292.06)",,,,swing-PATELRMART-2026-12-07
 2026-12-07,Smart Switch · Growth list,paper,SELL,MINDACORP,Minda Corp,105,700.97,73601.85,Stop loss (6% max risk),-5001.5,-6.0,18,growth_switch-MINDACORP-2026-11-19
 2026-12-07,Smart Switch · Growth list,paper,BUY,SAMBHV,Sambhv Steel,428,182.89,78276.92,"Breakout above ₹181.98 + 0.5% (stop ₹171.92, target ₹237.76) · Smallcap 100 19,719 above EMA 50 19,323 → Positional exits",,,,growth_switch-SAMBHV-2026-12-07
+2026-12-08,Positional Trading,paper,SELL,DCI,DC Infotech,353,319.48,112776.44,Stop loss (6% max risk),-7663.17,-6.0,33,positional-DCI-2026-11-05
+2026-12-08,Positional Trading,paper,BUY,UNITEDPOLY,United Polyfab,2173,55.55,120710.15,"Breakout above ₹55 + 1% (stop ₹52.22, target ₹72.22)",,,,positional-UNITEDPOLY-2026-12-08
+2026-12-08,Smart Switch,paper,SELL,DCI,DC Infotech,353,319.48,112776.44,Stop loss (6% max risk),-7663.17,-6.0,33,switch-DCI-2026-11-05
+2026-12-08,Smart Switch,paper,BUY,UNITEDPOLY,United Polyfab,2173,55.55,120710.15,"Breakout above ₹55 + 1% (stop ₹52.22, target ₹72.22) · Smallcap 100 19,918 above EMA 50 19,347 → Positional exits",,,,switch-UNITEDPOLY-2026-12-08
+2026-12-08,Smart Switch · Growth list,paper,SELL,DCI,DC Infotech,235,319.48,75077.8,Stop loss (6% max risk),-5101.54,-6.0,33,growth_switch-DCI-2026-11-05
+2026-12-08,Smart Switch · Growth list,paper,BUY,UNITEDPOLY,United Polyfab,1409,55.27,77875.43,"Breakout above ₹55 + 0.5% (stop ₹51.95, target ₹71.85) · Smallcap 100 19,918 above EMA 50 19,347 → Positional exits",,,,growth_switch-UNITEDPOLY-2026-12-08
