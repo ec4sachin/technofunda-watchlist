@@ -7,7 +7,9 @@
  "unchecked": [],
  "investor_moves": [],
  "no_price": [],
- "warnings": [],
+ "warnings": [
+  "Exchange announcements could not be read today — will try again next run"
+ ],
  "first_marked": [],
  "new_listing": [
   [
@@ -48,7 +50,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 565.45 (too new for any EMA)"
+   "close 565.45 vs 20 EMA 484.14 → SP"
   ],
   [
    "BPLPHARMA",
@@ -108,7 +110,7 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 529.75 (too new for any EMA)"
+   "close 529.75 vs 20 EMA 522.53 → SP"
   ],
   [
    "SONA",
@@ -263,7 +265,7 @@
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 190.08 (too new for any EMA)"
+   "close 190.08 vs 20 EMA 193.03"
   ],
   [
    "TRANSPEK",
@@ -294,7 +296,7 @@
  "already_listed": 0,
  "price_date": "08 Dec 2026",
  "monthly_pass": 0,
- "mode": "auto",
+ "mode": "daily",
  "monthly_done": false,
- "run_at": "08 Dec 2026, 05:29 PM IST"
+ "run_at": "08 Dec 2026, 08:35 PM IST"
 }
