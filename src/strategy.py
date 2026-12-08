@@ -93,14 +93,14 @@ RULES = {
     "positional": {"target": 0.30, "trail": "ema50_2close", "time_stop": None, "climax": ("e50", 1.48, 1.40), "ema50_after_gain": None,
                    "ema50_before_target": False, "ema50_closes": 2},
     # Weekly Investment (Sacheen, 8 Dec 2026), on finished WEEKLY candles: 30% booked at +30%; the rest is sold when the
-    # price goes 1% below the low of a week that closed below the weekly EMA 10 (a standing order); climax as Positional,
-    # 1.48 / 1.40 × the weekly EMA 10 (= about the daily EMA 50 that Positional uses). Before the target only the stop loss.
-    "weekly": {"target": 0.30, "book": 0.30, "trail": "ema10_low", "trail_below": 0.01, "time_stop": None, "climax": ("e10", 1.48, 1.40)},
+    # price goes 1% below the low of a week that closed below the weekly EMA 10 (a standing order); no climax
+    # exit (removed by Sacheen 8 Dec 2026). Before the target only the stop loss.
+    "weekly": {"target": 0.30, "book": 0.30, "trail": "ema10_low", "trail_below": 0.01, "time_stop": None, "climax": None},
 }
 # Weekly Investment entry (8 Dec 2026): weekly EMA 10 > 20 > 40; base = the last 2 weekly candles, high-low range within 10%
 # of the price; buy-stop 1% above the higher of their opens / closes (candle bodies); no buy when the week opens more than
-# 3% above that level; stop 1% below the base low, at most 8% below the buy price.
-W_BASE_CANDLES, W_BASE_RANGE, W_TRIGGER, W_GAP, W_MAX_RISK = 2, 0.10, 0.01, 0.03, 0.08
+# 3% above that level; stop 1% below the base low, at most 10% below the buy price.
+W_BASE_CANDLES, W_BASE_RANGE, W_TRIGGER, W_GAP, W_MAX_RISK = 2, 0.10, 0.01, 0.03, 0.10   # max stop 10% (8% until 8 Dec 2026 PM)
 COST_PER_SIDE = 0.002      # brokerage + taxes + slippage, about 0.2% on each buy and each sell
 # When several stocks give a buy signal on the same day and there is not enough free money for all,
 # which one is taken first:
@@ -782,7 +782,7 @@ def try_entry(st, sym, name, df, j, mode="paper", money=None, mood=None):
         return None, []
     if st.get("type") == "weekly":   # 1% below the base low, at most 8% below the buy price
         stop = round(max(plan["base_low"] * (1 - STOP_BELOW_BASE), entry * (1 - W_MAX_RISK)), 2)
-        why = "Stop loss (1% below the 2-week base low)" if stop > entry * (1 - W_MAX_RISK) + 0.005 else "Stop loss (8% below the buy price)"
+        why = "Stop loss (1% below the 2-week base low)" if stop > entry * (1 - W_MAX_RISK) + 0.005 else "Stop loss (10% below the buy price)"
     else:
         stop = round(stop_of(plan["base_low"], entry), 2)
         why = stop_reason(stop, plan["base_low"])
