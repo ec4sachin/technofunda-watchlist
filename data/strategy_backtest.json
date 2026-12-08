@@ -6,21 +6,21 @@
     "trades": 179,
     "win_rate": 44.1,
     "max_drawdown_pct": 4.5,
-    "skipped": 46
+    "skipped": 45
    },
    "new": {
     "return_pct": 59.2,
     "trades": 181,
     "win_rate": 43.6,
     "max_drawdown_pct": 4.5,
-    "skipped": 45
+    "skipped": 44
    },
    "gap3": {
     "return_pct": 46.9,
     "trades": 179,
     "win_rate": 42.5,
     "max_drawdown_pct": 4.5,
-    "skipped": 41
+    "skipped": 40
    }
   },
   "pyramid_test": {
@@ -29,7 +29,7 @@
     "trades": 160,
     "win_rate": 45.6,
     "max_drawdown_pct": 6.4,
-    "skipped": 38,
+    "skipped": 37,
     "addons": 0,
     "addon_closed": 0,
     "addon_win_rate": null,
@@ -40,7 +40,7 @@
     "trades": 181,
     "win_rate": 43.6,
     "max_drawdown_pct": 4.5,
-    "skipped": 45,
+    "skipped": 44,
     "addons": 37,
     "addon_closed": 36,
     "addon_win_rate": 36.1,
@@ -53,34 +53,34 @@
     "trades": 181,
     "win_rate": 43.6,
     "max_drawdown_pct": 4.5,
-    "skipped": 45
+    "skipped": 44
    },
    "old_high_abc": {
     "return_pct": 50.2,
     "trades": 188,
     "win_rate": 45.2,
     "max_drawdown_pct": 7.0,
-    "skipped": 44
+    "skipped": 43
    },
-   "below_old_high": 213
+   "below_old_high": 212
   },
   "report": {
-   "trades": 222,
+   "trades": 221,
    "open": 13,
    "wins": 97,
-   "losses": 125,
-   "win_rate": 43.7,
-   "total_pnl": 478581.69,
+   "losses": 124,
+   "win_rate": 43.9,
+   "total_pnl": 486187.97,
    "open_pnl": 60727.22,
    "avg_win": 11139.0,
-   "avg_loss": -4815.21,
-   "profit_factor": 1.8,
-   "expectancy": 2155.77,
-   "avg_return_pct": 2.3,
+   "avg_loss": -4792.7,
+   "profit_factor": 1.82,
+   "expectancy": 2199.95,
+   "avg_return_pct": 2.34,
    "best": 42721.71,
    "worst": -14274.04,
    "max_drawdown": 66245.76,
-   "avg_hold_days": 17.4,
+   "avg_hold_days": 17.5,
    "first": "2024-12-09",
    "last": "2026-12-04",
    "curve": [
@@ -882,95 +882,91 @@
     ],
     [
      "2026-10-21",
-     488223.63
+     492267.61
     ],
     [
      "2026-10-21",
-     484661.33
+     485920.98
     ],
     [
      "2026-10-21",
-     478314.7
-    ],
-    [
-     "2026-10-21",
-     519723.26
+     527329.54
     ],
     [
      "2026-10-22",
-     512120.45
+     519726.73
     ],
     [
      "2026-10-22",
-     513879.77
+     521486.05
     ],
     [
      "2026-10-22",
-     513428.96
+     521035.24
     ],
     [
      "2026-10-22",
-     507043.51
+     514649.79
     ],
     [
      "2026-10-23",
-     500655.23
+     508261.51
     ],
     [
      "2026-10-23",
-     502436.65
+     510042.93
     ],
     [
      "2026-10-26",
-     499284.69
+     506890.97
     ],
     [
      "2026-10-28",
-     497268.33
+     504874.61
     ],
     [
      "2026-11-02",
-     490898.34
+     498504.62
     ],
     [
      "2026-11-02",
-     492302.9
+     499909.18
     ],
     [
      "2026-11-13",
-     485905.38
+     493511.66
     ],
     [
      "2026-11-13",
-     481601.66
+     489207.94
     ],
     [
      "2026-11-18",
-     483461.98
+     491068.26
     ],
     [
      "2026-11-25",
-     479574.99
+     487181.27
     ],
     [
      "2026-11-25",
-     476418.87
+     484025.15
     ],
     [
      "2026-11-26",
-     474927.69
+     482533.97
     ],
     [
      "2026-11-27",
-     475106.05
+     482712.33
     ],
     [
      "2026-11-30",
-     477178.2
+     484784.48
     ],
     [
      "2026-12-04",
-     478581.69
+     486187.97
     ]
    ],
    "months": {
@@ -996,11 +992,11 @@
     "2026-07": 73196.04,
     "2026-08": 38687.62,
     "2026-09": 231600.66,
-    "2026-10": 55863.17,
+    "2026-10": 63469.45,
     "2026-11": -20090.13,
     "2026-12": 1403.49
    },
-   "without_best": 435859.98,
+   "without_best": 443466.26,
    "best_trade": "Gandhar Oil Ref. 2026-06-15"
   },
   "trades": [
@@ -1499,31 +1495,6 @@
       "reason": "Stop loss (6% max risk)",
       "pnl": -6385.45,
       "charges": 387.94
-     }
-    ],
-    "open_pnl": null,
-    "type": "swing",
-    "regime": ""
-   },
-   {
-    "symbol": "544518",
-    "name": "L. T. Elevator",
-    "entry_date": "2026-10-16",
-    "entry": 355.0,
-    "qty": 281,
-    "status": "closed",
-    "pnl": -7606.28,
-    "pnl_pct": -7.62,
-    "hold_days": 5,
-    "closed_on": "2026-10-21",
-    "exits": [
-     {
-      "date": "2026-10-21",
-      "qty": 281,
-      "price": 329.3,
-      "reason": "Stop loss (6% max risk)",
-      "pnl": -7606.28,
-      "charges": 384.58
      }
     ],
     "open_pnl": null,
@@ -7216,7 +7187,7 @@
    "open_trades": 9,
    "return_pct": 59.2,
    "trades": 181,
-   "skipped": 45,
+   "skipped": 44,
    "wins": 79,
    "pauses": 0,
    "win_rate": 43.6,
@@ -9980,7 +9951,7 @@
    "open_trades": 9,
    "return_pct": 61.6,
    "trades": 109,
-   "skipped": 43,
+   "skipped": 42,
    "wins": 52,
    "pauses": 0,
    "win_rate": 47.7,
@@ -11246,21 +11217,21 @@
     "trades": 112,
     "win_rate": 31.2,
     "max_drawdown_pct": 6.4,
-    "skipped": 61
+    "skipped": 60
    },
    "new": {
     "return_pct": 110.0,
     "trades": 112,
     "win_rate": 30.4,
     "max_drawdown_pct": 6.4,
-    "skipped": 60
+    "skipped": 59
    },
    "gap3": {
     "return_pct": 111.9,
     "trades": 113,
     "win_rate": 30.1,
     "max_drawdown_pct": 6.4,
-    "skipped": 56
+    "skipped": 55
    }
   },
   "pyramid_test": {
@@ -11269,7 +11240,7 @@
     "trades": 95,
     "win_rate": 33.7,
     "max_drawdown_pct": 5.0,
-    "skipped": 49,
+    "skipped": 48,
     "addons": 0,
     "addon_closed": 0,
     "addon_win_rate": null,
@@ -11280,7 +11251,7 @@
     "trades": 112,
     "win_rate": 30.4,
     "max_drawdown_pct": 6.4,
-    "skipped": 60,
+    "skipped": 59,
     "addons": 42,
     "addon_closed": 38,
     "addon_win_rate": 15.8,
@@ -11293,34 +11264,34 @@
     "trades": 112,
     "win_rate": 30.4,
     "max_drawdown_pct": 6.4,
-    "skipped": 60
+    "skipped": 59
    },
    "old_high_abc": {
     "return_pct": 98.2,
     "trades": 128,
     "win_rate": 35.2,
     "max_drawdown_pct": 8.4,
-    "skipped": 55
+    "skipped": 54
    },
-   "below_old_high": 178
+   "below_old_high": 177
   },
   "report": {
-   "trades": 163,
+   "trades": 162,
    "open": 22,
    "wins": 41,
-   "losses": 122,
-   "win_rate": 25.2,
-   "total_pnl": 750200.43,
+   "losses": 121,
+   "win_rate": 25.3,
+   "total_pnl": 757806.71,
    "open_pnl": 230688.88,
    "avg_win": 34932.06,
-   "avg_loss": -5590.28,
-   "profit_factor": 2.1,
-   "expectancy": 4602.46,
-   "avg_return_pct": 4.63,
+   "avg_loss": -5573.62,
+   "profit_factor": 2.12,
+   "expectancy": 4677.82,
+   "avg_return_pct": 4.71,
    "best": 121351.25,
    "worst": -14274.04,
    "max_drawdown": 153997.38,
-   "avg_hold_days": 41.0,
+   "avg_hold_days": 41.2,
    "first": "2024-12-09",
    "last": "2026-12-07",
    "curve": [
@@ -11866,115 +11837,111 @@
     ],
     [
      "2026-10-21",
-     408036.18
+     412080.16
     ],
     [
      "2026-10-21",
-     404473.88
+     405836.0
     ],
     [
      "2026-10-21",
-     398229.72
-    ],
-    [
-     "2026-10-21",
-     418332.7
+     425938.98
     ],
     [
      "2026-10-22",
-     410729.89
+     418336.17
     ],
     [
      "2026-10-22",
-     407540.82
+     415147.1
     ],
     [
      "2026-10-22",
-     435481.78
+     443088.06
     ],
     [
      "2026-10-23",
-     484191.46
+     491797.74
     ],
     [
      "2026-10-23",
-     498294.57
+     505900.85
     ],
     [
      "2026-10-23",
-     491936.45
+     499542.73
     ],
     [
      "2026-10-23",
-     516098.87
+     523705.15
     ],
     [
      "2026-10-23",
-     512909.98
+     520516.26
     ],
     [
      "2026-10-23",
-     530083.54
+     537689.82
     ],
     [
      "2026-10-23",
-     523697.87
+     531304.15
     ],
     [
      "2026-10-26",
-     543830.39
+     551436.67
     ],
     [
      "2026-10-28",
-     587017.19
+     594623.47
     ],
     [
      "2026-10-29",
-     580716.4
+     588322.68
     ],
     [
      "2026-11-02",
-     574346.41
+     581952.69
     ],
     [
      "2026-11-03",
-     610572.68
+     618178.96
     ],
     [
      "2026-11-04",
-     693101.27
+     700707.55
     ],
     [
      "2026-11-04",
-     734168.8
+     741775.08
     ],
     [
      "2026-11-13",
-     727706.35
+     735312.63
     ],
     [
      "2026-11-13",
-     723402.63
+     731008.91
     ],
     [
      "2026-11-25",
-     749157.88
+     756764.16
     ],
     [
      "2026-11-25",
-     761607.64
+     769213.92
     ],
     [
      "2026-11-27",
-     756557.14
+     764163.42
     ],
     [
      "2026-11-27",
-     753367.09
+     760973.37
     ],
     [
      "2026-12-07",
-     750200.43
+     757806.71
     ]
    ],
    "months": {
@@ -11998,11 +11965,11 @@
     "2026-07": -13876.93,
     "2026-08": 146686.71,
     "2026-09": 30460.39,
-    "2026-10": 301362.69,
+    "2026-10": 308968.97,
     "2026-11": 172650.69,
     "2026-12": -3166.66
    },
-   "without_best": 628849.18,
+   "without_best": 636455.46,
    "best_trade": "MTAR Technologies 2025-10-03"
   },
   "trades": [
@@ -12342,31 +12309,6 @@
       "reason": "Stop loss (6% max risk)",
       "pnl": -3189.07,
       "charges": 193.75
-     }
-    ],
-    "open_pnl": null,
-    "type": "positional",
-    "regime": ""
-   },
-   {
-    "symbol": "544518",
-    "name": "L. T. Elevator",
-    "entry_date": "2026-10-16",
-    "entry": 355.0,
-    "qty": 281,
-    "status": "closed",
-    "pnl": -7606.28,
-    "pnl_pct": -7.62,
-    "hold_days": 5,
-    "closed_on": "2026-10-21",
-    "exits": [
-     {
-      "date": "2026-10-21",
-      "qty": 281,
-      "price": 329.3,
-      "reason": "Stop loss (6% max risk)",
-      "pnl": -7606.28,
-      "charges": 384.58
      }
     ],
     "open_pnl": null,
@@ -16845,7 +16787,7 @@
    "open_trades": 10,
    "return_pct": 110.0,
    "trades": 112,
-   "skipped": 60,
+   "skipped": 59,
    "wins": 34,
    "pauses": 0,
    "win_rate": 30.4,
@@ -18714,7 +18656,7 @@
    "open_trades": 9,
    "return_pct": 64.4,
    "trades": 60,
-   "skipped": 51,
+   "skipped": 50,
    "wins": 23,
    "pauses": 0,
    "win_rate": 38.3,
@@ -19490,21 +19432,21 @@
     "trades": 146,
     "win_rate": 37.7,
     "max_drawdown_pct": 4.3,
-    "skipped": 58
+    "skipped": 57
    },
    "new": {
     "return_pct": 62.6,
     "trades": 148,
     "win_rate": 36.5,
     "max_drawdown_pct": 4.3,
-    "skipped": 57
+    "skipped": 56
    },
    "gap3": {
     "return_pct": 62.4,
     "trades": 147,
     "win_rate": 36.1,
     "max_drawdown_pct": 4.3,
-    "skipped": 53
+    "skipped": 52
    }
   },
   "pyramid_test": {
@@ -19513,7 +19455,7 @@
     "trades": 128,
     "win_rate": 39.8,
     "max_drawdown_pct": 3.9,
-    "skipped": 48,
+    "skipped": 47,
     "addons": 0,
     "addon_closed": 0,
     "addon_win_rate": null,
@@ -19524,7 +19466,7 @@
     "trades": 148,
     "win_rate": 36.5,
     "max_drawdown_pct": 4.3,
-    "skipped": 57,
+    "skipped": 56,
     "addons": 40,
     "addon_closed": 39,
     "addon_win_rate": 25.6,
@@ -19537,34 +19479,34 @@
     "trades": 148,
     "win_rate": 36.5,
     "max_drawdown_pct": 4.3,
-    "skipped": 57
+    "skipped": 56
    },
    "old_high_abc": {
     "return_pct": 57.6,
     "trades": 159,
     "win_rate": 40.9,
     "max_drawdown_pct": 6.6,
-    "skipped": 51
+    "skipped": 50
    },
-   "below_old_high": 195
+   "below_old_high": 194
   },
   "report": {
-   "trades": 198,
+   "trades": 197,
    "open": 17,
    "wins": 70,
-   "losses": 128,
-   "win_rate": 35.4,
-   "total_pnl": 781701.01,
+   "losses": 127,
+   "win_rate": 35.5,
+   "total_pnl": 789307.29,
    "open_pnl": 72382.23,
    "avg_win": 20583.25,
-   "avg_loss": -5149.42,
-   "profit_factor": 2.19,
-   "expectancy": 3947.98,
-   "avg_return_pct": 4.24,
+   "avg_loss": -5130.08,
+   "profit_factor": 2.21,
+   "expectancy": 4006.64,
+   "avg_return_pct": 4.3,
    "best": 82214.12,
    "worst": -14274.04,
    "max_drawdown": 100617.5,
-   "avg_hold_days": 28.5,
+   "avg_hold_days": 28.6,
    "first": "2024-12-09",
    "last": "2026-12-07",
    "curve": [
@@ -20274,91 +20216,87 @@
     ],
     [
      "2026-10-21",
-     729720.13
+     733764.11
     ],
     [
      "2026-10-21",
-     726157.83
+     727417.48
     ],
     [
      "2026-10-21",
-     719811.2
+     773814.37
     ],
     [
      "2026-10-21",
-     766208.09
-    ],
-    [
-     "2026-10-21",
-     782835.36
+     790441.64
     ],
     [
      "2026-10-22",
-     775232.55
+     782838.83
     ],
     [
      "2026-10-22",
-     776991.87
+     784598.15
     ],
     [
      "2026-10-22",
-     792434.26
+     800040.54
     ],
     [
      "2026-10-22",
-     791983.45
+     799589.73
     ],
     [
      "2026-10-22",
-     785598.0
+     793204.28
     ],
     [
      "2026-10-22",
-     811627.53
+     819233.81
     ],
     [
      "2026-10-23",
-     805239.25
+     812845.53
     ],
     [
      "2026-10-26",
-     802087.29
+     809693.57
     ],
     [
      "2026-10-26",
-     809593.81
+     817200.09
     ],
     [
      "2026-10-28",
-     807577.45
+     815183.73
     ],
     [
      "2026-11-02",
-     801207.46
+     808813.74
     ],
     [
      "2026-11-02",
-     802612.02
+     810218.3
     ],
     [
      "2026-11-13",
-     796214.5
+     803820.78
     ],
     [
      "2026-11-13",
-     791910.78
+     799517.06
     ],
     [
      "2026-11-25",
-     788023.79
+     795630.07
     ],
     [
      "2026-11-25",
-     784867.67
+     792473.95
     ],
     [
      "2026-12-07",
-     781701.01
+     789307.29
     ]
    ],
    "months": {
@@ -20383,11 +20321,11 @@
     "2026-07": -13876.93,
     "2026-08": 146686.71,
     "2026-09": 331276.87,
-    "2026-10": 332483.92,
+    "2026-10": 340090.2,
     "2026-11": -22709.78,
     "2026-12": -3166.66
    },
-   "without_best": 699486.89,
+   "without_best": 707093.17,
    "best_trade": "Hoac Foods 2026-03-24"
   },
   "trades": [
@@ -20846,31 +20784,6 @@
     "open_pnl": null,
     "type": "swing",
     "regime": "Smallcap 100 19,130 below EMA 50 19,466 → Swing exits"
-   },
-   {
-    "symbol": "544518",
-    "name": "L. T. Elevator",
-    "entry_date": "2026-10-16",
-    "entry": 355.0,
-    "qty": 281,
-    "status": "closed",
-    "pnl": -7606.28,
-    "pnl_pct": -7.62,
-    "hold_days": 5,
-    "closed_on": "2026-10-21",
-    "exits": [
-     {
-      "date": "2026-10-21",
-      "qty": 281,
-      "price": 329.3,
-      "reason": "Stop loss (6% max risk)",
-      "pnl": -7606.28,
-      "charges": 384.58
-     }
-    ],
-    "open_pnl": null,
-    "type": "swing",
-    "regime": "Smallcap 100 19,132 below EMA 50 19,480 → Swing exits"
    },
    {
     "symbol": "GRCL",
@@ -26042,7 +25955,7 @@
    "open_trades": 10,
    "return_pct": 62.6,
    "trades": 148,
-   "skipped": 57,
+   "skipped": 56,
    "wins": 54,
    "pauses": 0,
    "win_rate": 36.5,
@@ -28401,7 +28314,7 @@
    "open_trades": 10,
    "return_pct": 58.1,
    "trades": 83,
-   "skipped": 51,
+   "skipped": 50,
    "wins": 32,
    "pauses": 0,
    "win_rate": 38.6,
@@ -29380,6 +29293,388 @@
     "trades": 79,
     "win_rate": 39.2,
     "max_drawdown_pct": 2.9
+   }
+  },
+  "stocks_with_history": {
+   "2017": 34,
+   "2018": 36,
+   "2019": 43,
+   "2020": 48,
+   "2021": 49,
+   "2022": 50,
+   "2023": 56,
+   "2024": 67,
+   "2025": 84,
+   "2026": 98
+  }
+ },
+ "weekly": {
+  "entry_test": {
+   "old": {
+    "return_pct": 3.0,
+    "trades": 2,
+    "win_rate": 50.0,
+    "max_drawdown_pct": 0.8,
+    "skipped": 0
+   },
+   "new": {
+    "return_pct": 3.0,
+    "trades": 2,
+    "win_rate": 50.0,
+    "max_drawdown_pct": 0.8,
+    "skipped": 0
+   },
+   "gap3": {
+    "return_pct": 3.0,
+    "trades": 2,
+    "win_rate": 50.0,
+    "max_drawdown_pct": 0.8,
+    "skipped": 0
+   }
+  },
+  "pyramid_test": {
+   "none": {
+    "return_pct": 3.0,
+    "trades": 2,
+    "win_rate": 50.0,
+    "max_drawdown_pct": 0.8,
+    "skipped": 0,
+    "addons": 0,
+    "addon_closed": 0,
+    "addon_win_rate": null,
+    "addon_avg_return_pct": null
+   },
+   "add1": {
+    "return_pct": 3.0,
+    "trades": 2,
+    "win_rate": 50.0,
+    "max_drawdown_pct": 0.8,
+    "skipped": 0,
+    "addons": 0,
+    "addon_closed": 0,
+    "addon_win_rate": null,
+    "addon_avg_return_pct": null
+   }
+  },
+  "oldhigh_test": {
+   "current": {
+    "return_pct": 3.0,
+    "trades": 2,
+    "win_rate": 50.0,
+    "max_drawdown_pct": 0.8,
+    "skipped": 0
+   },
+   "old_high_abc": {
+    "return_pct": 1.3,
+    "trades": 2,
+    "win_rate": 50.0,
+    "max_drawdown_pct": 0.8,
+    "skipped": 0
+   },
+   "below_old_high": 2
+  },
+  "report": {
+   "trades": 2,
+   "open": 0,
+   "wins": 1,
+   "losses": 1,
+   "win_rate": 50.0,
+   "total_pnl": 24762.39,
+   "open_pnl": 0,
+   "avg_win": 31139.92,
+   "avg_loss": -6377.53,
+   "profit_factor": 4.88,
+   "expectancy": 12381.19,
+   "avg_return_pct": 12.42,
+   "best": 31139.92,
+   "worst": -6377.53,
+   "max_drawdown": 6377.53,
+   "avg_hold_days": 45.5,
+   "first": "2026-04-17",
+   "last": "2026-11-13",
+   "curve": [
+    [
+     "2026-06-12",
+     -6377.53
+    ],
+    [
+     "2026-11-13",
+     24762.39
+    ]
+   ],
+   "months": {
+    "2026-06": -6377.53,
+    "2026-11": 31139.92
+   },
+   "without_best": -6377.53,
+   "best_trade": "Panache Digilife 2026-10-09"
+  },
+  "trades": [
+   {
+    "symbol": "PANACHE",
+    "name": "Panache Digilife",
+    "entry_date": "2026-10-09",
+    "entry": 541.95,
+    "qty": 184,
+    "status": "closed",
+    "pnl": 31139.92,
+    "pnl_pct": 31.23,
+    "hold_days": 35,
+    "closed_on": "2026-11-13",
+    "exits": [
+     {
+      "date": "2026-11-13",
+      "qty": 92,
+      "price": 713.7,
+      "reason": "Target +30% (50% booked)",
+      "pnl": 15569.96,
+      "charges": 231.04
+     },
+     {
+      "date": "2026-11-13",
+      "qty": 92,
+      "price": 713.7,
+      "reason": "Climax exit (1.4× EMA 50 = ₹618.91)",
+      "pnl": 15569.96,
+      "charges": 231.04
+     }
+    ],
+    "open_pnl": null,
+    "type": "positional",
+    "regime": ""
+   },
+   {
+    "symbol": "COMSYN",
+    "name": "Commerl. Synbags",
+    "entry_date": "2026-04-17",
+    "entry": 162.36,
+    "qty": 615,
+    "status": "closed",
+    "pnl": -6377.53,
+    "pnl_pct": -6.39,
+    "hold_days": 56,
+    "closed_on": "2026-06-12",
+    "exits": [
+     {
+      "date": "2026-06-12",
+      "qty": 615,
+      "price": 152.62,
+      "reason": "Stop loss (6% max risk)",
+      "pnl": -6377.53,
+      "charges": 387.43
+     }
+    ],
+    "open_pnl": null,
+    "type": "positional",
+    "regime": ""
+   }
+  ],
+  "as_of": "2026-12-08",
+  "stocks": 200,
+  "last2y": {
+   "start": "2024-12-08",
+   "capital": 1000000.0,
+   "pct": 12.0,
+   "final": 1029521.64,
+   "profit": 29521.64,
+   "open_trades": 0,
+   "return_pct": 3.0,
+   "trades": 2,
+   "skipped": 0,
+   "wins": 1,
+   "pauses": 0,
+   "win_rate": 50.0,
+   "max_drawdown_pct": 0.8,
+   "months": {
+    "2026-06": -7664.43,
+    "2026-11": 37186.06
+   },
+   "curve": [
+    [
+     "2026-06",
+     992335.57
+    ],
+    [
+     "2026-11",
+     1029521.63
+    ]
+   ],
+   "first_trade": "2026-04-17",
+   "trades_list": [
+    {
+     "name": "Panache Digilife",
+     "symbol": "PANACHE",
+     "entry_date": "2026-10-09",
+     "closed_on": "2026-11-13",
+     "open": false,
+     "money": 119080,
+     "pnl": 37186.07,
+     "pnl_pct": 31.23
+    },
+    {
+     "name": "Commerl. Synbags",
+     "symbol": "COMSYN",
+     "entry_date": "2026-04-17",
+     "closed_on": "2026-06-12",
+     "open": false,
+     "money": 120000,
+     "pnl": -7664.43,
+     "pnl_pct": -6.39
+    }
+   ]
+  },
+  "year2": {
+   "start": "2024-12-08",
+   "capital": 1000000.0,
+   "pct": 12.0,
+   "final": 1000000.0,
+   "profit": 0.0,
+   "open_trades": 0,
+   "return_pct": 0.0,
+   "trades": 0,
+   "skipped": 0,
+   "wins": 0,
+   "pauses": 0,
+   "win_rate": null,
+   "max_drawdown_pct": 0.0,
+   "months": {},
+   "curve": [],
+   "first_trade": "2024-12-08",
+   "trades_list": []
+  },
+  "year1": {
+   "start": "2025-12-08",
+   "capital": 1000000.0,
+   "pct": 12.0,
+   "final": 1029521.64,
+   "profit": 29521.64,
+   "open_trades": 0,
+   "return_pct": 3.0,
+   "trades": 2,
+   "skipped": 0,
+   "wins": 1,
+   "pauses": 0,
+   "win_rate": 50.0,
+   "max_drawdown_pct": 0.8,
+   "months": {
+    "2026-06": -7664.43,
+    "2026-11": 37186.06
+   },
+   "curve": [
+    [
+     "2026-06",
+     992335.57
+    ],
+    [
+     "2026-11",
+     1029521.63
+    ]
+   ],
+   "first_trade": "2026-04-17",
+   "trades_list": [
+    {
+     "name": "Panache Digilife",
+     "symbol": "PANACHE",
+     "entry_date": "2026-10-09",
+     "closed_on": "2026-11-13",
+     "open": false,
+     "money": 119080,
+     "pnl": 37186.07,
+     "pnl_pct": 31.23
+    },
+    {
+     "name": "Commerl. Synbags",
+     "symbol": "COMSYN",
+     "entry_date": "2026-04-17",
+     "closed_on": "2026-06-12",
+     "open": false,
+     "money": 120000,
+     "pnl": -7664.43,
+     "pnl_pct": -6.39
+    }
+   ]
+  },
+  "index_from": "2018-04-02",
+  "by_year": {
+   "2017": {
+    "final": 1000000.0,
+    "open_trades": 0,
+    "return_pct": 0.0,
+    "trades": 0,
+    "win_rate": null,
+    "max_drawdown_pct": 0.0
+   },
+   "2018": {
+    "final": 1000000.0,
+    "open_trades": 0,
+    "return_pct": 0.0,
+    "trades": 0,
+    "win_rate": null,
+    "max_drawdown_pct": 0.0
+   },
+   "2019": {
+    "final": 1000000.0,
+    "open_trades": 0,
+    "return_pct": 0.0,
+    "trades": 0,
+    "win_rate": null,
+    "max_drawdown_pct": 0.0
+   },
+   "2020": {
+    "final": 1000000.0,
+    "open_trades": 0,
+    "return_pct": 0.0,
+    "trades": 0,
+    "win_rate": null,
+    "max_drawdown_pct": 0.0
+   },
+   "2021": {
+    "final": 1000000.0,
+    "open_trades": 0,
+    "return_pct": 0.0,
+    "trades": 0,
+    "win_rate": null,
+    "max_drawdown_pct": 0.0
+   },
+   "2022": {
+    "final": 1036501.54,
+    "open_trades": 0,
+    "return_pct": 3.7,
+    "trades": 1,
+    "win_rate": 100.0,
+    "max_drawdown_pct": 0.0
+   },
+   "2023": {
+    "final": 1000000.0,
+    "open_trades": 0,
+    "return_pct": 0.0,
+    "trades": 0,
+    "win_rate": null,
+    "max_drawdown_pct": 0.0
+   },
+   "2024": {
+    "final": 1000000.0,
+    "open_trades": 0,
+    "return_pct": 0.0,
+    "trades": 0,
+    "win_rate": null,
+    "max_drawdown_pct": 0.0
+   },
+   "2025": {
+    "final": 1000000.0,
+    "open_trades": 0,
+    "return_pct": 0.0,
+    "trades": 0,
+    "win_rate": null,
+    "max_drawdown_pct": 0.0
+   },
+   "2026": {
+    "final": 1029521.64,
+    "open_trades": 0,
+    "return_pct": 3.0,
+    "trades": 2,
+    "win_rate": 50.0,
+    "max_drawdown_pct": 0.8
    }
   },
   "stocks_with_history": {

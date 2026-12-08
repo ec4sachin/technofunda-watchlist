@@ -1,62 +1,8 @@
 {
- "added": [
-  [
-   "GALAXYSURF",
-   "Galaxy Surfact.",
-   "marks 10.4/13 · 3-month RS 75 (vs 3670 BSE stocks) · Daily Volume Scan"
-  ],
-  [
-   "TIMETECHNO",
-   "Time Technoplast",
-   "marks 13/13 · 3-month RS 83 (vs 3670 BSE stocks) · 52W High"
-  ]
- ],
- "rejected": [
-  [
-   "APCOTEXIND",
-   "Apcotex Industri",
-   "5.9/13 · 3-month RS 22 (need above 70)"
-  ]
- ],
- "to_dt": [
-  [
-   "544434",
-   "Neetu Yoshi",
-   "close 170.25 < 200 EMA 170.36"
-  ],
-  [
-   "ORIRAIL",
-   "Oriental Rail Infrastructure Ltd",
-   "close 118.16 < 20 EMA 118.44"
-  ]
- ],
- "to_sp": [
-  [
-   "OCCLLTD",
-   "OCCL",
-   "close 145.5 > 200 EMA 144.19"
-  ],
-  [
-   "SHUKRAPHAR",
-   "Shukra Pharma.",
-   "close 96.12 > 20 EMA 86.51"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 894.6 > 20 EMA 891.42"
-  ],
-  [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 326.45 > 20 EMA 326.03"
-  ],
-  [
-   "VETO",
-   "Veto Switchgears",
-   "close 124.35 > 200 EMA 124.23"
-  ]
- ],
+ "added": [],
+ "rejected": [],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -112,7 +58,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 542.35 (too new for any EMA)"
+   "close 542.35 vs 20 EMA 475.48 → SP"
   ],
   [
    "BPLPHARMA",
@@ -165,9 +111,9 @@
    "close 175.46 vs 20 EMA 156.95 → SP"
   ],
   [
-   "ORIRAIL",
-   "Oriental Rail Infrastructure Ltd",
-   "close 118.16 vs 20 EMA 118.44 → DT"
+   "SHUKRAPHAR",
+   "Shukra Pharma.",
+   "close 96.12 vs 20 EMA 86.51 → SP"
   ],
   [
    "SIMCA",
@@ -177,12 +123,22 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 529.3 (too new for any EMA)"
+   "close 529.3 vs 20 EMA 521.73 → SP"
   ],
   [
    "SONA",
    "Sonaselection India",
    "close 139.75 vs 20 EMA 122.96 → SP"
+  ],
+  [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 894.6 vs 20 EMA 891.42 → SP"
+  ],
+  [
+   "TAMBOLIIN",
+   "Tamboli Industri",
+   "close 326.45 vs 20 EMA 326.03 → SP"
   ],
   [
    "TEAMTECH",
@@ -295,6 +251,11 @@
    "close 303.65 vs 20 EMA 313.22"
   ],
   [
+   "ORIRAIL",
+   "Oriental Rail Infrastructure Ltd",
+   "close 118.16 vs 20 EMA 118.44"
+  ],
+  [
    "RAMBHAJO",
    "Advit Jewels",
    "close 309.8 vs 20 EMA 320.63"
@@ -305,24 +266,9 @@
    "close 161.29 vs 20 EMA 166.03"
   ],
   [
-   "SHUKRAPHAR",
-   "Shukra Pharma.",
-   "close 96.12 vs 20 EMA 86.51"
-  ],
-  [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 186.48 (too new for any EMA)"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 894.6 vs 20 EMA 891.42"
-  ],
-  [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 326.45 vs 20 EMA 326.03"
+   "close 188.94 vs 20 EMA 194.07"
   ],
   [
    "TRANSPEK",
@@ -341,19 +287,19 @@
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 2,
-  "52W High": 4,
-  "Daily Volume Scan": 3,
-  "Weekly Volume Scan": 1,
-  "Ready after 6 Months": 1,
+  "TTM Profit > 30%": 0,
+  "52W High": 0,
+  "Daily Volume Scan": 0,
+  "Weekly Volume Scan": 0,
+  "Ready after 6 Months": 0,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 7,
- "already_listed": 4,
+ "email_total": 0,
+ "already_listed": 0,
  "price_date": "07 Dec 2026",
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "08 Dec 2026, 09:00 AM IST"
+ "run_at": "08 Dec 2026, 09:53 AM IST"
 }

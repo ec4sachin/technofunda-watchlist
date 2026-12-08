@@ -2,13 +2,13 @@
  "last": "2026-12-08",
  "status": {
   "bse": {
-   "days": 2,
+   "days": 1,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 2,
-   "rows": 472,
+   "days": 1,
+   "rows": 13,
    "last_error": ""
   },
   "matched": {
@@ -715,6 +715,14 @@
    }
   ],
   "DEEDEV": [
+   {
+    "d": "2026-12-08",
+    "t": "DEE Development Engineers Limited has informed the Exchange regarding '' the execution and Order position of the Company as on 30th November 2026.",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/DDEL_08122026090713_NSEBSESIGNED.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-08"
+   },
    {
     "d": "2026-12-03",
     "t": "DEE Development Engineers Limited has informed the Exchange about Bagging/Receiving of orders/contracts by its Wholly Owned Subsidiary DEE Fabricom India Private Limited its second highest Order in this financial year",

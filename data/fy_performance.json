@@ -23,6 +23,12 @@
     "2026-12-08",
     1027651.0
    ]
+  ],
+  "weekly": [
+   [
+    "2026-12-08",
+    1000000.0
+   ]
   ]
  },
  "strategies": {
@@ -139,6 +145,35 @@
     }
    },
    "name": "Smart Switch",
+   "list": "SP",
+   "on": true
+  },
+  "weekly": {
+   "years": {
+    "2026-27": {
+     "fy": "2026-27",
+     "from": "2026-04-01",
+     "to": "2026-12-08",
+     "final": false,
+     "start_equity": 1000000,
+     "end_equity": 1000000,
+     "return_pct": 0.0,
+     "booked_pnl": 0,
+     "closed": 0,
+     "wins": 0,
+     "win_rate": null,
+     "avg_win_pct": null,
+     "avg_loss_pct": null,
+     "profit_factor": null,
+     "best_pct": null,
+     "worst_pct": null,
+     "max_drawdown_pct": 0.0,
+     "open_at_end": 0,
+     "index_pct": 26.8,
+     "beat_index": false
+    }
+   },
+   "name": "Weekly Investment",
    "list": "SP",
    "on": true
   }
