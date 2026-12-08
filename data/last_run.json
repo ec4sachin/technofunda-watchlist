@@ -1,40 +1,8 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [
-  [
-   "ANTELOPUS",
-   "Antelopus Selan",
-   "close 834.45 < 200 EMA 834.74"
-  ],
-  [
-   "OCCLLTD",
-   "OCCL",
-   "close 140.34 < 200 EMA 144.15"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 881.2 < 20 EMA 890.44"
-  ],
-  [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 324.7 < 20 EMA 325.91"
-  ],
-  [
-   "VETO",
-   "Veto Switchgears",
-   "close 122.76 < 200 EMA 124.22"
-  ]
- ],
- "to_sp": [
-  [
-   "XPROINDIA",
-   "XPRO India Ltd",
-   "close 1154.7 > 200 EMA 1148.89"
-  ]
- ],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -161,16 +129,6 @@
    "SONA",
    "Sonaselection India",
    "close 136.93 vs 20 EMA 124.3 → SP"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 881.2 vs 20 EMA 890.44 → DT"
-  ],
-  [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 324.7 vs 20 EMA 325.91 → DT"
   ],
   [
    "TEAMTECH",
@@ -303,6 +261,16 @@
    "close 186.48 vs 20 EMA 193.25"
   ],
   [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 881.2 vs 20 EMA 890.44"
+  ],
+  [
+   "TAMBOLIIN",
+   "Tamboli Industri",
+   "close 324.7 vs 20 EMA 325.91"
+  ],
+  [
    "TRANSPEK",
    "Transpek Industry Ltd",
    "close 1269.4 vs 20 EMA 1303.07"
@@ -333,5 +301,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "08 Dec 2026, 02:38 PM IST"
+ "run_at": "08 Dec 2026, 03:06 PM IST"
 }
