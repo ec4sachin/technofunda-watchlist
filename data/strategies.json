@@ -53,6 +53,20 @@
    "on_since": "2026-11-05",
    "min_turnover": 5000000,
    "min_price": 20
+  },
+  {
+   "id": "weekly",
+   "name": "Weekly Investment",
+   "type": "positional",
+   "tf": "weekly",
+   "list": "SP",
+   "capital": 1000000,
+   "pct": 12,
+   "on": true,
+   "note": "Positional Trading rules on weekly candles · buy-stop / stop / +30% target work through the week · EMA 50 exit on 2 weekly closes",
+   "added": "2026-12-08",
+   "rank": "low_risk",
+   "on_since": "2026-12-08"
   }
  ]
 }

@@ -1048,7 +1048,7 @@ def main():
             except Exception as e:
                 strategy.OVERALL = {}
                 report["warnings"].append(f"Overall rank failed: {e}")
-            report["strategy"] = strategy.run(strat_cfg, book, {**g_charts, **charts}, sp, dt, mood=mood, growth=growth)
+            report["strategy"] = strategy.run(strat_cfg, book, {**g_charts, **charts}, sp, dt, today=today, mood=mood, growth=growth)
             try:   # again with the "buy tomorrow" stocks (full chart-setup points), saved for the dashboard
                 ready = {x["symbol"] for lst in (book.get("setups") or {}).values() for x in (lst or [])}
                 ov = overall.build(sp, dt, snaps, cat_notes, ov_rs3, strategy.SUNRISE, ready, full=float(rules_cfg.get("full_marks", 13)))
@@ -1079,50 +1079,56 @@ def main():
                 if lst == "GROWTH":
                     continue  # tested in the stock-list backtest below
                 syms = sorted(sp) if lst == "SP" else sorted(dt) if lst == "DT" else sorted(set(sp) | set(dt))
-                trades = strategy.backtest(st_, charts, names, syms, mood=mood)
-                # only the last 2 years are shown: split into the 2nd last year and the last year
-                d2 = (now - timedelta(days=730)).strftime("%Y-%m-%d")
-                d1 = (now - timedelta(days=365)).strftime("%Y-%m-%d")
-                cap, pct = float(st_.get("capital", strategy.DEF_CAPITAL)), float(st_.get("pct", strategy.DEF_PCT))
-                recent = [t for t in trades if t["entry_date"] >= d2]
-                rep = strategy.report(recent)
-                closed = [t for t in recent if t["status"] == "closed"]
-                if len(closed) > 1:  # honest view: result without the single best trade
-                    best = max(closed, key=lambda t: t["pnl"])
-                    rep["without_best"] = round(rep["total_pnl"] - best["pnl"], 2)
-                    rep["best_trade"] = f"{best['name']} {best['entry_date']}"
-                keep = sorted(recent, key=lambda t: t["entry_date"], reverse=True)[:300]
-                # entry rule comparison (18 Nov 2026), last 2 years with one money pot
-                cmp_ = {}
-                for v in strategy.ENTRY_VARIANTS:
-                    tv = trades if v == "new" else strategy.backtest_variant(v, st_, charts, names, syms, mood=mood)
-                    pv = strategy.portfolio(tv, d2, capital=cap, pct=pct, rank=st_.get("rank"))
-                    cmp_[v] = {k: pv[k] for k in ("return_pct", "trades", "win_rate", "max_drawdown_pct", "skipped")}
-                # pyramiding test (19 Nov 2026, backtest only): add on a new breakout while the first trade is in profit
-                # (Add 1 is live since 19 Nov 2026, so "trades" already include add-ons; "none" = without them)
-                tp = strategy.backtest_pyramid(st_, charts, names, syms, mood=mood, max_adds=0)
-                pyr = {"none": strategy.pyramid_summary(tp, d2, capital=cap, pct=pct, rank=st_.get("rank")),
-                       "add1": strategy.pyramid_summary(trades, d2, capital=cap, pct=pct, rank=st_.get("rank"))}
-                # old-high exit test (3 Dec 2026, backtest only): rules A + B + C when the buy is below an old high
-                oh_trades = strategy.backtest_with({"OLD_HIGH_EXIT": True}, st_, charts, names, syms, mood=mood)
-                oh_test = {}
-                for v, tv in (("current", trades), ("old_high_abc", oh_trades)):
-                    pv = strategy.portfolio(tv, d2, capital=cap, pct=pct, rank=st_.get("rank"))
-                    oh_test[v] = {k: pv[k] for k in ("return_pct", "trades", "win_rate", "max_drawdown_pct", "skipped")}
-                oh_test["below_old_high"] = sum(1 for t in oh_trades if t.get("entry_date", "") >= d2 and (t.get("old_high") or t.get("oh_broken")))
-                bt[st_["id"]] = {"entry_test": cmp_, "pyramid_test": pyr, "oldhigh_test": oh_test, "report": rep, "trades": [{k: t.get(k) for k in ("symbol", "name", "entry_date", "entry", "qty",
-                                 "status", "pnl", "pnl_pct", "hold_days", "closed_on", "exits", "open_pnl", "type", "regime")} for t in keep],
-                                 "as_of": today, "stocks": len(syms),
-                                 "last2y": strategy.portfolio(trades, d2, capital=cap, pct=pct, rank=st_.get("rank")),
-                                 "year2": strategy.portfolio(trades, d2, d1, capital=cap, pct=pct, rank=st_.get("rank")),
-                                 "year1": strategy.portfolio(trades, d1, capital=cap, pct=pct, rank=st_.get("rank")),
-                                 "index_from": mood.t[0] if mood and mood.t else None,
-                                 # 10 years, calendar year by year (a fresh ₹10 lakh each year) - for bull / bear comparison
-                                 "by_year": {str(y): {k: v for k, v in strategy.portfolio(trades, f"{y}-01-01", f"{y + 1}-01-01",
-                                             capital=cap, pct=pct, rank=st_.get("rank")).items() if k in ("return_pct", "trades", "win_rate", "max_drawdown_pct",
-                                             "open_trades", "final")} for y in range(now.year - 9, now.year + 1)},
-                                 "stocks_with_history": {str(y): sum(1 for s_ in syms if charts.get(s_) and charts[s_]["t"]
-                                                         and charts[s_]["t"][0] <= f"{y - 1}-02-01") for y in range(now.year - 9, now.year + 1)}}
+                strategy.set_tf(st_)   # Weekly Investment (8 Dec 2026): weekly candles of the same stocks
+                charts_d, charts = charts, strategy.charts_for(st_, {s_: charts[s_] for s_ in syms if s_ in charts} if strategy.is_weekly(st_) else charts, today)
+                try:
+                    trades = strategy.backtest(st_, charts, names, syms, mood=mood)
+                    # only the last 2 years are shown: split into the 2nd last year and the last year
+                    d2 = (now - timedelta(days=730)).strftime("%Y-%m-%d")
+                    d1 = (now - timedelta(days=365)).strftime("%Y-%m-%d")
+                    cap, pct = float(st_.get("capital", strategy.DEF_CAPITAL)), float(st_.get("pct", strategy.DEF_PCT))
+                    recent = [t for t in trades if t["entry_date"] >= d2]
+                    rep = strategy.report(recent)
+                    closed = [t for t in recent if t["status"] == "closed"]
+                    if len(closed) > 1:  # honest view: result without the single best trade
+                        best = max(closed, key=lambda t: t["pnl"])
+                        rep["without_best"] = round(rep["total_pnl"] - best["pnl"], 2)
+                        rep["best_trade"] = f"{best['name']} {best['entry_date']}"
+                    keep = sorted(recent, key=lambda t: t["entry_date"], reverse=True)[:300]
+                    # entry rule comparison (18 Nov 2026), last 2 years with one money pot
+                    cmp_ = {}
+                    for v in strategy.ENTRY_VARIANTS:
+                        tv = trades if v == "new" else strategy.backtest_variant(v, st_, charts, names, syms, mood=mood)
+                        pv = strategy.portfolio(tv, d2, capital=cap, pct=pct, rank=st_.get("rank"))
+                        cmp_[v] = {k: pv[k] for k in ("return_pct", "trades", "win_rate", "max_drawdown_pct", "skipped")}
+                    # pyramiding test (19 Nov 2026, backtest only): add on a new breakout while the first trade is in profit
+                    # (Add 1 is live since 19 Nov 2026, so "trades" already include add-ons; "none" = without them)
+                    tp = strategy.backtest_pyramid(st_, charts, names, syms, mood=mood, max_adds=0)
+                    pyr = {"none": strategy.pyramid_summary(tp, d2, capital=cap, pct=pct, rank=st_.get("rank")),
+                           "add1": strategy.pyramid_summary(trades, d2, capital=cap, pct=pct, rank=st_.get("rank"))}
+                    # old-high exit test (3 Dec 2026, backtest only): rules A + B + C when the buy is below an old high
+                    oh_trades = strategy.backtest_with({"OLD_HIGH_EXIT": True}, st_, charts, names, syms, mood=mood)
+                    oh_test = {}
+                    for v, tv in (("current", trades), ("old_high_abc", oh_trades)):
+                        pv = strategy.portfolio(tv, d2, capital=cap, pct=pct, rank=st_.get("rank"))
+                        oh_test[v] = {k: pv[k] for k in ("return_pct", "trades", "win_rate", "max_drawdown_pct", "skipped")}
+                    oh_test["below_old_high"] = sum(1 for t in oh_trades if t.get("entry_date", "") >= d2 and (t.get("old_high") or t.get("oh_broken")))
+                    bt[st_["id"]] = {"entry_test": cmp_, "pyramid_test": pyr, "oldhigh_test": oh_test, "report": rep, "trades": [{k: t.get(k) for k in ("symbol", "name", "entry_date", "entry", "qty",
+                                     "status", "pnl", "pnl_pct", "hold_days", "closed_on", "exits", "open_pnl", "type", "regime")} for t in keep],
+                                     "as_of": today, "stocks": len(syms),
+                                     "last2y": strategy.portfolio(trades, d2, capital=cap, pct=pct, rank=st_.get("rank")),
+                                     "year2": strategy.portfolio(trades, d2, d1, capital=cap, pct=pct, rank=st_.get("rank")),
+                                     "year1": strategy.portfolio(trades, d1, capital=cap, pct=pct, rank=st_.get("rank")),
+                                     "index_from": mood.t[0] if mood and mood.t else None,
+                                     # 10 years, calendar year by year (a fresh ₹10 lakh each year) - for bull / bear comparison
+                                     "by_year": {str(y): {k: v for k, v in strategy.portfolio(trades, f"{y}-01-01", f"{y + 1}-01-01",
+                                                 capital=cap, pct=pct, rank=st_.get("rank")).items() if k in ("return_pct", "trades", "win_rate", "max_drawdown_pct",
+                                                 "open_trades", "final")} for y in range(now.year - 9, now.year + 1)},
+                                     "stocks_with_history": {str(y): sum(1 for s_ in syms if charts.get(s_) and charts[s_]["t"]
+                                                             and charts[s_]["t"][0] <= f"{y - 1}-02-01") for y in range(now.year - 9, now.year + 1)}}
+                finally:
+                    charts = charts_d
+                    strategy.set_tf(None)
             bt["_market"] = market_years(mood, now.year)
             storage.save_json("strategy_backtest.json", bt)
         except Exception as e:

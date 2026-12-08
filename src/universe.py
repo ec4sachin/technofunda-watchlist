@@ -529,7 +529,11 @@ def run(settings, mood, today, now_year, stocks=None, charts=None, missing=None)
         if st.get("type") not in strategy.TRADING_TYPES:
             continue
         cap, pct = float(st.get("capital", strategy.DEF_CAPITAL)), float(st.get("pct", strategy.DEF_PCT))
-        trades = strategy.backtest(st, charts, names, syms, mood=mood)
+        strategy.set_tf(st)   # Weekly Investment (8 Dec 2026): weekly candles
+        try:
+            trades = strategy.backtest(st, strategy.charts_for(st, charts, today), names, syms, mood=mood)
+        finally:
+            strategy.set_tf(None)
         start = min((h["t"][0] for h in charts.values() if h.get("t")), default=today)
         first_year = max(int(start[:4]) + 1, now_year - 9)
         # the same strategy without its liquidity filter, to see what the filter changes

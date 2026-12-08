@@ -161,6 +161,8 @@ def _clean(s, old=None):
     rk = s.get("rank", old.get("rank"))
     if rk in RANKS:
         out["rank"] = rk
+    if s.get("tf") in ("daily", "weekly"):
+        out["tf"] = s["tf"]
     out["on"] = bool(s.get("on", old.get("on", False)))
     out["added"] = str(old.get("added") or s.get("added") or "")[:10]
     return out
@@ -195,6 +197,74 @@ def apply_request(data, req, today=""):
         data["strategies"] = [x for x in items if x.get("id") != str(req.get("id"))]
         return len(data["strategies"]) != before
     return False
+
+
+# ------------------------------------------------------------------ weekly candles (8 Dec 2026)
+# "Weekly Investment" (Sacheen, 8 Dec 2026): the Positional Trading rules on WEEKLY candles. A strategy with
+# "tf": "weekly" gets weekly candles (Mon–Fri, dated by the week's last trading day) built from the daily chart.
+# Only finished weeks are used: a week is finished once its Friday has passed (so the Saturday 7 AM run reads it).
+# The buy-stop, stop loss and +30% target work on the week's high / low like standing orders for the whole week;
+# EMAs 10/20/50/200 and the 5-candle base are weekly; the EMA 50 exit needs 2 weekly closes below the weekly EMA 50.
+# Weekly charts are short (a 4-year EMA 200 needs 200 weeks), so 60 weeks (~1.2 years) of history are enough here.
+MIN_CANDLES = 200          # candles of history needed before a setup (daily: EMA 200)
+WEEKLY_MIN = 60            # ... for weekly strategies
+
+
+def is_weekly(st):
+    return (st or {}).get("tf") == "weekly"
+
+
+def to_weekly(hist, today=""):
+    """Daily chart {t, o, h, l, c, v} -> weekly chart of finished weeks."""
+    from datetime import date, timedelta
+    if not hist or not hist.get("t"):
+        return None
+    t, c = hist["t"], hist["c"]
+    n = len(t)
+    get = lambda k: hist.get(k) if hist.get(k) and len(hist.get(k)) == n else None
+    o, h, l, v = get("o"), get("h"), get("l"), get("v")
+    weeks, order = {}, []
+    for i in range(n):
+        if c[i] is None:
+            continue
+        d = date.fromisoformat(t[i][:10])
+        k = d - timedelta(days=d.weekday())        # Monday of the week
+        if k not in weeks:
+            weeks[k] = []
+            order.append(k)
+        weeks[k].append(i)
+    if order and today:   # last week not finished yet (its Friday has not passed)
+        if date.fromisoformat(today[:10]) <= order[-1] + timedelta(days=4):
+            order.pop()
+    out = {"t": [], "o": [], "h": [], "l": [], "c": [], "v": []}
+    real = h is not None and l is not None
+    for k in order:
+        ix = weeks[k]
+        hs = [h[i] for i in ix if h[i] is not None] if h else []
+        ls = [l[i] for i in ix if l[i] is not None] if l else []
+        ok = real and len(hs) == len(ix) and len(ls) == len(ix)
+        out["t"].append(t[ix[-1]][:10])
+        out["c"].append(c[ix[-1]])
+        out["o"].append((o[ix[0]] if o and o[ix[0]] is not None else c[ix[0]]) if ok else None)
+        out["h"].append(max(hs) if ok else None)
+        out["l"].append(min(ls) if ok else None)
+        vs = [v[i] for i in ix if v[i] is not None] if v else []
+        out["v"].append(sum(vs) / len(ix) if vs else None)   # average daily volume (keeps the liquidity rule in ₹ a day)
+    if not real:
+        out.pop("o"), out.pop("h"), out.pop("l")
+    return out if out["t"] else None
+
+
+def charts_for(st, charts, today=""):
+    """The charts a strategy trades on: daily as they are, or weekly for "tf": "weekly"."""
+    if not is_weekly(st):
+        return charts
+    return {s: w for s, w in ((s, to_weekly(h, today)) for s, h in charts.items()) if w}
+
+
+def set_tf(st):
+    """Module settings for the strategy's candles (call set_tf(None) afterwards)."""
+    globals()["MIN_CANDLES"] = WEEKLY_MIN if is_weekly(st) else 200
 
 
 # ------------------------------------------------------------------ candles
@@ -260,7 +330,7 @@ def swing_setup(df, i, above=None, gap="list"):
         above = TRIGGER_ABOVE if TRIGGER_ABOVE is not None else TRIGGER_SP
     if gap == "list":
         gap = gap_of(None)
-    if i < 200 or i - 46 < 0:  # EMA 200 + 42 + base candles of history needed
+    if i < MIN_CANDLES or i - 46 < 0:  # EMA 200 + 42 + base candles of history needed (weekly: MIN_CANDLES = 60)
         return None
     if not (df.e10[i] > df.e20[i] > df.e50[i] > df.e200[i]):                  # rule 1
         return None
@@ -719,6 +789,7 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
               "names": {x.get("id"): x.get("name") for x in settings.get("strategies", [])}}
     frames = {s: _frame(h) for s, h in charts.items()}
     frames = {s: f for s, f in frames.items() if f is not None}
+    daily_frames, weekly_frames = frames, None
     growth = growth or {}
     names = {s: (sp.get(s) or dt.get(s) or {}).get("name") or growth.get(s) or s for s in frames}
     growth_loaded = growth is not None
@@ -727,6 +798,14 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
         if st.get("type") not in TRADING_TYPES:
             continue
         lst = st.get("list", "SP")
+        if is_weekly(st):          # Weekly Investment (8 Dec 2026): finished weekly candles
+            if weekly_frames is None:
+                wk = charts_for(st, charts, today)
+                weekly_frames = {s: f for s, f in ((s, _frame(h)) for s, h in wk.items()) if f is not None}
+            frames = weekly_frames
+        else:
+            frames = daily_frames
+        set_tf(st)
         mine = {t["symbol"]: t for t in book["open"] if t["strategy"] == sid and not t.get("add")}   # first trades
         adds = {t["symbol"]: t for t in book["open"] if t["strategy"] == sid and t.get("add")}      # Add 1 trades
         on = bool(st.get("on"))
@@ -845,7 +924,7 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
             for sym in [x for x in seen if (x not in frames or x not in scan) and x not in mine and x not in adds]:
                 seen.pop(sym)  # stock left the lists
         for t in list(mine.values()) + list(adds.values()):  # last price of open trades (also stocks not in SP / DT)
-            df = frames.get(t["symbol"])
+            df = daily_frames.get(t["symbol"])   # (weekly strategies too: today's price)
             if df is not None:
                 t["ltp"], t["ltp_date"] = round(float(df.c[-1]), 2), df.index[-1]
         # setups for the next session: a buy-stop to place today
@@ -880,6 +959,8 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
             g = book["guard"][sid]
             events.setdefault("guard", []).append({"strategy": sid, "change": ch, "equity": g["equity"], "peak": g["peak"]})
         events.setdefault("guard_now", {})[sid] = dict(book.get("guard", {}).get(sid) or {})
+    set_tf(None)
+    frames = daily_frames
     # keep the last 300 closed trades of each strategy (one busy strategy must not push out the others)
     keep, n = [], {}
     for t in reversed(book["closed"]):
@@ -902,10 +983,10 @@ def backtest_single(st, charts, names, symbols, money=100000.0, mood=None):
     trades = []
     for sym in symbols:
         df = _frame(charts.get(sym))
-        if df is None or len(df) < 248:
+        if df is None or len(df) < MIN_CANDLES + 48:
             continue
         t = None
-        for j in range(247, len(df)):
+        for j in range(MIN_CANDLES + 47, len(df)):
             if t:
                 manage(t, df, j, mood)
                 if t["status"] == "closed":
@@ -945,10 +1026,10 @@ def backtest_pyramid(st, charts, names, symbols, money=100000.0, mood=None, max_
     trades = []
     for sym in symbols:
         df = _frame(charts.get(sym))
-        if df is None or len(df) < 248:
+        if df is None or len(df) < MIN_CANDLES + 48:
             continue
         held, base, adds = [], None, 0
-        for j in range(247, len(df)):
+        for j in range(MIN_CANDLES + 47, len(df)):
             closed_today = False
             for t in list(held):
                 manage(t, df, j, mood)
