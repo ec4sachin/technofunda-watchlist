@@ -102,7 +102,8 @@ RULES = {
 # Weekly Investment entry (8 Dec 2026): weekly EMA 10 > 20 > 40; base = the last 2 weekly candles, high-low range within 10%
 # of the price; buy-stop 1% above the higher of their opens / closes (candle bodies); no buy when the week opens more than
 # 3% above that level; stop 1% below the base low, at most 10% below the buy price.
-W_EMA10_MAX = 0.15   # buy price at most 15% away from the LIVE weekly EMA 10 (Sacheen 8 Dec 2026)
+W_EMA10_MAX = 0.15   # buy price at most 15% away from last finished week's EMA 10 (Sacheen 8 Dec 2026: the stricter
+                     # version, chosen after trying the live EMA 10 of the running week: +54% vs +47% in the 2-year backtest)
 
 
 def live_e10(df, i, price):
@@ -112,8 +113,8 @@ def live_e10(df, i, price):
 
 
 def near_e10(df, i, price):
-    """Weekly Investment entry rule: the price is not more than 15% away from the live weekly EMA 10."""
-    e = live_e10(df, i, price)
+    """Weekly Investment entry rule: the price is not more than 15% away from last finished week's EMA 10."""
+    e = float(df.e10[i])
     return abs(price - e) <= W_EMA10_MAX * e
 W_BASE_CANDLES, W_BASE_RANGE, W_TRIGGER, W_GAP, W_MAX_RISK = 2, 0.10, 0.01, 0.03, 0.10   # max stop 10% (8% until 8 Dec 2026 PM)
 COST_PER_SIDE = 0.002      # brokerage + taxes + slippage, about 0.2% on each buy and each sell
@@ -403,7 +404,7 @@ def weekly_setup(df, i, above=None, gap="list"):
         return None
     body = float(max(df.o[i - n + 1:i + 1].max(), df.c[i - n + 1:i + 1].max()))   # higher of opens / closes
     entry = round(body * (1 + W_TRIGGER), 2)
-    if not near_e10(df, i, entry):                                                # more than 15% from the live weekly EMA 10
+    if not near_e10(df, i, entry):                                                # more than 15% from last week's EMA 10
         return None
     stop = max(low * (1 - STOP_BELOW_BASE), entry * (1 - W_MAX_RISK))
     score = _scores(df, i, entry, stop, (hi - low) / price * 100)
@@ -792,7 +793,7 @@ def try_entry(st, sym, name, df, j, mode="paper", money=None, mood=None):
     entry = fill_price(plan, df, j)  # buy-stop, the open on a gap up, or the 3% level when it came back
     if EMA50_MAX is not None and entry >= df.e50[j - 1] * (1 + EMA50_MAX):   # gap open 15%+ above EMA 50: no buy
         return None, []
-    if st.get("type") == "weekly" and not near_e10(df, j - 1, entry):   # at the buy: more than 15% from the live weekly EMA 10
+    if st.get("type") == "weekly" and not near_e10(df, j - 1, entry):   # at the buy: more than 15% from last week's EMA 10
         return None, []
     money = float(money if money is not None else st.get("capital", DEF_CAPITAL) * st.get("pct", DEF_PCT) / 100)
     ttype, regime = exit_type(st, df.index[j - 1], mood)

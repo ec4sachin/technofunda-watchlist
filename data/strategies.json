@@ -63,7 +63,7 @@
    "capital": 1000000,
    "pct": 10,
    "on": true,
-   "note": "Weekly candles · EMA 10>20>40 · 2-week base within 10% · buy within 15% of the live weekly EMA 10, 1% above the higher open/close · stop 1% under base low (max 10%) · 30% at +30% · rest on 1% below the low of a week closing under EMA 10 · 100% exit at 1.45× weekly EMA 10",
+   "note": "Weekly candles · EMA 10>20>40 · 2-week base within 10% · buy within 15% of last week's EMA 10, 1% above the higher open/close · stop 1% under base low (max 10%) · 30% at +30% · rest on 1% below the low of a week closing under EMA 10 · 100% exit at 1.45× weekly EMA 10",
    "added": "2026-12-08",
    "rank": "low_risk",
    "on_since": "2026-12-08"
