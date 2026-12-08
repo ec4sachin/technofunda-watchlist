@@ -124,17 +124,17 @@
     "profit_factor": 0.51,
     "max_drawdown_pct": 0.7,
     "open": 9,
-    "index_pct": 3.1
+    "index_pct": 4.1
    },
    "backtest": {
-    "win_rate": 44.1,
-    "profit_factor": 1.89,
-    "avg_return_pct": 2.54,
-    "trades": 213,
-    "per_year": 25.7,
+    "win_rate": 43.7,
+    "profit_factor": 1.8,
+    "avg_return_pct": 2.3,
+    "trades": 222,
+    "per_year": 26.2,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 16.3,
+   "unusual_pct": 16.9,
    "verdict": "early",
    "why": "Too early – 9 of 20 closed trades needed for a fair verdict"
   },
@@ -155,17 +155,17 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 0.0,
     "open": 10,
-    "index_pct": 3.1
+    "index_pct": 4.1
    },
    "backtest": {
-    "win_rate": 26.5,
-    "profit_factor": 2.25,
-    "avg_return_pct": 5.2,
-    "trades": 155,
-    "per_year": 44.2,
+    "win_rate": 25.2,
+    "profit_factor": 2.1,
+    "avg_return_pct": 4.63,
+    "trades": 163,
+    "per_year": 44.9,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 15.8,
+   "unusual_pct": 17.5,
    "verdict": "early",
    "why": "Too early – 6 of 20 closed trades needed for a fair verdict"
   },
@@ -186,17 +186,17 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 0.0,
     "open": 10,
-    "index_pct": 3.1
+    "index_pct": 4.1
    },
    "backtest": {
-    "win_rate": 35.6,
-    "profit_factor": 2.31,
-    "avg_return_pct": 4.66,
-    "trades": 188,
-    "per_year": 27.9,
+    "win_rate": 35.4,
+    "profit_factor": 2.19,
+    "avg_return_pct": 4.24,
+    "trades": 198,
+    "per_year": 27.5,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 7.1,
+   "unusual_pct": 7.3,
    "verdict": "early",
    "why": "Too early – 6 of 20 closed trades needed for a fair verdict"
   },
@@ -217,7 +217,7 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 2.1,
     "open": 13,
-    "index_pct": 3.1
+    "index_pct": 4.1
    },
    "backtest": {
     "win_rate": 33.3,

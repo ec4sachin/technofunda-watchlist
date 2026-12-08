@@ -1,73 +1,60 @@
 {
- "added": [],
- "rejected": [],
- "to_dt": [
+ "added": [
   [
-   "OCCLLTD",
-   "OCCL",
-   "close 138.5 < 200 EMA 144.13"
+   "GALAXYSURF",
+   "Galaxy Surfact.",
+   "marks 10.4/13 · 3-month RS 75 (vs 3670 BSE stocks) · Daily Volume Scan"
   ],
   [
-   "PARTH",
-   "Parth Electrical",
-   "close 446 < 200 EMA 449.21"
-  ],
-  [
-   "RSL",
-   "Rajputana Stain.",
-   "close 160.83 < 20 EMA 165.99"
-  ],
-  [
-   "STOVEKRAFT",
-   "Stove Kraft Ltd",
-   "close 712.45 < 200 EMA 726.29"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 888 < 20 EMA 891.09"
-  ],
-  [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 320 < 20 EMA 325.46"
-  ],
-  [
-   "VETO",
-   "Veto Switchgears",
-   "close 122.5 < 200 EMA 124.21"
+   "TIMETECHNO",
+   "Time Technoplast",
+   "marks 13/13 · 3-month RS 83 (vs 3670 BSE stocks) · 52W High"
   ]
  ],
- "to_sp": [
+ "rejected": [
   [
-   "514280",
-   "Sanrhea Tech.",
-   "close 150.1 > 200 EMA 148.28"
-  ],
+   "APCOTEXIND",
+   "Apcotex Industri",
+   "5.9/13 · 3-month RS 22 (need above 70)"
+  ]
+ ],
+ "to_dt": [
   [
    "544434",
    "Neetu Yoshi",
-   "close 171 > 200 EMA 170.36"
-  ],
-  [
-   "FORCAS",
-   "Forcas Studio",
-   "close 180 > 200 EMA 173.3"
+   "close 170.25 < 200 EMA 170.36"
   ],
   [
    "ORIRAIL",
    "Oriental Rail Infrastructure Ltd",
-   "close 118.64 > 20 EMA 118.46"
+   "close 118.16 < 20 EMA 118.44"
+  ]
+ ],
+ "to_sp": [
+  [
+   "OCCLLTD",
+   "OCCL",
+   "close 145.5 > 200 EMA 144.19"
   ],
   [
-   "RAPIDFLEET",
-   "Rapid Fleet",
-   "close 210 > 200 EMA 199.25"
+   "SHUKRAPHAR",
+   "Shukra Pharma.",
+   "close 96.12 > 20 EMA 86.51"
   ],
   [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 527.35 > 20 EMA 521.54"
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 894.6 > 20 EMA 891.42"
+  ],
+  [
+   "TAMBOLIIN",
+   "Tamboli Industri",
+   "close 326.45 > 20 EMA 326.03"
+  ],
+  [
+   "VETO",
+   "Veto Switchgears",
+   "close 124.35 > 200 EMA 124.23"
   ]
  ],
  "removed": [],
@@ -95,22 +82,22 @@
   [
    "544735",
    "Novus Loyalty",
-   "close 210 vs 20 EMA 190.58 → SP"
+   "close 210.45 vs 20 EMA 190.62 → SP"
   ],
   [
    "544740",
    "TIPCO Engineering",
-   "close 455.15 vs 20 EMA 396.61 → SP"
+   "close 461.3 vs 20 EMA 397.2 → SP"
   ],
   [
    "544765",
    "Vegorama Punjabi",
-   "close 350 vs 20 EMA 319.28 → SP"
+   "close 350.05 vs 20 EMA 319.28 → SP"
   ],
   [
    "544844",
    "Poojaa Precision Engg. Ltd",
-   "close 1016 vs 20 EMA 977.97 → SP"
+   "close 1021.3 vs 20 EMA 978.47 → SP"
   ],
   [
    "544980",
@@ -120,22 +107,22 @@
   [
    "AEROPLANE",
    "A C J K Exports",
-   "close 259.96 vs 20 EMA 240.05 → SP"
+   "close 260.32 vs 20 EMA 240.08 → SP"
   ],
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 540 vs 20 EMA 475.25 → SP"
+   "close 542.35 (too new for any EMA)"
   ],
   [
    "BPLPHARMA",
    "Bharat Parenterals Ltd",
-   "close 2369.7 vs 20 EMA 2270.04 → SP"
+   "close 2456.8 vs 20 EMA 2259.55 → SP"
   ],
   [
    "DHABRIYA",
    "Dhabriya Poly.",
-   "close 496.05 vs 20 EMA 485.3 → SP"
+   "close 500.95 vs 20 EMA 484.17 → SP"
   ],
   [
    "DRAGARWQ",
@@ -145,42 +132,42 @@
   [
    "FRONTSP",
    "Frontier Springs",
-   "close 1520 vs 20 EMA 1453.42 → SP"
+   "close 1515.5 vs 20 EMA 1452.99 → SP"
   ],
   [
    "HALDYNGL",
    "Haldyn Glass",
-   "close 157.51 vs 20 EMA 149.1 → SP"
+   "close 162.33 vs 20 EMA 148.22 → SP"
   ],
   [
    "HEXAGON",
    "Hexagon Nutri.",
-   "close 62.44 vs 20 EMA 60.96 → SP"
+   "close 62.25 vs 20 EMA 60.94 → SP"
   ],
   [
    "JSIPL",
    "Jindal Supreme",
-   "close 163 vs 20 EMA 162.62 → SP"
+   "close 165.75 vs 20 EMA 162.58 → SP"
   ],
   [
    "KHAZANCHI",
    "Khazanchi Jewell",
-   "close 714.75 vs 20 EMA 712.76 → SP"
+   "close 712.65 vs 20 EMA 712.54 → SP"
   ],
   [
    "KPL",
    "Kwality Pharma",
-   "close 4209.9 vs 20 EMA 4053.58 → SP"
+   "close 4142.4 vs 20 EMA 4037.12 → SP"
   ],
   [
    "MARSONS",
    "Marsons",
-   "close 175 vs 20 EMA 156.91 → SP"
+   "close 175.46 vs 20 EMA 156.95 → SP"
   ],
   [
-   "RSL",
-   "Rajputana Stain.",
-   "close 160.83 vs 20 EMA 165.99 → DT"
+   "ORIRAIL",
+   "Oriental Rail Infrastructure Ltd",
+   "close 118.16 vs 20 EMA 118.44 → DT"
   ],
   [
    "SIMCA",
@@ -188,29 +175,24 @@
    "close 490 vs 20 EMA 487.4 → SP"
   ],
   [
+   "SMT",
+   "Sahajanand Medical Technologies Ltd",
+   "close 529.3 (too new for any EMA)"
+  ],
+  [
    "SONA",
    "Sonaselection India",
-   "close 139 vs 20 EMA 124.5 → SP"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 888 vs 20 EMA 891.09 → DT"
-  ],
-  [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 320 vs 20 EMA 325.46 → DT"
+   "close 139.75 vs 20 EMA 122.96 → SP"
   ],
   [
    "TEAMTECH",
    "Teamtech Formwork",
-   "close 185 vs 20 EMA 161.49 → SP"
+   "close 184.95 vs 20 EMA 161.49 → SP"
   ],
   [
    "TECHNOCRAF",
    "Technocraft Ven.",
-   "close 568.5 vs 20 EMA 517.58 → SP"
+   "close 567.8 vs 20 EMA 517.52 → SP"
   ],
   [
    "544551",
@@ -235,12 +217,12 @@
   [
    "544755",
    "Recode Studios",
-   "close 291.25 vs 20 EMA 335.6"
+   "close 290.3 vs 20 EMA 335.51"
   ],
   [
    "544773",
    "Merritronix",
-   "close 390.05 vs 20 EMA 394.89"
+   "close 388.5 vs 20 EMA 394.74"
   ],
   [
    "544774",
@@ -265,17 +247,17 @@
   [
    "ADISOFT",
    "Adisoft Technol.",
-   "close 255 vs 20 EMA 266.86"
+   "close 257.55 vs 20 EMA 267.1"
   ],
   [
    "ANAWIL",
    "Anawil Wire and Engineering Ltd",
-   "close 376.35 vs 20 EMA 392.03"
+   "close 375.2 vs 20 EMA 391.92"
   ],
   [
    "APSISAERO",
    "Apsis Aerocom Ltd",
-   "close 485 vs 20 EMA 498.38"
+   "close 486.1 vs 20 EMA 498.49"
   ],
   [
    "BRANDMAN",
@@ -285,17 +267,17 @@
   [
    "ESDS",
    "ESDS Software Solution Ltd",
-   "close 1081 vs 20 EMA 1147.11"
+   "close 1079.7 vs 20 EMA 1146.99"
   ],
   [
    "FEDDERSHOL",
    "Fedders Holding",
-   "close 54.1 vs 20 EMA 55.6"
+   "close 53.88 vs 20 EMA 55.75"
   ],
   [
    "KANOHAR",
    "Kanohar Elect.",
-   "close 1012.1 vs 20 EMA 1023.67"
+   "close 1017.9 vs 20 EMA 1024.89"
   ],
   [
    "MARUSHIKA",
@@ -305,69 +287,73 @@
   [
    "MKJEWELS",
    "M. K. Sons Fine",
-   "close 157 vs 20 EMA 161.98"
+   "close 160.5 vs 20 EMA 162.58"
   ],
   [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
-   "close 302.5 vs 20 EMA 312.2"
-  ],
-  [
-   "ORIRAIL",
-   "Oriental Rail Infrastructure Ltd",
-   "close 118.64 vs 20 EMA 118.46"
+   "close 303.65 vs 20 EMA 313.22"
   ],
   [
    "RAMBHAJO",
    "Advit Jewels",
-   "close 302.6 vs 20 EMA 318.91"
+   "close 309.8 vs 20 EMA 320.63"
+  ],
+  [
+   "RSL",
+   "Rajputana Stain.",
+   "close 161.29 vs 20 EMA 166.03"
   ],
   [
    "SHUKRAPHAR",
    "Shukra Pharma.",
-   "close 85.45 vs 20 EMA 85.5"
-  ],
-  [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 527.35 vs 20 EMA 521.54"
+   "close 96.12 vs 20 EMA 86.51"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 186.95 vs 20 EMA 193.39"
+   "close 186.48 (too new for any EMA)"
+  ],
+  [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 894.6 vs 20 EMA 891.42"
+  ],
+  [
+   "TAMBOLIIN",
+   "Tamboli Industri",
+   "close 326.45 vs 20 EMA 326.03"
   ],
   [
    "TRANSPEK",
    "Transpek Industry Ltd",
-   "close 1275 vs 20 EMA 1303.6"
+   "close 1276.7 vs 20 EMA 1306.61"
   ],
   [
    "UDAYJEW",
    "Uday Jewellery",
-   "close 199.03 vs 20 EMA 206.82"
+   "close 206.39 vs 20 EMA 207.64"
   ],
   [
    "XTRANET",
    "Xtranet Techno.",
-   "close 251.1 vs 20 EMA 261.13"
+   "close 256.5 vs 20 EMA 262.18"
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 0,
-  "52W High": 0,
-  "Daily Volume Scan": 0,
-  "Weekly Volume Scan": 0,
-  "Ready after 6 Months": 0,
+  "TTM Profit > 30%": 2,
+  "52W High": 4,
+  "Daily Volume Scan": 3,
+  "Weekly Volume Scan": 1,
+  "Ready after 6 Months": 1,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 0,
- "already_listed": 0,
+ "email_total": 7,
+ "already_listed": 4,
  "price_date": "07 Dec 2026",
  "monthly_pass": 0,
- "mode": "auto",
+ "mode": "daily",
  "monthly_done": false,
- "run_at": "07 Dec 2026, 03:34 PM IST",
- "charts_at": "08 Dec 2026, 05:29 AM IST"
+ "run_at": "08 Dec 2026, 09:00 AM IST"
 }

@@ -1,0 +1,147 @@
+{
+ "equity": {
+  "swing": [
+   [
+    "2026-12-08",
+    1063670.55
+   ]
+  ],
+  "positional": [
+   [
+    "2026-12-08",
+    1071413.63
+   ]
+  ],
+  "switch": [
+   [
+    "2026-12-08",
+    1071413.63
+   ]
+  ],
+  "growth_switch": [
+   [
+    "2026-12-08",
+    1027651.0
+   ]
+  ]
+ },
+ "strategies": {
+  "growth_switch": {
+   "years": {
+    "2026-27": {
+     "fy": "2026-27",
+     "from": "2026-11-05",
+     "to": "2026-12-08",
+     "final": false,
+     "start_equity": 1000000,
+     "end_equity": 1027651,
+     "return_pct": 2.77,
+     "booked_pnl": -21042,
+     "closed": 8,
+     "wins": 0,
+     "win_rate": 0.0,
+     "avg_win_pct": null,
+     "avg_loss_pct": -5.7,
+     "profit_factor": 0.0,
+     "best_pct": -3.37,
+     "worst_pct": -6.39,
+     "max_drawdown_pct": 0.0,
+     "open_at_end": 13,
+     "index_pct": 4.1,
+     "beat_index": false
+    }
+   },
+   "name": "Smart Switch · Growth list",
+   "list": "GROWTH",
+   "on": true
+  },
+  "positional": {
+   "years": {
+    "2026-27": {
+     "fy": "2026-27",
+     "from": "2026-11-05",
+     "to": "2026-12-08",
+     "final": false,
+     "start_equity": 1000000,
+     "end_equity": 1071414,
+     "return_pct": 7.14,
+     "booked_pnl": 13989,
+     "closed": 6,
+     "wins": 0,
+     "win_rate": 0.0,
+     "avg_win_pct": null,
+     "avg_loss_pct": -6.03,
+     "profit_factor": 0.0,
+     "best_pct": -3.9,
+     "worst_pct": -8.67,
+     "max_drawdown_pct": 0.0,
+     "open_at_end": 10,
+     "index_pct": 4.1,
+     "beat_index": true
+    }
+   },
+   "name": "Positional Trading",
+   "list": "SP",
+   "on": true
+  },
+  "swing": {
+   "years": {
+    "2026-27": {
+     "fy": "2026-27",
+     "from": "2026-11-05",
+     "to": "2026-12-08",
+     "final": false,
+     "start_equity": 1000000,
+     "end_equity": 1063671,
+     "return_pct": 6.37,
+     "booked_pnl": 2972,
+     "closed": 9,
+     "wins": 2,
+     "win_rate": 22.2,
+     "avg_win_pct": 9.9,
+     "avg_loss_pct": -5.66,
+     "profit_factor": 0.51,
+     "best_pct": 17.32,
+     "worst_pct": -8.67,
+     "max_drawdown_pct": 0.0,
+     "open_at_end": 9,
+     "index_pct": 4.1,
+     "beat_index": true
+    }
+   },
+   "name": "Swing Strategy",
+   "list": "SP",
+   "on": true
+  },
+  "switch": {
+   "years": {
+    "2026-27": {
+     "fy": "2026-27",
+     "from": "2026-11-05",
+     "to": "2026-12-08",
+     "final": false,
+     "start_equity": 1000000,
+     "end_equity": 1071414,
+     "return_pct": 7.14,
+     "booked_pnl": 13989,
+     "closed": 6,
+     "wins": 0,
+     "win_rate": 0.0,
+     "avg_win_pct": null,
+     "avg_loss_pct": -6.03,
+     "profit_factor": 0.0,
+     "best_pct": -3.9,
+     "worst_pct": -8.67,
+     "max_drawdown_pct": 0.0,
+     "open_at_end": 10,
+     "index_pct": 4.1,
+     "beat_index": true
+    }
+   },
+   "name": "Smart Switch",
+   "list": "SP",
+   "on": true
+  }
+ },
+ "as_of": "2026-12-08"
+}

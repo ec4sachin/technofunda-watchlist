@@ -1,20 +1,20 @@
 {
- "last": "2026-12-07",
+ "last": "2026-12-08",
  "status": {
   "bse": {
-   "days": 1,
+   "days": 2,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 1,
-   "rows": 160,
+   "days": 2,
+   "rows": 472,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 77,
-   "nse_only_codes": 206,
-   "new": 0
+   "nse_only_codes": 208,
+   "new": 1
   }
  },
  "items": {
@@ -874,6 +874,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/Ranjan_03122026184314_VIL.pdf",
     "ex": "NSE",
     "seen": "2026-12-05"
+   }
+  ],
+  "PANACHE": [
+   {
+    "d": "2026-12-07",
+    "t": "Panache Digilife Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Panache Digilife Limited Expands Telecom Footprint with Order from One of India s Largest Telecom Service Providers through its Subsidiary, Panache Newage Technology Pri…",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/PANACHE_07122026182453_PressRelease_PDL_071226_Signed.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-08"
    }
   ]
  }
