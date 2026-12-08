@@ -2001,6 +2001,36 @@ function reportCardHTML(){
       🟢 Ready = 20+ trades, profit factor 1.3+ and at least 80% of the backtest's, not behind the index. 🔴 Not working = losing and winning 15+ points less often than the backtest.
       Real orders stay OFF until you decide.</p></details>`;
 }
+// Financial-year record of every strategy (8 Dec 2026, src/fy_record.py): one table per year (April – March), kept for ever
+function fyRecordHTML(){
+  const S = (D.fyrec || {}).strategies || {}, ids = Object.keys(S); if (!ids.length) return "";
+  const fys = [...new Set(ids.flatMap(i => Object.keys(S[i].years || {})))].sort().reverse();
+  const p = v => v == null ? "—" : (v > 0 ? "+" : "") + (+v).toFixed(1) + "%";
+  const c = v => v == null ? "" : `style="color:var(--${v >= 0 ? "up" : "down"});font-weight:700"`;
+  const rs = v => v == null ? "—" : (v < 0 ? "−₹" : "₹") + Math.abs(v).toLocaleString("en-IN");
+  const tbl = fy => { const rows = ids.filter(i => (S[i].years || {})[fy]).map(i => { const y = S[i].years[fy];
+      return `<tr><td style="min-width:190px"><b>${esc(S[i].name)}</b>${S[i].on ? "" : ' <span class="mut">(off)</span>'}<br><span class="mut" style="white-space:nowrap">${esc(y.from)} → ${esc(y.to)}</span></td>
+        <td class="num ra" ${c(y.return_pct)}>${p(y.return_pct)}</td>
+        <td class="num ra">${p(y.index_pct)}${y.beat_index == null ? "" : y.beat_index ? " ✅" : " ❌"}</td>
+        <td class="num ra" ${c(y.booked_pnl)}>${rs(y.booked_pnl)}</td>
+        <td class="num ra">${y.closed}${y.open_at_end ? ` <span class="mut">+${y.open_at_end} open</span>` : ""}</td>
+        <td class="num ra">${y.win_rate == null ? "—" : y.win_rate + "%"}</td>
+        <td class="num ra">${p(y.avg_win_pct)} / ${p(y.avg_loss_pct)}</td>
+        <td class="num ra">${y.profit_factor == null ? "—" : (+y.profit_factor).toFixed(2)}</td>
+        <td class="num ra">${p(y.best_pct)} / ${p(y.worst_pct)}</td>
+        <td class="num ra">${y.max_drawdown_pct ? "−" + y.max_drawdown_pct + "%" : "—"}</td>
+        <td class="num ra">${rs(y.start_equity)} → ${rs(y.end_equity)}</td></tr>`; }).join("");
+    const fin = ids.some(i => ((S[i].years || {})[fy] || {}).final);
+    return `<h3 style="margin:14px 0 6px">FY ${esc(fy)} <small class="mut" style="font-weight:500">(1 Apr ${fy.slice(0, 4)} – 31 Mar ${+fy.slice(0, 4) + 1}) · ${fin ? "final – frozen" : "running – updated every day"}</small></h3>
+      <div class="tbl"><table><thead><tr><th>Strategy</th><th class="ra">Return</th><th class="ra">Smallcap 100</th><th class="ra">Profit booked</th><th class="ra">Closed trades</th>
+        <th class="ra">Win rate</th><th class="ra">Avg win / loss</th><th class="ra">Profit factor</th><th class="ra">Best / worst trade</th><th class="ra">Biggest fall</th><th class="ra">Capital start → end</th></tr></thead>
+        <tbody>${rows}</tbody></table></div>`; };
+  return `<details class="explain" style="margin-bottom:16px"><summary>📅 Year-by-year record (financial year) <small style="color:var(--muted);font-weight:500">· every strategy's paper result for each April–March year · tap to open</small></summary>
+    ${fys.map(tbl).join("")}
+    <p class="src">Return = change of the strategy's capital in the year (booked profit + open trades at their last price). Profit booked = money from sells in the year.
+      Closed trades / win rate / profit factor count trades that closed in the year. Biggest fall = largest drop of the capital from its high in the year.
+      A finished year is saved once and never changed again, so you can always compare years.</p></details>`;
+}
 // Does the Overall rank work? (2 Dec 2026, src/rank_check.py): each month the top 20 vs bottom 20 ranked SP stocks
 function rankCheckHTML(){
   const R = D.rankcheck || {}, ps = R.periods || []; if (!ps.length) return "";
@@ -2061,7 +2091,7 @@ function drawStrategies(){
   }).join("");
   const local = LOCAL_ST.length ? `<div class="st-note">📱 ${LOCAL_ST.length} strateg${LOCAL_ST.length > 1 ? "ies were" : "y was"} saved only on this device earlier
       (${LOCAL_ST.map(l => esc(l.name)).join(", ")}). <button class="btn" data-st-migrate>Save to GitHub</button> <button class="btn" data-st-forget>Forget</button></div>` : "";
-  document.getElementById("v-strategy").innerHTML = reportCardHTML() + rankCheckHTML() + `
+  document.getElementById("v-strategy").innerHTML = reportCardHTML() + fyRecordHTML() + rankCheckHTML() + `
     <div class="st-head"><div><h2 style="margin:0">Strategies<span class="cnt">${STRAT.length}</span></h2>
       <div class="meta">${on} ON · data of ${esc((D.run || {}).price_date || "—")}</div></div>
       ${f ? "" : `<button class="btn pri" data-st-new>+ Add strategy</button>`}</div>
@@ -2367,6 +2397,16 @@ def _business(sp, dt, snaps):
         return {}
 
 
+def _fy_record():
+    """Financial-year record of every strategy (src/fy_record.py)."""
+    try:
+        import storage
+        d = storage.load_json("fy_performance.json", {})
+        return {"as_of": d.get("as_of"), "strategies": d.get("strategies") or {}}
+    except Exception:
+        return {}
+
+
 def _report_card():
     try:
         import storage
@@ -2447,7 +2487,7 @@ def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=Non
         "rank": _overall_rank(),
         "action": _action(),
         "rankcheck": _rank_check(),
-        "reportcard": _report_card(),
+        "reportcard": _report_card(), "fyrec": _fy_record(),
         "biz": _business(sp, dt, snaps),
         "strat": _strategy_view(strategies, sp, dt),
         "charts": charts,  # None on the live site: the page loads charts/SYMBOL.json instead

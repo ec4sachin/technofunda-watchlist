@@ -1154,6 +1154,12 @@ def main():
                                      storage.load_json("universe_backtest.json", {}), idx_hist or market.cached(), today)["cards"]
     except Exception as e:
         report["warnings"].append(f"Report card failed: {e}")
+    # Financial-year record of every strategy (8 Dec 2026): kept for ever, a finished year is frozen
+    try:
+        import fy_record
+        fy_record.build(strat_cfg, book, idx_hist or market.cached(), today)
+    except Exception as e:
+        report["warnings"].append(f"Financial-year record failed: {e}")
     # Monthly paper-trading check (first run of each month): live result vs what the backtest expected
     if mode in ("auto", "daily") and str(state.get("last_strategy_check", ""))[:7] != today[:7]:
         try:
