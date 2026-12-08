@@ -14,7 +14,7 @@ def test_weekly():
     st = {"tf": "weekly"}
     strategy.set_tf(st); assert strategy.MIN_CANDLES == strategy.WEEKLY_MIN
     strategy.set_tf(None); assert strategy.MIN_CANDLES == 200
-    # rules (8 Dec 2026): 2-week base within 10%, buy 1% above the higher open/close, stop max 8%, 30% booked at +30%
+    # rules (8 Dec 2026): 3-week base within 10%, buy 1% above the higher open/close, stop max 8%, 30% booked at +30%
     import pandas as pd  # noqa
     n = 60
     t = [f"2025-{1 + i // 28:02d}-{1 + i % 28:02d}" for i in range(n)]
@@ -24,7 +24,7 @@ def test_weekly():
     strategy.set_tf({"type": "weekly"})
     p = strategy.weekly_setup(df, n - 1)
     strategy.set_tf(None)
-    assert p and p["resistance"] == 159 and p["trigger"] == round(159 * 1.01, 2) and p["base_low"] == 156, p
+    assert p and p["resistance"] == 159 and p["trigger"] == round(159 * 1.01, 2) and p["base_low"] == 155, p
     assert strategy.RULES["weekly"]["book"] == 0.30 and strategy.RULES["weekly"]["target"] == 0.30
 
 

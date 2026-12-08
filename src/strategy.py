@@ -97,7 +97,7 @@ RULES = {
     # 100% of what is left is sold when the price reaches 1.45× the weekly EMA 10 (any time, also before the target;
     # Sacheen 8 Dec 2026). Before the target otherwise only the stop loss.
     "weekly": {"target": 0.30, "book": 0.30, "trail": "ema10_low", "trail_below": 0.01, "time_stop": None,
-               "climax": ("e10", 1.45, 1.45), "climax_any": True},
+               "climax": None}   # climax 1.45× EMA 10 removed 8 Dec 2026 PM (study: it sold the big winners too early),
 }
 # Weekly Investment entry (8 Dec 2026): weekly EMA 10 > 20 > 40; base = the last 2 weekly candles, high-low range within 10%
 # of the price; buy-stop 1% above the higher of their opens / closes (candle bodies); no buy when the week opens more than
@@ -116,7 +116,7 @@ def near_e10(df, i, price):
     """Weekly Investment entry rule: the price is not more than 15% away from last finished week's EMA 10."""
     e = float(df.e10[i])
     return abs(price - e) <= W_EMA10_MAX * e
-W_BASE_CANDLES, W_BASE_RANGE, W_TRIGGER, W_GAP, W_MAX_RISK = 2, 0.10, 0.01, 0.03, 0.10
+W_BASE_CANDLES, W_BASE_RANGE, W_TRIGGER, W_GAP, W_MAX_RISK = 3, 0.10, 0.01, 0.03, 0.10   # 3-week base from 8 Dec 2026 PM (was 2)
 # test switches for the Weekly Investment study (8 Dec 2026) - live values keep today's rules
 W_TRIGGER_ON = "body"    # "body" = higher of opens / closes, "high" = highest high of the base
 W_MARKET = False         # True = no new buys while the Smallcap 100 is below its EMA 50
@@ -419,7 +419,7 @@ def weekly_setup(df, i, above=None, gap="list"):
     score = _scores(df, i, entry, stop, (hi - low) / price * 100)
     return {"score": score, "trigger": entry, "above_pct": round(W_TRIGGER * 100, 2), "max_gap": W_GAP, "max_open": round(body * (1 + W_GAP), 2),
             "stop": round(stop, 2), "base_low": round(low, 2), "resistance": round(body, 2), "r42": None, "room": None,
-            "range_pct": round((hi - low) / price * 100, 1), "body_pct": None, "tight_by": "weekly 2-candle base",
+            "range_pct": round((hi - low) / price * 100, 1), "body_pct": None, "tight_by": f"weekly {n}-candle base",
             "base_from": df.index[i - n + 1], "base_to": df.index[i]}
 
 
@@ -821,7 +821,7 @@ def try_entry(st, sym, name, df, j, mode="paper", money=None, mood=None):
         return None, []
     if st.get("type") == "weekly":   # 1% below the base low, at most 10% below the buy price
         stop = round(max(plan["base_low"] * (1 - STOP_BELOW_BASE), entry * (1 - W_MAX_RISK)), 2)
-        why = "Stop loss (1% below the 2-week base low)" if stop > entry * (1 - W_MAX_RISK) + 0.005 else "Stop loss (10% below the buy price)"
+        why = "Stop loss (1% below the 3-week base low)" if stop > entry * (1 - W_MAX_RISK) + 0.005 else "Stop loss (10% below the buy price)"
     else:
         stop = round(stop_of(plan["base_low"], entry), 2)
         why = stop_reason(stop, plan["base_low"])
