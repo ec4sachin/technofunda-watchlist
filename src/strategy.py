@@ -780,7 +780,7 @@ def try_entry(st, sym, name, df, j, mode="paper", money=None, mood=None):
     qty = math.floor(money / entry)
     if qty < 1:
         return None, []
-    if st.get("type") == "weekly":   # 1% below the base low, at most 8% below the buy price
+    if st.get("type") == "weekly":   # 1% below the base low, at most 10% below the buy price
         stop = round(max(plan["base_low"] * (1 - STOP_BELOW_BASE), entry * (1 - W_MAX_RISK)), 2)
         why = "Stop loss (1% below the 2-week base low)" if stop > entry * (1 - W_MAX_RISK) + 0.005 else "Stop loss (10% below the buy price)"
     else:
