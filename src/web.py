@@ -2033,21 +2033,39 @@ function fyRecordHTML(){
 }
 // Does the Overall rank work? (2 Dec 2026, src/rank_check.py): each month the top 20 vs bottom 20 ranked SP stocks
 function rankCheckHTML(){
+  // month-by-month history (8 Dec 2026): every month is kept for ever – newest first, tap a month for its 20 + 20 stocks
   const R = D.rankcheck || {}, ps = R.periods || []; if (!ps.length) return "";
-  const f = v => v == null ? "—" : (v > 0 ? "+" : "") + v.toFixed(1) + "%";
+  const f = v => v == null ? "—" : (v > 0 ? "+" : "") + (+v).toFixed(1) + "%";
   const col = v => v == null ? "" : `style="color:var(--${v >= 0 ? "up" : "down"});font-weight:700"`;
   const S = R.summary || {};
-  const rows = ps.slice().reverse().map(p => { const r = p.result || {}, win = r.top != null && r.bottom != null && r.top > r.bottom;
-    return `<tr><td>${esc(p.start.slice(0, 7))}${p.end ? "" : " <small>(running)</small>"}</td><td ${col(r.top)}>${f(r.top)}</td><td ${col(r.bottom)}>${f(r.bottom)}</td>
-      <td ${col(r.all)}>${f(r.all)}</td><td ${col(r.index)}>${f(r.index)}</td><td>${p.end ? (win ? "✅" : "⚠") : "…"}</td></tr>`; }).join("");
+  const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const mname = d => MON[+d.slice(5, 7) - 1] + " " + d.slice(0, 4);
+  const lead = r => r.top != null && r.bottom != null ? r.top - r.bottom : null;
+  const comp = (list, k) => { let v = 1, n = 0; list.forEach(p => { const x = (p.result || {})[k]; if (x != null) { v *= 1 + x / 100; n++; } }); return n ? (v - 1) * 100 : null; };
+  const mem = (l, t) => `<div style="flex:1;min-width:260px"><b>${t}</b><div style="font:500 12px var(--f-mono);margin-top:4px">${(l || []).map(([n, rk, r, gone]) =>
+      `<div style="display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-bottom:1px solid var(--line)"><span>#${rk ?? "—"} ${esc(n)}${gone ? ` <small class="mut" title="left the lists on ${esc(gone)} – counted at its last price">(left)</small>` : ""}</span><span ${col(r)}>${f(r)}</span></div>`).join("")}</div></div>`;
+  const rows = ps.slice().reverse().map(p => { const r = p.result || {}, L = lead(r), win = L != null && L > 0;
+    return `<tr class="rcm" data-m="${esc(p.start)}" style="cursor:pointer" title="Tap to see the 20 + 20 stocks"><td><b>${mname(p.start)}</b>${p.end ? "" : " <small>(running)</small>"}<br><span class="mut" style="font-size:11px;white-space:nowrap">${esc(p.start)} → ${esc(p.end || p.last || "")}</span></td>
+      <td ${col(r.top)}>${f(r.top)}</td><td ${col(r.bottom)}>${f(r.bottom)}</td><td ${col(L)}>${f(L)}</td>
+      <td ${col(r.all)}>${f(r.all)}</td><td ${col(r.index)}>${f(r.index)}</td><td>${p.end ? (win ? "✅" : "⚠") : "…"}</td></tr>
+      <tr class="rcd" data-m="${esc(p.start)}" hidden><td colspan="7"><div style="display:flex;gap:16px;flex-wrap:wrap;padding:6px 0">${mem(p.topm, "Top 20 ranked")}${mem(p.botm, "Bottom 20 ranked")}</div></td></tr>`; }).join("");
+  // totals: since the start and per financial year (April – March), finished months only
+  const done = ps.filter(p => p.end);
+  const fyOf = d => { const y = +d.slice(0, 4), m = +d.slice(5, 7), s0 = m >= 4 ? y : y - 1; return s0 + "-" + String(s0 + 1).slice(2); };
+  const fys = [...new Set(done.map(p => fyOf(p.start)))].sort().reverse();
+  const tot = (label, list) => { const t = comp(list, "top"), b = comp(list, "bottom"), w = list.filter(p => (lead(p.result || {}) ?? 0) > 0).length;
+    return `<tr style="border-top:1px solid var(--line)"><td><b>${label}</b><br><span class="mut" style="font-size:11px">${list.length} month${list.length === 1 ? "" : "s"} · top won ${w}</span></td>
+      <td ${col(t)}>${f(t)}</td><td ${col(b)}>${f(b)}</td><td ${col(t != null && b != null ? t - b : null)}>${f(t != null && b != null ? t - b : null)}</td>
+      <td ${col(comp(list, "all"))}>${f(comp(list, "all"))}</td><td ${col(comp(list, "index"))}>${f(comp(list, "index"))}</td><td>${list.length ? (w * 2 > list.length ? "✅" : "⚠") : ""}</td></tr>`; };
+  const totals = done.length ? fys.map(y => tot("FY " + y, done.filter(p => fyOf(p.start) === y))).join("") + tot("Since start", done) : "";
   const open = ps[ps.length - 1];
   return `<div class="st-head"><div><h2 style="margin:0">Does the Overall rank work?</h2>
-      <div class="meta">On the 1st of each month: top 20 vs bottom 20 ranked SP stocks, equal money each, vs all SP and the Smallcap 100</div></div></div>
+      <div class="meta">On the 1st of each month: top 20 vs bottom 20 ranked SP stocks, equal money each, vs all SP and the Smallcap 100 · every month is kept · tap a month to see its stocks</div></div></div>
     <div class="aform" style="display:block;overflow-x:auto"><table class="rc" style="width:100%;border-collapse:collapse;font:500 13px var(--f-mono)">
-      <tr style="text-align:left;color:var(--muted)"><th>Month</th><th>Top 20</th><th>Bottom 20</th><th>All SP</th><th>Smallcap 100</th><th>Top won?</th></tr>${rows}</table>
-      <p class="src" style="margin:8px 0 0">${S.months ? `So far the top 20 beat the bottom 20 in <b>${S.top_beat_bottom} of ${S.months}</b> months · total: top 20 ${f((S.total || {}).top)}, bottom 20 ${f((S.total || {}).bottom)}, Smallcap 100 ${f((S.total || {}).index)}.`
-        : `First result on the 1st of next month. This month's top 20 (from ${esc(open.start)}): ${esc((open.top || []).slice(0, 8).join(", "))}…`}
-        A stock that leaves the lists counts at its last price. The rank works if the top 20 keeps winning month after month.</p></div>`;
+      <tr style="text-align:left;color:var(--muted)"><th>Month</th><th>Top 20</th><th>Bottom 20</th><th>Top − Bottom</th><th>All SP</th><th>Smallcap 100</th><th>Top won?</th></tr>${rows}${totals}</table>
+      <p class="src" style="margin:8px 0 0">${S.months ? `So far the top 20 beat the bottom 20 in <b>${S.top_beat_bottom} of ${S.months}</b> months.`
+        : `First finished month on the 1st of next month. This month's top 20 (from ${esc(open.start)}): ${esc((open.top || []).slice(0, 8).join(", "))}…`}
+        Totals add the months up (compounded). A stock that leaves the lists counts at its last price. The rank works if the top 20 keeps winning month after month.</p></div>`;
 }
 function drawStrategies(){
   const on = STRAT.filter(t => t.on).length;
@@ -2091,6 +2109,8 @@ function drawStrategies(){
   }).join("");
   const local = LOCAL_ST.length ? `<div class="st-note">📱 ${LOCAL_ST.length} strateg${LOCAL_ST.length > 1 ? "ies were" : "y was"} saved only on this device earlier
       (${LOCAL_ST.map(l => esc(l.name)).join(", ")}). <button class="btn" data-st-migrate>Save to GitHub</button> <button class="btn" data-st-forget>Forget</button></div>` : "";
+  setTimeout(() => document.querySelectorAll("#v-strategy tr.rcm").forEach(tr => tr.onclick = () => {
+    const d = document.querySelector(`#v-strategy tr.rcd[data-m="${tr.dataset.m}"]`); if (d) d.hidden = !d.hidden; }), 0);
   document.getElementById("v-strategy").innerHTML = reportCardHTML() + fyRecordHTML() + rankCheckHTML() + `
     <div class="st-head"><div><h2 style="margin:0">Strategies<span class="cnt">${STRAT.length}</span></h2>
       <div class="meta">${on} ON · data of ${esc((D.run || {}).price_date || "—")}</div></div>
@@ -2421,8 +2441,11 @@ def _rank_check():
     try:
         import storage
         d = storage.load_json("rank_check.json", {})
-        ps = [{"start": p["start"], "end": p.get("end"), "result": p.get("result") or {},
-               "top": [m["name"] for m in p["groups"]["top"]][:20]} for p in d.get("periods") or []]
+        r_ = lambda m: round((m["last"] / m["p0"] - 1) * 100, 1) if m.get("p0") and m.get("last") else None
+        g_ = lambda p, k: [[m["name"], m.get("rank"), r_(m), m.get("gone") or ""] for m in p["groups"][k]][:20]
+        ps = [{"start": p["start"], "end": p.get("end"), "last": p.get("idx_lastd") or "", "result": p.get("result") or {},
+               "top": [m["name"] for m in p["groups"]["top"]][:20], "topm": g_(p, "top"), "botm": g_(p, "bottom")}
+              for p in d.get("periods") or []]
         return {"periods": ps, "summary": d.get("summary") or {}}
     except Exception:
         return {}
