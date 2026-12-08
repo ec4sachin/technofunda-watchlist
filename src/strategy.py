@@ -93,9 +93,11 @@ RULES = {
     "positional": {"target": 0.30, "trail": "ema50_2close", "time_stop": None, "climax": ("e50", 1.48, 1.40), "ema50_after_gain": None,
                    "ema50_before_target": False, "ema50_closes": 2},
     # Weekly Investment (Sacheen, 8 Dec 2026), on finished WEEKLY candles: 30% booked at +30%; the rest is sold when the
-    # price goes 1% below the low of a week that closed below the weekly EMA 10 (a standing order); no climax
-    # exit (removed by Sacheen 8 Dec 2026). Before the target only the stop loss.
-    "weekly": {"target": 0.30, "book": 0.30, "trail": "ema10_low", "trail_below": 0.01, "time_stop": None, "climax": None},
+    # price goes 1% below the low of a week that closed below the weekly EMA 10 (a standing order); climax:
+    # 100% of what is left is sold when the price reaches 1.45× the weekly EMA 10 (any time, also before the target;
+    # Sacheen 8 Dec 2026). Before the target otherwise only the stop loss.
+    "weekly": {"target": 0.30, "book": 0.30, "trail": "ema10_low", "trail_below": 0.01, "time_stop": None,
+               "climax": ("e10", 1.45, 1.45), "climax_any": True},
 }
 # Weekly Investment entry (8 Dec 2026): weekly EMA 10 > 20 > 40; base = the last 2 weekly candles, high-low range within 10%
 # of the price; buy-stop 1% above the higher of their opens / closes (candle bodies); no buy when the week opens more than
@@ -552,7 +554,7 @@ def manage(t, df, j, mood=None):
         return done + ([s] if s else [])
     # climax exit for the rest: price far above its EMA (level from the day before = a waiting sell order)
     cx = rules.get("climax")
-    if cx and t["booked"] and t["remaining"] and j > 0:
+    if cx and (t["booked"] or rules.get("climax_any")) and t["remaining"] and j > 0:
         ema_name, strong, weak = cx
         m = mood.on(df.index[j - 1]) if mood else None
         mult = strong if (m and m[0]) else weak
