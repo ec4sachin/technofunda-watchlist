@@ -58,6 +58,14 @@ def _watch_charts(today):
         r = res.get(tk)
         if r and len(r) > 3 and r[3]:
             charts[s], names[s] = r[3], rows[s].get("name") or s
+    # second try on BSE for the stocks NSE did not give
+    bo = {s: f"{rows[s]['bse']}.BO" for s in rows if s not in charts and rows[s].get("bse")}
+    if bo:
+        res = prices.close_and_ema(list(bo.values()), 200)
+        for s, tk in bo.items():
+            r = res.get(tk)
+            if r and len(r) > 3 and r[3]:
+                charts[s], names[s] = r[3], rows[s].get("name") or s
     return charts, names, rows
 
 
@@ -98,9 +106,11 @@ def run():
                                                                  rank=st.get("rank"))["return_pct"] for y in range(now.year - 9, now.year + 1)},
                           "all_trades": len(closed),
                           "avg_trade_pct": round(sum(t["pnl_pct"] for t in closed) / len(closed), 2) if closed else None,
+                          "profit_factor": round(sum(t["pnl"] for t in closed if t["pnl"] > 0) / max(1e-9, -sum(t["pnl"] for t in closed if t["pnl"] < 0)), 2) if closed else None,
+                          "win_all": round(sum(1 for t in closed if t["pnl"] > 0) / len(closed) * 100, 1) if closed else None,
                           "stop_share": round(sum(1 for t in closed if any("Stop" in x["reason"] for x in t["exits"])) / len(closed) * 100, 1) if closed else None}
             out["variants"][name] = res
-            print(name, {k: res[k]["last2y"]["return_pct"] for k in sets}, f"({time.time() - t0:.0f}s)")
+            print(name, {k: (res[k]["last2y"]["return_pct"], res[k]["avg_trade_pct"], res[k]["profit_factor"]) for k in sets}, f"({time.time() - t0:.0f}s)")
         finally:
             g.update(keep)
             strategy.RULES["weekly"] = rules0
