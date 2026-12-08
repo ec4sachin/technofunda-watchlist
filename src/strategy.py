@@ -116,7 +116,12 @@ def near_e10(df, i, price):
     """Weekly Investment entry rule: the price is not more than 15% away from last finished week's EMA 10."""
     e = float(df.e10[i])
     return abs(price - e) <= W_EMA10_MAX * e
-W_BASE_CANDLES, W_BASE_RANGE, W_TRIGGER, W_GAP, W_MAX_RISK = 2, 0.10, 0.01, 0.03, 0.10   # max stop 10% (8% until 8 Dec 2026 PM)
+W_BASE_CANDLES, W_BASE_RANGE, W_TRIGGER, W_GAP, W_MAX_RISK = 2, 0.10, 0.01, 0.03, 0.10
+# test switches for the Weekly Investment study (8 Dec 2026) - live values keep today's rules
+W_TRIGGER_ON = "body"    # "body" = higher of opens / closes, "high" = highest high of the base
+W_MARKET = False         # True = no new buys while the Smallcap 100 is below its EMA 50
+W_SKIP_WIDE = False      # True = no buy when 1% below the base low is more than W_MAX_RISK away (instead of a tighter stop)
+W_STACK = "10>20>40"     # weekly EMA order needed: "10>20>40", "10>20", "10>20>40>e50" (also above the EMA 50)   # max stop 10% (8% until 8 Dec 2026 PM)
 COST_PER_SIDE = 0.002      # brokerage + taxes + slippage, about 0.2% on each buy and each sell
 # When several stocks give a buy signal on the same day and there is not enough free money for all,
 # which one is taken first:
@@ -394,7 +399,9 @@ def weekly_setup(df, i, above=None, gap="list"):
     n = W_BASE_CANDLES
     if i < MIN_CANDLES or i - n + 1 < 0:
         return None
-    if not (df.e10[i] > df.e20[i] > df.e40[i]):                                   # weekly EMA 10 > 20 > 40
+    if not (df.e10[i] > df.e20[i] and (W_STACK == "10>20" or df.e20[i] > df.e40[i])):   # weekly EMA 10 > 20 > 40
+        return None
+    if W_STACK == "10>20>40>e50" and not df.e40[i] > df.e50[i]:
         return None
     if not df.real[i - n + 1:i + 2 if i + 1 < len(df) else i + 1].all():
         return None
@@ -402,11 +409,13 @@ def weekly_setup(df, i, above=None, gap="list"):
     hi, low = float(df.h[i - n + 1:i + 1].max()), float(df.l[i - n + 1:i + 1].min())
     if hi - low > W_BASE_RANGE * price:                                           # 2-week range within 10%
         return None
-    body = float(max(df.o[i - n + 1:i + 1].max(), df.c[i - n + 1:i + 1].max()))   # higher of opens / closes
+    body = float(max(df.o[i - n + 1:i + 1].max(), df.c[i - n + 1:i + 1].max())) if W_TRIGGER_ON == "body" else hi   # higher of opens / closes
     entry = round(body * (1 + W_TRIGGER), 2)
     if not near_e10(df, i, entry):                                                # more than 15% from last week's EMA 10
         return None
     stop = max(low * (1 - STOP_BELOW_BASE), entry * (1 - W_MAX_RISK))
+    if W_SKIP_WIDE and low * (1 - STOP_BELOW_BASE) < entry * (1 - W_MAX_RISK):
+        return None
     score = _scores(df, i, entry, stop, (hi - low) / price * 100)
     return {"score": score, "trigger": entry, "above_pct": round(W_TRIGGER * 100, 2), "max_gap": W_GAP, "max_open": round(body * (1 + W_GAP), 2),
             "stop": round(stop, 2), "base_low": round(low, 2), "resistance": round(body, 2), "r42": None, "room": None,
@@ -597,17 +606,23 @@ def manage(t, df, j, mood=None):
                 if s:
                     done.append(s)
         return done
-    # Swing: trailing EMA 10 for the rest
-    if t["booked"]:
+    # Swing: trailing EMA 10 for the rest (study variant trail_always: also before the target)
+    if t["booked"] or rules.get("trail_always"):
         if t.get("signal_low") is not None and t.get("signal_date") != day and l < t["signal_low"]:
             s = _sell(t, day, t["remaining"], min(o, t["signal_low"]),
                       "Trailing weekly EMA 10 exit (1% below the low of the week that closed below it)" if rules.get("trail_below") else "Trailing EMA 10 exit")
             if s:
                 done.append(s)
             return done
-        if c < e10:
+        te = float(getattr(df, rules.get("trail_ema", "e10"))[j])
+        if rules.get("trail_close") and c < te:    # study variant: sell at the close below the EMA
+            s = _sell(t, day, t["remaining"], c, f"Close below weekly EMA {rules.get('trail_ema', 'e10')[1:]}")
+            if s:
+                done.append(s)
+            return done
+        if c < te:
             t["signal_low"], t["signal_date"] = round(l * (1 - rules.get("trail_below", 0)), 2), day
-        elif c > e10:
+        elif c > te:
             t["signal_low"], t["signal_date"] = None, None
     return done
 
@@ -793,6 +808,10 @@ def try_entry(st, sym, name, df, j, mode="paper", money=None, mood=None):
     entry = fill_price(plan, df, j)  # buy-stop, the open on a gap up, or the 3% level when it came back
     if EMA50_MAX is not None and entry >= df.e50[j - 1] * (1 + EMA50_MAX):   # gap open 15%+ above EMA 50: no buy
         return None, []
+    if st.get("type") == "weekly" and W_MARKET and mood is not None:
+        m = mood.on(df.index[j - 1])
+        if m is not None and not m[0]:
+            return None, []
     if st.get("type") == "weekly" and not near_e10(df, j - 1, entry):   # at the buy: more than 15% from last week's EMA 10
         return None, []
     money = float(money if money is not None else st.get("capital", DEF_CAPITAL) * st.get("pct", DEF_PCT) / 100)
