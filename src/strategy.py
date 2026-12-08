@@ -35,8 +35,9 @@ import pandas as pd
 import storage
 
 TYPES = {"swing": "Swing Strategy rules", "positional": "Positional Trading rules",
-         "switch": "Smart Switch (Smallcap 100 decides the exits)", "none": "Rules not added yet"}
-TRADING_TYPES = ("swing", "positional", "switch")
+         "switch": "Smart Switch (Smallcap 100 decides the exits)",
+         "weekly": "Weekly Investment rules (weekly candles)", "none": "Rules not added yet"}
+TRADING_TYPES = ("swing", "positional", "switch", "weekly")
 LISTS = ("SP", "DT", "BOTH", "GROWTH")   # GROWTH = your own stock list in data/universe/
 DEFAULT = [{"id": "swing", "name": "Swing Strategy", "type": "swing", "list": "SP", "capital": 1000000, "pct": 13, "rank": "low_risk",
             "on": False, "note": "EMA stack + tight 5-candle base breakout", "added": ""},
@@ -91,7 +92,15 @@ RULES = {
     # (tested 6 Nov 2026: original rule had the best results, so OFF). ema50_closes = closes below EMA 50 after booking
     "positional": {"target": 0.30, "trail": "ema50_2close", "time_stop": None, "climax": ("e50", 1.48, 1.40), "ema50_after_gain": None,
                    "ema50_before_target": False, "ema50_closes": 2},
+    # Weekly Investment (Sacheen, 8 Dec 2026), on finished WEEKLY candles: 30% booked at +30%; the rest is sold when the
+    # price goes 1% below the low of a week that closed below the weekly EMA 10 (a standing order); climax as Positional,
+    # 1.48 / 1.40 × the weekly EMA 10 (= about the daily EMA 50 that Positional uses). Before the target only the stop loss.
+    "weekly": {"target": 0.30, "book": 0.30, "trail": "ema10_low", "trail_below": 0.01, "time_stop": None, "climax": ("e10", 1.48, 1.40)},
 }
+# Weekly Investment entry (8 Dec 2026): weekly EMA 10 > 20 > 40; base = the last 2 weekly candles, high-low range within 10%
+# of the price; buy-stop 1% above the higher of their opens / closes (candle bodies); no buy when the week opens more than
+# 3% above that level; stop 1% below the base low, at most 8% below the buy price.
+W_BASE_CANDLES, W_BASE_RANGE, W_TRIGGER, W_GAP, W_MAX_RISK = 2, 0.10, 0.01, 0.03, 0.08
 COST_PER_SIDE = 0.002      # brokerage + taxes + slippage, about 0.2% on each buy and each sell
 # When several stocks give a buy signal on the same day and there is not enough free money for all,
 # which one is taken first:
@@ -207,11 +216,11 @@ def apply_request(data, req, today=""):
 # EMAs 10/20/50/200 and the 5-candle base are weekly; the EMA 50 exit needs 2 weekly closes below the weekly EMA 50.
 # Weekly charts are short (a 4-year EMA 200 needs 200 weeks), so 60 weeks (~1.2 years) of history are enough here.
 MIN_CANDLES = 200          # candles of history needed before a setup (daily: EMA 200)
-WEEKLY_MIN = 60            # ... for weekly strategies
+WEEKLY_MIN = 40            # ... for weekly strategies (weekly EMA 40)
 
 
 def is_weekly(st):
-    return (st or {}).get("tf") == "weekly"
+    return (st or {}).get("tf") == "weekly" or (st or {}).get("type") == "weekly"
 
 
 def to_weekly(hist, today=""):
@@ -278,7 +287,7 @@ class Candles:
         self.v = np.asarray([np.nan if x is None else x for x in v], dtype=float) if v is not None else np.full(len(idx), np.nan)
         self.real = np.asarray(real, dtype=bool) if real is not None else np.ones(len(idx), dtype=bool)
         cs = pd.Series(self.c)
-        for p in (10, 20, 50, 200):
+        for p in (10, 20, 40, 50, 200):
             setattr(self, f"e{p}", cs.ewm(span=p, adjust=True).mean().to_numpy())
 
     def __len__(self):
@@ -362,6 +371,36 @@ def swing_setup(df, i, above=None, gap="list"):
             "room": round(room, 1) if r42 > entry else None, "range_pct": round((res - low) / price * 100, 1),
             "body_pct": round((body_hi - body_lo) / price * 100, 1), "tight_by": "wicks" if tight_hl else "bodies",
             "base_from": df.index[i - n + 1], "base_to": df.index[i]}
+
+
+def weekly_setup(df, i, above=None, gap="list"):
+    """Weekly Investment setup on weekly candles up to row i (the last base week)."""
+    n = W_BASE_CANDLES
+    if i < MIN_CANDLES or i - n + 1 < 0:
+        return None
+    if not (df.e10[i] > df.e20[i] > df.e40[i]):                                   # weekly EMA 10 > 20 > 40
+        return None
+    if not df.real[i - n + 1:i + 2 if i + 1 < len(df) else i + 1].all():
+        return None
+    price = float(df.c[i])
+    hi, low = float(df.h[i - n + 1:i + 1].max()), float(df.l[i - n + 1:i + 1].min())
+    if hi - low > W_BASE_RANGE * price:                                           # 2-week range within 10%
+        return None
+    body = float(max(df.o[i - n + 1:i + 1].max(), df.c[i - n + 1:i + 1].max()))   # higher of opens / closes
+    entry = round(body * (1 + W_TRIGGER), 2)
+    stop = max(low * (1 - STOP_BELOW_BASE), entry * (1 - W_MAX_RISK))
+    score = _scores(df, i, entry, stop, (hi - low) / price * 100)
+    return {"score": score, "trigger": entry, "above_pct": round(W_TRIGGER * 100, 2), "max_gap": W_GAP, "max_open": round(body * (1 + W_GAP), 2),
+            "stop": round(stop, 2), "base_low": round(low, 2), "resistance": round(body, 2), "r42": None, "room": None,
+            "range_pct": round((hi - low) / price * 100, 1), "body_pct": None, "tight_by": "weekly 2-candle base",
+            "base_from": df.index[i - n + 1], "base_to": df.index[i]}
+
+
+def setup_of(st, df, i):
+    """The strategy's setup on candle i (Weekly Investment has its own rules)."""
+    if (st or {}).get("type") == "weekly":
+        return weekly_setup(df, i)
+    return swing_setup(df, i, above=trigger_of(st), gap=gap_of(st))
 
 
 def _scores(df, i, entry, stop, range_pct):
@@ -481,7 +520,8 @@ def manage(t, df, j, mood=None):
     day = df.index[j]
     o, h, l, c, e10 = float(df.o[j]), float(df.h[j]), float(df.l[j]), float(df.c[j]), float(df.e10[j])
     rules = RULES.get(t.get("type", "swing"), RULES["swing"])
-    tgt_txt = f"Target +{rules['target'] * 100:g}% (50% booked)"
+    book_f = rules.get("book", BOOK_FRACTION)
+    tgt_txt = f"Target +{rules['target'] * 100:g}% ({book_f * 100:g}% booked)"
     done = []
     t["days"] = t.get("days", 0) + 1
     t["peak"] = round(max(float(t.get("peak") or 0), h), 2)   # highest price since the buy
@@ -493,7 +533,7 @@ def manage(t, df, j, mood=None):
     booked_today = False
     if not t["booked"] and h >= t["target"]:
         booked_today = True
-        half = int(t["qty"] * BOOK_FRACTION) or t["qty"]
+        half = int(t["qty"] * book_f) or t["qty"]
         s = _sell(t, day, half, max(o, t["target"]), "Old high target (50% booked 1% under the old high)" if t.get("oh_target") else tgt_txt)
         t["booked"] = True
         t["oh_booked"] = bool(t.get("oh_target") and t.get("old_high"))
@@ -542,12 +582,13 @@ def manage(t, df, j, mood=None):
     # Swing: trailing EMA 10 for the rest
     if t["booked"]:
         if t.get("signal_low") is not None and t.get("signal_date") != day and l < t["signal_low"]:
-            s = _sell(t, day, t["remaining"], min(o, t["signal_low"]), "Trailing EMA 10 exit")
+            s = _sell(t, day, t["remaining"], min(o, t["signal_low"]),
+                      "Trailing weekly EMA 10 exit (1% below the low of the week that closed below it)" if rules.get("trail_below") else "Trailing EMA 10 exit")
             if s:
                 done.append(s)
             return done
         if c < e10:
-            t["signal_low"], t["signal_date"] = round(l, 2), day
+            t["signal_low"], t["signal_date"] = round(l * (1 - rules.get("trail_below", 0)), 2), day
         elif c > e10:
             t["signal_low"], t["signal_date"] = None, None
     return done
@@ -723,7 +764,7 @@ def backtest_with(overrides, *args, **kw):
 
 def try_entry(st, sym, name, df, j, mode="paper", money=None, mood=None):
     """Entry on candle j if the setup on the candle before is triggered. Returns (trade, sells on the same day) or (None, [])."""
-    plan = swing_setup(df, j - 1, above=trigger_of(st), gap=gap_of(st))
+    plan = setup_of(st, df, j - 1)
     if plan and not liquid(st, df, j - 1):
         return None, []
     if not plan or df.h[j] < plan["trigger"]:
@@ -739,8 +780,12 @@ def try_entry(st, sym, name, df, j, mode="paper", money=None, mood=None):
     qty = math.floor(money / entry)
     if qty < 1:
         return None, []
-    stop = round(stop_of(plan["base_low"], entry), 2)
-    why = stop_reason(stop, plan["base_low"])
+    if st.get("type") == "weekly":   # 1% below the base low, at most 8% below the buy price
+        stop = round(max(plan["base_low"] * (1 - STOP_BELOW_BASE), entry * (1 - W_MAX_RISK)), 2)
+        why = "Stop loss (1% below the 2-week base low)" if stop > entry * (1 - W_MAX_RISK) + 0.005 else "Stop loss (8% below the buy price)"
+    else:
+        stop = round(stop_of(plan["base_low"], entry), 2)
+        why = stop_reason(stop, plan["base_low"])
     t = {"id": f"{sid}-{sym}-{df.index[j]}", "strategy": sid, "strategy_name": st.get("name", sid),
          "symbol": sym, "name": name, "entry_date": df.index[j], "entry": round(entry, 2),
          "type": ttype, "regime": regime, "switch": st.get("type") == "switch",
@@ -878,7 +923,7 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
                 base = mine.get(sym)
                 if base is not None and not add_ok(base, df, j, day):
                     continue   # already held, and no Add 1 possible
-                plan = swing_setup(df, j - 1, above=trigger_of(st), gap=gap_of(st))
+                plan = setup_of(st, df, j - 1)
                 if plan and df.h[j] >= plan["trigger"] and liquid(st, df, j - 1):
                     if gap_too_big(plan, df, j):
                         events.setdefault("gap_skips", []).append({"symbol": sym, "name": names.get(sym, sym), "date": day, "strategy": sid,
@@ -934,7 +979,7 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
             base = mine.get(sym)
             if df is None or sym in adds or (base is not None and not add_ok(base, df, len(df), None)):
                 continue
-            plan = swing_setup(df, len(df) - 1, above=trigger_of(st), gap=gap_of(st))
+            plan = setup_of(st, df, len(df) - 1)
             if plan and liquid(st, df, len(df) - 1) and (base is None or plan["trigger"] > base["entry"]):
                 cap = capital_of(st, book)
                 money = (float(base.get("money") or base["entry"] * base["qty"]) * ADD_FRACTION) if base else cap["equity"] * cap["pct"] / 100

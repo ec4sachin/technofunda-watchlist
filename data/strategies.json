@@ -57,13 +57,13 @@
   {
    "id": "weekly",
    "name": "Weekly Investment",
-   "type": "positional",
+   "type": "weekly",
    "tf": "weekly",
    "list": "SP",
    "capital": 1000000,
-   "pct": 12,
+   "pct": 10,
    "on": true,
-   "note": "Positional Trading rules on weekly candles · buy-stop / stop / +30% target work through the week · EMA 50 exit on 2 weekly closes",
+   "note": "Weekly candles · EMA 10>20>40 · 2-week base within 10% · buy 1% above the higher open/close · stop 1% under base low (max 8%) · 30% at +30% · rest on 1% below the low of a week closing under EMA 10",
    "added": "2026-12-08",
    "rank": "low_risk",
    "on_since": "2026-12-08"
