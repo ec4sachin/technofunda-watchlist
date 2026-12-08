@@ -1,50 +1,8 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [
-  [
-   "514280",
-   "Sanrhea Tech.",
-   "close 147 < 200 EMA 148.31"
-  ],
-  [
-   "JSIPL",
-   "Jindal Supreme",
-   "close 161.2 < 20 EMA 162.58"
-  ],
-  [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 711.4 < 20 EMA 712.43"
-  ]
- ],
- "to_sp": [
-  [
-   "ARROWGREEN",
-   "Arrow Greentech",
-   "close 699.5 > 200 EMA 670.52"
-  ],
-  [
-   "DEEDEV",
-   "DEE Development",
-   "close 530.9 > 200 EMA 523.83"
-  ],
-  [
-   "MPIMANIPAL",
-   "Manipal Payment and Identity Solutions Ltd",
-   "close 315.05 > 20 EMA 312.51"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 898.8 > 20 EMA 891.24"
-  ],
-  [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 333.2 > 20 EMA 326.6"
-  ]
- ],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -98,11 +56,6 @@
    "close 2388.1 vs 20 EMA 2281.11 → SP"
   ],
   [
-   "DHABRIYA",
-   "Dhabriya Poly.",
-   "close 497.25 vs 20 EMA 486.45 → SP"
-  ],
-  [
    "DRAGARWQ",
    "Dr Agarwal's Eye",
    "close 5834 vs 20 EMA 5574.91 → SP"
@@ -123,16 +76,6 @@
    "close 61.93 vs 20 EMA 61.04 → SP"
   ],
   [
-   "JSIPL",
-   "Jindal Supreme",
-   "close 161.2 vs 20 EMA 162.58 → DT"
-  ],
-  [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 711.4 vs 20 EMA 712.43 → DT"
-  ],
-  [
    "KPL",
    "Kwality Pharma",
    "close 4181.9 vs 20 EMA 4065.38 → SP"
@@ -141,6 +84,11 @@
    "MARSONS",
    "Marsons",
    "close 174.64 vs 20 EMA 158.64 → SP"
+  ],
+  [
+   "MPIMANIPAL",
+   "Manipal Payment and Identity Solutions Ltd",
+   "close 315.05 vs 20 EMA 312.51 → SP"
   ],
   [
    "SHUKRAPHAR",
@@ -161,6 +109,16 @@
    "SONA",
    "Sonaselection India",
    "close 140.11 vs 20 EMA 125.82 → SP"
+  ],
+  [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 898.8 vs 20 EMA 891.24 → SP"
+  ],
+  [
+   "TAMBOLIIN",
+   "Tamboli Industri",
+   "close 333.2 vs 20 EMA 326.6 → SP"
   ],
   [
    "TEAMTECH",
@@ -258,9 +216,19 @@
    "close 54.06 vs 20 EMA 55.37"
   ],
   [
+   "JSIPL",
+   "Jindal Supreme",
+   "close 161.2 vs 20 EMA 162.58"
+  ],
+  [
    "KANOHAR",
    "Kanohar Elect.",
    "close 1019.3 vs 20 EMA 1023.11"
+  ],
+  [
+   "KHAZANCHI",
+   "Khazanchi Jewell",
+   "close 711.4 vs 20 EMA 712.43"
   ],
   [
    "MARUSHIKA",
@@ -271,11 +239,6 @@
    "MKJEWELS",
    "M. K. Sons Fine",
    "close 156.33 vs 20 EMA 161.43"
-  ],
-  [
-   "MPIMANIPAL",
-   "Manipal Payment and Identity Solutions Ltd",
-   "close 315.05 vs 20 EMA 312.51"
   ],
   [
    "ORIRAIL",
@@ -296,16 +259,6 @@
    "SWASTIKAIN",
    "Swastika Infra",
    "close 190.08 (too new for any EMA)"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 898.8 vs 20 EMA 891.24"
-  ],
-  [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 333.2 vs 20 EMA 326.6"
   ],
   [
    "TRANSPEK",
@@ -338,5 +291,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "08 Dec 2026, 03:59 PM IST"
+ "run_at": "08 Dec 2026, 04:24 PM IST"
 }
