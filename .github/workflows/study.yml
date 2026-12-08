@@ -1,7 +1,11 @@
 name: Strategy study (one-off backtests)
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      set:
+        description: "single = one change at a time, combos = best changes together"
+        default: "single"
 
 permissions:
   contents: write
@@ -23,12 +27,12 @@ jobs:
       - name: Install
         run: pip install -r requirements.txt
       - name: Weekly Investment study
-        run: python src/weekly_study.py
+        run: python src/weekly_study.py ${{ github.event.inputs.set || 'single' }}
       - name: Save the result
         run: |
           git config user.name "watchlist-robot"
           git config user.email "robot@users.noreply.github.com"
-          git add data/weekly_study.json
+          git add data/weekly_study*.json
           git diff --cached --quiet && exit 0
           git commit -m "Weekly Investment study $(TZ=Asia/Kolkata date +'%d %b %Y')"
           git stash --include-untracked -q || true   # price caches downloaded by the study are not saved

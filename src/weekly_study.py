@@ -43,6 +43,18 @@ VARIANTS = {   # name: (module settings, RULES["weekly"] changes, short explanat
     "climax160": ({}, {"climax": ("e10", 1.60, 1.60)}, "Climax at 1.60× EMA 10 (now 1.45×)"),
     "climax135": ({}, {"climax": ("e10", 1.35, 1.35)}, "Climax at 1.35× EMA 10"),
 }
+COMBOS = {   # second round (8 Dec 2026): the best single changes together
+    "current": VARIANTS["current"],
+    "c_off_e20": ({}, {"climax": None, "trail_ema": "e20"}, "No climax + trail on EMA 20"),
+    "c160_e20": ({}, {"climax": ("e10", 1.60, 1.60), "trail_ema": "e20"}, "Climax 1.60× + trail on EMA 20"),
+    "c_off_base3": ({"W_BASE_CANDLES": 3}, {"climax": None}, "No climax + 3-week base"),
+    "c_off_e20_base3": ({"W_BASE_CANDLES": 3}, {"climax": None, "trail_ema": "e20"}, "No climax + EMA 20 trail + 3-week base"),
+    "c_off_e20_base8": ({"W_BASE_RANGE": 0.08}, {"climax": None, "trail_ema": "e20"}, "No climax + EMA 20 trail + base within 8%"),
+    "c_off_e20_mkt": ({"W_MARKET": True}, {"climax": None, "trail_ema": "e20"}, "No climax + EMA 20 trail + Smallcap 100 filter"),
+    "c_off_t50": ({}, {"climax": None, "target": 0.50}, "No climax + book 30% at +50%"),
+    "c_off_e20_t50": ({}, {"climax": None, "trail_ema": "e20", "target": 0.50}, "No climax + EMA 20 trail + book at +50%"),
+    "c_off_e20_book0": ({}, {"climax": None, "trail_ema": "e20", "book": 0.0, "target": 9.99}, "No climax + EMA 20 trail + no booking"),
+}
 KEYS = ("return_pct", "trades", "win_rate", "max_drawdown_pct", "skipped")
 
 
@@ -90,7 +102,9 @@ def run():
     cap, pct = float(st.get("capital", 1e6)), float(st.get("pct", 10))
     rules0 = copy.deepcopy(strategy.RULES["weekly"])
     out = {"as_of": today, "stocks": {k: len(v) for k, v in weekly.items()}, "variants": {}}
-    for name, (glob_over, rule_over, why) in VARIANTS.items():
+    which = COMBOS if (len(sys.argv) > 1 and sys.argv[1] == "combos") else VARIANTS
+    out["set"] = "combos" if which is COMBOS else "single"
+    for name, (glob_over, rule_over, why) in which.items():
         g = vars(strategy)
         keep = {k: g[k] for k in glob_over}
         g.update(glob_over)
@@ -115,7 +129,7 @@ def run():
             g.update(keep)
             strategy.RULES["weekly"] = rules0
     strategy.set_tf(None)
-    storage.save_json("weekly_study.json", out)
+    storage.save_json("weekly_study_combos.json" if which is COMBOS else "weekly_study.json", out)
 
 
 if __name__ == "__main__":
