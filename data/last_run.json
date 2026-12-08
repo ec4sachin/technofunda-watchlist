@@ -1,8 +1,40 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [],
- "to_sp": [],
+ "to_dt": [
+  [
+   "ANTELOPUS",
+   "Antelopus Selan",
+   "close 834.45 < 200 EMA 834.74"
+  ],
+  [
+   "OCCLLTD",
+   "OCCL",
+   "close 140.34 < 200 EMA 144.15"
+  ],
+  [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 881.2 < 20 EMA 890.44"
+  ],
+  [
+   "TAMBOLIIN",
+   "Tamboli Industri",
+   "close 324.7 < 20 EMA 325.91"
+  ],
+  [
+   "VETO",
+   "Veto Switchgears",
+   "close 122.76 < 200 EMA 124.22"
+  ]
+ ],
+ "to_sp": [
+  [
+   "XPROINDIA",
+   "XPRO India Ltd",
+   "close 1154.7 > 200 EMA 1148.89"
+  ]
+ ],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -58,17 +90,17 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 542.35 vs 20 EMA 475.48 → SP"
+   "close 542.35 vs 20 EMA 475.59 → SP"
   ],
   [
    "BPLPHARMA",
    "Bharat Parenterals Ltd",
-   "close 2456.8 vs 20 EMA 2259.55 → SP"
+   "close 2367.6 vs 20 EMA 2269.84 → SP"
   ],
   [
    "DHABRIYA",
    "Dhabriya Poly.",
-   "close 500.95 vs 20 EMA 484.17 → SP"
+   "close 496.1 vs 20 EMA 485.31 → SP"
   ],
   [
    "DRAGARWQ",
@@ -83,7 +115,7 @@
   [
    "HALDYNGL",
    "Haldyn Glass",
-   "close 162.33 vs 20 EMA 148.22 → SP"
+   "close 158.64 vs 20 EMA 149.21 → SP"
   ],
   [
    "HEXAGON",
@@ -93,17 +125,17 @@
   [
    "JSIPL",
    "Jindal Supreme",
-   "close 165.75 vs 20 EMA 162.58 → SP"
+   "close 164.1 vs 20 EMA 162.73 → SP"
   ],
   [
    "KHAZANCHI",
    "Khazanchi Jewell",
-   "close 712.65 vs 20 EMA 712.54 → SP"
+   "close 712.65 vs 20 EMA 712.55 → SP"
   ],
   [
    "KPL",
    "Kwality Pharma",
-   "close 4142.4 vs 20 EMA 4037.12 → SP"
+   "close 4204.9 vs 20 EMA 4053.11 → SP"
   ],
   [
    "MARSONS",
@@ -123,22 +155,22 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 529.3 vs 20 EMA 521.73 → SP"
+   "close 529.3 vs 20 EMA 522.41 → SP"
   ],
   [
    "SONA",
    "Sonaselection India",
-   "close 139.75 vs 20 EMA 122.96 → SP"
+   "close 136.93 vs 20 EMA 124.3 → SP"
   ],
   [
    "TAALTECH",
    "TAAL Tech Ltd",
-   "close 894.6 vs 20 EMA 891.42 → SP"
+   "close 881.2 vs 20 EMA 890.44 → DT"
   ],
   [
    "TAMBOLIIN",
    "Tamboli Industri",
-   "close 326.45 vs 20 EMA 326.03 → SP"
+   "close 324.7 vs 20 EMA 325.91 → DT"
   ],
   [
    "TEAMTECH",
@@ -228,12 +260,12 @@
   [
    "FEDDERSHOL",
    "Fedders Holding",
-   "close 53.88 vs 20 EMA 55.75"
+   "close 53.15 vs 20 EMA 55.51"
   ],
   [
    "KANOHAR",
    "Kanohar Elect.",
-   "close 1017.9 vs 20 EMA 1024.89"
+   "close 1010.5 vs 20 EMA 1023.51"
   ],
   [
    "MARUSHIKA",
@@ -243,22 +275,22 @@
   [
    "MKJEWELS",
    "M. K. Sons Fine",
-   "close 160.5 vs 20 EMA 162.58"
+   "close 157.47 vs 20 EMA 162.03"
   ],
   [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
-   "close 303.65 vs 20 EMA 313.22"
+   "close 302.9 vs 20 EMA 312.24"
   ],
   [
    "ORIRAIL",
    "Oriental Rail Infrastructure Ltd",
-   "close 118.16 vs 20 EMA 118.44"
+   "close 117.76 vs 20 EMA 118.37"
   ],
   [
    "RAMBHAJO",
    "Advit Jewels",
-   "close 309.8 vs 20 EMA 320.63"
+   "close 300.1 vs 20 EMA 318.67"
   ],
   [
    "RSL",
@@ -268,22 +300,22 @@
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 188.94 vs 20 EMA 194.07"
+   "close 186.48 vs 20 EMA 193.25"
   ],
   [
    "TRANSPEK",
    "Transpek Industry Ltd",
-   "close 1276.7 vs 20 EMA 1306.61"
+   "close 1269.4 vs 20 EMA 1303.07"
   ],
   [
    "UDAYJEW",
    "Uday Jewellery",
-   "close 206.39 vs 20 EMA 207.64"
+   "close 199.38 vs 20 EMA 206.85"
   ],
   [
    "XTRANET",
    "Xtranet Techno.",
-   "close 256.5 vs 20 EMA 262.18"
+   "close 249.15 vs 20 EMA 260.94"
   ]
  ],
  "per_alert": {
@@ -301,5 +333,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "08 Dec 2026, 09:53 AM IST"
+ "run_at": "08 Dec 2026, 02:38 PM IST"
 }
