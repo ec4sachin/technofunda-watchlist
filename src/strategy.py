@@ -407,7 +407,7 @@ def weekly_setup(df, i, above=None, gap="list"):
         return None
     price = float(df.c[i])
     hi, low = float(df.h[i - n + 1:i + 1].max()), float(df.l[i - n + 1:i + 1].min())
-    if hi - low > W_BASE_RANGE * price:                                           # 2-week range within 10%
+    if hi - low > W_BASE_RANGE * price:                                           # 3-week range within 10%
         return None
     body = float(max(df.o[i - n + 1:i + 1].max(), df.c[i - n + 1:i + 1].max())) if W_TRIGGER_ON == "body" else hi   # higher of opens / closes
     entry = round(body * (1 + W_TRIGGER), 2)
