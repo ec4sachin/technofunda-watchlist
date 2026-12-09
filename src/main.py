@@ -238,6 +238,21 @@ def price_step(sp, dt, mr, settings, report, history, today, charts, mr_charts, 
         report["warnings"].append(f"Yahoo price download failed: {e}")
     res_by = {sym: px.get(t) for sym, t in tick.items()}
 
+    # NSE ticker not on Yahoo but the stock has a BSE code (9 Dec 2026, e.g. Dr Agarwal's Eye: BSE only) -> Yahoo BSE
+    bo = {}
+    for sym, res in res_by.items():
+        row = sp.get(sym) or dt.get(sym) or mr.get(sym)
+        if not res and row.get("bse") and not tick[sym].endswith(".BO"):
+            bo[sym] = f"{row['bse']}.BO"
+    if bo:
+        try:
+            pb = prices.close_and_ema(list(bo.values()), period)
+            for sym, t in bo.items():
+                if pb.get(t):
+                    res_by[sym] = pb[t]
+        except Exception as e:
+            report["warnings"].append(f"Yahoo BSE price download failed: {e}")
+
     # Not on Yahoo (common for BSE / SME stocks) -> use Screener.in's own price chart
     for sym, res in res_by.items():
         if res:
