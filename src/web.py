@@ -640,11 +640,25 @@ function guideHTML(G, f, OB){
     <div class="gl${M && M.pct && mBase != null ? (mid(M.pct) > mBase + 0.05 ? " inc" : mid(M.pct) < mBase - 0.05 ? " dec" : "") : ""}"><span class="gk">${esc(mk)} margin${fy(M)}</span><span>${marginLine}</span></div>
     ${obRow()}
     ${G.note ? `<div class="how">${hl(G.note)}</div>` : ""}${gRule()}</div>`;
-  function obRow(){     // unexecuted order book as % of last full year's revenue (13 Nov 2026); green = 1 year of sales or more
-    if (!OB || !OB.cr) return `<div class="gl"><span class="gk">Order book</span><span class="mut">Not disclosed${ly && ly.sales ? ` · ${ly.fy} revenue ${crTxt(ly.sales)}` : ""}</span></div>`;
-    const v = mid(OB.cr), pc = ly && ly.sales > 0 ? v / ly.sales * 100 : null;
-    return `<div class="gl${pc != null && pc >= 100 ? " inc" : ""}"><span class="gk">Order book${OB.asof ? ` <small>${esc(OB.asof)}</small>` : ""}</span><span>
-      <b>${rng(OB.cr, v => "₹" + Math.round(v).toLocaleString("en-IN"))} cr</b>${pc != null ? ` = <b>${Math.round(pc)}%</b> of ${ly.fy} revenue ${crTxt(ly.sales)} (${(pc / 100).toFixed(1)}× a year of sales)` : ""}${OB.text ? ` <span class="mut">· ${esc(OB.text)}</span>` : ""}</span></div>`;
+  function obRow(){     // UNEXECUTED order book (orders won but not yet billed as revenue; 9 Dec 2026):
+    //   company's last stated unexecuted order book (OB.cr, as of OB.asof)
+    //   + new orders announced after that date (OB.new: [{date, cr, text}], added by the daily catalyst task)
+    //   − revenue of the quarters reported after that date (= orders executed)  = estimated unexecuted order book today
+    if (!OB || !OB.cr) return `<div class="gl"><span class="gk">Unexecuted order book</span><span class="mut">Not disclosed${ly && ly.sales ? ` · ${ly.fy} revenue ${crTxt(ly.sales)}` : ""}</span></div>`;
+    const MON = {Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
+    const key = s => { const m = /([A-Z][a-z]{2})[a-z]* (\d{4})/.exec(s || ""); return m && MON[m[1]] ? +m[2] * 12 + MON[m[1]] : null; };
+    const k0 = key(OB.asof), base = mid(OB.cr);
+    const nw = (OB.new || []).filter(o => o && o.cr && (k0 == null || key(new Date(o.date + "T00:00:00").toLocaleString("en-US", {month: "short", year: "numeric"})) >= k0));
+    const added = nw.reduce((a, o) => a + (+o.cr || 0), 0);
+    const q = f && f.quarters; let done = 0, qs = [];
+    if (q && q.t && q.sales && k0 != null) q.t.forEach((t, i) => { const k = key(t); if (k != null && k > k0 && q.sales[i] != null) { done += q.sales[i]; qs.push(t); } });
+    const now = Math.max(0, base + added - done);
+    const ttm = q && q.sales ? q.sales.slice(-4).reduce((a, v) => a + (v || 0), 0) : null;
+    const pc = ly && ly.sales > 0 ? now / ly.sales * 100 : null;
+    const months = ttm > 0 ? now / (ttm / 12) : null;
+    const steps = (added || done) ? `<div class="how" style="margin-top:4px">${crTxt(base)} unexecuted as of ${esc(OB.asof || "—")} (company)${added ? ` + <b>${crTxt(added)}</b> new orders since (${nw.length}: ${nw.map(o => `${esc(o.date)} ${crTxt(o.cr)}${o.text ? " " + esc(o.text) : ""}`).join("; ")})` : ""}${done ? ` − <b>${crTxt(done)}</b> executed (revenue of ${qs.join(", ")})` : ""} = <b>${crTxt(now)}</b> estimated today</div>` : "";
+    return `<div class="gl${pc != null && pc >= 100 ? " inc" : ""}"><span class="gk">Unexecuted order book${(added || done) ? " <small>estimated today</small>" : OB.asof ? ` <small>${esc(OB.asof)}</small>` : ""}</span><span>
+      <b>${added || done ? crTxt(now) : rng(OB.cr, v => "₹" + Math.round(v).toLocaleString("en-IN")) + " cr"}</b>${pc != null ? ` = <b>${Math.round(pc)}%</b> of ${ly.fy} revenue ${crTxt(ly.sales)} (${(pc / 100).toFixed(1)}× a year of sales)` : ""}${months != null ? ` · about <b>${Math.round(months)} months</b> of revenue ahead` : ""}${OB.text ? ` <span class="mut">· ${esc(OB.text)}</span>` : ""}</span></div>${steps}`;
   }
   function gRule(){      // same rule as the robot (13 Nov 2026; 20% from 21 Nov 2026): revenue guidance below 20% a year -> removed at the monthly review
     if (!R) return "";
