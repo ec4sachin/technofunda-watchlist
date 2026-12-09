@@ -8,13 +8,13 @@
   },
   "nse": {
    "days": 1,
-   "rows": 250,
+   "rows": 349,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 78,
    "nse_only_codes": 209,
-   "new": 0
+   "new": 1
   }
  },
  "items": {
@@ -910,6 +910,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/DANISH_08122026112247_Order_Intimation_to_Exchange.pdf",
     "ex": "NSE",
     "seen": "2026-12-08"
+   }
+  ],
+  "NPST": [
+   {
+    "d": "2026-12-09",
+    "t": "Network People Services Technologies Limited has informed the Exchange regarding ' Intimation of receipt of Purchase Order of approximately &#8377;109.26 Crore pursuant to Regulation 30 read with Schedule III, Part A, Para C of the SEBI (Listing Obligations and Disclosure Requir…",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/NPST_09122026170721_SE_intimation_for_RRB_order_signed.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-09"
    }
   ]
  }

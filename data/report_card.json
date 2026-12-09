@@ -150,17 +150,17 @@
     "profit_factor": 0.51,
     "max_drawdown_pct": 0.7,
     "open": 9,
-    "index_pct": 4.3
+    "index_pct": 5.1
    },
    "backtest": {
-    "win_rate": 42.5,
-    "profit_factor": 1.76,
-    "avg_return_pct": 2.2,
-    "trades": 228,
+    "win_rate": 42.7,
+    "profit_factor": 1.78,
+    "avg_return_pct": 2.24,
+    "trades": 227,
     "per_year": 26.4,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 18.8,
+   "unusual_pct": 18.4,
    "verdict": "early",
    "why": "Too early – 9 of 20 closed trades needed for a fair verdict"
   },
@@ -181,17 +181,17 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 0.8,
     "open": 10,
-    "index_pct": 4.3
+    "index_pct": 5.1
    },
    "backtest": {
-    "win_rate": 24.7,
-    "profit_factor": 2.07,
-    "avg_return_pct": 4.47,
-    "trades": 166,
+    "win_rate": 24.8,
+    "profit_factor": 2.09,
+    "avg_return_pct": 4.53,
+    "trades": 165,
     "per_year": 48.7,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 13.7,
+   "unusual_pct": 13.6,
    "verdict": "early",
    "why": "Too early – 7 of 20 closed trades needed for a fair verdict"
   },
@@ -212,17 +212,17 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 0.8,
     "open": 10,
-    "index_pct": 4.3
+    "index_pct": 5.1
    },
    "backtest": {
-    "win_rate": 35.3,
-    "profit_factor": 2.14,
-    "avg_return_pct": 4.06,
-    "trades": 201,
+    "win_rate": 35.5,
+    "profit_factor": 2.16,
+    "avg_return_pct": 4.11,
+    "trades": 200,
     "per_year": 24.8,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 4.7,
+   "unusual_pct": 4.6,
    "verdict": "early",
    "why": "Too early – 7 of 20 closed trades needed for a fair verdict"
   },
@@ -243,7 +243,7 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 2.6,
     "open": 13,
-    "index_pct": 4.3
+    "index_pct": 5.1
    },
    "backtest": {
     "win_rate": 33.3,
@@ -274,7 +274,7 @@
     "profit_factor": null,
     "max_drawdown_pct": 0.0,
     "open": 0,
-    "index_pct": 0.0
+    "index_pct": 0.8
    },
    "backtest": {
     "win_rate": 25.3,
