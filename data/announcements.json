@@ -1,19 +1,19 @@
 {
- "last": "2026-12-08",
+ "last": "2026-12-09",
  "status": {
   "bse": {
-   "days": 1,
+   "days": 2,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 1,
-   "rows": 0,
-   "last_error": "HTTP 403"
+   "days": 2,
+   "rows": 518,
+   "last_error": ""
   },
   "matched": {
-   "bse_codes": 77,
-   "nse_only_codes": 208,
+   "bse_codes": 78,
+   "nse_only_codes": 209,
    "new": 0
   }
  },
