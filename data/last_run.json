@@ -1,70 +1,14 @@
 {
- "added": [],
+ "added": [
+  [
+   "AGARWALEYE",
+   "Dr. Agarwal's Health Care",
+   "marks 9.8/13 · 3-month RS 79 (vs 3695 BSE stocks) · Asked by Sacheen"
+  ]
+ ],
  "rejected": [],
- "to_dt": [
-  [
-   "513472",
-   "Simplex Castings",
-   "close 113.45 < 200 EMA 113.83"
-  ],
-  [
-   "539522",
-   "Grovy India",
-   "close 53 < 200 EMA 53.72"
-  ],
-  [
-   "544091",
-   "Qualitek Labs Ltd",
-   "close 466.55 < 200 EMA 468.97"
-  ],
-  [
-   "HEXAGON",
-   "Hexagon Nutri.",
-   "close 60.9 < 20 EMA 61.03"
-  ],
-  [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 709 < 20 EMA 712.09"
-  ],
-  [
-   "PREMIERPOL",
-   "Premier Polyfilm",
-   "close 73.89 < 200 EMA 75.51"
-  ],
-  [
-   "VMARCIND",
-   "V-Marc India",
-   "close 250.25 < 200 EMA 254.56"
-  ]
- ],
- "to_sp": [
-  [
-   "544406",
-   "Unified Data",
-   "close 414.6 > 200 EMA 405.41"
-  ],
-  [
-   "ACETEC",
-   "Acetech E-Commerce",
-   "close 146 > 20 EMA 137.13"
-  ],
-  [
-   "DEEDEV",
-   "DEE Development",
-   "close 547.75 > 200 EMA 524.07"
-  ],
-  [
-   "INFOBEAN",
-   "InfoBeans Technologies Ltd",
-   "close 164.06 > 200 EMA 158.33"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 910.95 > 20 EMA 893.12"
-  ]
- ],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -103,6 +47,11 @@
    "close 1175 vs 20 EMA 1008.35 → SP"
   ],
   [
+   "ACETEC",
+   "Acetech E-Commerce",
+   "close 146 vs 20 EMA 137.13 → SP"
+  ],
+  [
    "AEROPLANE",
    "A C J K Exports",
    "close 272.25 vs 20 EMA 245.13 → SP"
@@ -123,11 +72,6 @@
    "close 498.35 vs 20 EMA 487.58 → SP"
   ],
   [
-   "DRAGARWQ",
-   "Dr Agarwal's Eye",
-   "close 5834 vs 20 EMA 5574.91 → SP"
-  ],
-  [
    "FRONTSP",
    "Frontier Springs",
    "close 1497.8 vs 20 EMA 1461.9 → SP"
@@ -138,19 +82,9 @@
    "close 158.65 vs 20 EMA 151.2 → SP"
   ],
   [
-   "HEXAGON",
-   "Hexagon Nutri.",
-   "close 60.9 vs 20 EMA 61.03 → DT"
-  ],
-  [
    "JSIPL",
    "Jindal Supreme",
    "close 162.75 vs 20 EMA 162.6 → SP"
-  ],
-  [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 709 vs 20 EMA 712.09 → DT"
   ],
   [
    "KPL",
@@ -181,6 +115,11 @@
    "SONA",
    "Sonaselection India",
    "close 142.31 vs 20 EMA 127.4 → SP"
+  ],
+  [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 910.95 vs 20 EMA 893.12 → SP"
   ],
   [
    "TEAMTECH",
@@ -243,11 +182,6 @@
    "close 94.47 vs 20 EMA 95.05"
   ],
   [
-   "ACETEC",
-   "Acetech E-Commerce",
-   "close 146 vs 20 EMA 137.13"
-  ],
-  [
    "ADISOFT",
    "Adisoft Technol.",
    "close 257.95 vs 20 EMA 264.87"
@@ -273,9 +207,19 @@
    "close 53.82 vs 20 EMA 55.22"
   ],
   [
+   "HEXAGON",
+   "Hexagon Nutri.",
+   "close 60.9 vs 20 EMA 61.03"
+  ],
+  [
    "KANOHAR",
    "Kanohar Elect.",
    "close 1011.8 vs 20 EMA 1022.03"
+  ],
+  [
+   "KHAZANCHI",
+   "Khazanchi Jewell",
+   "close 709 vs 20 EMA 712.09"
   ],
   [
    "MARUSHIKA",
@@ -313,11 +257,6 @@
    "close 187.08 vs 20 EMA 192.46"
   ],
   [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 910.95 vs 20 EMA 893.12"
-  ],
-  [
    "TAMBOLIIN",
    "Tamboli Industri",
    "close 325.4 vs 20 EMA 326.49"
@@ -353,5 +292,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "09 Dec 2026, 04:23 PM IST"
+ "run_at": "09 Dec 2026, 04:46 PM IST"
 }
