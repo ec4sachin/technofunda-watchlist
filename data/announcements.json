@@ -1,20 +1,20 @@
 {
- "last": "2026-12-09",
+ "last": "2026-12-10",
  "status": {
   "bse": {
-   "days": 1,
+   "days": 2,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 1,
-   "rows": 349,
+   "days": 2,
+   "rows": 489,
    "last_error": ""
   },
   "matched": {
-   "bse_codes": 78,
-   "nse_only_codes": 209,
-   "new": 1
+   "bse_codes": 79,
+   "nse_only_codes": 229,
+   "new": 6
   }
  },
  "items": {
@@ -465,6 +465,22 @@
    }
   ],
   "AONESTEELS": [
+   {
+    "d": "2026-12-09",
+    "t": "A-One Steels India Limited has informed the Exchange about Acquisition of Equity Shares in Roofsol Rays Private Limited for Captive Solar Power Consumption.",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/AONESTEELS_09122026193054_SE_Intimation__Roofsol__1_.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-10"
+   },
+   {
+    "d": "2026-12-09",
+    "t": "A-One Steels India Limited has informed the Exchange about Acquisition of additional equity stake in Vanya Steels Private Limited, Subsidiary Company.",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/AONESTEELS_09122026190745_SE_Intimation_Acquisition__1_.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-10"
+   },
    {
     "d": "2026-11-21",
     "t": "A-One Steels India Limited has informed the Exchange about the NCLT order approving the Scheme of Amalgamation",
@@ -920,6 +936,44 @@
     "url": "https://nsearchives.nseindia.in/corporate/NPST_09122026170721_SE_intimation_for_RRB_order_signed.pdf",
     "ex": "NSE",
     "seen": "2026-12-09"
+   },
+   {
+    "d": "2026-12-09",
+    "t": "Significant increase in volume has been observed in Network People Services Technologies Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarde…",
+    "k": "Order",
+    "url": "-",
+    "ex": "NSE",
+    "seen": "2026-12-10"
+   }
+  ],
+  "AGARWALEYE": [
+   {
+    "d": "2026-12-09",
+    "t": "Material Update Receipt of Assessment Order for FY 2022-23 from the State Tax Officer, Nungambakkam Assessment Circle, Chennai",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/DRAGARWALS_09122026191834_C061_Settlement_Demand_Notice_sd.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-10"
+   }
+  ],
+  "INFOBEAN": [
+   {
+    "d": "2026-12-09",
+    "t": "Significant increase in volume has been observed in InfoBeans Techno. Ltd.. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to the…",
+    "k": "Order",
+    "url": "-",
+    "ex": "NSE",
+    "seen": "2026-12-10"
+   }
+  ],
+  "SHUKRAMED": [
+   {
+    "d": "2026-12-09",
+    "t": "Shukra Medtech Limited has informed the Exchange regarding a press release dated December 09, 2026, titled \"Execution of Joint Venture Agreement with EOFlow Co. Ltd, Republic of Korea\".",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/SHUKRA_09122026113103_Shukra_MedTech_EOFlow_JV_Reg30_and_Media_Release.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-10"
    }
   ]
  }
