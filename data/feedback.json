@@ -1,0 +1,847 @@
+{
+ "strategies": {
+  "swing": {
+   "last_review": "2026-12-12",
+   "last": {
+    "date": "2026-12-12",
+    "name": "Swing Strategy",
+    "live": {
+     "closed": 13,
+     "losses": 7,
+     "count": {
+      "quick_stop": 1,
+      "weak_market": 1,
+      "late_entry": 1,
+      "gap_buy": 0,
+      "gave_back": 1,
+      "sold_early": 0,
+      "wide_stop": 1
+     },
+     "market": {
+      "up": {
+       "trades": 12,
+       "win": 41.7,
+       "avg": 0.64,
+       "pf": 1.2
+      },
+      "down": {
+       "trades": 1,
+       "win": 100.0,
+       "avg": 23.74,
+       "pf": 9.99
+      }
+     }
+    },
+    "backtest2y": {
+     "closed": 399,
+     "losses": 234,
+     "count": {
+      "quick_stop": 93,
+      "weak_market": 98,
+      "late_entry": 70,
+      "gap_buy": 16,
+      "gave_back": 23,
+      "sold_early": 60,
+      "wide_stop": 12
+     },
+     "market": {
+      "up": {
+       "trades": 301,
+       "win": 39.9,
+       "avg": 1.46,
+       "pf": 1.469
+      },
+      "down": {
+       "trades": 98,
+       "win": 45.9,
+       "avg": 2.49,
+       "pf": 1.877
+      }
+     }
+    },
+    "new_closed": 13,
+    "settings": {
+     "MAX_RISK": 0.06,
+     "BASE_RANGE": 0.06,
+     "gap_pct": 5.0,
+     "trigger_pct": 1.0,
+     "EMA50_MAX": null,
+     "MARKET_FILTER": false,
+     "target": 0.2,
+     "book": 0.5
+    },
+    "baseline": {
+     "trades": 2199,
+     "pf": 1.56,
+     "pf_old": 1.598,
+     "pf_new": 1.457,
+     "avg": 1.81,
+     "win": 39.2,
+     "ret": 232.5,
+     "dd": 12.4
+    },
+    "tested": [
+     {
+      "knob": "MAX_RISK",
+      "from": 0.06,
+      "to": 0.05,
+      "what": "Stop at most 5% below the buy price",
+      "result": {
+       "trades": 2240,
+       "pf": 1.335,
+       "pf_old": 1.338,
+       "pf_new": 1.324,
+       "avg": 1.14,
+       "win": 33.7,
+       "ret": 85.1,
+       "dd": 20.6
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "5-year return lower",
+       "biggest fall worse"
+      ],
+      "fixes": [
+       "gave_back",
+       "wide_stop"
+      ]
+     },
+     {
+      "knob": "MAX_RISK",
+      "from": 0.06,
+      "to": 0.07,
+      "what": "Stop at most 7% below the buy price",
+      "result": {
+       "trades": 2183,
+       "pf": 1.597,
+       "pf_old": 1.653,
+       "pf_new": 1.452,
+       "avg": 1.95,
+       "win": 40.9,
+       "ret": 215.7,
+       "dd": 12.4
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "5-year return lower"
+      ],
+      "fixes": [
+       "gave_back",
+       "wide_stop"
+      ]
+     },
+     {
+      "knob": "BASE_RANGE",
+      "from": 0.06,
+      "to": 0.05,
+      "what": "Tight base: 5-candle range within 5%",
+      "result": {
+       "trades": 1187,
+       "pf": 1.591,
+       "pf_old": 1.642,
+       "pf_new": 1.45,
+       "avg": 1.81,
+       "win": 40.7,
+       "ret": 76.2,
+       "dd": 10.4
+      },
+      "pass": false,
+      "why_not": [
+       "too few trades left",
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "5-year return lower"
+      ],
+      "fixes": [
+       "quick_stop"
+      ]
+     },
+     {
+      "knob": "BASE_RANGE",
+      "from": 0.06,
+      "to": 0.07,
+      "what": "Tight base: 5-candle range within 7%",
+      "result": {
+       "trades": 3326,
+       "pf": 1.39,
+       "pf_old": 1.47,
+       "pf_new": 1.197,
+       "avg": 1.39,
+       "win": 37.3,
+       "ret": 53.8,
+       "dd": 21.9
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "5-year return lower",
+       "biggest fall worse"
+      ],
+      "fixes": [
+       "quick_stop"
+      ]
+     },
+     {
+      "knob": "gap_pct",
+      "from": 5.0,
+      "to": 4.0,
+      "what": "No buy when the open is more than 4% above the base top",
+      "result": {
+       "trades": 2147,
+       "pf": 1.513,
+       "pf_old": 1.545,
+       "pf_new": 1.427,
+       "avg": 1.66,
+       "win": 39.1,
+       "ret": 164.2,
+       "dd": 16.3
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "5-year return lower",
+       "biggest fall worse"
+      ],
+      "fixes": [
+       "gap_buy"
+      ]
+     },
+     {
+      "knob": "gap_pct",
+      "from": 5.0,
+      "to": 6.0,
+      "what": "No buy when the open is more than 6% above the base top",
+      "result": {
+       "trades": 2206,
+       "pf": 1.562,
+       "pf_old": 1.601,
+       "pf_new": 1.456,
+       "avg": 1.81,
+       "win": 39.3,
+       "ret": 232.5,
+       "dd": 12.4
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years"
+      ],
+      "fixes": [
+       "gap_buy"
+      ]
+     },
+     {
+      "knob": "trigger_pct",
+      "from": 1.0,
+      "to": 0.5,
+      "what": "Buy 0.5% above the base top",
+      "result": {
+       "trades": 2545,
+       "pf": 1.544,
+       "pf_old": 1.624,
+       "pf_new": 1.351,
+       "avg": 1.74,
+       "win": 40.1,
+       "ret": 185.6,
+       "dd": 12.0
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "5-year return lower"
+      ],
+      "fixes": [
+       "quick_stop"
+      ]
+     },
+     {
+      "knob": "trigger_pct",
+      "from": 1.0,
+      "to": 1.5,
+      "what": "Buy 1.5% above the base top",
+      "result": {
+       "trades": 1894,
+       "pf": 1.474,
+       "pf_old": 1.492,
+       "pf_new": 1.422,
+       "avg": 1.65,
+       "win": 38.2,
+       "ret": 139.2,
+       "dd": 13.6
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "5-year return lower"
+      ],
+      "fixes": [
+       "quick_stop"
+      ]
+     },
+     {
+      "knob": "EMA50_MAX",
+      "from": null,
+      "to": 0.1,
+      "what": "Buy only within 10% of the daily EMA 50",
+      "result": {
+       "trades": 1290,
+       "pf": 1.514,
+       "pf_old": 1.539,
+       "pf_new": 1.441,
+       "avg": 1.53,
+       "win": 39.6,
+       "ret": 83.3,
+       "dd": 14.0
+      },
+      "pass": false,
+      "why_not": [
+       "too few trades left",
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "5-year return lower"
+      ],
+      "fixes": [
+       "late_entry"
+      ]
+     },
+     {
+      "knob": "EMA50_MAX",
+      "from": null,
+      "to": 0.15,
+      "what": "Buy only within 15% of the daily EMA 50",
+      "result": {
+       "trades": 1871,
+       "pf": 1.503,
+       "pf_old": 1.533,
+       "pf_new": 1.416,
+       "avg": 1.59,
+       "win": 38.5,
+       "ret": 115.4,
+       "dd": 20.3
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "5-year return lower",
+       "biggest fall worse"
+      ],
+      "fixes": [
+       "late_entry"
+      ]
+     },
+     {
+      "knob": "EMA50_MAX",
+      "from": null,
+      "to": 0.2,
+      "what": "Buy only within 20% of the daily EMA 50",
+      "result": {
+       "trades": 2087,
+       "pf": 1.498,
+       "pf_old": 1.518,
+       "pf_new": 1.442,
+       "avg": 1.61,
+       "win": 38.6,
+       "ret": 169.4,
+       "dd": 14.3
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "5-year return lower"
+      ],
+      "fixes": [
+       "late_entry"
+      ]
+     },
+     {
+      "knob": "MARKET_FILTER",
+      "from": false,
+      "to": true,
+      "what": "Smallcap 100 filter ON (no new buys while it is below its EMA 50)",
+      "result": {
+       "trades": 2008,
+       "pf": 1.577,
+       "pf_old": 1.633,
+       "pf_new": 1.411,
+       "avg": 1.85,
+       "win": 39.4,
+       "ret": 160.7,
+       "dd": 14.8
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "5-year return lower",
+       "biggest fall worse"
+      ],
+      "fixes": [
+       "quick_stop",
+       "weak_market"
+      ]
+     },
+     {
+      "knob": "target",
+      "from": 0.2,
+      "to": 0.15,
+      "what": "Profit booking at +15%",
+      "result": {
+       "trades": 2225,
+       "pf": 1.483,
+       "pf_old": 1.511,
+       "pf_new": 1.409,
+       "avg": 1.52,
+       "win": 41.0,
+       "ret": 244.9,
+       "dd": 13.2
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years"
+      ],
+      "fixes": [
+       "gave_back",
+       "sold_early"
+      ]
+     },
+     {
+      "knob": "target",
+      "from": 0.2,
+      "to": 0.25,
+      "what": "Profit booking at +25%",
+      "result": {
+       "trades": 2178,
+       "pf": 1.633,
+       "pf_old": 1.701,
+       "pf_new": 1.452,
+       "avg": 2.05,
+       "win": 37.8,
+       "ret": 161.2,
+       "dd": 13.1
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "5-year return lower"
+      ],
+      "fixes": [
+       "gave_back",
+       "sold_early"
+      ]
+     },
+     {
+      "knob": "book",
+      "from": 0.5,
+      "to": 0.3,
+      "what": "Book 30% at the target",
+      "result": {
+       "trades": 2199,
+       "pf": 1.6,
+       "pf_old": 1.635,
+       "pf_new": 1.503,
+       "avg": 1.93,
+       "win": 39.2,
+       "ret": 250.4,
+       "dd": 11.4
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better"
+      ],
+      "fixes": [
+       "gave_back",
+       "sold_early"
+      ]
+     },
+     {
+      "knob": "book",
+      "from": 0.5,
+      "to": 0.7,
+      "what": "Book 70% at the target",
+      "result": {
+       "trades": 2199,
+       "pf": 1.52,
+       "pf_old": 1.56,
+       "pf_new": 1.411,
+       "avg": 1.68,
+       "win": 39.2,
+       "ret": 192.2,
+       "dd": 13.9
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "5-year return lower"
+      ],
+      "fixes": [
+       "gave_back",
+       "sold_early"
+      ]
+     }
+    ],
+    "status": "No change: none of the tested fixes passed all the checks",
+    "top": [
+     "quick_stop",
+     "weak_market",
+     "late_entry"
+    ]
+   }
+  },
+  "positional": {
+   "last": {
+    "date": "2026-12-12",
+    "name": "Positional Trading",
+    "live": {
+     "closed": 7,
+     "losses": 7,
+     "count": {
+      "quick_stop": 2,
+      "weak_market": 0,
+      "late_entry": 0,
+      "gap_buy": 0,
+      "gave_back": 1,
+      "sold_early": 0,
+      "wide_stop": 1
+     },
+     "market": {
+      "up": {
+       "trades": 7,
+       "win": 0.0,
+       "avg": -6.08,
+       "pf": 0.0
+      },
+      "down": {
+       "trades": 0,
+       "win": null,
+       "avg": null,
+       "pf": 0.0
+      }
+     }
+    },
+    "backtest2y": {
+     "closed": 301,
+     "losses": 234,
+     "count": {
+      "quick_stop": 73,
+      "weak_market": 69,
+      "late_entry": 51,
+      "gap_buy": 10,
+      "gave_back": 62,
+      "sold_early": 44,
+      "wide_stop": 13
+     },
+     "market": {
+      "up": {
+       "trades": 232,
+       "win": 18.5,
+       "avg": 0.42,
+       "pf": 1.157
+      },
+      "down": {
+       "trades": 69,
+       "win": 34.8,
+       "avg": 10.88,
+       "pf": 3.642
+      }
+     }
+    },
+    "new_closed": 7,
+    "settings": {
+     "MAX_RISK": 0.06,
+     "BASE_RANGE": 0.06,
+     "gap_pct": 5.0,
+     "trigger_pct": 1.0,
+     "EMA50_MAX": null,
+     "MARKET_FILTER": false,
+     "target": 0.3,
+     "book": 0.5
+    },
+    "baseline": {
+     "trades": 1786,
+     "pf": 1.931,
+     "pf_old": 2.1,
+     "pf_new": 1.482,
+     "avg": 4.33,
+     "win": 26.2,
+     "ret": 261.8,
+     "dd": 24.7
+    },
+    "status": "Waiting for more trades: 7 of 10 closed since the last review",
+    "top": [
+     "quick_stop",
+     "gave_back",
+     "wide_stop"
+    ]
+   }
+  },
+  "switch": {
+   "last": {
+    "date": "2026-12-12",
+    "name": "Smart Switch",
+    "live": {
+     "closed": 7,
+     "losses": 7,
+     "count": {
+      "quick_stop": 2,
+      "weak_market": 0,
+      "late_entry": 0,
+      "gap_buy": 0,
+      "gave_back": 1,
+      "sold_early": 0,
+      "wide_stop": 1
+     },
+     "market": {
+      "up": {
+       "trades": 7,
+       "win": 0.0,
+       "avg": -6.08,
+       "pf": 0.0
+      },
+      "down": {
+       "trades": 0,
+       "win": null,
+       "avg": null,
+       "pf": 0.0
+      }
+     }
+    },
+    "backtest2y": {
+     "closed": 358,
+     "losses": 236,
+     "count": {
+      "quick_stop": 83,
+      "weak_market": 96,
+      "late_entry": 62,
+      "gap_buy": 15,
+      "gave_back": 46,
+      "sold_early": 49,
+      "wide_stop": 12
+     },
+     "market": {
+      "up": {
+       "trades": 262,
+       "win": 31.3,
+       "avg": 2.89,
+       "pf": 1.802
+      },
+      "down": {
+       "trades": 96,
+       "win": 41.7,
+       "avg": 4.19,
+       "pf": 2.242
+      }
+     }
+    },
+    "new_closed": 7,
+    "settings": {
+     "MAX_RISK": 0.06,
+     "BASE_RANGE": 0.06,
+     "gap_pct": 5.0,
+     "trigger_pct": 1.0,
+     "EMA50_MAX": null,
+     "MARKET_FILTER": false
+    },
+    "baseline": {
+     "trades": 2032,
+     "pf": 1.857,
+     "pf_old": 1.936,
+     "pf_new": 1.653,
+     "avg": 3.17,
+     "win": 35.3,
+     "ret": 295.8,
+     "dd": 20.6
+    },
+    "status": "Waiting for more trades: 7 of 10 closed since the last review",
+    "top": [
+     "quick_stop",
+     "gave_back",
+     "wide_stop"
+    ]
+   }
+  },
+  "growth_switch": {
+   "last": {
+    "date": "2026-12-12",
+    "name": "Smart Switch · Growth list",
+    "live": {
+     "closed": 9,
+     "losses": 9,
+     "count": {
+      "quick_stop": 3,
+      "weak_market": 0,
+      "late_entry": 1,
+      "gap_buy": 1,
+      "gave_back": 1,
+      "sold_early": 0,
+      "wide_stop": 0
+     },
+     "market": {
+      "up": {
+       "trades": 9,
+       "win": 0.0,
+       "avg": -5.78,
+       "pf": 0.0
+      },
+      "down": {
+       "trades": 0,
+       "win": null,
+       "avg": null,
+       "pf": 0.0
+      }
+     }
+    },
+    "backtest2y": {
+     "closed": 640,
+     "losses": 469,
+     "count": {
+      "quick_stop": 208,
+      "weak_market": 163,
+      "late_entry": 102,
+      "gap_buy": 1,
+      "gave_back": 42,
+      "sold_early": 63,
+      "wide_stop": 20
+     },
+     "market": {
+      "up": {
+       "trades": 477,
+       "win": 26.8,
+       "avg": 0.82,
+       "pf": 1.175
+      },
+      "down": {
+       "trades": 163,
+       "win": 26.4,
+       "avg": -1.83,
+       "pf": 0.493
+      }
+     }
+    },
+    "new_closed": 9,
+    "settings": {
+     "MAX_RISK": 0.06,
+     "BASE_RANGE": 0.06,
+     "gap_pct": 3.0,
+     "trigger_pct": 0.5,
+     "EMA50_MAX": null,
+     "MARKET_FILTER": false
+    },
+    "baseline": {
+     "trades": 2445,
+     "pf": 1.791,
+     "pf_old": 2.346,
+     "pf_new": 1.091,
+     "avg": 3.16,
+     "win": 33.2,
+     "ret": 184.6,
+     "dd": 11.4
+    },
+    "status": "Waiting for more trades: 9 of 10 closed since the last review",
+    "top": [
+     "quick_stop",
+     "late_entry",
+     "gap_buy"
+    ]
+   }
+  },
+  "weekly": {
+   "last": {
+    "date": "2026-12-12",
+    "name": "Weekly Investment",
+    "live": {
+     "closed": 0,
+     "losses": 0,
+     "count": {
+      "quick_stop": 0,
+      "weak_market": 0,
+      "late_entry": 0,
+      "gap_buy": 0,
+      "gave_back": 0,
+      "sold_early": 0,
+      "wide_stop": 0
+     },
+     "market": {
+      "up": {
+       "trades": 0,
+       "win": null,
+       "avg": null,
+       "pf": 0.0
+      },
+      "down": {
+       "trades": 0,
+       "win": null,
+       "avg": null,
+       "pf": 0.0
+      }
+     }
+    },
+    "backtest2y": {
+     "closed": 175,
+     "losses": 139,
+     "count": {
+      "quick_stop": 74,
+      "weak_market": 74,
+      "late_entry": 0,
+      "gap_buy": 0,
+      "gave_back": 33,
+      "sold_early": 31,
+      "wide_stop": 117
+     },
+     "market": {
+      "up": {
+       "trades": 101,
+       "win": 24.8,
+       "avg": -0.31,
+       "pf": 0.866
+      },
+      "down": {
+       "trades": 74,
+       "win": 14.9,
+       "avg": -0.72,
+       "pf": 0.882
+      }
+     }
+    },
+    "new_closed": 0,
+    "settings": {
+     "W_MAX_RISK": 0.1,
+     "W_BASE_RANGE": 0.1,
+     "W_BASE_CANDLES": 3,
+     "W_GAP": 0.03,
+     "W_EMA10_MAX": 0.15,
+     "W_MARKET": false,
+     "target": 0.3,
+     "book": 0.3,
+     "trail_ema": "e10"
+    },
+    "baseline": {
+     "trades": 1091,
+     "pf": 2.85,
+     "pf_old": 3.561,
+     "pf_new": 1.091,
+     "avg": 10.77,
+     "win": 31.3,
+     "ret": 259.7,
+     "dd": 19.5
+    },
+    "status": "Waiting for more trades: 0 of 10 closed since the last review",
+    "top": []
+   }
+  }
+ },
+ "as_of": "2026-12-12",
+ "next": "1st of next month, 6 PM"
+}
