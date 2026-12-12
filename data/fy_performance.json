@@ -19,7 +19,7 @@
    ],
    [
     "2026-12-12",
-    1054880.6
+    1058367.9
    ]
   ],
   "positional": [
@@ -41,7 +41,7 @@
    ],
    [
     "2026-12-12",
-    1058167.0
+    1066694.69
    ]
   ],
   "switch": [
@@ -63,7 +63,7 @@
    ],
    [
     "2026-12-12",
-    1058167.0
+    1066694.69
    ]
   ],
   "growth_switch": [
@@ -85,7 +85,7 @@
    ],
    [
     "2026-12-12",
-    1005851.91
+    1010956.29
    ]
   ],
   "weekly": [
@@ -107,7 +107,7 @@
    ],
    [
     "2026-12-12",
-    1000000.0
+    1012381.88
    ]
   ]
  },
@@ -120,8 +120,8 @@
      "to": "2026-12-12",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1005852,
-     "return_pct": 0.59,
+     "end_equity": 1010956,
+     "return_pct": 1.1,
      "booked_pnl": -26143,
      "closed": 9,
      "wins": 0,
@@ -149,8 +149,8 @@
      "to": "2026-12-12",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1058167,
-     "return_pct": 5.82,
+     "end_equity": 1066695,
+     "return_pct": 6.67,
      "booked_pnl": 6326,
      "closed": 7,
      "wins": 0,
@@ -178,8 +178,8 @@
      "to": "2026-12-12",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1054881,
-     "return_pct": 5.49,
+     "end_equity": 1058368,
+     "return_pct": 5.84,
      "booked_pnl": 40950,
      "closed": 13,
      "wins": 6,
@@ -207,8 +207,8 @@
      "to": "2026-12-12",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1058167,
-     "return_pct": 5.82,
+     "end_equity": 1066695,
+     "return_pct": 6.67,
      "booked_pnl": 6326,
      "closed": 7,
      "wins": 0,
@@ -232,12 +232,12 @@
    "years": {
     "2026-27": {
      "fy": "2026-27",
-     "from": "2026-04-01",
+     "from": "2026-12-10",
      "to": "2026-12-12",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1000000,
-     "return_pct": 0.0,
+     "end_equity": 1012382,
+     "return_pct": 1.24,
      "booked_pnl": 0,
      "closed": 0,
      "wins": 0,
@@ -248,9 +248,9 @@
      "best_pct": null,
      "worst_pct": null,
      "max_drawdown_pct": 0.0,
-     "open_at_end": 0,
-     "index_pct": 26.3,
-     "beat_index": false
+     "open_at_end": 4,
+     "index_pct": -0.4,
+     "beat_index": true
     }
    },
    "name": "Weekly Investment",
