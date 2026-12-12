@@ -65,6 +65,7 @@ MAX_GAP = "list"           # gap limit: "list" = each strategy's own (gap_of());
 GAP_SP, GAP_GROWTH = 0.05, 0.03   # an open more than this above the resistance = no buy that day (24 Nov 2026: SP strategies 5%, Growth list 3%)
 EMA50_MAX = None           # 0.15 = buy price must be less than 15% above the daily EMA 50 (added 18 Nov 2026,
                            # switched OFF 19 Nov 2026: worse in every backtest)
+MARKET_FILTER = False      # feedback loop (12 Dec 2026): True = no new buys while the Smallcap 100 is below its EMA 50
 STOP_BELOW_BASE = 0.01     # stop 1% below the base low
 MAX_RISK = 0.06            # ... but never more than 6% below the buy price
 STOP_MODE = "base"         # "base" = 1% below the base low, capped at MAX_RISK; "fixed" = always MAX_RISK below the buy price (test of 24 Nov 2026)
@@ -290,6 +291,37 @@ def charts_for(st, charts, today=""):
     if not is_weekly(st):
         return charts
     return {s: w for s, w in ((s, to_weekly(h, today)) for s, h in charts.items()) if w}
+
+
+# ------------------------------------------------------------------ per-strategy tuning (feedback loop, 12 Dec 2026)
+# A strategy may carry "tune": {"g": {GLOBAL: value}, "r": {rule: value}} in data/strategies.json, written by the
+# monthly feedback loop (src/feedback.py). While that strategy is traded or backtested these values replace the
+# module settings (g) and its exit rules RULES[type] (r). Strategy fields like trigger_pct / gap_pct are stored directly.
+TUNABLE = {"MAX_RISK", "BASE_RANGE", "EMA50_MAX", "MARKET_FILTER", "W_MAX_RISK", "W_BASE_RANGE", "W_GAP",
+           "W_EMA10_MAX", "W_BASE_CANDLES", "W_MARKET"}
+
+
+def apply_tune(st):
+    """Set the strategy's tuned values; returns what to give restore_tune() afterwards."""
+    tn = (st or {}).get("tune") or {}
+    g, keep = globals(), {"g": {}, "r": None, "type": (st or {}).get("type")}
+    for k, v in (tn.get("g") or {}).items():
+        if k in TUNABLE:
+            keep["g"][k] = g[k]
+            g[k] = v
+    rt = keep["type"]
+    if tn.get("r") and rt in RULES:
+        keep["r"] = dict(RULES[rt])
+        RULES[rt] = {**RULES[rt], **{k: (tuple(v) if isinstance(v, list) else v) for k, v in tn["r"].items()}}
+    return keep
+
+
+def restore_tune(keep):
+    if not keep:
+        return
+    globals().update(keep["g"])
+    if keep.get("r") is not None:
+        RULES[keep["type"]] = keep["r"]
 
 
 def set_tf(st):
@@ -808,7 +840,7 @@ def try_entry(st, sym, name, df, j, mode="paper", money=None, mood=None):
     entry = fill_price(plan, df, j)  # buy-stop, the open on a gap up, or the 3% level when it came back
     if EMA50_MAX is not None and entry >= df.e50[j - 1] * (1 + EMA50_MAX):   # gap open 15%+ above EMA 50: no buy
         return None, []
-    if st.get("type") == "weekly" and W_MARKET and mood is not None:
+    if (MARKET_FILTER or (st.get("type") == "weekly" and W_MARKET)) and mood is not None:
         m = mood.on(df.index[j - 1])
         if m is not None and not m[0]:
             return None, []
@@ -873,7 +905,7 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
               "names": {x.get("id"): x.get("name") for x in settings.get("strategies", [])}}
     frames = {s: _frame(h) for s, h in charts.items()}
     frames = {s: f for s, f in frames.items() if f is not None}
-    daily_frames, weekly_frames = frames, None
+    daily_frames, weekly_frames, tune_keep = frames, None, None
     growth = growth or {}
     names = {s: (sp.get(s) or dt.get(s) or {}).get("name") or growth.get(s) or s for s in frames}
     growth_loaded = growth is not None
@@ -890,6 +922,8 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
         else:
             frames = daily_frames
         set_tf(st)
+        restore_tune(tune_keep)
+        tune_keep = apply_tune(st)   # feedback-loop settings of this strategy (12 Dec 2026)
         mine = {t["symbol"]: t for t in book["open"] if t["strategy"] == sid and not t.get("add")}   # first trades
         adds = {t["symbol"]: t for t in book["open"] if t["strategy"] == sid and t.get("add")}      # Add 1 trades
         on = bool(st.get("on"))
@@ -1044,6 +1078,7 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
             events.setdefault("guard", []).append({"strategy": sid, "change": ch, "equity": g["equity"], "peak": g["peak"]})
         events.setdefault("guard_now", {})[sid] = dict(book.get("guard", {}).get(sid) or {})
     set_tf(None)
+    restore_tune(tune_keep)
     frames = daily_frames
     # keep the last 300 closed trades of each strategy (one busy strategy must not push out the others)
     keep, n = [], {}

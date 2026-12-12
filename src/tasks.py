@@ -41,6 +41,8 @@ def build(sp, dt, snaps, state=None, cat=None, sun=None, robust=None, universe=N
             k["run"] = DAILY
         elif k["id"] in ("monthly", "papercheck"):
             k["run"] = AUTO
+        elif k["id"] == "feedback":
+            k["run"] = {"wf": "feedback.yml", "inputs": {}}
         elif k["id"] == "charts":
             k["run"] = {"wf": "watchlist.yml", "inputs": {"mode": "charts"}}
         elif k["id"] == "alerts":
@@ -94,6 +96,11 @@ def build(sp, dt, snaps, state=None, cat=None, sun=None, robust=None, universe=N
     add(id="papercheck", group="Monthly", name="Paper-trading monthly check", who="Robot (GitHub)", when="1st of every month",
         what="Live paper result vs what the backtest expected.", last=state.get("last_strategy_check", ""), monthly=True, nxt="monthly 07:00")
     # ---------------------------------------------------------------- every 3 months
+    fbk = storage.load_json("feedback.json", {})
+    add(id="feedback", group="Monthly", name="Strategy feedback loop", who="Robot (GitHub)", when="1st of every month – 6:00 PM",
+        what="Finds mistakes in each strategy's trades, tests one-step fixes on 10 years, applies a fix only if it passes "
+             "strict checks; switches back after 90 days if it did worse.", last=fbk.get("as_of", ""), every_h=33 * 24,
+        nxt="months 1,2,3,4,5,6,7,8,9,10,11,12 day 1 18:00")
     add(id="rerank", group="Monthly", name="Sunrise sectors re-rank", who="Claude (scheduled task)",
         when="2nd of every month – 8:00 AM", what="Re-ranks the 29 sectors (sunrise score and marks).",
         last=sun.get("as_of", ""), every_h=33 * 24, nxt="months 1,2,3,4,5,6,7,8,9,10,11,12 day 2 08:00")

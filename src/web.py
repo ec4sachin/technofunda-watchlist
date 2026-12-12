@@ -2015,6 +2015,31 @@ function reportCardHTML(){
       🟢 Ready = 20+ trades, profit factor 1.3+ and at least 80% of the backtest's, not behind the index. 🔴 Not working = losing and winning 15+ points less often than the backtest.
       Real orders stay OFF until you decide.</p></details>`;
 }
+// Feedback loop (12 Dec 2026, src/feedback.py): mistakes found in each strategy's trades, fixes tested, changes made
+function feedbackHTML(){
+  const F = (D.feedback || {}).strategies || {}, ids = Object.keys(F); if (!ids.length) return `<details class="explain" style="margin-bottom:16px"><summary>🔁 Feedback loop <small style="color:var(--muted);font-weight:500">· first review on the 1st of next month, 6 PM</small></summary><p class="src">Every month each strategy's trades are checked for mistakes; fixes are tested on 10 years of data and only kept if they pass strict checks. A change is checked again after 90 days against the old rules and switched back if it did worse.</p></details>`;
+  const M = {quick_stop: "Stopped out within 5 candles (false breakout)", weak_market: "Bought while Smallcap 100 was below its EMA 50",
+    late_entry: "Bought 15%+ above the EMA", gap_buy: "Bought above the buy level after a gap-up", gave_back: "Was +10%, then closed with a loss",
+    sold_early: "Stock rose 20%+ within 20 candles after the sell", wide_stop: "Lost more than 7% on one trade"};
+  const p = v => v == null ? "—" : (v > 0 ? "+" : "") + (+v).toFixed(1) + "%";
+  const card = sid => { const f = F[sid], L = f.last || {}, lv = L.live || {}, bt = L.backtest2y || {};
+    const rows = Object.keys(M).map(k => { const a = (lv.count || {})[k] || 0, b = (bt.count || {})[k] || 0;
+      return (a || b) ? `<tr><td>${M[k]}</td><td class="ra">${a}${lv.closed ? ` <span class="mut">of ${lv.closed}</span>` : ""}</td><td class="ra">${b}${bt.closed ? ` <span class="mut">of ${bt.closed}</span>` : ""}</td></tr>` : ""; }).join("");
+    const mk = (lv.market || {}), mb = (bt.market || {});
+    const reg = (x, t) => x ? `${t}: ${x.trades} trades, win ${x.win ?? "—"}%, avg ${p(x.avg)}` : "";
+    const tested = (L.tested || []).length ? `<details style="margin-top:6px"><summary class="mut">Fixes tested this time (${L.tested.length})</summary><table style="width:100%;font-size:12px">
+        ${L.tested.map(r => `<tr><td>${r.pass ? "✅" : "✖"} ${esc(r.what)}</td><td class="ra">PF ${r.pf ?? "—"}</td><td class="ra">5y ${p(r.ret)}</td><td class="mut">${esc((r.why_not || []).join("; "))}</td></tr>`).join("")}</table></details>` : "";
+    const pend = f.pending ? `<div class="how">🔧 Last change ${esc(f.pending.date)}: <b>${esc(f.pending.what)}</b> · shadow check after 90 days against the old rules</div>` : "";
+    const hist = (f.history || []).length ? `<div class="mut" style="font-size:12px;margin-top:4px">History: ${f.history.slice().reverse().map(h => `${esc(h.date)} ${h.event === "changed" ? "🔧" : h.event === "kept" ? "✅ kept" : "↩️ switched back"} ${esc(h.what || "")}`).join(" · ")}</div>` : "";
+    return `<div style="border-top:1px solid var(--line);padding:10px 0"><b>${esc(L.name || sid)}</b> <span class="mut">· reviewed ${esc(L.date || "—")}</span>
+      <div style="margin:4px 0">${esc(L.status || "")}</div>${pend}
+      ${rows ? `<table style="width:100%;font-size:13px;margin-top:4px"><tr class="mut"><th style="text-align:left">Mistake</th><th class="ra">Live trades</th><th class="ra">Backtest 2 yrs</th></tr>${rows}</table>` : `<div class="mut">No mistakes found in the closed trades.</div>`}
+      <div class="mut" style="font-size:12px;margin-top:4px">Market condition (live): ${[reg(mk.up, "Smallcap 100 above EMA 50"), reg(mk.down, "below")].filter(Boolean).join(" · ") || "—"}<br>
+        Backtest 2 yrs: ${[reg(mb.up, "above"), reg(mb.down, "below")].filter(Boolean).join(" · ") || "—"}</div>${tested}${hist}</div>`; };
+  return `<details class="explain" style="margin-bottom:16px"><summary>🔁 Feedback loop <small style="color:var(--muted);font-weight:500">· mistakes found and fixes tested every month · last ${esc((D.feedback || {}).as_of || "—")} · tap to open</small></summary>
+    ${ids.map(card).join("")}
+    <p class="src">Every month (1st, 6 PM) each strategy's closed trades are checked for these mistakes. When it has closed 10+ trades since the last review, one-step fixes are tested on 10 years of data and kept only if the profit factor is 5%+ better, better in both the older years and the last 3 years, the 5-year return is not lower and the biggest fall not more than 2 points worse. At most one change a month. After 90 days the new and old rules are compared on the new days and the robot switches back if the change did worse.</p></details>`;
+}
 // Financial-year record of every strategy (8 Dec 2026, src/fy_record.py): one table per year (April – March), kept for ever
 function fyRecordHTML(){
   const S = (D.fyrec || {}).strategies || {}, ids = Object.keys(S); if (!ids.length) return "";
@@ -2125,7 +2150,7 @@ function drawStrategies(){
       (${LOCAL_ST.map(l => esc(l.name)).join(", ")}). <button class="btn" data-st-migrate>Save to GitHub</button> <button class="btn" data-st-forget>Forget</button></div>` : "";
   setTimeout(() => document.querySelectorAll("#v-strategy tr.rcm").forEach(tr => tr.onclick = () => {
     const d = document.querySelector(`#v-strategy tr.rcd[data-m="${tr.dataset.m}"]`); if (d) d.hidden = !d.hidden; }), 0);
-  document.getElementById("v-strategy").innerHTML = reportCardHTML() + fyRecordHTML() + rankCheckHTML() + `
+  document.getElementById("v-strategy").innerHTML = reportCardHTML() + fyRecordHTML() + feedbackHTML() + rankCheckHTML() + `
     <div class="st-head"><div><h2 style="margin:0">Strategies<span class="cnt">${STRAT.length}</span></h2>
       <div class="meta">${on} ON · data of ${esc((D.run || {}).price_date || "—")}</div></div>
       ${f ? "" : `<button class="btn pri" data-st-new>+ Add strategy</button>`}</div>
@@ -2431,6 +2456,23 @@ def _business(sp, dt, snaps):
         return {}
 
 
+def _feedback():
+    """Feedback loop of every strategy (src/feedback.py, 12 Dec 2026)."""
+    try:
+        import storage
+        d = storage.load_json("feedback.json", {})
+        out = {}
+        for sid, v in (d.get("strategies") or {}).items():
+            last = dict(v.get("last") or {})
+            last["tested"] = [{k: r.get(k) for k in ("what", "pass", "why_not", "fixes")} | {"pf": (r.get("result") or {}).get("pf"),
+                              "ret": (r.get("result") or {}).get("ret"), "dd": (r.get("result") or {}).get("dd")}
+                              for r in last.get("tested") or []]
+            out[sid] = {"last": last, "pending": v.get("pending"), "history": (v.get("history") or [])[-10:]}
+        return {"as_of": d.get("as_of"), "strategies": out}
+    except Exception:
+        return {}
+
+
 def _fy_record():
     """Financial-year record of every strategy (src/fy_record.py)."""
     try:
@@ -2524,7 +2566,7 @@ def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=Non
         "rank": _overall_rank(),
         "action": _action(),
         "rankcheck": _rank_check(),
-        "reportcard": _report_card(), "fyrec": _fy_record(),
+        "reportcard": _report_card(), "fyrec": _fy_record(), "feedback": _feedback(),
         "biz": _business(sp, dt, snaps),
         "strat": _strategy_view(strategies, sp, dt),
         "charts": charts,  # None on the live site: the page loads charts/SYMBOL.json instead
