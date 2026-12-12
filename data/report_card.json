@@ -39,7 +39,7 @@
    ],
    [
     "2026-12-12",
-    1040950.41
+    1054572.52
    ]
   ],
   "positional": [
@@ -199,8 +199,8 @@
    "list": "SP",
    "live": {
     "since": "2026-11-05",
-    "return_pct": 4.1,
-    "equity": 1040950,
+    "return_pct": 5.46,
+    "equity": 1054573,
     "closed": 13,
     "wins": 6,
     "win_rate": 46.2,
@@ -213,14 +213,14 @@
     "index_pct": 3.7
    },
    "backtest": {
-    "win_rate": 43.3,
+    "win_rate": 43.1,
     "profit_factor": 1.82,
-    "avg_return_pct": 2.35,
-    "trades": 252,
-    "per_year": 24.5,
+    "avg_return_pct": 2.37,
+    "trades": 255,
+    "per_year": 23.7,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 69.0,
+   "unusual_pct": 69.5,
    "verdict": "early",
    "why": "Too early – 13 of 20 closed trades needed for a fair verdict"
   },
@@ -244,14 +244,14 @@
     "index_pct": 3.7
    },
    "backtest": {
-    "win_rate": 25.7,
-    "profit_factor": 2.11,
-    "avg_return_pct": 4.55,
-    "trades": 183,
-    "per_year": 42.5,
+    "win_rate": 25.4,
+    "profit_factor": 2.07,
+    "avg_return_pct": 4.44,
+    "trades": 185,
+    "per_year": 42.0,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 12.5,
+   "unusual_pct": 12.9,
    "verdict": "early",
    "why": "Too early – 7 of 20 closed trades needed for a fair verdict"
   },
@@ -275,14 +275,14 @@
     "index_pct": 3.7
    },
    "backtest": {
-    "win_rate": 35.7,
-    "profit_factor": 2.29,
-    "avg_return_pct": 4.56,
-    "trades": 224,
-    "per_year": 21.6,
+    "win_rate": 35.4,
+    "profit_factor": 2.25,
+    "avg_return_pct": 4.46,
+    "trades": 226,
+    "per_year": 21.1,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 4.5,
+   "unusual_pct": 4.7,
    "verdict": "early",
    "why": "Too early – 7 of 20 closed trades needed for a fair verdict"
   },
@@ -341,7 +341,7 @@
     "profit_factor": 1.17,
     "avg_return_pct": 1.54,
     "trades": 111,
-    "per_year": 8.3,
+    "per_year": 8.2,
     "source": "SP list, last 2 years"
    },
    "unusual_pct": null,

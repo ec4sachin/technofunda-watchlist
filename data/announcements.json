@@ -2,13 +2,13 @@
  "last": "2026-12-12",
  "status": {
   "bse": {
-   "days": 2,
+   "days": 1,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 2,
-   "rows": 540,
+   "days": 1,
+   "rows": 115,
    "last_error": ""
   },
   "matched": {
@@ -1076,14 +1076,6 @@
     "url": "https://nsearchives.nseindia.in/corporate/ENTERO_11122026200815_SE_Letter_Press_Release_Genworks.pdf",
     "ex": "NSE",
     "seen": "2026-12-11"
-   },
-   {
-    "d": "2026-12-11",
-    "t": "Entero Healthcare Solutions Limited has informed the Exchange about Strategic Investment in GenWorks Health Private Limited",
-    "k": "Acquisition / JV",
-    "url": "https://nsearchives.nseindia.in/corporate/ENTERO_11122026195704_BM_Outcome_Genworks.pdf",
-    "ex": "NSE",
-    "seen": "2026-12-12"
    }
   ],
   "ANTELOPUS": [
@@ -1124,6 +1116,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/PRIZOR_11122026124457_Letter1.pdf",
     "ex": "NSE",
     "seen": "2026-12-11"
+   }
+  ],
+  "KEN": [
+   {
+    "d": "2026-12-12",
+    "t": "Ken Enterprises Limited has informed the Exchange about Acquisition of industrial land from a related party",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/KENENTERPRISES_12122026181858_Intimation_sd.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-12"
    }
   ]
  }
