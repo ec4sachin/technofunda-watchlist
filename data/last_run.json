@@ -3,38 +3,12 @@
  "rejected": [],
  "to_dt": [
   [
-   "DHABRIYA",
-   "Dhabriya Poly.",
-   "close 485.85 < 20 EMA 488.43"
-  ],
-  [
-   "HALDYNGL",
-   "Haldyn Glass",
-   "close 151.03 < 20 EMA 151.61"
-  ],
-  [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 895.2 < 20 EMA 895.22"
+   "543619",
+   "Concord Control",
+   "close 2509.4 < 200 EMA 2509.41"
   ]
  ],
- "to_sp": [
-  [
-   "ARROWGREEN",
-   "Arrow Greentech",
-   "close 677.9 > 200 EMA 670.67"
-  ],
-  [
-   "HEXAGON",
-   "Hexagon Nutri.",
-   "close 61.02 > 20 EMA 60.96"
-  ],
-  [
-   "UDAYJEW",
-   "Uday Jewellery",
-   "close 208 > 20 EMA 205.77"
-  ]
- ],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -95,7 +69,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 550.2 vs 20 EMA 502.27 → SP"
+   "close 552 (too new for any EMA)"
   ],
   [
    "APSISAERO",
@@ -108,11 +82,6 @@
    "close 2434.2 vs 20 EMA 2330.22 → SP"
   ],
   [
-   "DHABRIYA",
-   "Dhabriya Poly.",
-   "close 485.85 vs 20 EMA 488.43 → DT"
-  ],
-  [
    "FRONTSP",
    "Frontier Springs",
    "close 1474.9 vs 20 EMA 1465.61 → SP"
@@ -123,9 +92,9 @@
    "close 270.35 vs 20 EMA 258.63 → SP"
   ],
   [
-   "HALDYNGL",
-   "Haldyn Glass",
-   "close 151.03 vs 20 EMA 151.61 → DT"
+   "HEXAGON",
+   "Hexagon Nutri.",
+   "close 61.02 vs 20 EMA 60.96 → SP"
   ],
   [
    "INVPRECQ",
@@ -168,11 +137,6 @@
    "close 151.6 vs 20 EMA 131.59 → SP"
   ],
   [
-   "TAALTECH",
-   "TAAL Tech Ltd",
-   "close 895.2 vs 20 EMA 895.22 → DT"
-  ],
-  [
    "TEAMTECH",
    "Teamtech Formwork",
    "close 191.6 vs 20 EMA 169.36 → SP"
@@ -186,6 +150,11 @@
    "TIMEX",
    "Timex Group",
    "close 758.65 vs 20 EMA 749.75 → SP"
+  ],
+  [
+   "UDAYJEW",
+   "Uday Jewellery",
+   "close 208 vs 20 EMA 205.77 → SP"
   ],
   [
    "544551",
@@ -238,6 +207,11 @@
    "close 372.6 vs 20 EMA 384.36"
   ],
   [
+   "DHABRIYA",
+   "Dhabriya Poly.",
+   "close 485.85 vs 20 EMA 488.43"
+  ],
+  [
    "ESDS",
    "ESDS Software Solution Ltd",
    "close 1000.1 vs 20 EMA 1116.55"
@@ -248,9 +222,9 @@
    "close 52.6 vs 20 EMA 54.81"
   ],
   [
-   "HEXAGON",
-   "Hexagon Nutri.",
-   "close 61.02 vs 20 EMA 60.96"
+   "HALDYNGL",
+   "Haldyn Glass",
+   "close 151.03 vs 20 EMA 151.61"
   ],
   [
    "JSIPL",
@@ -310,12 +284,17 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 499.55 vs 20 EMA 519.62"
+   "close 499.05 (too new for any EMA)"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 190.01 vs 20 EMA 191.85"
+   "close 190 (too new for any EMA)"
+  ],
+  [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "close 895.2 vs 20 EMA 895.22"
   ],
   [
    "TAMBOLIIN",
@@ -328,11 +307,6 @@
    "close 1272 vs 20 EMA 1297.16"
   ],
   [
-   "UDAYJEW",
-   "Uday Jewellery",
-   "close 208 vs 20 EMA 205.77"
-  ],
-  [
    "XTRANET",
    "Xtranet Techno.",
    "close 227.35 vs 20 EMA 254.28"
@@ -343,15 +317,15 @@
   "52W High": 0,
   "Daily Volume Scan": 0,
   "Weekly Volume Scan": 0,
-  "Ready after 6 Months": 0,
+  "Ready after 6 Months": 1,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 0,
- "already_listed": 0,
+ "email_total": 1,
+ "already_listed": 1,
  "price_date": "11 Dec 2026",
  "monthly_pass": 0,
  "mode": "auto",
  "monthly_done": false,
- "run_at": "12 Dec 2026, 09:14 PM IST"
+ "run_at": "13 Dec 2026, 10:24 AM IST"
 }
