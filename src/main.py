@@ -121,7 +121,9 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
             mk = f"{mk} · {no_g}"
         rs_note = ""
         min_rs, min_rs3 = float(rules_cfg.get("new_stock_min_rs") or 0), float(rules_cfg.get("new_stock_min_rs3") or 0)
-        if ok and not slow and (min_rs or min_rs3):   # Relative Strength ratings (1-99): 12-month and 3-month must be above the levels
+        if ok and not slow and s.get("force"):   # Sacheen asked to add it anyway (13 Dec 2026): marks must pass, RS rule skipped
+            rs_note = "special case: RS rule skipped (asked by Sacheen)"
+        elif ok and not slow and (min_rs or min_rs3):   # Relative Strength ratings (1-99): 12-month and 3-month must be above the levels
             try:
                 status, _, rs_note = rs.check(code, m, min_rs, min_rs3=min_rs3)
             except Exception as e_:   # never stop the run for this
