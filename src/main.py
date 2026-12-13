@@ -440,7 +440,7 @@ def refresh_results(sp, dt, snaps, today, limit=RESULTS_REFRESH_PER_RUN):
     for items in (sp, dt):
         for sym, row in items.items():
             snap = snaps.get(sym)
-            if not snap or n >= limit or storage.screener_blocked() or not _results_due(snap, today):
+            if not snap or n >= limit or storage.screener_blocked() or not (_results_due(snap, today) or snap.get("refetch")):
                 continue
             n += 1
             m = fx.fetch_metrics(sym, row.get("consolidated", "yes") != "no")
