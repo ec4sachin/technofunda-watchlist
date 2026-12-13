@@ -1,12 +1,12 @@
 {
- "added": [
+ "added": [],
+ "rejected": [
   [
-   "VENUSREM",
-   "Venus Remedies",
-   "marks 7.8/13 · special case: RS rule skipped (asked by Sacheen) · Asked by Sacheen – special case"
+   "TRUALT",
+   "Trualt Bioenergy",
+   "5.9/13 · 3-month RS 5 (need above 70)"
   ]
  ],
- "rejected": [],
  "to_dt": [],
  "to_sp": [],
  "removed": [],
@@ -69,7 +69,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 550.2 vs 20 EMA 502.27 → SP"
+   "close 552 (too new for any EMA)"
   ],
   [
    "APSISAERO",
@@ -284,12 +284,12 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 499.55 vs 20 EMA 519.62"
+   "close 499.05 (too new for any EMA)"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 190.01 vs 20 EMA 191.85"
+   "close 190 (too new for any EMA)"
   ],
   [
    "TAALTECH",
@@ -327,5 +327,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "13 Dec 2026, 02:46 PM IST"
+ "run_at": "13 Dec 2026, 04:51 PM IST"
 }
