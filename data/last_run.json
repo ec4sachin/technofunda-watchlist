@@ -1,13 +1,13 @@
 {
  "added": [],
- "rejected": [],
- "to_dt": [
+ "rejected": [
   [
-   "543619",
-   "Concord Control",
-   "close 2509.4 < 200 EMA 2509.41"
+   "VENUSREM",
+   "Venus Remedies",
+   "7.8/13 · 3-month RS 40 (need above 70)"
   ]
  ],
+ "to_dt": [],
  "to_sp": [],
  "removed": [],
  "unchecked": [],
@@ -69,7 +69,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 552 (too new for any EMA)"
+   "close 550.2 vs 20 EMA 502.27 → SP"
   ],
   [
    "APSISAERO",
@@ -284,12 +284,12 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 499.05 (too new for any EMA)"
+   "close 499.55 vs 20 EMA 519.62"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 190 (too new for any EMA)"
+   "close 190.01 vs 20 EMA 191.85"
   ],
   [
    "TAALTECH",
@@ -317,15 +317,15 @@
   "52W High": 0,
   "Daily Volume Scan": 0,
   "Weekly Volume Scan": 0,
-  "Ready after 6 Months": 1,
+  "Ready after 6 Months": 0,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 1,
- "already_listed": 1,
+ "email_total": 0,
+ "already_listed": 0,
  "price_date": "11 Dec 2026",
  "monthly_pass": 0,
- "mode": "auto",
+ "mode": "daily",
  "monthly_done": false,
- "run_at": "13 Dec 2026, 10:24 AM IST"
+ "run_at": "13 Dec 2026, 02:25 PM IST"
 }
