@@ -96,6 +96,12 @@ def build(sp, dt, snaps, state=None, cat=None, sun=None, robust=None, universe=N
     add(id="papercheck", group="Monthly", name="Paper-trading monthly check", who="Robot (GitHub)", when="1st of every month",
         what="Live paper result vs what the backtest expected.", last=state.get("last_strategy_check", ""), monthly=True, nxt="monthly 07:00")
     # ---------------------------------------------------------------- every 3 months
+    import glob, os
+    aud = sorted(glob.glob(os.path.join(storage.DATA, "audit_*.md")))
+    add(id="audit", group="Weekly", name="Weekly data check", who="Claude (scheduled task)", when="Every Sunday 5:00 PM",
+        what="Checks the watchlist data for wrong or made-up numbers (catalyst notes vs Screener and company filings), "
+             "corrects them with sources and saves a report (data/audit_<date>.md).",
+        last=os.path.basename(aud[-1])[6:16] if aud else "", every_h=8 * 24, nxt="dow 0-0 17:00")
     fbk = storage.load_json("feedback.json", {})
     add(id="feedback", group="Monthly", name="Strategy feedback loop", who="Robot (GitHub)", when="1st of every month – 6:00 PM",
         what="Finds mistakes in each strategy's trades, tests one-step fixes on 10 years, applies a fix only if it passes "
