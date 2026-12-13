@@ -1,13 +1,19 @@
 {
- "added": [],
- "rejected": [
+ "added": [
   [
    "TRUALT",
    "Trualt Bioenergy",
-   "5.9/13 · 3-month RS 5 (need above 70)"
+   "marks 5.9/13 · special case: RS rule skipped (asked by Sacheen) · Asked by Sacheen – special case"
   ]
  ],
- "to_dt": [],
+ "rejected": [],
+ "to_dt": [
+  [
+   "TRUALT",
+   "Trualt Bioenergy",
+   "close 281.5 < 200 EMA 408.88"
+  ]
+ ],
  "to_sp": [],
  "removed": [],
  "unchecked": [],
@@ -327,5 +333,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "13 Dec 2026, 04:51 PM IST"
+ "run_at": "13 Dec 2026, 05:20 PM IST"
 }
