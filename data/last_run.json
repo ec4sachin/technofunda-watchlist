@@ -1,19 +1,7 @@
 {
- "added": [
-  [
-   "TRUALT",
-   "Trualt Bioenergy",
-   "marks 5.9/13 · special case: RS rule skipped (asked by Sacheen) · Asked by Sacheen – special case"
-  ]
- ],
+ "added": [],
  "rejected": [],
- "to_dt": [
-  [
-   "TRUALT",
-   "Trualt Bioenergy",
-   "close 281.5 < 200 EMA 408.88"
-  ]
- ],
+ "to_dt": [],
  "to_sp": [],
  "removed": [],
  "unchecked": [],
@@ -75,7 +63,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 552 (too new for any EMA)"
+   "close 550.2 vs 20 EMA 502.27 → SP"
   ],
   [
    "APSISAERO",
@@ -130,11 +118,6 @@
   [
    "SHUKRAMED",
    "Shukra Medtech",
-   "close 105.61 vs 20 EMA 92.27 → SP"
-  ],
-  [
-   "SHUKRAPHAR",
-   "Shukra Pharma.",
    "close 105.61 vs 20 EMA 92.27 → SP"
   ],
   [
@@ -290,12 +273,12 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 499.05 (too new for any EMA)"
+   "close 499.55 vs 20 EMA 519.62"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 190 (too new for any EMA)"
+   "close 190.01 vs 20 EMA 191.85"
   ],
   [
    "TAALTECH",
@@ -333,5 +316,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "13 Dec 2026, 05:20 PM IST"
+ "run_at": "13 Dec 2026, 05:51 PM IST"
 }
