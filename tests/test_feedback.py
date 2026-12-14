@@ -24,3 +24,20 @@ def test_tune_and_rules():
 
 if __name__ == "__main__":
     test_tune_and_rules(); print("Feedback OK")
+
+
+def test_size_rule():
+    import market
+    h = {"t": [f"2025-{1 + i // 28:02d}-{1 + i % 28:02d}" for i in range(300)], "c": [100.0] * 280 + [85.0] * 20}
+    m = market.Mood(h)
+    st = {"size_rule": {"weak": "fall_10pct", "mult": 0.75}}
+    assert strategy.size_mult(st, m, h["t"][100]) == 1.0          # under 1 year of data: unknown -> normal size
+    assert strategy.size_mult(st, m, h["t"][-1]) == 0.75          # 15% below the 1-year high
+    assert strategy.size_mult({"size_rule": {"weak": "below_ema50", "mult": 0}}, m, h["t"][-1]) == 0.0
+    assert strategy.size_mult({}, m, h["t"][-1]) == 1.0
+    cap = {"equity": 1000000, "cash": 1000000, "pct": 12}
+    assert round(strategy.trade_size(st, cap, m, h["t"][-1])) == 90000
+
+
+if __name__ == "__main__":
+    test_size_rule(); print("Size rule OK")

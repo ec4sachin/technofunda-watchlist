@@ -24,7 +24,11 @@
    "note": "Same entry · 50% at +30% · rest exits on 2 closes below EMA 50",
    "added": "",
    "rank": "low_risk",
-   "on_since": "2026-11-05"
+   "on_since": "2026-11-05",
+   "size_rule": {
+    "weak": "fall_10pct",
+    "mult": 0.75
+   }
   },
   {
    "id": "switch",
@@ -37,7 +41,11 @@
    "note": "Same entry · Smallcap 100 above EMA 50 → Positional exits, below → Swing exits",
    "added": "",
    "rank": "low_risk",
-   "on_since": "2026-11-05"
+   "on_since": "2026-11-05",
+   "size_rule": {
+    "weak": "fall_10pct",
+    "mult": 0.75
+   }
   },
   {
    "id": "growth_switch",
@@ -52,7 +60,11 @@
    "added": "2026-11-05",
    "on_since": "2026-11-05",
    "min_turnover": 5000000,
-   "min_price": 20
+   "min_price": 20,
+   "size_rule": {
+    "weak": "below_ema50",
+    "mult": 0
+   }
   },
   {
    "id": "weekly",

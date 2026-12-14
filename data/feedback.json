@@ -585,7 +585,38 @@
      "gave_back",
      "wide_stop"
     ]
-   }
+   },
+   "pending": {
+    "date": "2026-12-14",
+    "knob": "size_rule",
+    "what": "¾ size while the Smallcap 100 is 10%+ below its 1-year high (deep size study, approved by Sacheen)",
+    "old": {
+     "size_rule": null
+    },
+    "new": {
+     "size_rule": {
+      "weak": "fall_10pct",
+      "mult": 0.75
+     }
+    }
+   },
+   "history": [
+    {
+     "date": "2026-12-14",
+     "event": "changed",
+     "knob": "size_rule",
+     "what": "¾ size while the Smallcap 100 is 10%+ below its 1-year high (deep size study, approved by Sacheen)",
+     "old": {
+      "size_rule": null
+     },
+     "new": {
+      "size_rule": {
+       "weak": "fall_10pct",
+       "mult": 0.75
+      }
+     }
+    }
+   ]
   },
   "switch": {
    "last": {
@@ -670,7 +701,38 @@
      "gave_back",
      "wide_stop"
     ]
-   }
+   },
+   "pending": {
+    "date": "2026-12-14",
+    "knob": "size_rule",
+    "what": "¾ size while the Smallcap 100 is 10%+ below its 1-year high (deep size study, approved by Sacheen)",
+    "old": {
+     "size_rule": null
+    },
+    "new": {
+     "size_rule": {
+      "weak": "fall_10pct",
+      "mult": 0.75
+     }
+    }
+   },
+   "history": [
+    {
+     "date": "2026-12-14",
+     "event": "changed",
+     "knob": "size_rule",
+     "what": "¾ size while the Smallcap 100 is 10%+ below its 1-year high (deep size study, approved by Sacheen)",
+     "old": {
+      "size_rule": null
+     },
+     "new": {
+      "size_rule": {
+       "weak": "fall_10pct",
+       "mult": 0.75
+      }
+     }
+    }
+   ]
   },
   "growth_switch": {
    "last": {
@@ -755,7 +817,38 @@
      "late_entry",
      "gap_buy"
     ]
-   }
+   },
+   "pending": {
+    "date": "2026-12-14",
+    "knob": "size_rule",
+    "what": "No new buys while the Smallcap 100 is below its EMA 50 (deep size study, approved by Sacheen)",
+    "old": {
+     "size_rule": null
+    },
+    "new": {
+     "size_rule": {
+      "weak": "below_ema50",
+      "mult": 0
+     }
+    }
+   },
+   "history": [
+    {
+     "date": "2026-12-14",
+     "event": "changed",
+     "knob": "size_rule",
+     "what": "No new buys while the Smallcap 100 is below its EMA 50 (deep size study, approved by Sacheen)",
+     "old": {
+      "size_rule": null
+     },
+     "new": {
+      "size_rule": {
+       "weak": "below_ema50",
+       "mult": 0
+      }
+     }
+    }
+   ]
   },
   "weekly": {
    "last": {

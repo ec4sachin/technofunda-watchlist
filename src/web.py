@@ -2133,7 +2133,7 @@ function drawStrategies(){
       : `<span class="pill p-warn">OFF</span> Switch ON to start paper trading`;
     return `<article class="st ${t.on ? "on" : ""}">
       <div class="st-main"><div class="st-name">${esc(t.name)}</div>
-        <div class="meta">${esc(TYPES[t.type] || TYPES.none)}${t.tf === "weekly" ? " on <b>weekly candles</b>" : ""} · scans <b>${LISTS[t.list] || "SP"}</b> · capital ${inr0(t.capital || 1000000)} · ${esc(t.pct || 10)}% per trade${t.note ? " · " + esc(t.note) : ""}</div>
+        <div class="meta">${esc(TYPES[t.type] || TYPES.none)}${t.tf === "weekly" ? " on <b>weekly candles</b>" : ""} · scans <b>${LISTS[t.list] || "SP"}</b> · capital ${inr0(t.capital || 1000000)} · ${esc(t.pct || 10)}% per trade${t.size_rule ? ` · <b>weak market (${t.size_rule.weak === "fall_10pct" ? "Smallcap 100 10%+ below its 1-year high" : "Smallcap 100 below its EMA 50"}): ${+t.size_rule.mult ? Math.round(t.size_rule.mult * 100) + "% size" : "no new buys"}</b>` : ""}${t.note ? " · " + esc(t.note) : ""}</div>
         <div class="st-state">${pend ? `<span class="pill p-sp">Saving…</span> ` : ""}${state}</div></div>
       <label class="sw" title="${t.on ? "Switch OFF" : "Switch ON"}"><input type="checkbox" data-st-toggle="${esc(t.id)}" ${t.on ? "checked" : ""} aria-label="${esc(t.name)} ON / OFF"><span></span></label>
       <div class="st-btns"><button class="btn" data-st-edit="${esc(t.id)}">Edit</button><button class="btn" data-st-del="${esc(t.id)}">Remove</button></div>

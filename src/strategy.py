@@ -708,9 +708,27 @@ def paused(st, book):
     return PAUSE_DD is not None and bool(((book.get("guard") or {}).get(st.get("id")) or {}).get("paused"))
 
 
-def trade_size(st, cap):
-    """Money for one new trade: pct% of the current capital (needs that much free cash)."""
-    size = cap["equity"] * cap["pct"] / 100
+SIZE_FN = None   # backtests: market-based size of the strategy being tested (set by size_fn_of, 14 Dec 2026)
+SIZE_RULES = {"fall_10pct": "Smallcap 100 10%+ below its 1-year high", "below_ema50": "Smallcap 100 below its EMA 50"}
+
+
+def size_mult(st, mood, day):
+    """Market-based position size (Sacheen 14 Dec 2026, deep size study): st["size_rule"] = {"weak": rule, "mult": m}
+    -> new trades get m × the normal size while the market is weak by that rule (0 = no new buys)."""
+    r = (st or {}).get("size_rule") or {}
+    if not r or mood is None or not hasattr(mood, "weak"):
+        return 1.0
+    w = mood.weak(r.get("weak"), day)
+    return float(r.get("mult", 1)) if w else 1.0
+
+
+def size_fn_of(st, mood):
+    return (lambda d: size_mult(st, mood, d)) if (st or {}).get("size_rule") and mood is not None else None
+
+
+def trade_size(st, cap, mood=None, day=""):
+    """Money for one new trade: pct% of the current capital (needs that much free cash), × the market-based size."""
+    size = cap["equity"] * cap["pct"] / 100 * size_mult(st, mood, day)
     return size if cap["cash"] >= size * 0.999 and size > 0 else 0.0
 
 
@@ -1012,7 +1030,7 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
                     money = float(base.get("money") or base["entry"] * base["qty"]) * ADD_FRACTION
                     money = money if cap["cash"] >= money * 0.999 else 0.0
                 else:
-                    money = trade_size(st, cap)
+                    money = trade_size(st, cap, mood, day)
                 if not money:
                     events.setdefault("skipped", []).append({"symbol": sym, "name": names.get(sym, sym), "date": day, "strategy": sid,
                                                              "add": base is not None})
@@ -1250,8 +1268,9 @@ def portfolio(trades, start, end="9999", capital=DEF_CAPITAL, pct=DEF_PCT, rank=
             if halted:
                 continue
         size = equity * pct / 100
-        if size_fn is not None:                   # size study: any rule giving a multiplier for the entry day
-            size *= size_fn(t["entry_date"])
+        sf = size_fn if size_fn is not None else SIZE_FN
+        if sf is not None:                        # market-based size: a multiplier for the entry day
+            size *= sf(t["entry_date"])
             if size <= 0:
                 continue
         if size_by_market and mood is not None:   # market-based size test (14 Dec 2026): (strong, weak) multipliers

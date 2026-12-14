@@ -150,6 +150,20 @@ class Mood:
     def now(self):
         return self.on(self.t[-1]) if self.t else None
 
+    def weak(self, rule, day):
+        """Market-based position size (14 Dec 2026). True when the market is weak by `rule` on the last index close
+        on or before `day`: "below_ema50" = Smallcap 100 below its EMA 50, "fall_10pct" = 10%+ below its 1-year
+        (252-day) high. None when unknown."""
+        import bisect
+        k = bisect.bisect_right(self.t, day) - 1
+        if rule == "below_ema50":
+            return None if k < 49 else self.c[k] < self.e50[k]
+        if rule == "fall_10pct":
+            if k < 250:
+                return None
+            return self.c[k] < max(self.c[k - 251:k + 1]) * 0.90
+        return None
+
 
 def cached():
     """The saved Smallcap 100 closes (data/index_smallcap100.csv) without downloading anything, or None."""

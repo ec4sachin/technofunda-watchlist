@@ -529,6 +529,7 @@ def run(settings, mood, today, now_year, stocks=None, charts=None, missing=None)
         if st.get("type") not in strategy.TRADING_TYPES:
             continue
         cap, pct = float(st.get("capital", strategy.DEF_CAPITAL)), float(st.get("pct", strategy.DEF_PCT))
+        strategy.SIZE_FN = strategy.size_fn_of(st, mood)   # market-based size (14 Dec 2026)
         strategy.set_tf(st)   # Weekly Investment (8 Dec 2026): weekly candles
         keep = strategy.apply_tune(st)   # feedback-loop settings (12 Dec 2026)
         try:
@@ -579,4 +580,5 @@ def run(settings, mood, today, now_year, stocks=None, charts=None, missing=None)
     out["stocks_with_history"] = {str(y): sum(1 for h in charts.values() if h.get("t") and h["t"][0] <= f"{y - 1}-02-01")
                                   for y in range(now_year - 9, now_year + 1)}
     storage.save_json(OUT, out)
+    strategy.SIZE_FN = None
     return out

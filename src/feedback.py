@@ -41,6 +41,7 @@ import universe
 IST = timezone(timedelta(hours=5, minutes=30))
 FILE = "feedback.json"
 MIN_NEW_TRADES = 10
+MOOD = None   # Smallcap 100 history (set in run) for the market-based size
 SHADOW_DAYS = 90
 
 MISTAKES = {
@@ -202,7 +203,8 @@ def metrics(trades, st, today, since=None):
     cl = [t for t in trades if t["status"] == "closed" and (since is None or t["entry_date"] >= since)]
     old, new = [t for t in cl if t["entry_date"] < cut], [t for t in cl if t["entry_date"] >= cut]
     cap, pct = float(st.get("capital", 1e6)), float(st.get("pct", 10))
-    pf5 = strategy.portfolio(trades, since or d5, capital=cap, pct=pct, rank=st.get("rank"))
+    pf5 = strategy.portfolio(trades, since or d5, capital=cap, pct=pct, rank=st.get("rank"),
+                             size_fn=strategy.size_fn_of(st, MOOD))   # market-based size of the strategy (14 Dec 2026)
     return {"trades": len(cl), "pf": _pf(cl), "pf_old": _pf(old), "pf_new": _pf(new),
             "avg": round(sum(t["pnl_pct"] for t in cl) / len(cl), 2) if cl else 0.0,
             "win": round(sum(1 for t in cl if t["pnl"] > 0) / len(cl) * 100, 1) if cl else 0.0,
@@ -313,6 +315,10 @@ def review(st, book, charts, names, mood, today, state, msgs):
                 knob = next((x for x in knobs_for(st) if x[1] == k), None)
                 if knob:
                     old_st = with_value(old_st, knob, v)
+                elif v is None:          # a strategy field that did not exist before (e.g. size_rule, 14 Dec 2026)
+                    old_st.pop(k, None)
+                else:
+                    old_st[k] = v
             n_new = metrics(base_tr, st, today, since=pend["date"])
             n_old = metrics(run_bt(old_st, charts, names, mood, today), old_st, today, since=pend["date"])
             ok = n_new["ret"] >= n_old["ret"] - 1.0
@@ -376,7 +382,8 @@ def run(force=False):
     book = storage.load_json("strategy_trades.json", {})
     fb = storage.load_json(FILE, {})
     states = fb.setdefault("strategies", {})
-    mood = market.Mood(market.history())
+    global MOOD
+    mood = MOOD = market.Mood(market.history())
     sts = [s for s in cfg.get("strategies") or [] if s.get("on") and s.get("type") in strategy.TRADING_TYPES]
     w_charts = w_names = g_charts = g_names = None
     msgs = []

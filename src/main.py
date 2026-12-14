@@ -1098,6 +1098,7 @@ def main():
                 syms = sorted(sp) if lst == "SP" else sorted(dt) if lst == "DT" else sorted(set(sp) | set(dt))
                 strategy.set_tf(st_)   # Weekly Investment (8 Dec 2026): weekly candles of the same stocks
                 tune_keep = strategy.apply_tune(st_)   # feedback-loop settings (12 Dec 2026)
+                strategy.SIZE_FN = strategy.size_fn_of(st_, mood)   # market-based size (14 Dec 2026)
                 charts_d, charts = charts, strategy.charts_for(st_, {s_: charts[s_] for s_ in syms if s_ in charts} if strategy.is_weekly(st_) else charts, today)
                 try:
                     trades = strategy.backtest(st_, charts, names, syms, mood=mood)
@@ -1148,6 +1149,7 @@ def main():
                     charts = charts_d
                     strategy.set_tf(None)
                     strategy.restore_tune(tune_keep)
+                    strategy.SIZE_FN = None
             bt["_market"] = market_years(mood, now.year)
             storage.save_json("strategy_backtest.json", bt)
         except Exception as e:
