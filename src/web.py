@@ -96,8 +96,8 @@ input,select{font:15px var(--f-body);color:var(--ink);background:var(--surface);
 .rk{cursor:pointer;margin-left:8px;font-size:11px;padding:1px 8px}
 .order.wide.two{width:min(980px,calc(100vw - 24px))}
 .bizcat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:16px}.bizcat>.cs{border-top:0;padding-top:0}
-.bizcat>.cs+.cs{border-left:1px solid var(--line);padding-left:16px}
-@media(max-width:760px){.bizcat{grid-template-columns:1fr}.bizcat>.cs+.cs{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:10px}}
+.bizcat>.cs+.cs{border-left:1px solid var(--line);padding-left:16px}.bizcat>div>.cs:first-child{border-top:0;padding-top:0}.bizcat>div+.cs{border-left:1px solid var(--line);padding-left:16px;border-top:0;padding-top:0}
+@media(max-width:760px){.bizcat{grid-template-columns:1fr}.bizcat>.cs+.cs,.bizcat>div+.cs{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:10px}}
 .cs h5{margin:12px 0 4px;font:700 13px var(--f-body);color:var(--ink)}
 .order .catbody .bizcat p.about{font-size:14px}
 .sunl{margin:4px 0 0;padding-left:20px;font-size:12.5px;color:var(--muted)}.sunl li.me{color:var(--ink);font-weight:700}
@@ -372,6 +372,7 @@ main.wide{max-width:max(1080px,80vw)}
 .ev .btn{grid-column:2;justify-self:end}
 .steps{margin:12px 0 0;padding-left:20px;color:var(--muted);font-size:13.5px;display:flex;flex-direction:column;gap:4px}
 
+.cs.mg{margin-top:12px}.mgl{margin:4px 0 6px 18px;padding:0}.mgl li{margin:2px 0}.sun.lo{background:color-mix(in srgb,var(--down) 15%,transparent);color:var(--down)}
 </style>
 
 <header><div class="wrap">
@@ -561,11 +562,35 @@ function bizHTML(sym){
     ${me ? `<div class="how">Why this rank: ${esc(me.why)}</div>` : ""}` : ""}
     ${list ? `<details><summary class="how">All ${(BIZ.list || []).length} sectors ranked (${esc(BIZ.as_of || "")})</summary><ol class="sunl">${list}</ol><div class="how">${esc(BIZ.how || "")}</div></details>` : ""}</div>`;
 }
+// Management (14 Dec 2026): written by Claude in data/catalysts.json as "mgmt" (see the "Management notes" scheduled task):
+//   {score 1-10, verdict, promoters: [{name, role, note}], pledge, track, integrity, flags: [..], walk_talk, walk: "kept"|"partly"|"missed",
+//    other_cos: [{name, listed, note}], other_count, date}. Promoter holding and its 1-year change come from Screener (robot).
+const mgCls = s => s >= 7 ? "hi" : s >= 4 ? "mid" : "lo";
+function mgmtHTML(sym){
+  const m = (CAT[sym] || {}).mgmt, f = (D.fund || {})[sym] || {};
+  const ph = num(f.promoter_holding), pc = num(f.promoter_change_1y);
+  const hold = ph == null ? "" : `<div class="nv"><span>Promoter holding <b>${ph.toFixed(1)}%</b>${pc == null ? "" : ` <span class="${pc > 0 ? "up" : pc < 0 ? "down" : "mut"}">(${pc > 0 ? "+" : ""}${pc.toFixed(1)} pts in 1 year)</span>`}${m && m.pledge ? ` · pledged: <b>${esc(m.pledge)}</b>` : ""}</span></div>`;
+  if (!m) return `<div class="cs mg"><h4>Management</h4>${hold}<div class="mut">Management review not written yet – the "Management notes" task adds about 30 stocks a day.</div></div>`;
+  const W = {kept: ["✅", "Delivers what it promises"], partly: ["🟡", "Partly delivers"], missed: ["⚠", "Often misses its promises"]}[m.walk] || null;
+  const oc = m.other_cos || [];
+  return `<div class="cs mg"><h4>Management ${m.score != null ? `<span class="sun ${mgCls(m.score)}" title="Management score by Claude (track record, integrity, walk the talk)">👤 ${esc(m.score)}/10</span>` : ""}</h4>
+    ${m.verdict ? `<p><b>${hl(m.verdict)}</b></p>` : ""}
+    ${(m.promoters || []).length ? `<h5>Promoters / key people</h5><ul class="mgl">${m.promoters.map(p => `<li><b>${esc(p.name)}</b>${p.role ? ` – ${esc(p.role)}` : ""}${p.note ? `: ${hl(p.note)}` : ""}</li>`).join("")}</ul>` : ""}
+    ${hold}
+    ${m.track ? `<h5>Performance / track record</h5><p>${hl(m.track)}</p>` : ""}
+    ${m.walk_talk ? `<h5>Walk the talk ${W ? `<span title="${W[1]}">${W[0]} ${W[1]}</span>` : ""}</h5><p>${hl(m.walk_talk)}</p>` : ""}
+    ${m.integrity ? `<h5>Integrity & governance</h5><p>${hl(m.integrity)}</p>` : ""}
+    ${(m.flags || []).length ? `<div class="how down">${m.flags.map(x => "⚠ " + esc(x)).join("<br>")}</div>` : ""}
+    <h5>Promoter's other companies${m.other_count != null ? ` (${esc(m.other_count)})` : oc.length ? ` (${oc.length})` : ""}</h5>
+    ${oc.length ? `<ul class="mgl">${oc.map(o => `<li>${esc(o.name)}${o.listed ? ` <span class="mut">(${esc(o.listed)})</span>` : ""}${o.note ? ` – ${esc(o.note)}` : ""}</li>`).join("")}</ul>` : `<div class="mut">None found</div>`}
+    <div class="how">Written ${esc(m.date || "")} from annual reports, filings, concalls and news (sources below). Not investment advice.</div></div>`;
+}
 function catBox(r){
   const k = CAT[r.symbol], f = (D.fund || {})[r.symbol], st = qStats(f);
   // one box (1 Dec 2026): "Business ☀ score / Catalyst" - sub-sector + sunrise score, then the catalyst note
   const b = (BIZ.stocks || {})[r.symbol], sc = b ? b.score || 0 : null;
-  const bizHead = `Business${sc == null ? "" : ` <span class="sun ${sunCls(sc)}" title="${b.rank ? "Sunrise rank #" + b.rank + " of " + (BIZ.list || []).length + ": " + esc(b.name) + (b.by === "company" ? " (placed by what it sells)" : "") : "Sector not ranked yet"}">☀ ${sunTxt(sc)}/10</span>`}`;
+  const mg = k && k.mgmt && k.mgmt.score != null ? ` <span class="sun ${mgCls(k.mgmt.score)}" title="Management score – tap for details">👤 ${esc(k.mgmt.score)}/10</span>` : "";
+  const bizHead = `Business${sc == null ? "" : ` <span class="sun ${sunCls(sc)}" title="${b.rank ? "Sunrise rank #" + b.rank + " of " + (BIZ.list || []).length + ": " + esc(b.name) + (b.by === "company" ? " (placed by what it sells)" : "") : "Sector not ranked yet"}">☀ ${sunTxt(sc)}/10</span>`}${mg}`;
   const subTxt = b && b.sub ? `<span class="sb">${esc(b.sub)}</span> · ` : "";
   if (!(k && k.text) && !(st && st.last)) {
     const about = f && f.about;
@@ -809,7 +834,7 @@ function openCat(sym){
   o.classList.add("wide", "two");
   o.innerHTML = `<div class="oh cat"><h3 id="o-title">${esc(r.name || sym)}</h3><button class="btn x" data-oclose aria-label="Close">✕</button></div>
     <div class="ob catbody">
-      <div class="bizcat">${bizHTML(sym)}
+      <div class="bizcat"><div>${bizHTML(sym)}${mgmtHTML(sym)}</div>
       <div class="cs"><h4>Catalyst</h4>${k.text ? `<p>${hl(k.text)}</p>` : `<div class="mut">Not written yet — ask Claude for the next catalyst batch.</div>`}
         ${k.structural ? `<h5>Strong structural changes</h5><p>${hl(k.structural)}</p>` : ""}${k.text ? guideHTML(k.guide, f, k.ob) : ""}</div></div>
       ${annHTML(sym, k)}
