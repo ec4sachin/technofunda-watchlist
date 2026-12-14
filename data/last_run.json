@@ -1,130 +1,14 @@
 {
  "added": [],
- "rejected": [],
- "to_dt": [
+ "rejected": [
   [
-   "514280",
-   "Sanrhea Tech.",
-   "close 147.6 < 200 EMA 148.46"
-  ],
-  [
-   "522294",
-   "T & I Global",
-   "close 176.15 < 200 EMA 181.07"
-  ],
-  [
-   "530477",
-   "Vikram Thermo",
-   "close 276.05 < 200 EMA 282.32"
-  ],
-  [
-   "544675",
-   "Gabion Technol.",
-   "close 99 < 200 EMA 99.47"
-  ],
-  [
-   "544695",
-   "Msafe Equipments",
-   "close 221.65 < 200 EMA 224.78"
-  ],
-  [
-   "544746",
-   "Safety Controls & Devices Ltd",
-   "close 66.3 < 20 EMA 69.4"
-  ],
-  [
-   "AJMERA",
-   "Ajmera Realty & Infra India Ltd",
-   "close 135.63 < 200 EMA 135.8"
-  ],
-  [
-   "ARROWGREEN",
-   "Arrow Greentech",
-   "close 662.8 < 200 EMA 670.6"
-  ],
-  [
-   "FRONTSP",
-   "Frontier Springs",
-   "close 1455.4 < 20 EMA 1464.64"
-  ],
-  [
-   "GLASSWALL",
-   "Glass Wall Syst.",
-   "close 258.55 < 20 EMA 258.62"
-  ],
-  [
-   "KANPRPLA",
-   "Kanpur Plastipa.",
-   "close 217.05 < 200 EMA 223.8"
-  ],
-  [
-   "KMCSHIL",
-   "KMC Speciality",
-   "close 176.01 < 20 EMA 183.86"
-  ],
-  [
-   "MANINDS",
-   "Man Industries (India) Ltd",
-   "close 632.85 < 200 EMA 649.92"
-  ],
-  [
-   "NEOCHEM",
-   "Neochem Bio",
-   "close 93 < 200 EMA 96.54"
-  ],
-  [
-   "PASUPTAC",
-   "Pasupati Acrylon",
-   "close 62.4 < 200 EMA 62.91"
-  ],
-  [
-   "PREMIERPOL",
-   "Premier Polyfilm",
-   "close 74.1 < 200 EMA 75.52"
-  ],
-  [
-   "TIMEX",
-   "Timex Group",
-   "close 745.95 < 20 EMA 749.39"
-  ],
-  [
-   "UDAYJEW",
-   "Uday Jewellery",
-   "close 203.69 < 20 EMA 205.57"
+   "BLSE",
+   "BLS E-Services",
+   "11.7/13 · TTM profit growth 7% (need 20% or more) and latest quarter profit growth 16.67% (need above 30%)"
   ]
  ],
- "to_sp": [
-  [
-   "543619",
-   "Concord Control",
-   "close 2518.5 > 200 EMA 2509.51"
-  ],
-  [
-   "544773",
-   "Merritronix",
-   "close 398.5 > 20 EMA 392.86"
-  ],
-  [
-   "544980",
-   "SJP Ultrasonics",
-   "close 95.5 > 20 EMA 94.93"
-  ],
-  [
-   "DHABRIYA",
-   "Dhabriya Poly.",
-   "close 490.8 > 20 EMA 488.65"
-  ],
-  [
-   "HALDYNGL",
-   "Haldyn Glass",
-   "close 155.29 > 20 EMA 151.96"
-  ],
-  [
-   "XPROINDIA",
-   "XPRO India Ltd",
-   "close 1190.6 > 200 EMA 1148.98"
-  ]
- ],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -153,14 +37,14 @@
    "close 424.85 vs 20 EMA 415.17 → SP"
   ],
   [
-   "544746",
-   "Safety Controls & Devices Ltd",
-   "close 66.3 vs 20 EMA 69.4 → DT"
-  ],
-  [
    "544765",
    "Vegorama Punjabi",
    "close 359 vs 20 EMA 338.97 → SP"
+  ],
+  [
+   "544773",
+   "Merritronix",
+   "close 398.5 vs 20 EMA 392.86 → SP"
   ],
   [
    "544844",
@@ -171,6 +55,11 @@
    "544971",
    "Vans Electroengineerings",
    "close 653.1 vs 20 EMA 611.65 → SP"
+  ],
+  [
+   "544980",
+   "SJP Ultrasonics",
+   "close 95.5 vs 20 EMA 94.93 → SP"
   ],
   [
    "ACETEC",
@@ -185,7 +74,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 550.9 (too new for any EMA)"
+   "close 550.9 vs 20 EMA 506.93 → SP"
   ],
   [
    "APSISAERO",
@@ -198,14 +87,14 @@
    "close 2338.9 vs 20 EMA 2331.04 → SP"
   ],
   [
-   "FRONTSP",
-   "Frontier Springs",
-   "close 1455.4 vs 20 EMA 1464.64 → DT"
+   "DHABRIYA",
+   "Dhabriya Poly.",
+   "close 490.8 vs 20 EMA 488.65 → SP"
   ],
   [
-   "GLASSWALL",
-   "Glass Wall Syst.",
-   "close 258.55 vs 20 EMA 258.62 → DT"
+   "HALDYNGL",
+   "Haldyn Glass",
+   "close 155.29 vs 20 EMA 151.96 → SP"
   ],
   [
    "HEXAGON",
@@ -216,11 +105,6 @@
    "INVPRECQ",
    "Inv.& Prec.Cast.",
    "close 1557.2 vs 20 EMA 1421.19 → SP"
-  ],
-  [
-   "KMCSHIL",
-   "KMC Speciality",
-   "close 176.01 vs 20 EMA 183.86 → DT"
   ],
   [
    "KPL",
@@ -258,16 +142,6 @@
    "close 555.85 vs 20 EMA 536.23 → SP"
   ],
   [
-   "TIMEX",
-   "Timex Group",
-   "close 745.95 vs 20 EMA 749.39 → DT"
-  ],
-  [
-   "UDAYJEW",
-   "Uday Jewellery",
-   "close 203.69 vs 20 EMA 205.57 → DT"
-  ],
-  [
    "544551",
    "Bhavik Enterpris",
    "close 141.75 vs 20 EMA 145.74"
@@ -278,14 +152,14 @@
    "close 90 vs 20 EMA 90.79"
   ],
   [
+   "544746",
+   "Safety Controls & Devices Ltd",
+   "close 66.3 vs 20 EMA 69.4"
+  ],
+  [
    "544755",
    "Recode Studios",
    "close 287 vs 20 EMA 316.52"
-  ],
-  [
-   "544773",
-   "Merritronix",
-   "close 398.5 vs 20 EMA 392.86"
   ],
   [
    "544774",
@@ -303,11 +177,6 @@
    "close 127.4 vs 20 EMA 141.74"
   ],
   [
-   "544980",
-   "SJP Ultrasonics",
-   "close 95.5 vs 20 EMA 94.93"
-  ],
-  [
    "ADISOFT",
    "Adisoft Technol.",
    "close 258.95 vs 20 EMA 262.18"
@@ -316,11 +185,6 @@
    "ANAWIL",
    "Anawil Wire and Engineering Ltd",
    "close 380 vs 20 EMA 383.94"
-  ],
-  [
-   "DHABRIYA",
-   "Dhabriya Poly.",
-   "close 490.8 vs 20 EMA 488.65"
   ],
   [
    "ESDS",
@@ -333,9 +197,14 @@
    "close 51.13 vs 20 EMA 54.46"
   ],
   [
-   "HALDYNGL",
-   "Haldyn Glass",
-   "close 155.29 vs 20 EMA 151.96"
+   "FRONTSP",
+   "Frontier Springs",
+   "close 1455.4 vs 20 EMA 1464.64"
+  ],
+  [
+   "GLASSWALL",
+   "Glass Wall Syst.",
+   "close 258.55 vs 20 EMA 258.62"
   ],
   [
    "JSIPL",
@@ -351,6 +220,11 @@
    "KHAZANCHI",
    "Khazanchi Jewell",
    "close 708.35 vs 20 EMA 711"
+  ],
+  [
+   "KMCSHIL",
+   "KMC Speciality",
+   "close 176.01 vs 20 EMA 183.86"
   ],
   [
    "MARUSHIKA",
@@ -395,12 +269,12 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 495.75 (too new for any EMA)"
+   "close 495.75 vs 20 EMA 517.28"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 189.45 (too new for any EMA)"
+   "close 189.45 vs 20 EMA 191.62"
   ],
   [
    "TAALTECH",
@@ -413,9 +287,19 @@
    "close 307.4 vs 20 EMA 324.23"
   ],
   [
+   "TIMEX",
+   "Timex Group",
+   "close 745.95 vs 20 EMA 749.39"
+  ],
+  [
    "TRANSPEK",
    "Transpek Industry Ltd",
    "close 1243.5 vs 20 EMA 1292.05"
+  ],
+  [
+   "UDAYJEW",
+   "Uday Jewellery",
+   "close 203.69 vs 20 EMA 205.57"
   ],
   [
    "XTRANET",
@@ -438,5 +322,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "14 Dec 2026, 05:00 PM IST"
+ "run_at": "14 Dec 2026, 05:57 PM IST"
 }
