@@ -108,21 +108,25 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
         mk = f"{fx.on_full_scale(got, out_of, rules_cfg):g}/{full:g}"
         ok = fx.passes(got, out_of, need, rules_cfg)
         slow = _slow_growth(m, rules_cfg, "new_stock_min_profit_growth")
+        fa = s.get("force") == "all"   # Sacheen asked to add it anyway (14 Dec 2026): only the marks must pass
+        if fa:
+            slow = None
         if ok and slow:   # TTM profit growth below 20%: not added (rule of 11 Nov 2026)
             ok = False
             mk = f"{mk} · {slow}"
-        low_g = _low_guidance(code, snaps[code], rules_cfg, "new_stock_min_revenue_guidance") if ok else None
+        low_g = _low_guidance(code, snaps[code], rules_cfg, "new_stock_min_revenue_guidance") if ok and not fa else None
         if low_g:         # management's revenue guidance below 20% (rules.yaml): not added (13 Nov 2026; 20% from 21 Nov 2026)
             ok = False
             mk = f"{mk} · {low_g}"
-        no_g = _no_guidance_growth(code, m, snaps[code], rules_cfg) if ok else None
+        no_g = _no_guidance_growth(code, m, snaps[code], rules_cfg) if ok and not fa else None
         if no_g:          # no revenue guidance: TTM profit growth must be 25%+ instead (rule of 21 Nov 2026)
             ok = False
             mk = f"{mk} · {no_g}"
         rs_note = ""
         min_rs, min_rs3 = float(rules_cfg.get("new_stock_min_rs") or 0), float(rules_cfg.get("new_stock_min_rs3") or 0)
         if ok and not slow and s.get("force"):   # Sacheen asked to add it anyway (13 Dec 2026): marks must pass, RS rule skipped
-            rs_note = "special case: RS rule skipped (asked by Sacheen)"
+            rs_note = ("special case: growth, guidance and RS rules skipped (asked by Sacheen)" if fa
+                       else "special case: RS rule skipped (asked by Sacheen)")
         elif ok and not slow and (min_rs or min_rs3):   # Relative Strength ratings (1-99): 12-month and 3-month must be above the levels
             try:
                 status, _, rs_note = rs.check(code, m, min_rs, min_rs3=min_rs3)
