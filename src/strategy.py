@@ -1201,7 +1201,8 @@ def pyramid_summary(trades, start, end="9999", capital=DEF_CAPITAL, pct=DEF_PCT,
             "addon_avg_return_pct": round(sum(rets) / len(rets), 2) if rets else None}
 
 
-def portfolio(trades, start, end="9999", capital=DEF_CAPITAL, pct=DEF_PCT, rank=None, pause_dd=None, mood=None, size_by_market=None):
+def portfolio(trades, start, end="9999", capital=DEF_CAPITAL, pct=DEF_PCT, rank=None, pause_dd=None, mood=None, size_by_market=None,
+              size_fn=None):
     """The backtest trades taken in date order with one money pot: each trade gets pct% of the capital at that
     moment (profits grow the size), a trade is skipped when there is not enough free cash.
     Trade results already include costs.
@@ -1249,6 +1250,10 @@ def portfolio(trades, start, end="9999", capital=DEF_CAPITAL, pct=DEF_PCT, rank=
             if halted:
                 continue
         size = equity * pct / 100
+        if size_fn is not None:                   # size study: any rule giving a multiplier for the entry day
+            size *= size_fn(t["entry_date"])
+            if size <= 0:
+                continue
         if size_by_market and mood is not None:   # market-based size test (14 Dec 2026): (strong, weak) multipliers
             m = mood.on(t["entry_date"])
             if m is not None:
