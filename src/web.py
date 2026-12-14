@@ -562,12 +562,12 @@ function bizHTML(sym){
     ${me ? `<div class="how">Why this rank: ${esc(me.why)}</div>` : ""}` : ""}
     ${list ? `<details><summary class="how">All ${(BIZ.list || []).length} sectors ranked (${esc(BIZ.as_of || "")})</summary><ol class="sunl">${list}</ol><div class="how">${esc(BIZ.how || "")}</div></details>` : ""}</div>`;
 }
-// Management (14 Dec 2026): written by Claude in data/catalysts.json as "mgmt" (see the "Management notes" scheduled task):
+// Management (14 Dec 2026): written by Claude in data/management.json {CODE: {...}} (the "Management notes" scheduled task):
 //   {score 1-10, verdict, promoters: [{name, role, note}], pledge, track, integrity, flags: [..], walk_talk, walk: "kept"|"partly"|"missed",
 //    other_cos: [{name, listed, note}], other_count, date}. Promoter holding and its 1-year change come from Screener (robot).
 const mgCls = s => s >= 7 ? "hi" : s >= 4 ? "mid" : "lo";
 function mgmtHTML(sym){
-  const m = (CAT[sym] || {}).mgmt, f = (D.fund || {})[sym] || {};
+  const m = (D.mgmt || {})[sym], f = (D.fund || {})[sym] || {};
   const ph = num(f.promoter_holding), pc = num(f.promoter_change_1y);
   const hold = ph == null ? "" : `<div class="nv"><span>Promoter holding <b>${ph.toFixed(1)}%</b>${pc == null ? "" : ` <span class="${pc > 0 ? "up" : pc < 0 ? "down" : "mut"}">(${pc > 0 ? "+" : ""}${pc.toFixed(1)} pts in 1 year)</span>`}${m && m.pledge ? ` · pledged: <b>${esc(m.pledge)}</b>` : ""}</span></div>`;
   if (!m) return `<div class="cs mg"><h4>Management</h4>${hold}<div class="mut">Management review not written yet – the "Management notes" task adds about 30 stocks a day.</div></div>`;
@@ -583,13 +583,14 @@ function mgmtHTML(sym){
     ${(m.flags || []).length ? `<div class="how down">${m.flags.map(x => "⚠ " + esc(x)).join("<br>")}</div>` : ""}
     <h5>Promoter's other companies${m.other_count != null ? ` (${esc(m.other_count)})` : oc.length ? ` (${oc.length})` : ""}</h5>
     ${oc.length ? `<ul class="mgl">${oc.map(o => `<li>${esc(o.name)}${o.listed ? ` <span class="mut">(${esc(o.listed)})</span>` : ""}${o.note ? ` – ${esc(o.note)}` : ""}</li>`).join("")}</ul>` : `<div class="mut">None found</div>`}
-    <div class="how">Written ${esc(m.date || "")} from annual reports, filings, concalls and news (sources below). Not investment advice.</div></div>`;
+    <div class="how">Written ${esc(m.date || "")} from annual reports, filings, concalls and news${(m.sources || []).length ? ": " + m.sources.slice(0, 6).map(x => `<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(" · ") : ""}. Not investment advice.</div></div>`;
 }
 function catBox(r){
   const k = CAT[r.symbol], f = (D.fund || {})[r.symbol], st = qStats(f);
   // one box (1 Dec 2026): "Business ☀ score / Catalyst" - sub-sector + sunrise score, then the catalyst note
   const b = (BIZ.stocks || {})[r.symbol], sc = b ? b.score || 0 : null;
-  const mg = k && k.mgmt && k.mgmt.score != null ? ` <span class="sun ${mgCls(k.mgmt.score)}" title="Management score – tap for details">👤 ${esc(k.mgmt.score)}/10</span>` : "";
+  const mo = (D.mgmt || {})[r.symbol];
+  const mg = mo && mo.score != null ? ` <span class="sun ${mgCls(mo.score)}" title="Management score – tap for details">👤 ${esc(mo.score)}/10</span>` : "";
   const bizHead = `Business${sc == null ? "" : ` <span class="sun ${sunCls(sc)}" title="${b.rank ? "Sunrise rank #" + b.rank + " of " + (BIZ.list || []).length + ": " + esc(b.name) + (b.by === "company" ? " (placed by what it sells)" : "") : "Sector not ranked yet"}">☀ ${sunTxt(sc)}/10</span>`}${mg}`;
   const subTxt = b && b.sub ? `<span class="sb">${esc(b.sub)}</span> · ` : "";
   if (!(k && k.text) && !(st && st.last)) {
@@ -2481,6 +2482,17 @@ def _business(sp, dt, snaps):
         return {}
 
 
+def _management(sp, dt):
+    """data/management.json (written by Claude, 'Management notes' task): {CODE: {score, verdict, promoters, ...}}."""
+    try:
+        import storage
+        m = storage.load_json("management.json", {}) or {}
+        mr = _mr_list()
+        return {k: v for k, v in m.items() if (k in sp or k in dt or k in mr) and isinstance(v, dict)}
+    except Exception:
+        return {}
+
+
 def _feedback():
     """Feedback loop of every strategy (src/feedback.py, 12 Dec 2026)."""
     try:
@@ -2591,7 +2603,7 @@ def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=Non
         "rank": _overall_rank(),
         "action": _action(),
         "rankcheck": _rank_check(),
-        "reportcard": _report_card(), "fyrec": _fy_record(), "feedback": _feedback(),
+        "reportcard": _report_card(), "fyrec": _fy_record(), "mgmt": _management(sp, dt), "feedback": _feedback(),
         "biz": _business(sp, dt, snaps),
         "strat": _strategy_view(strategies, sp, dt),
         "charts": charts,  # None on the live site: the page loads charts/SYMBOL.json instead
