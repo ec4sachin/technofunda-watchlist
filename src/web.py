@@ -1723,8 +1723,8 @@ const SD = D.strat || {settings: [], setups: {}, open: [], closed: []};
 let STRAT = (SD.settings || []).map(x => Object.assign({}, x)), stForm = null, stPending = {};
 let LOCAL_ST = []; try { LOCAL_ST = JSON.parse(localStorage.getItem("tf-strategies") || "[]"); if (!Array.isArray(LOCAL_ST)) LOCAL_ST = []; } catch (e) {}
 LOCAL_ST = LOCAL_ST.filter(l => !STRAT.some(t => t.name.toLowerCase() === String(l.name || "").toLowerCase()));
-const LISTS = {SP: "SP", DT: "DT", BOTH: "SP + DT", GROWTH: "Growth list"}, TYPES = {swing: "Swing Strategy rules", positional: "Positional Trading rules", switch: "Smart Switch (Smallcap 100 decides the exits)", none: "Rules not added yet"};
-const RULED = t => t.type === "swing" || t.type === "positional" || t.type === "switch";
+const LISTS = {SP: "SP", DT: "DT", BOTH: "SP + DT", GROWTH: "Growth list"}, TYPES = {swing: "Swing Strategy rules", positional: "Positional Trading rules", switch: "Smart Switch (Smallcap 100 decides the exits)", weekly: "Weekly Investment rules (weekly candles)", none: "Rules not added yet"};
+const RULED = t => t.type === "swing" || t.type === "positional" || t.type === "switch" || t.type === "weekly";
 const inr0 = v => v == null || !isFinite(v) ? "—" : "₹" + Number(v).toLocaleString("en-IN", {maximumFractionDigits: 0});
 const inr2 = v => v == null || !isFinite(v) ? "—" : "₹" + Number(v).toLocaleString("en-IN", {maximumFractionDigits: 2});
 const sgn0 = v => (v >= 0 ? "+" : "−") + inr0(Math.abs(v));
