@@ -2,19 +2,19 @@
  "last": "2026-12-15",
  "status": {
   "bse": {
-   "days": 2,
+   "days": 1,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 2,
-   "rows": 458,
+   "days": 1,
+   "rows": 88,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 79,
    "nse_only_codes": 234,
-   "new": 2
+   "new": 3
   }
  },
  "items": {
@@ -1138,14 +1138,6 @@
   ],
   "ASIANENE": [
    {
-    "d": "2026-12-14",
-    "t": "Asian Energy Services Limited has informed the Exchange about the Execution of Integrated Field Services Agreement with LNG Bharat Private Limited.",
-    "k": "Order",
-    "url": "https://nsearchives.nseindia.in/corporate/ASIANENE_14122026181950_AESL_DisclosureunderRegulation30_signed.pdf",
-    "ex": "NSE",
-    "seen": "2026-12-15"
-   },
-   {
     "d": "2026-12-13",
     "t": "Asian Energy Services Limited has informed the Exchange about Receipt of Approval/ No objection of Ministry of Petroleum and Natural Gas, Exploration Division ('MoPNG') in the matter of Scheme of Merger by Absorption of Oilmax Energy Private Limited ('OEPL' or 'Transferor Compan…",
     "k": "Product / approval",
@@ -1180,6 +1172,36 @@
     "url": "https://nsearchives.nseindia.in/corporate/TIMETECHNO_14122026201627_Intimation14122026.pdf",
     "ex": "NSE",
     "seen": "2026-12-14"
+   }
+  ],
+  "SMT": [
+   {
+    "d": "2026-12-15",
+    "t": "Sahajanand Medical Technologies Limited has informed the Exchange about receipt of an order for Vascular Concepts Limited ( VCL , merged with the Company) from the Office of the Commissioner of Central Tax, Appeals-II Commissionerate, Bengaluru annulling the Order-in-Original of…",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_15122026111348_26_GST_Appeal_Order_VCL_JC.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-15"
+   }
+  ],
+  "CEIGALL": [
+   {
+    "d": "2026-12-15",
+    "t": "Ceigall India Limited has informed the Exchange regarding a press release dated December 15, 2026, titled \"\"Ceigall India Commissions 23 MW of Solar Capacity in Maharashtra, Takes Aggregate Commissioned Capacity to 33 MW\".\".",
+    "k": "Capacity",
+    "url": "https://nsearchives.nseindia.in/corporate/ceigall_15122026105251_Intimation_MH1_15122026.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-15"
+   }
+  ],
+  "VIDYAWIRES": [
+   {
+    "d": "2026-12-15",
+    "t": "Vidya Wires Limited has informed the Exchange about Regarding The Commissioning Of A New Continuous Transposed Conductors (CTC) Manufacturing Line And Commencement Of Trial Production.",
+    "k": "Capacity",
+    "url": "https://nsearchives.nseindia.in/corporate/VIDYAWIRESLTD_15122026103709_Submission__15-12-2026.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-15"
    }
   ]
  }
