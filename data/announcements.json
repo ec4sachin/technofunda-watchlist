@@ -1,20 +1,20 @@
 {
- "last": "2026-12-15",
+ "last": "2026-12-16",
  "status": {
   "bse": {
-   "days": 1,
+   "days": 2,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 1,
-   "rows": 106,
+   "days": 2,
+   "rows": 492,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 79,
    "nse_only_codes": 234,
-   "new": 0
+   "new": 3
   }
  },
  "items": {
@@ -243,6 +243,14 @@
    }
   ],
   "ADVAIT": [
+   {
+    "d": "2026-12-15",
+    "t": "Advait Energy Transitions Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/ADVAITENERGY_15122026133735_SEintimation_129519_Ducab_s.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-16"
+   },
    {
     "d": "2026-11-17",
     "t": "Advait Energy Transitions Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
@@ -675,6 +683,14 @@
    }
   ],
   "SUNLITE": [
+   {
+    "d": "2026-12-15",
+    "t": "Sunlite Recycling Industries Limited has informed the Exchange about Approval for investment in proposed Rights Issue of Sunlite Aluminium Private Limited, anunlisted Wholly Owned Subsidiary of the Company",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/SUNLITE_15122026140004_Regulation_30.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-16"
+   },
    {
     "d": "2026-11-25",
     "t": "Significant movement in price has been observed in Sunlite Recycling Industries Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has wr…",
@@ -1202,6 +1218,16 @@
     "url": "https://nsearchives.nseindia.in/corporate/VIDYAWIRESLTD_15122026103709_Submission__15-12-2026.pdf",
     "ex": "NSE",
     "seen": "2026-12-15"
+   }
+  ],
+  "EBGNG": [
+   {
+    "d": "2026-12-15",
+    "t": "GNG Electronics Limited has informed the Exchange about Action(s) initiated or orders passed",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/GNGNSE_15122026135147_Reg_30_Intimation.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-16"
    }
   ]
  }
