@@ -373,6 +373,7 @@ main.wide{max-width:max(1080px,80vw)}
 .steps{margin:12px 0 0;padding-left:20px;color:var(--muted);font-size:13.5px;display:flex;flex-direction:column;gap:4px}
 
 .cs.mg{margin-top:12px}.mgl{margin:4px 0 6px 18px;padding:0}.mgl li{margin:2px 0}.sun.lo{background:color-mix(in srgb,var(--down) 15%,transparent);color:var(--down)}
+.mgv{margin:4px 0 6px}.mgr{display:flex;gap:8px;font-size:13px;line-height:1.4;padding:3px 0;border-top:1px dashed var(--line)}.mgk{flex:0 0 118px;color:var(--muted);white-space:nowrap}.mgp{font-size:11px;font-weight:500;margin-left:6px;letter-spacing:.5px}.mgd{margin-top:6px}.mgd summary{cursor:pointer;color:var(--muted);font-size:12px}
 </style>
 
 <header><div class="wrap">
@@ -567,23 +568,39 @@ function bizHTML(sym){
 //    other_cos: [{name, listed, note}], other_count, date}. Promoter holding and its 1-year change come from Screener (robot).
 const mgCls = s => s >= 7 ? "hi" : s >= 4 ? "mid" : "lo";
 function mgmtHTML(sym){
+  // Short view (15 Dec 2026): score with its 3 parts, one-line verdict, one line each for promoters & holding, track record,
+  // walk the talk, integrity and other companies; everything else under "Full details". m.brief {track, walk, integrity} and
+  // m.parts {track 0-3, walk 0-3, integrity 0-4} are written by the "Management notes" task.
   const m = (D.mgmt || {})[sym], f = (D.fund || {})[sym] || {};
   const ph = num(f.promoter_holding), pc = num(f.promoter_change_1y);
-  const hold = ph == null ? "" : `<div class="nv"><span>Promoter holding <b>${ph.toFixed(1)}%</b>${pc == null ? "" : ` <span class="${pc > 0 ? "up" : pc < 0 ? "down" : "mut"}">(${pc > 0 ? "+" : ""}${pc.toFixed(1)} pts in 1 year)</span>`}${m && m.pledge ? ` · pledged: <b>${esc(m.pledge)}</b>` : ""}</span></div>`;
-  if (!m) return `<div class="cs mg"><h4>Management</h4>${hold}<div class="mut">Management review not written yet – the "Management notes" task adds about 30 stocks a day.</div></div>`;
-  const W = {kept: ["✅", "Delivers what it promises"], partly: ["🟡", "Partly delivers"], missed: ["⚠", "Often misses its promises"]}[m.walk] || null;
-  const oc = m.other_cos || [];
-  return `<div class="cs mg"><h4>Management ${m.score != null ? `<span class="sun ${mgCls(m.score)}" title="Management score by Claude (track record, integrity, walk the talk)">👤 ${esc(m.score)}/10</span>` : ""}</h4>
-    ${m.verdict ? `<p><b>${hl(m.verdict)}</b></p>` : ""}
-    ${(m.promoters || []).length ? `<h5>Promoters / key people</h5><ul class="mgl">${m.promoters.map(p => `<li><b>${esc(p.name)}</b>${p.role ? ` – ${esc(p.role)}` : ""}${p.note ? `: ${hl(p.note)}` : ""}</li>`).join("")}</ul>` : ""}
-    ${hold}
-    ${m.track ? `<h5>Performance / track record</h5><p>${hl(m.track)}</p>` : ""}
-    ${m.walk_talk ? `<h5>Walk the talk ${W ? `<span title="${W[1]}">${W[0]} ${W[1]}</span>` : ""}</h5><p>${hl(m.walk_talk)}</p>` : ""}
-    ${m.integrity ? `<h5>Integrity & governance</h5><p>${hl(m.integrity)}</p>` : ""}
-    ${(m.flags || []).length ? `<div class="how down">${m.flags.map(x => "⚠ " + esc(x)).join("<br>")}</div>` : ""}
-    <h5>Promoter's other companies${m.other_count != null ? ` (${esc(m.other_count)})` : oc.length ? ` (${oc.length})` : ""}</h5>
-    ${oc.length ? `<ul class="mgl">${oc.map(o => `<li>${esc(o.name)}${o.listed ? ` <span class="mut">(${esc(o.listed)})</span>` : ""}${o.note ? ` – ${esc(o.note)}` : ""}</li>`).join("")}</ul>` : `<div class="mut">None found</div>`}
-    <div class="how">Written ${esc(m.date || "")} from annual reports, filings, concalls and news${(m.sources || []).length ? ": " + m.sources.slice(0, 6).map(x => `<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(" · ") : ""}. Not investment advice.</div></div>`;
+  const holdTxt = ph == null ? "" : `Holding <b>${ph.toFixed(1)}%</b>${pc == null || Math.abs(pc) < 0.05 ? "" : ` <span class="${pc > 0 ? "up" : "down"}">${pc > 0 ? "▲" : "▼"}${Math.abs(pc).toFixed(1)}</span>`}`;
+  if (!m) return `<div class="cs mg"><h4>Management</h4>${holdTxt ? `<div class="mgr">${holdTxt}</div>` : ""}<div class="mut">Not written yet – the "Management notes" task adds about 30 stocks a day.</div></div>`;
+  const short = (t, n = 110) => { t = String(t || "").replace(/==/g, ""); const s1 = t.split(/(?<=\.)\s/)[0]; return s1.length > n ? s1.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : s1; };
+  const B = m.brief || {}, P = m.parts || {};
+  const dots = (v, n) => v == null ? "" : "●".repeat(Math.max(0, Math.min(n, v))) + "○".repeat(Math.max(0, n - v));
+  const W = {kept: "✅", partly: "🟡", missed: "⚠"}[m.walk] || "";
+  const flags = m.flags || [], oc = m.other_cos || [], pr = m.promoters || [];
+  const nOther = m.other_count != null ? m.other_count : oc.length;
+  const prTxt = pr.length ? `<b>${esc(pr[0].name)}</b>${pr[0].role ? ` (${esc(pr[0].role)})` : ""}${pr.length > 1 ? ` +${pr.length - 1}` : ""}` : "";
+  const ocTxt = oc.length ? oc.slice(0, 3).map(o => esc(o.name) + (o.listed && !/unlisted/i.test(o.listed) ? ` <span class="mut">(${esc(o.listed)})</span>` : "")).join(", ") + (nOther > 3 ? ` +${nOther - 3} more` : "") : "none found";
+  const row = (icon, label, txt) => txt ? `<div class="mgr"><span class="mgk">${icon} ${label}</span><span>${txt}</span></div>` : "";
+  const parts = P.track != null ? `<span class="mut mgp" title="Track record ${P.track}/3 · Walk the talk ${P.walk}/3 · Integrity ${P.integrity}/4">Track ${dots(P.track, 3)} · Walk ${dots(P.walk, 3)} · Integrity ${dots(P.integrity, 4)}</span>` : "";
+  return `<div class="cs mg"><h4>Management ${m.score != null ? `<span class="sun ${mgCls(m.score)}" title="Management score by Claude: track record 0-3 + walk the talk 0-3 + integrity 0-4">👤 ${esc(m.score)}/10</span>` : ""} ${parts}</h4>
+    ${m.verdict ? `<p class="mgv">${hl(m.verdict)}</p>` : ""}
+    ${row("👥", "Promoter", [prTxt, holdTxt, m.pledge ? `Pledge <b class="${/^0\s*%|^nil|^none/i.test(m.pledge) ? "" : "down"}">${esc(short(m.pledge, 40))}</b>` : ""].filter(Boolean).join(" · "))}
+    ${row("📈", "Track", esc(B.track || short(m.track)))}
+    ${row(W || "•", "Walk the talk", esc(B.walk || short(m.walk_talk)))}
+    ${row(flags.length ? "⚠" : "✅", "Integrity", flags.length ? `<span class="down">${flags.length} red flag${flags.length > 1 ? "s" : ""}: ${esc(flags.slice(0, 2).map(x => short(x, 60)).join("; "))}${flags.length > 2 ? ` +${flags.length - 2} more` : ""}</span>` : esc(B.integrity || "No red flags found"))}
+    ${row("🏢", `Other cos (${nOther})`, ocTxt)}
+    <details class="mgd"><summary>Full details</summary>
+      ${pr.length ? `<h5>Promoters / key people</h5><ul class="mgl">${pr.map(p => `<li><b>${esc(p.name)}</b>${p.role ? ` – ${esc(p.role)}` : ""}${p.note ? `: ${hl(p.note)}` : ""}</li>`).join("")}</ul>` : ""}
+      ${m.track ? `<h5>Track record</h5><p>${hl(m.track)}</p>` : ""}
+      ${m.walk_talk ? `<h5>Walk the talk ${W}</h5><p>${hl(m.walk_talk)}</p>` : ""}
+      ${m.integrity ? `<h5>Integrity & governance</h5><p>${hl(m.integrity)}</p>` : ""}
+      ${flags.length ? `<div class="how down">${flags.map(x => "⚠ " + esc(x)).join("<br>")}</div>` : ""}
+      ${oc.length ? `<h5>Promoter's other companies (${nOther})</h5><ul class="mgl">${oc.map(o => `<li>${esc(o.name)}${o.listed ? ` <span class="mut">(${esc(o.listed)})</span>` : ""}${o.note ? ` – ${esc(o.note)}` : ""}</li>`).join("")}</ul>` : ""}
+      <div class="how">Written ${esc(m.date || "")}${(m.sources || []).length ? " · " + m.sources.slice(0, 6).map(x => `<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(" · ") : ""}. Not investment advice.</div>
+    </details></div>`;
 }
 function catBox(r){
   const k = CAT[r.symbol], f = (D.fund || {})[r.symbol], st = qStats(f);
