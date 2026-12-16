@@ -2,19 +2,19 @@
  "last": "2026-12-16",
  "status": {
   "bse": {
-   "days": 2,
+   "days": 1,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 2,
-   "rows": 492,
+   "days": 1,
+   "rows": 21,
    "last_error": ""
   },
   "matched": {
-   "bse_codes": 79,
-   "nse_only_codes": 234,
-   "new": 3
+   "bse_codes": 80,
+   "nse_only_codes": 237,
+   "new": 1
   }
  },
  "items": {
@@ -1226,6 +1226,16 @@
     "t": "GNG Electronics Limited has informed the Exchange about Action(s) initiated or orders passed",
     "k": "Order",
     "url": "https://nsearchives.nseindia.in/corporate/GNGNSE_15122026135147_Reg_30_Intimation.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-16"
+   }
+  ],
+  "PARTH": [
+   {
+    "d": "2026-12-16",
+    "t": "Parth Electricals & Engineering Limited has informed the Exchange about Receiving of orders",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/PARTH_16122026102451_Cover_letter_Intimation_of_new_order_signed.pdf",
     "ex": "NSE",
     "seen": "2026-12-16"
    }
