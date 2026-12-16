@@ -47,3 +47,17 @@ def test_delivered_beats_low_guidance():
 
 if __name__ == "__main__":
     test_delivered_beats_low_guidance(); print("delivered OK")
+
+
+def test_guided_high_beats_slow_profit():
+    import main
+    cats = {"X": {"guide": {"rev": {"fy": "FY28", "pct": [25, 30]}}}, "Y": {"guide": {"rev": {"fy": "FY28", "pct": [20]}}}}
+    cfg = {"monthly_min_revenue_guidance": 20}
+    assert main._guided_high("X", {}, cfg, cats)
+    assert not main._guided_high("Y", {}, cfg, cats)      # exactly 20% is not "more than 20%"
+    assert not main._guided_high("Z", {}, cfg, cats)      # no guidance
+
+
+if __name__ == "__main__":
+    test_guided_high_beats_slow_profit()
+    print("guided_high ok")

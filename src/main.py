@@ -576,6 +576,19 @@ def _delivered(m, rules_cfg):
         return False
 
 
+def _guided_high(code, snap, rules_cfg, catalysts=None):
+    """16 Dec 2026 (Sacheen): TTM profit growth below 20% is forgiven when management's revenue guidance
+    (current or next year, range = middle) is MORE than monthly_min_revenue_guidance (20%)."""
+    level = rules_cfg.get("monthly_min_revenue_guidance")
+    if level in (None, "", 0):
+        return False
+    try:
+        g = guided_growth(code, snap, catalysts)
+    except Exception:
+        return False
+    return g is not None and g > float(level)
+
+
 def _low_guidance(code, snap, rules_cfg, key, catalysts=None):
     """Reason text when management's revenue guidance is below the level (15%), else None.
     No guidance saved / not comparable: never removed or blocked for that."""
@@ -657,7 +670,7 @@ def monthly(sp, dt, rules_cfg, today, report, history, snaps, charts=None, mr=No
             slow = _slow_growth(m, rules_cfg, "monthly_min_profit_growth")
             if not fx.passes(got, out_of, need, rules_cfg):
                 reason = f"marks {mk} — missed: " + fx.short_reason(marks)
-            elif slow:   # TTM profit growth below 20% (rule of 11 Nov 2026)
+            elif slow and not _guided_high(sym, snaps[sym], rules_cfg, cats):   # TTM profit growth below 20% (rule of 11 Nov 2026); 16 Dec 2026: revenue guidance above 20% beats slow profit growth
                 reason = f"marks {mk} OK, but {slow}"
             elif _low_guidance(sym, snaps[sym], rules_cfg, "monthly_min_revenue_guidance", cats) \
                     and not _delivered(m, rules_cfg):   # rule of 13 Nov 2026; 4 Dec 2026: actual TTM sales growth 20%+ beats low guidance
@@ -933,7 +946,7 @@ def build_message(r, sp, dt, today_label, dashboard_url=""):
     block("🔼 <b>Moved DT → SP</b> (back above 200 EMA / 20 EMA)", r["to_sp"])
     if r.get("monthly_done"):
         L += ["", f"🗓 <b>Monthly fundamental review</b>: {r['monthly_pass']} passed, {len(r['removed'])} removed"]
-        block("📤 <b>Moved to MR</b> (failed the monthly review: marks below 5.9/13, TTM profit growth below 20% or revenue guidance below 20% while actual TTM sales growth is also below 20% – checked again every month)", r["removed"])
+        block("📤 <b>Moved to MR</b> (failed the monthly review: marks below 5.9/13, TTM profit growth below 20% (unless revenue guidance is above 20%) or revenue guidance below 20% while actual TTM sales growth is also below 20% – checked again every month)", r["removed"])
         block("♻️ <b>Back from MR</b> (passed the monthly review again)", r.get("mr_back") or [])
         block("🔻 <b>Moved SP → DT for weak 3-month RS</b> (stay in DT until a later monthly review finds RS above 80)", r.get("rs_to_dt") or [])
         block("✅ <b>3-month RS strong again</b> (can go back to SP when above the 200 EMA)", r.get("rs_ok_again") or [])
