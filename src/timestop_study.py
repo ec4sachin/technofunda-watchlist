@@ -17,7 +17,7 @@ from size_study2 import risk
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
-FULL = [None] + [(n, g) for n in (10, 15, 20, 30, 40) for g in (0.0, 0.03, 0.05, 0.10)]
+FULL = [None] + [(n, g) for n in (10, 15, 20, 30, 40, 50, 60) for g in (0.0, 0.03, 0.05, 0.10)]
 SHORT = [None, (10, 0.03), (15, 0.05), (20, 0.0), (20, 0.05), (30, 0.05), (30, 0.10), (40, 0.10)]
 
 
@@ -43,7 +43,7 @@ def run(which):
         gl = universe.load_list()
         charts, _ = universe.get_charts(gl, span="max")
         names = {s: n for s, n, _, _ in gl}
-        variants = SHORT
+        variants = FULL
     else:
         charts, names = feedback.load_charts()
         variants = FULL
