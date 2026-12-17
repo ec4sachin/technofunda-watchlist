@@ -5828,7 +5828,26 @@
    "VILINBIO": "2026-12-15",
    "WINSOL": "2026-12-15",
    "YASHOPTICS": "2026-12-15",
-   "BCSSL": "2026-12-16"
+   "BCSSL": "2026-12-16",
+   "TGL": "2026-12-15",
+   "TIMESCAN": "2026-12-15",
+   "TIRUPATIFL": "2026-12-15",
+   "TOUCHWOOD": "2026-12-15",
+   "TSFINV": "2026-12-15",
+   "UNIHEALTH": "2026-12-15",
+   "URBAN": "2026-12-15",
+   "UWCSL": "2026-12-15",
+   "VEEKAYEM": "2026-12-15",
+   "VERITAAS": "2026-12-15",
+   "VERTOZ": "2026-12-15",
+   "VILAS": "2026-12-15",
+   "VINSYS": "2026-12-15",
+   "VINYAS": "2026-12-15",
+   "VISHNUINFR": "2026-12-15",
+   "VR": "2026-12-15",
+   "WALPAR": "2026-12-15",
+   "WTICAB": "2026-12-15",
+   "ZEAL": "2026-12-15"
   },
   "weekly": {
    "ACCENTMIC": "2026-12-11",
@@ -6032,7 +6051,8 @@
    "INTEGRIS": "2026-12-11",
    "GALAXYSURF": "2026-12-11",
    "HUHTAMAKI": "2026-12-11",
-   "VENUSREM": "2026-12-11"
+   "VENUSREM": "2026-12-11",
+   "TANFACIND": "2026-12-11"
   }
  },
  "setups": {
@@ -7344,6 +7364,31 @@
     "overall": null
    },
    {
+    "symbol": "TSFINV",
+    "name": "Tsf Investments",
+    "add": false,
+    "buy_above": 456.77,
+    "max_open": 468.13,
+    "gap_pct": 3.0,
+    "stop": 435.95,
+    "qty": 170,
+    "amount": 77650.9,
+    "range_pct": 3.1,
+    "risk_pct": 4.6,
+    "as_of": "2026-12-15",
+    "score": {
+     "tight": 3.14,
+     "strength": 14.32,
+     "near_high": 8.67,
+     "trend": 4.76,
+     "low_risk": 4.56,
+     "volume": 0.94
+    },
+    "turnover": 30272742,
+    "sunrise": null,
+    "overall": null
+   },
+   {
     "symbol": "CHOICEIN",
     "name": "Choice Intl.",
     "add": false,
@@ -7640,6 +7685,31 @@
      "volume": 2.7
     },
     "turnover": 361241796,
+    "sunrise": null,
+    "overall": null
+   },
+   {
+    "symbol": "VMART",
+    "name": "V-Mart Retail",
+    "add": false,
+    "buy_above": 823.09,
+    "max_open": 843.57,
+    "gap_pct": 3.0,
+    "stop": 773.7,
+    "qty": 94,
+    "amount": 77370.46,
+    "range_pct": 5.9,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-15",
+    "score": {
+     "tight": 5.92,
+     "strength": 12.5,
+     "near_high": 6.81,
+     "trend": 3.35,
+     "low_risk": 6.0,
+     "volume": 0.63
+    },
+    "turnover": 49697409,
     "sunrise": null,
     "overall": null
    }
