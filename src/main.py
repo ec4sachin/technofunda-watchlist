@@ -107,8 +107,10 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
         snaps[code] = fx.snapshot(m, today)
         mk = f"{fx.on_full_scale(got, out_of, rules_cfg):g}/{full:g}"
         ok = fx.passes(got, out_of, need, rules_cfg)
+        if s.get("force") == "every":   # Sacheen asked to add it anyway even below pass marks (17 Dec 2026, Bluestone)
+            ok = True
         slow = _slow_growth(m, rules_cfg, "new_stock_min_profit_growth")
-        fa = s.get("force") == "all"   # Sacheen asked to add it anyway (14 Dec 2026): only the marks must pass
+        fa = s.get("force") in ("all", "every")   # Sacheen asked to add it anyway (14 Dec 2026): only the marks must pass
         if fa:
             slow = None
         if ok and slow:   # TTM profit growth below 20%: not added (rule of 11 Nov 2026)
@@ -125,7 +127,8 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
         rs_note = ""
         min_rs, min_rs3 = float(rules_cfg.get("new_stock_min_rs") or 0), float(rules_cfg.get("new_stock_min_rs3") or 0)
         if ok and not slow and s.get("force"):   # Sacheen asked to add it anyway (13 Dec 2026): marks must pass, RS rule skipped
-            rs_note = ("special case: growth, guidance and RS rules skipped (asked by Sacheen)" if fa
+            rs_note = ("special case: marks, growth, guidance and RS rules skipped (asked by Sacheen)" if s.get("force") == "every"
+                       else "special case: growth, guidance and RS rules skipped (asked by Sacheen)" if fa
                        else "special case: RS rule skipped (asked by Sacheen)")
         elif ok and not slow and (min_rs or min_rs3):   # Relative Strength ratings (1-99): 12-month and 3-month must be above the levels
             try:
