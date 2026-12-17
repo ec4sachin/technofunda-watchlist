@@ -134,6 +134,7 @@ def test_positional_exit_after_20pct_gain():
     P = strategy.RULES["positional"]
     assert P["ema50_after_gain"] is None and P["ema50_before_target"] is False and P["ema50_closes"] == 2   # original rule
     P.update(ema50_closes=5)                                                           # options tested here, then restored
+    P.update(time_stop=None)                                                           # 40-day time stop (17 Dec 2026) off for this test
     strategy.RULES["positional"]["ema50_after_gain"] = 0.20
     t, _ = strategy.try_entry(st, "ABC", "ABC", df, j0, mode="backtest", money=100000)
     assert t["stop"] < low, (t["stop"], low)
@@ -164,7 +165,21 @@ def test_positional_exit_after_20pct_gain():
     for j in range(j0 + 1, len(df2)):
         strategy.manage(t4, df2, j)
     assert t4["status"] == "open", t4["exits"]
-    P.update(ema50_after_gain=None, ema50_before_target=False, ema50_closes=2)
+    P.update(ema50_after_gain=None, ema50_before_target=False, ema50_closes=2, time_stop=(40, 0.05))
+    # 40-day time stop (17 Dec 2026): flat trade at +4% after 40 days -> sold; Smart Switch trade -> kept
+    flat4 = closes + [trig * 1.01] + [trig * 1.04] * 45
+    df5 = strategy._frame(hist_from(flat4, rng=0.001))
+    for sw in (False, True):
+        t5, _ = strategy.try_entry(st, "ABC", "ABC", df5, j0, mode="backtest", money=100000)
+        t5["switch"] = sw
+        for j in range(j0 + 1, len(df5)):
+            strategy.manage(t5, df5, j)
+            if t5["status"] == "closed":
+                break
+        if sw:
+            assert t5["status"] == "open", t5["exits"]
+        else:
+            assert t5["status"] == "closed" and t5["exits"][-1]["reason"].startswith("Time stop (40 days"), t5["exits"]
     print("Positional exit options (all switched off) OK:", t["exits"][0]["reason"], t["exits"][0]["price"])
 
 

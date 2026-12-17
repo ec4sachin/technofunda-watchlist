@@ -42,7 +42,7 @@ LISTS = ("SP", "DT", "BOTH", "GROWTH")   # GROWTH = your own stock list in data/
 DEFAULT = [{"id": "swing", "name": "Swing Strategy", "type": "swing", "list": "SP", "capital": 1000000, "pct": 13, "rank": "low_risk",
             "on": False, "note": "EMA stack + tight 5-candle base breakout", "added": ""},
            {"id": "positional", "name": "Positional Trading", "type": "positional", "list": "SP", "capital": 1000000, "pct": 12, "rank": "low_risk",
-            "on": False, "note": "Same entry · 50% at +30% · rest exits on 2 closes below EMA 50", "added": ""},
+            "on": False, "note": "Same entry · 50% at +30% · rest exits on 2 closes below EMA 50 · time stop: 40 days under +5%", "added": ""},
            {"id": "switch", "name": "Smart Switch", "type": "switch", "list": "SP", "capital": 1000000, "pct": 12, "rank": "low_risk",
             "on": False, "note": "Same entry · exits follow Smallcap 100 daily: above EMA 50 → Positional, below → Swing", "added": ""},
            {"id": "growth_switch", "name": "Smart Switch · Growth list", "type": "switch", "list": "GROWTH", "capital": 1000000, "pct": 8,
@@ -91,7 +91,9 @@ RULES = {
     # (tested 6 Nov 2026, not used - kept OFF on request)
     # ema50_before_target / ema50_closes_before: e.g. True / 5 = until the +30% target, 5 closes below EMA 50 sell 100%
     # (tested 6 Nov 2026: original rule had the best results, so OFF). ema50_closes = closes below EMA 50 after booking
-    "positional": {"target": 0.30, "trail": "ema50_2close", "time_stop": None, "climax": ("e50", 1.48, 1.40), "ema50_after_gain": None,
+    # time_stop (40, 0.05): Sacheen 17 Dec 2026 - before the +30% target, sell all when the trade is 40 trading days old
+    # and still under +5% (study data/timestop_study_*.json). Positional Trading only - NOT Smart Switch (see manage).
+    "positional": {"target": 0.30, "trail": "ema50_2close", "time_stop": (40, 0.05), "climax": ("e50", 1.48, 1.40), "ema50_after_gain": None,
                    "ema50_before_target": False, "ema50_closes": 2},
     # Weekly Investment (Sacheen, 8 Dec 2026), on finished WEEKLY candles: 30% booked at +30%; the rest is sold when the
     # price goes 1% below the low of a week that closed below the weekly EMA 10 (a standing order); climax:
@@ -604,8 +606,10 @@ def manage(t, df, j, mood=None):
     s = _old_high_rules(t, df, j)
     if s:
         return done + [s]
-    # time stop: not moving -> free the money (Swing only)
+    # time stop: not moving -> free the money (Swing: 10 days +3%; Positional Trading: 40 days +5%, 17 Dec 2026)
     ts = rules["time_stop"]
+    if t.get("switch") and t["type"] == "positional":
+        ts = None   # Smart Switch keeps no time stop in its positional mode (study 17 Dec 2026: no gain)
     if ts and not t["booked"] and t["days"] >= ts[0] and c < t["entry"] * (1 + ts[1]):
         s = _sell(t, day, t["remaining"], c, f"Time stop ({ts[0]} days, under +{ts[1] * 100:g}%)")
         return done + ([s] if s else [])
