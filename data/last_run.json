@@ -1,139 +1,30 @@
 {
- "added": [],
- "rejected": [
+ "added": [
   [
    "OPTIEMUS",
    "Optiemus Infracom",
-   "9.8/13 · no revenue guidance, and TTM profit growth 12% (need 20% or more without guidance)"
+   "marks 9.8/13 · special case: growth, guidance and RS rules skipped (asked by Sacheen) · Asked by Sacheen – special case"
   ]
  ],
- "to_dt": [
-  [
-   "513507",
-   "Guj. Containers",
-   "close 160.75 < 200 EMA 165.27"
-  ],
-  [
-   "543542",
-   "Kesar India",
-   "close 1151 < 200 EMA 1190.03"
-  ],
-  [
-   "DHARARAIL",
-   "Dhara Rail Pro.",
-   "close 135 < 200 EMA 136.78"
-  ],
-  [
-   "RAPIDFLEET",
-   "Rapid Fleet",
-   "close 190 < 200 EMA 199.29"
-  ]
- ],
- "to_sp": [
-  [
-   "514280",
-   "Sanrhea Tech.",
-   "close 150.6 > 200 EMA 148.51"
-  ],
-  [
-   "522294",
-   "T & I Global",
-   "close 182.45 > 200 EMA 180.98"
-  ],
-  [
-   "544091",
-   "Qualitek Labs Ltd",
-   "close 484 > 200 EMA 469.67"
-  ],
-  [
-   "544667",
-   "Dachepalli Pub.",
-   "close 99 > 20 EMA 91.51"
-  ],
-  [
-   "544675",
-   "Gabion Technol.",
-   "close 100 > 200 EMA 99.42"
-  ],
-  [
-   "544682",
-   "GRE Renew",
-   "close 181.05 > 200 EMA 178.66"
-  ],
-  [
-   "AJMERA",
-   "Ajmera Realty & Infra India Ltd",
-   "close 138.5 > 200 EMA 135.81"
-  ],
-  [
-   "FEDDERSHOL",
-   "Fedders Holding",
-   "close 53.77 > 20 EMA 53.76"
-  ],
-  [
-   "GALAXYSURF",
-   "Galaxy Surfact.",
-   "close 2164.2 > 200 EMA 2133.44"
-  ],
-  [
-   "KANPRPLA",
-   "Kanpur Plastipa.",
-   "close 227.05 > 200 EMA 223.74"
-  ],
-  [
-   "KPL",
-   "Kwality Pharma",
-   "close 4127.4 > 20 EMA 4099.82"
-  ],
-  [
-   "MANINDS",
-   "Man Industries (India) Ltd",
-   "close 657.2 > 200 EMA 649.63"
-  ],
-  [
-   "MKJEWELS",
-   "M. K. Sons Fine",
-   "close 161.5 > 20 EMA 158.17"
-  ],
-  [
-   "PRIMECAB",
-   "Prime Cable Ind.",
-   "close 169.05 > 200 EMA 157.05"
-  ],
-  [
-   "SURAKSHA",
-   "Suraksha Diagno.",
-   "close 308 > 200 EMA 302.23"
-  ],
-  [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 192.1 > 20 EMA 190.94"
-  ],
-  [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 333 > 20 EMA 321.41"
-  ],
-  [
-   "TIMEX",
-   "Timex Group",
-   "close 759.8 > 20 EMA 746.13"
-  ]
- ],
+ "rejected": [],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
  "no_price": [],
- "warnings": [
-  "Exchange announcements could not be read today — will try again next run"
- ],
+ "warnings": [],
  "first_marked": [],
  "new_listing": [
   [
    "544623",
    "Mother Nutri",
    "close 171.55 vs 20 EMA 164.96 → SP"
+  ],
+  [
+   "544667",
+   "Dachepalli Pub.",
+   "close 99 vs 20 EMA 91.51 → SP"
   ],
   [
    "544694",
@@ -173,17 +64,22 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 562 vs 20 EMA 521.82 → SP"
+   "close 562 (too new for any EMA)"
   ],
   [
    "APSISAERO",
    "Apsis Aerocom Ltd",
-   "close 585.1 vs 20 EMA 515.83 → SP"
+   "close 584.85 vs 20 EMA 515.81 → SP"
   ],
   [
    "BPLPHARMA",
    "Bharat Parenterals Ltd",
    "close 2565.5 vs 20 EMA 2369.25 → SP"
+  ],
+  [
+   "FEDDERSHOL",
+   "Fedders Holding",
+   "close 53.77 vs 20 EMA 53.76 → SP"
   ],
   [
    "HALDYNGL",
@@ -201,9 +97,19 @@
    "close 1553.3 vs 20 EMA 1455.35 → SP"
   ],
   [
+   "KPL",
+   "Kwality Pharma",
+   "close 4127.4 vs 20 EMA 4099.82 → SP"
+  ],
+  [
    "MARSONS",
    "Marsons",
    "close 204.19 vs 20 EMA 174.05 → SP"
+  ],
+  [
+   "MKJEWELS",
+   "M. K. Sons Fine",
+   "close 161.5 vs 20 EMA 158.17 → SP"
   ],
   [
    "SHUKRAMED",
@@ -213,12 +119,22 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 536.5 vs 20 EMA 520.04 → SP"
+   "close 536.5 (too new for any EMA)"
   ],
   [
    "SONA",
    "Sonaselection India",
    "close 137.98 vs 20 EMA 135.16 → SP"
+  ],
+  [
+   "SWASTIKAIN",
+   "Swastika Infra",
+   "close 192.1 (too new for any EMA)"
+  ],
+  [
+   "TAMBOLIIN",
+   "Tamboli Industri",
+   "close 333 vs 20 EMA 321.41 → SP"
   ],
   [
    "TANFACIND",
@@ -228,12 +144,17 @@
   [
    "TEAMTECH",
    "Teamtech Formwork",
-   "close 184.5 vs 20 EMA 174.74 → SP"
+   "close 184.85 vs 20 EMA 174.77 → SP"
   ],
   [
    "TECHNOCRAF",
    "Technocraft Ven.",
    "close 574.5 vs 20 EMA 543.14 → SP"
+  ],
+  [
+   "TIMEX",
+   "Timex Group",
+   "close 759.8 vs 20 EMA 746.13 → SP"
   ],
   [
    "TRANSPEK",
@@ -244,11 +165,6 @@
    "544551",
    "Bhavik Enterpris",
    "close 141.75 vs 20 EMA 145.74"
-  ],
-  [
-   "544667",
-   "Dachepalli Pub.",
-   "close 99 vs 20 EMA 91.51"
   ],
   [
    "544746",
@@ -298,7 +214,7 @@
   [
    "ANAWIL",
    "Anawil Wire and Engineering Ltd",
-   "close 375.05 vs 20 EMA 382.48"
+   "close 377.4 vs 20 EMA 382.7"
   ],
   [
    "DHABRIYA",
@@ -309,11 +225,6 @@
    "ESDS",
    "ESDS Software Solution Ltd",
    "close 967.3 vs 20 EMA 1059.22"
-  ],
-  [
-   "FEDDERSHOL",
-   "Fedders Holding",
-   "close 53.77 vs 20 EMA 53.76"
   ],
   [
    "FRONTSP",
@@ -351,19 +262,9 @@
    "close 180.45 vs 20 EMA 183.06"
   ],
   [
-   "KPL",
-   "Kwality Pharma",
-   "close 4127.4 vs 20 EMA 4099.82"
-  ],
-  [
    "MARUSHIKA",
    "Marushika Tech.",
    "close 108.8 vs 20 EMA 118.51"
-  ],
-  [
-   "MKJEWELS",
-   "M. K. Sons Fine",
-   "close 161.5 vs 20 EMA 158.17"
   ],
   [
    "MPIMANIPAL",
@@ -401,24 +302,9 @@
    "close 480 vs 20 EMA 487.26"
   ],
   [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 192.1 vs 20 EMA 190.94"
-  ],
-  [
    "TAALTECH",
    "TAAL Tech Ltd",
    "close 809.35 vs 20 EMA 875.9"
-  ],
-  [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 333 vs 20 EMA 321.41"
-  ],
-  [
-   "TIMEX",
-   "Timex Group",
-   "close 759.8 vs 20 EMA 746.13"
   ],
   [
    "UDAYJEW",
@@ -446,5 +332,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "17 Dec 2026, 03:56 PM IST"
+ "run_at": "17 Dec 2026, 04:16 PM IST"
 }

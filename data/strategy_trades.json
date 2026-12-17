@@ -4547,7 +4547,8 @@
    "PRIMECAB": "2026-12-17",
    "SURAKSHA": "2026-12-17",
    "SWASTIKAIN": "2026-12-17",
-   "TAMBOLIIN": "2026-12-17"
+   "TAMBOLIIN": "2026-12-17",
+   "OPTIEMUS": "2026-12-17"
   },
   "positional": {
    "SAAKSHI": "2026-12-16",
@@ -4767,7 +4768,8 @@
    "PRIMECAB": "2026-12-17",
    "SURAKSHA": "2026-12-17",
    "SWASTIKAIN": "2026-12-17",
-   "TAMBOLIIN": "2026-12-17"
+   "TAMBOLIIN": "2026-12-17",
+   "OPTIEMUS": "2026-12-17"
   },
   "switch": {
    "SAAKSHI": "2026-12-16",
@@ -4987,7 +4989,8 @@
    "PRIMECAB": "2026-12-17",
    "SURAKSHA": "2026-12-17",
    "SWASTIKAIN": "2026-12-17",
-   "TAMBOLIIN": "2026-12-17"
+   "TAMBOLIIN": "2026-12-17",
+   "OPTIEMUS": "2026-12-17"
   },
   "growth_switch": {
    "540718": "2026-12-16",
@@ -6075,7 +6078,6 @@
    "PARTH": "2026-12-11",
    "XPROINDIA": "2026-12-11",
    "543963": "2026-12-10",
-   "AONESTEELS": "2026-12-11",
    "MAZDA": "2026-12-11",
    "ARROWGREEN": "2026-12-11",
    "544740": "2026-12-11",
@@ -6085,7 +6087,6 @@
    "TANFACIND": "2026-12-11",
    "HOACFOODS": "2026-12-11",
    "BLUESTONE": "2026-12-11",
-   "SMT": "2026-12-11",
    "AJMERA": "2026-12-11",
    "FEDDERSHOL": "2026-12-11",
    "TIMEX": "2026-12-11",
@@ -6102,8 +6103,8 @@
    "MKJEWELS": "2026-12-11",
    "PRIMECAB": "2026-12-11",
    "SURAKSHA": "2026-12-11",
-   "SWASTIKAIN": "2026-12-11",
-   "TAMBOLIIN": "2026-12-11"
+   "TAMBOLIIN": "2026-12-11",
+   "OPTIEMUS": "2026-12-11"
   }
  },
  "setups": {
@@ -6184,6 +6185,31 @@
     "overall": 84.3
    },
    {
+    "symbol": "544567",
+    "name": "Infinity Infoway",
+    "add": false,
+    "buy_above": 861.53,
+    "max_open": 895.65,
+    "gap_pct": 5.0,
+    "stop": 813.98,
+    "qty": 159,
+    "amount": 136983.27,
+    "range_pct": 3.6,
+    "risk_pct": 5.5,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 3.61,
+     "strength": 133.7,
+     "near_high": 3.72,
+     "trend": 15.41,
+     "low_risk": 5.52,
+     "volume": 0.86
+    },
+    "turnover": 3410872,
+    "sunrise": 9.0,
+    "overall": 79.4
+   },
+   {
     "symbol": "NGLFINE",
     "name": "NGL Fine Chem",
     "add": false,
@@ -6257,6 +6283,56 @@
     "turnover": 195456723,
     "sunrise": 8.6,
     "overall": 74.6
+   },
+   {
+    "symbol": "544504",
+    "name": "Goel Construct.",
+    "add": false,
+    "buy_above": 686.8,
+    "max_open": 714.0,
+    "gap_pct": 5.0,
+    "stop": 645.59,
+    "qty": 199,
+    "amount": 136673.2,
+    "range_pct": 5.0,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 5.04,
+     "strength": 59.93,
+     "near_high": 0.74,
+     "trend": 21.22,
+     "low_risk": 6.0,
+     "volume": 1.07
+    },
+    "turnover": 9796135,
+    "sunrise": 5.5,
+    "overall": 70.5
+   },
+   {
+    "symbol": "544335",
+    "name": "B.R.Goyal Infra.",
+    "add": false,
+    "buy_above": 213.43,
+    "max_open": 221.89,
+    "gap_pct": 5.0,
+    "stop": 203.44,
+    "qty": 642,
+    "amount": 137022.06,
+    "range_pct": 2.8,
+    "risk_pct": 4.7,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 2.78,
+     "strength": 62.97,
+     "near_high": 6.47,
+     "trend": 4.48,
+     "low_risk": 4.68,
+     "volume": 0.53
+    },
+    "turnover": 5168670,
+    "sunrise": 5.5,
+    "overall": 69.2
    },
    {
     "symbol": "CEIGALL",
@@ -6407,6 +6483,56 @@
     "turnover": 87444085,
     "sunrise": 4.1,
     "overall": 57.8
+   },
+   {
+    "symbol": "544391",
+    "name": "Retaggio Indust.",
+    "add": false,
+    "buy_above": 73.73,
+    "max_open": 76.65,
+    "gap_pct": 5.0,
+    "stop": 69.31,
+    "qty": 1858,
+    "amount": 136990.34,
+    "range_pct": 5.5,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 5.47,
+     "strength": 97.3,
+     "near_high": 0.0,
+     "trend": 25.25,
+     "low_risk": 6.0,
+     "volume": 0.85
+    },
+    "turnover": 971154,
+    "sunrise": 1.7,
+    "overall": 57.1
+   },
+   {
+    "symbol": "544627",
+    "name": "Purple Wave Info",
+    "add": false,
+    "buy_above": 729.37,
+    "max_open": 758.26,
+    "gap_pct": 5.0,
+    "stop": 700.57,
+    "qty": 187,
+    "amount": 136392.19,
+    "range_pct": 2.0,
+    "risk_pct": 3.9,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 2.01,
+     "strength": 563.44,
+     "near_high": 6.08,
+     "trend": 22.51,
+     "low_risk": 3.95,
+     "volume": 0.13
+    },
+    "turnover": 2099394,
+    "sunrise": 4.5,
+    "overall": 47.4
    }
   ],
   "positional": [
@@ -6486,6 +6612,31 @@
     "overall": 84.3
    },
    {
+    "symbol": "544567",
+    "name": "Infinity Infoway",
+    "add": false,
+    "buy_above": 861.53,
+    "max_open": 895.65,
+    "gap_pct": 5.0,
+    "stop": 813.98,
+    "qty": 139,
+    "amount": 119752.67,
+    "range_pct": 3.6,
+    "risk_pct": 5.5,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 3.61,
+     "strength": 133.7,
+     "near_high": 3.72,
+     "trend": 15.41,
+     "low_risk": 5.52,
+     "volume": 0.86
+    },
+    "turnover": 3410872,
+    "sunrise": 9.0,
+    "overall": 79.4
+   },
+   {
     "symbol": "NGLFINE",
     "name": "NGL Fine Chem",
     "add": false,
@@ -6559,6 +6710,56 @@
     "turnover": 195456723,
     "sunrise": 8.6,
     "overall": 74.6
+   },
+   {
+    "symbol": "544504",
+    "name": "Goel Construct.",
+    "add": false,
+    "buy_above": 686.8,
+    "max_open": 714.0,
+    "gap_pct": 5.0,
+    "stop": 645.59,
+    "qty": 174,
+    "amount": 119503.2,
+    "range_pct": 5.0,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 5.04,
+     "strength": 59.93,
+     "near_high": 0.74,
+     "trend": 21.22,
+     "low_risk": 6.0,
+     "volume": 1.07
+    },
+    "turnover": 9796135,
+    "sunrise": 5.5,
+    "overall": 70.5
+   },
+   {
+    "symbol": "544335",
+    "name": "B.R.Goyal Infra.",
+    "add": false,
+    "buy_above": 213.43,
+    "max_open": 221.89,
+    "gap_pct": 5.0,
+    "stop": 203.44,
+    "qty": 562,
+    "amount": 119947.66,
+    "range_pct": 2.8,
+    "risk_pct": 4.7,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 2.78,
+     "strength": 62.97,
+     "near_high": 6.47,
+     "trend": 4.48,
+     "low_risk": 4.68,
+     "volume": 0.53
+    },
+    "turnover": 5168670,
+    "sunrise": 5.5,
+    "overall": 69.2
    },
    {
     "symbol": "CEIGALL",
@@ -6709,6 +6910,56 @@
     "turnover": 87444085,
     "sunrise": 4.1,
     "overall": 57.8
+   },
+   {
+    "symbol": "544391",
+    "name": "Retaggio Indust.",
+    "add": false,
+    "buy_above": 73.73,
+    "max_open": 76.65,
+    "gap_pct": 5.0,
+    "stop": 69.31,
+    "qty": 1628,
+    "amount": 120032.44,
+    "range_pct": 5.5,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 5.47,
+     "strength": 97.3,
+     "near_high": 0.0,
+     "trend": 25.25,
+     "low_risk": 6.0,
+     "volume": 0.85
+    },
+    "turnover": 971154,
+    "sunrise": 1.7,
+    "overall": 57.1
+   },
+   {
+    "symbol": "544627",
+    "name": "Purple Wave Info",
+    "add": false,
+    "buy_above": 729.37,
+    "max_open": 758.26,
+    "gap_pct": 5.0,
+    "stop": 700.57,
+    "qty": 164,
+    "amount": 119616.68,
+    "range_pct": 2.0,
+    "risk_pct": 3.9,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 2.01,
+     "strength": 563.44,
+     "near_high": 6.08,
+     "trend": 22.51,
+     "low_risk": 3.95,
+     "volume": 0.13
+    },
+    "turnover": 2099394,
+    "sunrise": 4.5,
+    "overall": 47.4
    }
   ],
   "switch": [
@@ -6788,6 +7039,31 @@
     "overall": 84.3
    },
    {
+    "symbol": "544567",
+    "name": "Infinity Infoway",
+    "add": false,
+    "buy_above": 861.53,
+    "max_open": 895.65,
+    "gap_pct": 5.0,
+    "stop": 813.98,
+    "qty": 139,
+    "amount": 119752.67,
+    "range_pct": 3.6,
+    "risk_pct": 5.5,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 3.61,
+     "strength": 133.7,
+     "near_high": 3.72,
+     "trend": 15.41,
+     "low_risk": 5.52,
+     "volume": 0.86
+    },
+    "turnover": 3410872,
+    "sunrise": 9.0,
+    "overall": 79.4
+   },
+   {
     "symbol": "NGLFINE",
     "name": "NGL Fine Chem",
     "add": false,
@@ -6861,6 +7137,56 @@
     "turnover": 195456723,
     "sunrise": 8.6,
     "overall": 74.6
+   },
+   {
+    "symbol": "544504",
+    "name": "Goel Construct.",
+    "add": false,
+    "buy_above": 686.8,
+    "max_open": 714.0,
+    "gap_pct": 5.0,
+    "stop": 645.59,
+    "qty": 174,
+    "amount": 119503.2,
+    "range_pct": 5.0,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 5.04,
+     "strength": 59.93,
+     "near_high": 0.74,
+     "trend": 21.22,
+     "low_risk": 6.0,
+     "volume": 1.07
+    },
+    "turnover": 9796135,
+    "sunrise": 5.5,
+    "overall": 70.5
+   },
+   {
+    "symbol": "544335",
+    "name": "B.R.Goyal Infra.",
+    "add": false,
+    "buy_above": 213.43,
+    "max_open": 221.89,
+    "gap_pct": 5.0,
+    "stop": 203.44,
+    "qty": 562,
+    "amount": 119947.66,
+    "range_pct": 2.8,
+    "risk_pct": 4.7,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 2.78,
+     "strength": 62.97,
+     "near_high": 6.47,
+     "trend": 4.48,
+     "low_risk": 4.68,
+     "volume": 0.53
+    },
+    "turnover": 5168670,
+    "sunrise": 5.5,
+    "overall": 69.2
    },
    {
     "symbol": "CEIGALL",
@@ -7011,6 +7337,56 @@
     "turnover": 87444085,
     "sunrise": 4.1,
     "overall": 57.8
+   },
+   {
+    "symbol": "544391",
+    "name": "Retaggio Indust.",
+    "add": false,
+    "buy_above": 73.73,
+    "max_open": 76.65,
+    "gap_pct": 5.0,
+    "stop": 69.31,
+    "qty": 1628,
+    "amount": 120032.44,
+    "range_pct": 5.5,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 5.47,
+     "strength": 97.3,
+     "near_high": 0.0,
+     "trend": 25.25,
+     "low_risk": 6.0,
+     "volume": 0.85
+    },
+    "turnover": 971154,
+    "sunrise": 1.7,
+    "overall": 57.1
+   },
+   {
+    "symbol": "544627",
+    "name": "Purple Wave Info",
+    "add": false,
+    "buy_above": 729.37,
+    "max_open": 758.26,
+    "gap_pct": 5.0,
+    "stop": 700.57,
+    "qty": 164,
+    "amount": 119616.68,
+    "range_pct": 2.0,
+    "risk_pct": 3.9,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 2.01,
+     "strength": 563.44,
+     "near_high": 6.08,
+     "trend": 22.51,
+     "low_risk": 3.95,
+     "volume": 0.13
+    },
+    "turnover": 2099394,
+    "sunrise": 4.5,
+    "overall": 47.4
    }
   ],
   "growth_switch": [
@@ -7063,6 +7439,56 @@
     "turnover": 226802492,
     "sunrise": 7.9,
     "overall": 76.0
+   },
+   {
+    "symbol": "544504",
+    "name": "Goel Construct.",
+    "add": false,
+    "buy_above": 683.4,
+    "max_open": 700.4,
+    "gap_pct": 3.0,
+    "stop": 642.4,
+    "qty": 114,
+    "amount": 77907.6,
+    "range_pct": 5.0,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 5.04,
+     "strength": 59.93,
+     "near_high": 0.74,
+     "trend": 21.22,
+     "low_risk": 6.0,
+     "volume": 1.07
+    },
+    "turnover": 9796135,
+    "sunrise": 5.5,
+    "overall": 70.5
+   },
+   {
+    "symbol": "544335",
+    "name": "B.R.Goyal Infra.",
+    "add": false,
+    "buy_above": 212.38,
+    "max_open": 217.66,
+    "gap_pct": 3.0,
+    "stop": 203.44,
+    "qty": 366,
+    "amount": 77731.08,
+    "range_pct": 2.8,
+    "risk_pct": 4.2,
+    "as_of": "2026-12-17",
+    "score": {
+     "tight": 2.78,
+     "strength": 62.97,
+     "near_high": 6.47,
+     "trend": 4.48,
+     "low_risk": 4.21,
+     "volume": 0.53
+    },
+    "turnover": 5168670,
+    "sunrise": 5.5,
+    "overall": 69.2
    },
    {
     "symbol": "SAMBHV",
