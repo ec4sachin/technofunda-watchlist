@@ -1,46 +1,14 @@
 {
- "added": [
+ "added": [],
+ "rejected": [
   [
-   "BLUESTONE",
-   "Bluestone Jewellery & Lifestyle",
-   "marks 4.6/13 · special case: marks, growth, guidance and RS rules skipped (asked by Sacheen) · Asked by Sacheen – special case"
+   "OPTIEMUS",
+   "Optiemus Infracom",
+   "9.8/13 · TTM profit growth 12% (need 20% or more) and latest quarter profit growth 23.53% (need above 30%)"
   ]
  ],
- "rejected": [],
- "to_dt": [
-  [
-   "FONEBOX",
-   "Fonebox Retail",
-   "close 106 < 200 EMA 108.52"
-  ],
-  [
-   "GALAXYSURF",
-   "Galaxy Surfact.",
-   "close 2112.6 < 200 EMA 2133.13"
-  ],
-  [
-   "HUHTAMAKI",
-   "Huhtamaki India",
-   "close 223.53 < 200 EMA 224.35"
-  ],
-  [
-   "VENUSREM",
-   "Venus Remedies",
-   "close 1340 < 200 EMA 1359.18"
-  ]
- ],
- "to_sp": [
-  [
-   "HOACFOODS",
-   "Hoac Foods",
-   "close 780.5 > 200 EMA 716.87"
-  ],
-  [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 529.4 > 20 EMA 518.26"
-  ]
- ],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -127,6 +95,11 @@
    "SHUKRAMED",
    "Shukra Medtech",
    "close 108.21 vs 20 EMA 96.28 → SP"
+  ],
+  [
+   "SMT",
+   "Sahajanand Medical Technologies Ltd",
+   "close 529.4 vs 20 EMA 518.26 → SP"
   ],
   [
    "SONA",
@@ -314,11 +287,6 @@
    "close 487.5 vs 20 EMA 488.02"
   ],
   [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 529.4 vs 20 EMA 518.26"
-  ],
-  [
    "SWASTIKAIN",
    "Swastika Infra",
    "close 187.03 vs 20 EMA 190.81"
@@ -364,5 +332,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "17 Dec 2026, 02:22 PM IST"
+ "run_at": "17 Dec 2026, 02:41 PM IST"
 }

@@ -1088,6 +1088,21 @@
    "rank": 31,
    "of": 202
   },
+  "BLUESTONE": {
+   "score": 27.5,
+   "parts": {
+    "marks": 8.8,
+    "rs": 5.3,
+    "nextq": 0.0,
+    "sector": 3.4,
+    "setup": 10.0
+   },
+   "rs3": 26,
+   "pg": -42.6,
+   "sun": 1.7,
+   "rank": 202,
+   "of": 202
+  },
   "BPLPHARMA": {
    "score": 66.0,
    "parts": {
@@ -1521,6 +1536,21 @@
    "pg": -14.6,
    "sun": 4.1,
    "rank": 192,
+   "of": 202
+  },
+  "HOACFOODS": {
+   "score": 64.1,
+   "parts": {
+    "marks": 18.8,
+    "rs": 7.1,
+    "nextq": 20.0,
+    "sector": 8.2,
+    "setup": 10.0
+   },
+   "rs3": 35,
+   "pg": 175.0,
+   "sun": 4.1,
+   "rank": 142,
    "of": 202
   },
   "ICIL": {
@@ -2498,6 +2528,21 @@
    "rank": 19,
    "of": 202
   },
+  "SMT": {
+   "score": 58.5,
+   "parts": {
+    "marks": 14.6,
+    "rs": 10.0,
+    "nextq": 6.7,
+    "sector": 17.2,
+    "setup": 10.0
+   },
+   "rs3": null,
+   "pg": null,
+   "sun": 8.6,
+   "rank": 173,
+   "of": 202
+  },
   "SONA": {
    "score": 41.3,
    "parts": {
@@ -2991,51 +3036,6 @@
    "pg": 16.1,
    "sun": 8.6,
    "rank": 40,
-   "of": 202
-  },
-  "BLUESTONE": {
-   "score": 27.5,
-   "parts": {
-    "marks": 8.8,
-    "rs": 5.3,
-    "nextq": 0.0,
-    "sector": 3.4,
-    "setup": 10.0
-   },
-   "rs3": 26,
-   "pg": -42.6,
-   "sun": 1.7,
-   "rank": 202,
-   "of": 202
-  },
-  "HOACFOODS": {
-   "score": 64.1,
-   "parts": {
-    "marks": 18.8,
-    "rs": 7.1,
-    "nextq": 20.0,
-    "sector": 8.2,
-    "setup": 10.0
-   },
-   "rs3": 35,
-   "pg": 175.0,
-   "sun": 4.1,
-   "rank": 142,
-   "of": 202
-  },
-  "SMT": {
-   "score": 58.5,
-   "parts": {
-    "marks": 14.6,
-    "rs": 10.0,
-    "nextq": 6.7,
-    "sector": 17.2,
-    "setup": 10.0
-   },
-   "rs3": null,
-   "pg": null,
-   "sun": 8.6,
-   "rank": 173,
    "of": 202
   },
   "513472": {
@@ -3833,6 +3833,21 @@
    "rank": 105,
    "of": 119
   },
+  "FONEBOX": {
+   "score": 50.6,
+   "parts": {
+    "marks": 19.8,
+    "rs": 3.2,
+    "nextq": 20.0,
+    "sector": 7.6,
+    "setup": 0.0
+   },
+   "rs3": 16,
+   "pg": 84.6,
+   "sun": 3.8,
+   "rank": 58,
+   "of": 119
+  },
   "FRONTSP": {
    "score": 77.2,
    "parts": {
@@ -3846,6 +3861,21 @@
    "pg": 39.3,
    "sun": 7.9,
    "rank": 3,
+   "of": 119
+  },
+  "GALAXYSURF": {
+   "score": 65.1,
+   "parts": {
+    "marks": 20.0,
+    "rs": 11.9,
+    "nextq": 20.0,
+    "sector": 13.2,
+    "setup": 0.0
+   },
+   "rs3": 59,
+   "pg": 69.0,
+   "sun": 6.6,
+   "rank": 17,
    "of": 119
   },
   "GKSL": {
@@ -3906,6 +3936,21 @@
    "pg": 1.0,
    "sun": 5.9,
    "rank": 110,
+   "of": 119
+  },
+  "HUHTAMAKI": {
+   "score": 42.3,
+   "parts": {
+    "marks": 13.5,
+    "rs": 8.7,
+    "nextq": 15.3,
+    "sector": 4.8,
+    "setup": 0.0
+   },
+   "rs3": 43,
+   "pg": 30.7,
+   "sun": 2.4,
+   "rank": 96,
    "of": 119
   },
   "IMFA": {
@@ -4658,6 +4703,21 @@
    "rank": 113,
    "of": 119
   },
+  "VENUSREM": {
+   "score": 58.5,
+   "parts": {
+    "marks": 15.0,
+    "rs": 6.3,
+    "nextq": 20.0,
+    "sector": 17.2,
+    "setup": 0.0
+   },
+   "rs3": 31,
+   "pg": 42.3,
+   "sun": 8.6,
+   "rank": 38,
+   "of": 119
+  },
   "VETO": {
    "score": 59.4,
    "parts": {
@@ -4761,66 +4821,6 @@
    "pg": 89.1,
    "sun": 4.5,
    "rank": 82,
-   "of": 119
-  },
-  "FONEBOX": {
-   "score": 50.6,
-   "parts": {
-    "marks": 19.8,
-    "rs": 3.2,
-    "nextq": 20.0,
-    "sector": 7.6,
-    "setup": 0.0
-   },
-   "rs3": 16,
-   "pg": 84.6,
-   "sun": 3.8,
-   "rank": 58,
-   "of": 119
-  },
-  "GALAXYSURF": {
-   "score": 65.1,
-   "parts": {
-    "marks": 20.0,
-    "rs": 11.9,
-    "nextq": 20.0,
-    "sector": 13.2,
-    "setup": 0.0
-   },
-   "rs3": 59,
-   "pg": 69.0,
-   "sun": 6.6,
-   "rank": 17,
-   "of": 119
-  },
-  "HUHTAMAKI": {
-   "score": 42.3,
-   "parts": {
-    "marks": 13.5,
-    "rs": 8.7,
-    "nextq": 15.3,
-    "sector": 4.8,
-    "setup": 0.0
-   },
-   "rs3": 43,
-   "pg": 30.7,
-   "sun": 2.4,
-   "rank": 96,
-   "of": 119
-  },
-  "VENUSREM": {
-   "score": 58.5,
-   "parts": {
-    "marks": 15.0,
-    "rs": 6.3,
-    "nextq": 20.0,
-    "sector": 17.2,
-    "setup": 0.0
-   },
-   "rs3": 31,
-   "pg": 42.3,
-   "sun": 8.6,
-   "rank": 38,
    "of": 119
   }
  }
