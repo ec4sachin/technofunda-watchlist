@@ -11,13 +11,13 @@ permissions:
   contents: write
 
 concurrency:
-  group: study
+  group: study-${{ github.event.inputs.set }}
   cancel-in-progress: false
 
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,12 +28,12 @@ jobs:
         run: pip install -r requirements.txt
       - name: Weekly Investment study
         run: |
-          if [ "${{ github.event.inputs.set }}" = "sizing" ]; then python src/size_study.py; elif [ "${{ github.event.inputs.set }}" = "sizing2" ]; then python src/size_study2.py; else python src/weekly_study.py ${{ github.event.inputs.set || 'single' }}; fi
+          if [ "${{ github.event.inputs.set }}" = "timestop" ]; then python src/timestop_study.py watch; elif [ "${{ github.event.inputs.set }}" = "timestop_growth" ]; then python src/timestop_study.py growth; elif [ "${{ github.event.inputs.set }}" = "sizing" ]; then python src/size_study.py; elif [ "${{ github.event.inputs.set }}" = "sizing2" ]; then python src/size_study2.py; else python src/weekly_study.py ${{ github.event.inputs.set || 'single' }}; fi
       - name: Save the result
         run: |
           git config user.name "watchlist-robot"
           git config user.email "robot@users.noreply.github.com"
-          for f in data/weekly_study*.json data/size_study*.json; do [ -f "$f" ] && git add "$f"; done
+          for f in data/weekly_study*.json data/size_study*.json data/timestop_study*.json; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet && exit 0
           git commit -m "Weekly Investment study $(TZ=Asia/Kolkata date +'%d %b %Y')"
           git stash --include-untracked -q || true   # price caches downloaded by the study are not saved
