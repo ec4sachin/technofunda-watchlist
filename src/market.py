@@ -159,7 +159,7 @@ class Mood:
         if rule == "below_ema50":
             return None if k < 49 else self.c[k] < self.e50[k]
         if rule == "fall_10pct":
-            if k < 250:
+            if k < 251:
                 return None
             return self.c[k] < max(self.c[k - 251:k + 1]) * 0.90
         return None
