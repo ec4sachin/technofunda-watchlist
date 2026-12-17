@@ -1,83 +1,50 @@
 {
- "added": [],
- "rejected": [],
+ "added": [
+  [
+   "INTEGRIS",
+   "Integris Medtech Ltd",
+   "marks 5.9/13 · RS: too new (under 3 months of prices) · Mukul Mahavir Agrawal: new stake 1.84%"
+  ],
+  [
+   "MARINE",
+   "Marine Electric.",
+   "marks 11.7/13 · 3-month RS 89 (vs 3575 BSE stocks) · Daily Volume Scan, Weekly Volume Scan"
+  ],
+  [
+   "SSWL",
+   "Steel Str. Wheel",
+   "marks 11.1/13 · 3-month RS 95 (vs 3575 BSE stocks) · TTM Profit > 30%, 52W High"
+  ]
+ ],
+ "rejected": [
+  [
+   "HARSHA",
+   "Harsha Engg Intl",
+   "11.7/13 · 3-month RS 68 (need above 70)"
+  ]
+ ],
  "to_dt": [
   [
-   "513472",
-   "Simplex Castings",
-   "close 113.7 < 200 EMA 113.92"
-  ],
-  [
-   "514280",
-   "Sanrhea Tech.",
-   "close 145.6 < 200 EMA 148.48"
-  ],
-  [
-   "544773",
-   "Merritronix",
-   "close 389.6 < 20 EMA 392.72"
-  ],
-  [
-   "DHABRIYA",
-   "Dhabriya Poly.",
-   "close 482.05 < 20 EMA 487.51"
-  ],
-  [
-   "GALAXYSURF",
-   "Galaxy Surfact.",
-   "close 2112.6 < 200 EMA 2133.13"
-  ],
-  [
-   "HOACFOODS",
-   "Hoac Foods",
-   "close 712.85 < 200 EMA 716.23"
-  ],
-  [
-   "HUHTAMAKI",
-   "Huhtamaki India",
-   "close 223.53 < 200 EMA 224.35"
-  ],
-  [
-   "KPL",
-   "Kwality Pharma",
-   "close 3954.4 < 20 EMA 4096.91"
-  ],
-  [
-   "PERMAGN",
-   "Permanent Magnet",
-   "close 1174.4 < 20 EMA 1218.82"
-  ],
-  [
-   "VENUSREM",
-   "Venus Remedies",
-   "close 1340 < 200 EMA 1359.18"
+   "SMT",
+   "Sahajanand Medical Technologies Ltd",
+   "close 515 < 20 EMA 517.05"
   ]
  ],
  "to_sp": [
   [
-   "543542",
-   "Kesar India",
-   "close 1191.8 > 200 EMA 1190.3"
+   "GALAXYSURF",
+   "Galaxy Surfact.",
+   "close 2189.2 > 200 EMA 2133.33"
   ],
   [
-   "544740",
-   "TIPCO Engineering",
-   "close 423.3 > 20 EMA 414.95"
+   "HUHTAMAKI",
+   "Huhtamaki India",
+   "close 226.15 > 200 EMA 224.36"
   ],
   [
-   "ARROWGREEN",
-   "Arrow Greentech",
-   "close 770.8 > 200 EMA 671.57"
-  ],
-  [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 529.4 > 20 EMA 518.26"
-  ],
-  [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1342 > 20 EMA 1301.57"
+   "VENUSREM",
+   "Venus Remedies",
+   "close 1396.3 > 200 EMA 1359.37"
   ]
  ],
  "removed": [],
@@ -103,14 +70,14 @@
    "close 210.2 vs 20 EMA 200.09 → SP"
   ],
   [
+   "544740",
+   "TIPCO Engineering",
+   "close 423.3 vs 20 EMA 414.95 → SP"
+  ],
+  [
    "544765",
    "Vegorama Punjabi",
    "close 350 vs 20 EMA 341.3 → SP"
-  ],
-  [
-   "544773",
-   "Merritronix",
-   "close 389.6 vs 20 EMA 392.72 → DT"
   ],
   [
    "544844",
@@ -125,7 +92,7 @@
   [
    "AEROPLANE",
    "A C J K Exports",
-   "close 275.53 vs 20 EMA 256.44 → SP"
+   "close 273.86 vs 20 EMA 254.44 → SP"
   ],
   [
    "AONESTEELS",
@@ -143,44 +110,34 @@
    "close 2556.1 vs 20 EMA 2348.59 → SP"
   ],
   [
-   "DHABRIYA",
-   "Dhabriya Poly.",
-   "close 482.05 vs 20 EMA 487.51 → DT"
-  ],
-  [
    "HALDYNGL",
    "Haldyn Glass",
-   "close 154.3 vs 20 EMA 152.67 → SP"
+   "close 157.67 vs 20 EMA 152.5 → SP"
   ],
   [
    "INVPRECQ",
    "Inv.& Prec.Cast.",
-   "close 1547.6 vs 20 EMA 1445.04 → SP"
-  ],
-  [
-   "KPL",
-   "Kwality Pharma",
-   "close 3954.4 vs 20 EMA 4096.91 → DT"
+   "close 1558.2 vs 20 EMA 1434.24 → SP"
   ],
   [
    "MARSONS",
    "Marsons",
-   "close 191.75 vs 20 EMA 170.88 → SP"
-  ],
-  [
-   "PERMAGN",
-   "Permanent Magnet",
-   "close 1174.4 vs 20 EMA 1218.82 → DT"
+   "close 200.74 vs 20 EMA 168.68 → SP"
   ],
   [
    "SHUKRAMED",
    "Shukra Medtech",
-   "close 108.21 vs 20 EMA 96.28 → SP"
+   "close 107.85 vs 20 EMA 95.02 → SP"
+  ],
+  [
+   "SMT",
+   "Sahajanand Medical Technologies Ltd",
+   "close 515 vs 20 EMA 517.05 → DT"
   ],
   [
    "SONA",
    "Sonaselection India",
-   "close 140.07 vs 20 EMA 134.86 → SP"
+   "close 144.91 vs 20 EMA 134.31 → SP"
   ],
   [
    "TANFACIND",
@@ -198,6 +155,16 @@
    "close 557.7 vs 20 EMA 539.84 → SP"
   ],
   [
+   "TRANSPEK",
+   "Transpek Industry Ltd",
+   "close 1347.3 vs 20 EMA 1297.31 → SP"
+  ],
+  [
+   "INTEGRIS",
+   "Integris Medtech Ltd",
+   "close 490.7 (too new for any EMA)"
+  ],
+  [
    "544551",
    "Bhavik Enterpris",
    "close 141.75 vs 20 EMA 145.74"
@@ -208,11 +175,6 @@
    "close 90.05 vs 20 EMA 90.72"
   ],
   [
-   "544740",
-   "TIPCO Engineering",
-   "close 423.3 vs 20 EMA 414.95"
-  ],
-  [
    "544746",
    "Safety Controls & Devices Ltd",
    "close 67 vs 20 EMA 68.98"
@@ -221,6 +183,11 @@
    "544755",
    "Recode Studios",
    "close 280.3 vs 20 EMA 310.53"
+  ],
+  [
+   "544773",
+   "Merritronix",
+   "close 389.6 vs 20 EMA 392.72"
   ],
   [
    "544774",
@@ -258,6 +225,11 @@
    "close 380.35 vs 20 EMA 383.26"
   ],
   [
+   "DHABRIYA",
+   "Dhabriya Poly.",
+   "close 482.75 vs 20 EMA 488.09"
+  ],
+  [
    "ESDS",
    "ESDS Software Solution Ltd",
    "close 921.3 vs 20 EMA 1068.9"
@@ -270,22 +242,22 @@
   [
    "FRONTSP",
    "Frontier Springs",
-   "close 1416.2 vs 20 EMA 1457.35"
+   "close 1433.6 vs 20 EMA 1461.68"
   ],
   [
    "GLASSWALL",
    "Glass Wall Syst.",
-   "close 254.95 vs 20 EMA 257.74"
+   "close 252.45 vs 20 EMA 258.03"
   ],
   [
    "HEXAGON",
    "Hexagon Nutri.",
-   "close 59.06 vs 20 EMA 60.54"
+   "close 57.83 vs 20 EMA 60.7"
   ],
   [
    "JSIPL",
    "Jindal Supreme",
-   "close 161.05 vs 20 EMA 162.2"
+   "close 161.2 vs 20 EMA 162.33"
   ],
   [
    "KANOHAR",
@@ -295,12 +267,17 @@
   [
    "KHAZANCHI",
    "Khazanchi Jewell",
-   "close 706.6 vs 20 EMA 710.34"
+   "close 708.4 vs 20 EMA 710.75"
   ],
   [
    "KMCSHIL",
    "KMC Speciality",
-   "close 178.89 vs 20 EMA 183.34"
+   "close 183.35 vs 20 EMA 183.81"
+  ],
+  [
+   "KPL",
+   "Kwality Pharma",
+   "close 4062.7 vs 20 EMA 4111.92"
   ],
   [
    "MARUSHIKA",
@@ -315,12 +292,17 @@
   [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
-   "close 294.05 vs 20 EMA 307.51"
+   "close 299.15 vs 20 EMA 308.93"
   ],
   [
    "ORIRAIL",
    "Oriental Rail Infrastructure Ltd",
-   "close 115.25 vs 20 EMA 116.68"
+   "close 115.1 vs 20 EMA 116.83"
+  ],
+  [
+   "PERMAGN",
+   "Permanent Magnet",
+   "close 1174.4 vs 20 EMA 1218.82"
   ],
   [
    "PRASOLCHEM",
@@ -330,22 +312,17 @@
   [
    "RAMBHAJO",
    "Advit Jewels",
-   "close 279.6 vs 20 EMA 302.58"
+   "close 282.05 vs 20 EMA 305"
   ],
   [
    "RSL",
    "Rajputana Stain.",
-   "close 156.35 vs 20 EMA 162.08"
+   "close 156.11 vs 20 EMA 162.68"
   ],
   [
    "SIMCA",
    "Simca Advertis.",
    "close 487.5 vs 20 EMA 488.02"
-  ],
-  [
-   "SMT",
-   "Sahajanand Medical Technologies Ltd",
-   "close 529.4 vs 20 EMA 518.26"
   ],
   [
    "SWASTIKAIN",
@@ -355,12 +332,12 @@
   [
    "TAALTECH",
    "TAAL Tech Ltd",
-   "close 833.3 vs 20 EMA 882.91"
+   "close 838.6 vs 20 EMA 888.13"
   ],
   [
    "TAMBOLIIN",
    "Tamboli Industri",
-   "close 302.6 vs 20 EMA 320.19"
+   "close 301.2 vs 20 EMA 322.04"
   ],
   [
    "TIMEX",
@@ -368,14 +345,9 @@
    "close 732.4 vs 20 EMA 744.69"
   ],
   [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1342 vs 20 EMA 1301.57"
-  ],
-  [
    "UDAYJEW",
    "Uday Jewellery",
-   "close 200 vs 20 EMA 204.73"
+   "close 201.96 vs 20 EMA 205.23"
   ],
   [
    "XTRANET",
@@ -384,20 +356,19 @@
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 0,
-  "52W High": 0,
-  "Daily Volume Scan": 0,
-  "Weekly Volume Scan": 0,
-  "Ready after 6 Months": 0,
-  "Mukul Mahavir Agrawal": 0,
+  "TTM Profit > 30%": 6,
+  "52W High": 8,
+  "Daily Volume Scan": 5,
+  "Weekly Volume Scan": 4,
+  "Ready after 6 Months": 1,
+  "Mukul Mahavir Agrawal": 1,
   "Ashish Kacholia": 0
  },
- "email_total": 0,
- "already_listed": 0,
+ "email_total": 14,
+ "already_listed": 10,
  "price_date": "16 Dec 2026",
  "monthly_pass": 0,
  "mode": "auto",
  "monthly_done": false,
- "run_at": "16 Dec 2026, 06:08 PM IST",
- "charts_at": "17 Dec 2026, 01:30 AM IST"
+ "run_at": "17 Dec 2026, 10:24 AM IST"
 }

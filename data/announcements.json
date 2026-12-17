@@ -1,20 +1,20 @@
 {
- "last": "2026-12-16",
+ "last": "2026-12-17",
  "status": {
   "bse": {
-   "days": 1,
+   "days": 2,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 1,
-   "rows": 360,
+   "days": 2,
+   "rows": 524,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 80,
-   "nse_only_codes": 237,
-   "new": 7
+   "nse_only_codes": 240,
+   "new": 1
   }
  },
  "items": {
@@ -1164,6 +1164,14 @@
     "url": "https://nsearchives.nseindia.in/corporate/PRIZOR_16122026125000_Letter.pdf",
     "ex": "NSE",
     "seen": "2026-12-16"
+   },
+   {
+    "d": "2026-12-16",
+    "t": "Clarification for Intimation regarding execution of Memorandum of Understanding(MoU) with the Government of Gujarat",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/PRIZOR_16122026193811_Letter_Clarification.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-17"
    },
    {
     "d": "2026-12-11",

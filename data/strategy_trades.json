@@ -40,8 +40,8 @@
      "volume": 1.02
     }
    },
-   "ltp": 433.8,
-   "ltp_date": "2026-12-16"
+   "ltp": 431.45,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "switch-MODIS-2026-11-05",
@@ -83,8 +83,8 @@
      "volume": 1.02
     }
    },
-   "ltp": 433.8,
-   "ltp_date": "2026-12-16",
+   "ltp": 431.45,
+   "ltp_date": "2026-12-15",
    "below50": 0,
    "switches": [
     "2026-11-06: → positional",
@@ -141,8 +141,8 @@
      "volume": 1.6
     }
    },
-   "ltp": 830.0,
-   "ltp_date": "2026-12-16",
+   "ltp": 833.5,
+   "ltp_date": "2026-12-15",
    "below50": 0,
    "switches": [
     "2026-11-06: → positional",
@@ -241,8 +241,8 @@
      "volume": 1.02
     }
    },
-   "ltp": 433.8,
-   "ltp_date": "2026-12-16",
+   "ltp": 431.45,
+   "ltp_date": "2026-12-15",
    "below50": 0,
    "switches": [
     "2026-11-06: → positional",
@@ -299,8 +299,8 @@
      "volume": 1.4
     }
    },
-   "ltp": 830.0,
-   "ltp_date": "2026-12-16",
+   "ltp": 833.5,
+   "ltp_date": "2026-12-15",
    "add_done": true,
    "oh_booked": false,
    "below50": 0
@@ -354,8 +354,8 @@
      "volume": 1.4
     }
    },
-   "ltp": 830.0,
-   "ltp_date": "2026-12-16",
+   "ltp": 833.5,
+   "ltp_date": "2026-12-15",
    "below50": 0,
    "switches": [
     "2026-11-08: → swing",
@@ -404,8 +404,8 @@
      "volume": 0.79
     }
    },
-   "ltp": 221.66,
-   "ltp_date": "2026-12-16",
+   "ltp": 211.11,
+   "ltp_date": "2026-12-15",
    "below50": 0,
    "switches": [
     "2026-11-11: → positional"
@@ -557,8 +557,8 @@
      "volume": 0.75
     }
    },
-   "ltp": 1085.4,
-   "ltp_date": "2026-12-16",
+   "ltp": 1084.0,
+   "ltp_date": "2026-12-15",
    "add_done": true
   },
   {
@@ -1209,8 +1209,8 @@
    },
    "add": 1,
    "base_id": "positional-PANACHE-2026-11-06",
-   "ltp": 830.0,
-   "ltp_date": "2026-12-16"
+   "ltp": 833.5,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "switch-PANACHE-2026-11-30-add1",
@@ -1255,8 +1255,8 @@
    },
    "add": 1,
    "base_id": "switch-PANACHE-2026-11-06",
-   "ltp": 830.0,
-   "ltp_date": "2026-12-16"
+   "ltp": 833.5,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "growth_switch-PANACHE-2026-11-30-add1",
@@ -1301,8 +1301,8 @@
    },
    "add": 1,
    "base_id": "growth_switch-PANACHE-2026-11-05",
-   "ltp": 830.0,
-   "ltp_date": "2026-12-16"
+   "ltp": 833.5,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "growth_switch-DIFFNKG-2026-12-02",
@@ -1345,8 +1345,8 @@
     },
     "above_pct": 0.5
    },
-   "ltp": 479.2,
-   "ltp_date": "2026-12-16"
+   "ltp": 497.5,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "positional-ROTO-2026-12-03",
@@ -1389,8 +1389,8 @@
     },
     "above_pct": 1.0
    },
-   "ltp": 80.68,
-   "ltp_date": "2026-12-16"
+   "ltp": 80.2,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "switch-ROTO-2026-12-03",
@@ -1433,8 +1433,8 @@
     },
     "above_pct": 1.0
    },
-   "ltp": 80.68,
-   "ltp_date": "2026-12-16"
+   "ltp": 80.2,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "swing-PATELRMART-2026-12-07",
@@ -1565,8 +1565,8 @@
     },
     "above_pct": 1.0
    },
-   "ltp": 55.02,
-   "ltp_date": "2026-12-16"
+   "ltp": 58.48,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "switch-UNITEDPOLY-2026-12-08",
@@ -1609,8 +1609,8 @@
     },
     "above_pct": 1.0
    },
-   "ltp": 55.02,
-   "ltp_date": "2026-12-16"
+   "ltp": 58.48,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "growth_switch-UNITEDPOLY-2026-12-08",
@@ -1653,8 +1653,8 @@
     },
     "above_pct": 0.5
    },
-   "ltp": 55.02,
-   "ltp_date": "2026-12-16"
+   "ltp": 58.48,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "swing-SHAILY-2026-12-10",
@@ -1697,8 +1697,8 @@
     },
     "above_pct": 1.0
    },
-   "ltp": 3455.9,
-   "ltp_date": "2026-12-16"
+   "ltp": 3538.6,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "swing-USHAFIN-2026-12-11",
@@ -1875,8 +1875,8 @@
     },
     "above_pct": 1.0
    },
-   "ltp": 7131.5,
-   "ltp_date": "2026-12-16"
+   "ltp": 7260.0,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "weekly-VSSL-2026-12-10",
@@ -1919,8 +1919,8 @@
     },
     "above_pct": 1.0
    },
-   "ltp": 404.35,
-   "ltp_date": "2026-12-16"
+   "ltp": 394.55,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "weekly-DIFFNKG-2026-12-10",
@@ -1963,8 +1963,8 @@
     },
     "above_pct": 1.0
    },
-   "ltp": 479.2,
-   "ltp_date": "2026-12-16"
+   "ltp": 497.5,
+   "ltp_date": "2026-12-15"
   },
   {
    "id": "weekly-509597-2026-12-11",
@@ -4528,8 +4528,13 @@
    "ARROWGREEN": "2026-12-16",
    "543542": "2026-12-16",
    "544740": "2026-12-16",
-   "SMT": "2026-12-16",
-   "TRANSPEK": "2026-12-16"
+   "TRANSPEK": "2026-12-16",
+   "MARINE": "2026-12-16",
+   "SSWL": "2026-12-16",
+   "INTEGRIS": "2026-12-16",
+   "GALAXYSURF": "2026-12-15",
+   "HUHTAMAKI": "2026-12-15",
+   "VENUSREM": "2026-12-15"
   },
   "positional": {
    "SAAKSHI": "2026-12-15",
@@ -4730,8 +4735,13 @@
    "ARROWGREEN": "2026-12-16",
    "543542": "2026-12-16",
    "544740": "2026-12-16",
-   "SMT": "2026-12-16",
-   "TRANSPEK": "2026-12-16"
+   "TRANSPEK": "2026-12-16",
+   "MARINE": "2026-12-16",
+   "SSWL": "2026-12-16",
+   "INTEGRIS": "2026-12-16",
+   "GALAXYSURF": "2026-12-15",
+   "HUHTAMAKI": "2026-12-15",
+   "VENUSREM": "2026-12-15"
   },
   "switch": {
    "SAAKSHI": "2026-12-15",
@@ -4932,8 +4942,13 @@
    "ARROWGREEN": "2026-12-16",
    "543542": "2026-12-16",
    "544740": "2026-12-16",
-   "SMT": "2026-12-16",
-   "TRANSPEK": "2026-12-16"
+   "TRANSPEK": "2026-12-16",
+   "MARINE": "2026-12-16",
+   "SSWL": "2026-12-16",
+   "INTEGRIS": "2026-12-16",
+   "GALAXYSURF": "2026-12-15",
+   "HUHTAMAKI": "2026-12-15",
+   "VENUSREM": "2026-12-15"
   },
   "growth_switch": {
    "540718": "2026-12-16",
@@ -5809,29 +5824,10 @@
    "SHEETAL": "2026-12-15",
    "SHRADHA": "2026-12-16",
    "TRANSTEEL": "2026-12-15",
-   "UNIHEALTH": "2026-12-15",
-   "TGL": "2026-12-15",
-   "TIMESCAN": "2026-12-15",
-   "TIRUPATIFL": "2026-12-16",
-   "TOUCHWOOD": "2026-12-16",
-   "TSFINV": "2026-12-16",
    "TUNWAL": "2026-12-15",
-   "URBAN": "2026-12-15",
-   "UWCSL": "2026-12-15",
-   "VEEKAYEM": "2026-12-15",
-   "VERITAAS": "2026-12-15",
-   "VERTOZ": "2026-12-16",
-   "VILAS": "2026-12-15",
    "VILINBIO": "2026-12-15",
-   "VINSYS": "2026-12-15",
-   "VINYAS": "2026-12-15",
-   "VISHNUINFR": "2026-12-15",
-   "VR": "2026-12-15",
-   "WALPAR": "2026-12-15",
    "WINSOL": "2026-12-15",
-   "WTICAB": "2026-12-15",
    "YASHOPTICS": "2026-12-15",
-   "ZEAL": "2026-12-15",
    "BCSSL": "2026-12-16"
   },
   "weekly": {
@@ -6030,8 +6026,13 @@
    "ARROWGREEN": "2026-12-11",
    "543542": "2026-12-11",
    "544740": "2026-12-11",
-   "SMT": "2026-12-11",
-   "TRANSPEK": "2026-12-11"
+   "TRANSPEK": "2026-12-11",
+   "MARINE": "2026-12-11",
+   "SSWL": "2026-12-11",
+   "INTEGRIS": "2026-12-11",
+   "GALAXYSURF": "2026-12-11",
+   "HUHTAMAKI": "2026-12-11",
+   "VENUSREM": "2026-12-11"
   }
  },
  "setups": {
@@ -6082,7 +6083,7 @@
      "low_risk": 6.0,
      "volume": 1.65
     },
-    "turnover": 2406683764,
+    "turnover": 2406694453,
     "sunrise": 9.3,
     "overall": 86.1
    },
@@ -6096,20 +6097,20 @@
     "stop": 4308.66,
     "qty": 29,
     "amount": 132926.72,
-    "range_pct": 4.5,
+    "range_pct": 4.4,
     "risk_pct": 6.0,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 4.54,
-     "strength": 52.52,
-     "near_high": 16.05,
-     "trend": 2.59,
+     "tight": 4.45,
+     "strength": 55.3,
+     "near_high": 14.27,
+     "trend": 4.87,
      "low_risk": 6.0,
-     "volume": 1.66
+     "volume": 2.35
     },
-    "turnover": 505103185,
+    "turnover": 707127404,
     "sunrise": 7.2,
-    "overall": 84.3
+    "overall": 80.5
    },
    {
     "symbol": "543787",
@@ -6187,31 +6188,6 @@
     "overall": 77.8
    },
    {
-    "symbol": "UYFINCORP",
-    "name": "U. Y. Fincorp",
-    "add": false,
-    "buy_above": 30.01,
-    "max_open": 31.2,
-    "gap_pct": 5.0,
-    "stop": 28.21,
-    "qty": 4566,
-    "amount": 137025.66,
-    "range_pct": 6.0,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-16",
-    "score": {
-     "tight": 5.99,
-     "strength": 97.37,
-     "near_high": 10.61,
-     "trend": 3.99,
-     "low_risk": 6.0,
-     "volume": 0.52
-    },
-    "turnover": 5139167,
-    "sunrise": 5.2,
-    "overall": 74.8
-   },
-   {
     "symbol": "YATHARTH",
     "name": "Yatharth Hospital & Trauma Care Services Ltd",
     "add": false,
@@ -6223,43 +6199,18 @@
     "amount": 136264.15,
     "range_pct": 3.8,
     "risk_pct": 5.6,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 3.84,
-     "strength": 30.87,
-     "near_high": 8.33,
+     "tight": 3.85,
+     "strength": 29.09,
+     "near_high": 8.45,
      "trend": 3.27,
      "low_risk": 5.65,
-     "volume": 0.42
+     "volume": 0.47
     },
-    "turnover": 204708845,
+    "turnover": 225581593,
     "sunrise": 8.6,
     "overall": 74.6
-   },
-   {
-    "symbol": "DPABHUSHAN",
-    "name": "D.P. Abhushan",
-    "add": false,
-    "buy_above": 2100.8,
-    "max_open": 2184.0,
-    "gap_pct": 5.0,
-    "stop": 1974.75,
-    "qty": 65,
-    "amount": 136552.0,
-    "range_pct": 5.3,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-16",
-    "score": {
-     "tight": 5.28,
-     "strength": 119.46,
-     "near_high": 18.42,
-     "trend": 7.01,
-     "low_risk": 6.0,
-     "volume": 0.16
-    },
-    "turnover": 24317685,
-    "sunrise": 7.2,
-    "overall": 71.7
    },
    {
     "symbol": "544504",
@@ -6332,7 +6283,7 @@
      "low_risk": 6.0,
      "volume": 0.43
     },
-    "turnover": 59369863,
+    "turnover": 59369882,
     "sunrise": 5.5,
     "overall": 67.7
    },
@@ -6357,7 +6308,7 @@
      "low_risk": 6.0,
      "volume": 0.74
     },
-    "turnover": 425241159,
+    "turnover": 425241515,
     "sunrise": 0.7,
     "overall": 66.6
    },
@@ -6365,26 +6316,51 @@
     "symbol": "SCPL",
     "name": "Sheetal Cool",
     "add": false,
-    "buy_above": 765.48,
-    "max_open": 795.79,
+    "buy_above": 770.12,
+    "max_open": 800.62,
     "gap_pct": 5.0,
-    "stop": 719.55,
-    "qty": 179,
-    "amount": 137020.92,
-    "range_pct": 4.4,
+    "stop": 723.91,
+    "qty": 177,
+    "amount": 136311.24,
+    "range_pct": 5.1,
     "risk_pct": 6.0,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 4.41,
-     "strength": 44.79,
-     "near_high": 3.1,
-     "trend": 10.62,
+     "tight": 5.09,
+     "strength": 63.11,
+     "near_high": 4.38,
+     "trend": 9.64,
      "low_risk": 6.0,
-     "volume": 0.98
+     "volume": 0.9
     },
-    "turnover": 26100949,
+    "turnover": 25992623,
     "sunrise": 4.1,
-    "overall": 64.5
+    "overall": 64.3
+   },
+   {
+    "symbol": "RPEL",
+    "name": "Raghav Product.",
+    "add": false,
+    "buy_above": 2198.47,
+    "max_open": 2285.53,
+    "gap_pct": 5.0,
+    "stop": 2066.56,
+    "qty": 62,
+    "amount": 136305.14,
+    "range_pct": 5.3,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-15",
+    "score": {
+     "tight": 5.35,
+     "strength": 76.33,
+     "near_high": 3.68,
+     "trend": 10.85,
+     "low_risk": 6.0,
+     "volume": 0.9
+    },
+    "turnover": 186823437,
+    "sunrise": 0.7,
+    "overall": 63.6
    },
    {
     "symbol": "VADILALIND",
@@ -6398,18 +6374,18 @@
     "amount": 134513.82,
     "range_pct": 4.1,
     "risk_pct": 5.9,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 4.13,
-     "strength": 20.05,
-     "near_high": 14.35,
-     "trend": 0.48,
+     "tight": 4.07,
+     "strength": 22.14,
+     "near_high": 13.11,
+     "trend": 1.96,
      "low_risk": 5.94,
      "volume": 0.64
     },
-    "turnover": 86250305,
+    "turnover": 86507083,
     "sunrise": 4.1,
-    "overall": 57.8
+    "overall": 58.4
    },
    {
     "symbol": "MONOLITH",
@@ -6484,7 +6460,7 @@
      "low_risk": 6.0,
      "volume": 1.65
     },
-    "turnover": 2406683764,
+    "turnover": 2406694453,
     "sunrise": 9.3,
     "overall": 86.1
    },
@@ -6498,20 +6474,20 @@
     "stop": 4308.66,
     "qty": 26,
     "amount": 119175.68,
-    "range_pct": 4.5,
+    "range_pct": 4.4,
     "risk_pct": 6.0,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 4.54,
-     "strength": 52.52,
-     "near_high": 16.05,
-     "trend": 2.59,
+     "tight": 4.45,
+     "strength": 55.3,
+     "near_high": 14.27,
+     "trend": 4.87,
      "low_risk": 6.0,
-     "volume": 1.66
+     "volume": 2.35
     },
-    "turnover": 505103185,
+    "turnover": 707127404,
     "sunrise": 7.2,
-    "overall": 84.3
+    "overall": 80.5
    },
    {
     "symbol": "543787",
@@ -6589,31 +6565,6 @@
     "overall": 77.8
    },
    {
-    "symbol": "UYFINCORP",
-    "name": "U. Y. Fincorp",
-    "add": false,
-    "buy_above": 30.01,
-    "max_open": 31.2,
-    "gap_pct": 5.0,
-    "stop": 28.21,
-    "qty": 4001,
-    "amount": 120070.01,
-    "range_pct": 6.0,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-16",
-    "score": {
-     "tight": 5.99,
-     "strength": 97.37,
-     "near_high": 10.61,
-     "trend": 3.99,
-     "low_risk": 6.0,
-     "volume": 0.52
-    },
-    "turnover": 5139167,
-    "sunrise": 5.2,
-    "overall": 74.8
-   },
-   {
     "symbol": "YATHARTH",
     "name": "Yatharth Hospital & Trauma Care Services Ltd",
     "add": false,
@@ -6625,43 +6576,18 @@
     "amount": 119371.9,
     "range_pct": 3.8,
     "risk_pct": 5.6,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 3.84,
-     "strength": 30.87,
-     "near_high": 8.33,
+     "tight": 3.85,
+     "strength": 29.09,
+     "near_high": 8.45,
      "trend": 3.27,
      "low_risk": 5.65,
-     "volume": 0.42
+     "volume": 0.47
     },
-    "turnover": 204708845,
+    "turnover": 225581593,
     "sunrise": 8.6,
     "overall": 74.6
-   },
-   {
-    "symbol": "DPABHUSHAN",
-    "name": "D.P. Abhushan",
-    "add": false,
-    "buy_above": 2100.8,
-    "max_open": 2184.0,
-    "gap_pct": 5.0,
-    "stop": 1974.75,
-    "qty": 57,
-    "amount": 119745.6,
-    "range_pct": 5.3,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-16",
-    "score": {
-     "tight": 5.28,
-     "strength": 119.46,
-     "near_high": 18.42,
-     "trend": 7.01,
-     "low_risk": 6.0,
-     "volume": 0.16
-    },
-    "turnover": 24317685,
-    "sunrise": 7.2,
-    "overall": 71.7
    },
    {
     "symbol": "544504",
@@ -6734,7 +6660,7 @@
      "low_risk": 6.0,
      "volume": 0.43
     },
-    "turnover": 59369863,
+    "turnover": 59369882,
     "sunrise": 5.5,
     "overall": 67.7
    },
@@ -6759,7 +6685,7 @@
      "low_risk": 6.0,
      "volume": 0.74
     },
-    "turnover": 425241159,
+    "turnover": 425241515,
     "sunrise": 0.7,
     "overall": 66.6
    },
@@ -6767,26 +6693,51 @@
     "symbol": "SCPL",
     "name": "Sheetal Cool",
     "add": false,
-    "buy_above": 765.48,
-    "max_open": 795.79,
+    "buy_above": 770.12,
+    "max_open": 800.62,
     "gap_pct": 5.0,
-    "stop": 719.55,
-    "qty": 156,
-    "amount": 119414.88,
-    "range_pct": 4.4,
+    "stop": 723.91,
+    "qty": 155,
+    "amount": 119368.6,
+    "range_pct": 5.1,
     "risk_pct": 6.0,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 4.41,
-     "strength": 44.79,
-     "near_high": 3.1,
-     "trend": 10.62,
+     "tight": 5.09,
+     "strength": 63.11,
+     "near_high": 4.38,
+     "trend": 9.64,
      "low_risk": 6.0,
-     "volume": 0.98
+     "volume": 0.9
     },
-    "turnover": 26100949,
+    "turnover": 25992623,
     "sunrise": 4.1,
-    "overall": 64.5
+    "overall": 64.3
+   },
+   {
+    "symbol": "RPEL",
+    "name": "Raghav Product.",
+    "add": false,
+    "buy_above": 2198.47,
+    "max_open": 2285.53,
+    "gap_pct": 5.0,
+    "stop": 2066.56,
+    "qty": 54,
+    "amount": 118717.38,
+    "range_pct": 5.3,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-15",
+    "score": {
+     "tight": 5.35,
+     "strength": 76.33,
+     "near_high": 3.68,
+     "trend": 10.85,
+     "low_risk": 6.0,
+     "volume": 0.9
+    },
+    "turnover": 186823437,
+    "sunrise": 0.7,
+    "overall": 63.6
    },
    {
     "symbol": "VADILALIND",
@@ -6800,18 +6751,18 @@
     "amount": 119567.84,
     "range_pct": 4.1,
     "risk_pct": 5.9,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 4.13,
-     "strength": 20.05,
-     "near_high": 14.35,
-     "trend": 0.48,
+     "tight": 4.07,
+     "strength": 22.14,
+     "near_high": 13.11,
+     "trend": 1.96,
      "low_risk": 5.94,
      "volume": 0.64
     },
-    "turnover": 86250305,
+    "turnover": 86507083,
     "sunrise": 4.1,
-    "overall": 57.8
+    "overall": 58.4
    },
    {
     "symbol": "MONOLITH",
@@ -6886,7 +6837,7 @@
      "low_risk": 6.0,
      "volume": 1.65
     },
-    "turnover": 2406683764,
+    "turnover": 2406694453,
     "sunrise": 9.3,
     "overall": 86.1
    },
@@ -6900,20 +6851,20 @@
     "stop": 4308.66,
     "qty": 26,
     "amount": 119175.68,
-    "range_pct": 4.5,
+    "range_pct": 4.4,
     "risk_pct": 6.0,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 4.54,
-     "strength": 52.52,
-     "near_high": 16.05,
-     "trend": 2.59,
+     "tight": 4.45,
+     "strength": 55.3,
+     "near_high": 14.27,
+     "trend": 4.87,
      "low_risk": 6.0,
-     "volume": 1.66
+     "volume": 2.35
     },
-    "turnover": 505103185,
+    "turnover": 707127404,
     "sunrise": 7.2,
-    "overall": 84.3
+    "overall": 80.5
    },
    {
     "symbol": "543787",
@@ -6991,31 +6942,6 @@
     "overall": 77.8
    },
    {
-    "symbol": "UYFINCORP",
-    "name": "U. Y. Fincorp",
-    "add": false,
-    "buy_above": 30.01,
-    "max_open": 31.2,
-    "gap_pct": 5.0,
-    "stop": 28.21,
-    "qty": 4001,
-    "amount": 120070.01,
-    "range_pct": 6.0,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-16",
-    "score": {
-     "tight": 5.99,
-     "strength": 97.37,
-     "near_high": 10.61,
-     "trend": 3.99,
-     "low_risk": 6.0,
-     "volume": 0.52
-    },
-    "turnover": 5139167,
-    "sunrise": 5.2,
-    "overall": 74.8
-   },
-   {
     "symbol": "YATHARTH",
     "name": "Yatharth Hospital & Trauma Care Services Ltd",
     "add": false,
@@ -7027,43 +6953,18 @@
     "amount": 119371.9,
     "range_pct": 3.8,
     "risk_pct": 5.6,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 3.84,
-     "strength": 30.87,
-     "near_high": 8.33,
+     "tight": 3.85,
+     "strength": 29.09,
+     "near_high": 8.45,
      "trend": 3.27,
      "low_risk": 5.65,
-     "volume": 0.42
+     "volume": 0.47
     },
-    "turnover": 204708845,
+    "turnover": 225581593,
     "sunrise": 8.6,
     "overall": 74.6
-   },
-   {
-    "symbol": "DPABHUSHAN",
-    "name": "D.P. Abhushan",
-    "add": false,
-    "buy_above": 2100.8,
-    "max_open": 2184.0,
-    "gap_pct": 5.0,
-    "stop": 1974.75,
-    "qty": 57,
-    "amount": 119745.6,
-    "range_pct": 5.3,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-16",
-    "score": {
-     "tight": 5.28,
-     "strength": 119.46,
-     "near_high": 18.42,
-     "trend": 7.01,
-     "low_risk": 6.0,
-     "volume": 0.16
-    },
-    "turnover": 24317685,
-    "sunrise": 7.2,
-    "overall": 71.7
    },
    {
     "symbol": "544504",
@@ -7136,7 +7037,7 @@
      "low_risk": 6.0,
      "volume": 0.43
     },
-    "turnover": 59369863,
+    "turnover": 59369882,
     "sunrise": 5.5,
     "overall": 67.7
    },
@@ -7161,7 +7062,7 @@
      "low_risk": 6.0,
      "volume": 0.74
     },
-    "turnover": 425241159,
+    "turnover": 425241515,
     "sunrise": 0.7,
     "overall": 66.6
    },
@@ -7169,26 +7070,51 @@
     "symbol": "SCPL",
     "name": "Sheetal Cool",
     "add": false,
-    "buy_above": 765.48,
-    "max_open": 795.79,
+    "buy_above": 770.12,
+    "max_open": 800.62,
     "gap_pct": 5.0,
-    "stop": 719.55,
-    "qty": 156,
-    "amount": 119414.88,
-    "range_pct": 4.4,
+    "stop": 723.91,
+    "qty": 155,
+    "amount": 119368.6,
+    "range_pct": 5.1,
     "risk_pct": 6.0,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 4.41,
-     "strength": 44.79,
-     "near_high": 3.1,
-     "trend": 10.62,
+     "tight": 5.09,
+     "strength": 63.11,
+     "near_high": 4.38,
+     "trend": 9.64,
      "low_risk": 6.0,
-     "volume": 0.98
+     "volume": 0.9
     },
-    "turnover": 26100949,
+    "turnover": 25992623,
     "sunrise": 4.1,
-    "overall": 64.5
+    "overall": 64.3
+   },
+   {
+    "symbol": "RPEL",
+    "name": "Raghav Product.",
+    "add": false,
+    "buy_above": 2198.47,
+    "max_open": 2285.53,
+    "gap_pct": 5.0,
+    "stop": 2066.56,
+    "qty": 54,
+    "amount": 118717.38,
+    "range_pct": 5.3,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-15",
+    "score": {
+     "tight": 5.35,
+     "strength": 76.33,
+     "near_high": 3.68,
+     "trend": 10.85,
+     "low_risk": 6.0,
+     "volume": 0.9
+    },
+    "turnover": 186823437,
+    "sunrise": 0.7,
+    "overall": 63.6
    },
    {
     "symbol": "VADILALIND",
@@ -7202,18 +7128,18 @@
     "amount": 119567.84,
     "range_pct": 4.1,
     "risk_pct": 5.9,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 4.13,
-     "strength": 20.05,
-     "near_high": 14.35,
-     "trend": 0.48,
+     "tight": 4.07,
+     "strength": 22.14,
+     "near_high": 13.11,
+     "trend": 1.96,
      "low_risk": 5.94,
      "volume": 0.64
     },
-    "turnover": 86250305,
+    "turnover": 86507083,
     "sunrise": 4.1,
-    "overall": 57.8
+    "overall": 58.4
    },
    {
     "symbol": "MONOLITH",
@@ -7277,70 +7203,20 @@
     "stop": 4296.7,
     "qty": 17,
     "amount": 77536.83,
-    "range_pct": 4.5,
+    "range_pct": 4.4,
     "risk_pct": 5.8,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 4.54,
-     "strength": 52.52,
-     "near_high": 16.05,
-     "trend": 2.59,
+     "tight": 4.45,
+     "strength": 55.3,
+     "near_high": 14.27,
+     "trend": 4.87,
      "low_risk": 5.79,
-     "volume": 1.66
+     "volume": 2.35
     },
-    "turnover": 505103185,
+    "turnover": 707127404,
     "sunrise": 7.2,
-    "overall": 84.3
-   },
-   {
-    "symbol": "UYFINCORP",
-    "name": "U. Y. Fincorp",
-    "add": false,
-    "buy_above": 29.86,
-    "max_open": 30.6,
-    "gap_pct": 3.0,
-    "stop": 28.07,
-    "qty": 2609,
-    "amount": 77904.74,
-    "range_pct": 6.0,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-16",
-    "score": {
-     "tight": 5.99,
-     "strength": 97.37,
-     "near_high": 10.61,
-     "trend": 3.99,
-     "low_risk": 6.0,
-     "volume": 0.52
-    },
-    "turnover": 5139167,
-    "sunrise": 5.2,
-    "overall": 74.8
-   },
-   {
-    "symbol": "DPABHUSHAN",
-    "name": "D.P. Abhushan",
-    "add": false,
-    "buy_above": 2090.4,
-    "max_open": 2142.4,
-    "gap_pct": 3.0,
-    "stop": 1964.98,
-    "qty": 37,
-    "amount": 77344.8,
-    "range_pct": 5.3,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-16",
-    "score": {
-     "tight": 5.28,
-     "strength": 119.46,
-     "near_high": 18.42,
-     "trend": 7.01,
-     "low_risk": 6.0,
-     "volume": 0.16
-    },
-    "turnover": 24317685,
-    "sunrise": 7.2,
-    "overall": 71.7
+    "overall": 80.5
    },
    {
     "symbol": "544504",
@@ -7393,6 +7269,31 @@
     "overall": 69.2
    },
    {
+    "symbol": "RPEL",
+    "name": "Raghav Product.",
+    "add": false,
+    "buy_above": 2187.58,
+    "max_open": 2242.0,
+    "gap_pct": 3.0,
+    "stop": 2056.33,
+    "qty": 35,
+    "amount": 76565.3,
+    "range_pct": 5.3,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-15",
+    "score": {
+     "tight": 5.35,
+     "strength": 76.33,
+     "near_high": 3.68,
+     "trend": 10.85,
+     "low_risk": 6.0,
+     "volume": 0.9
+    },
+    "turnover": 186823437,
+    "sunrise": 0.7,
+    "overall": 63.6
+   },
+   {
     "symbol": "VADILALIND",
     "name": "Vadilal Inds.",
     "add": false,
@@ -7404,43 +7305,18 @@
     "amount": 74359.9,
     "range_pct": 4.1,
     "risk_pct": 5.5,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 4.13,
-     "strength": 20.05,
-     "near_high": 14.35,
-     "trend": 0.48,
+     "tight": 4.07,
+     "strength": 22.14,
+     "near_high": 13.11,
+     "trend": 1.96,
      "low_risk": 5.47,
      "volume": 0.64
     },
-    "turnover": 86250305,
+    "turnover": 86507083,
     "sunrise": 4.1,
-    "overall": 57.8
-   },
-   {
-    "symbol": "TSFINV",
-    "name": "Tsf Investments",
-    "add": false,
-    "buy_above": 456.52,
-    "max_open": 467.88,
-    "gap_pct": 3.0,
-    "stop": 439.26,
-    "qty": 170,
-    "amount": 77608.4,
-    "range_pct": 2.3,
-    "risk_pct": 3.8,
-    "as_of": "2026-12-16",
-    "score": {
-     "tight": 2.34,
-     "strength": 11.34,
-     "near_high": 8.69,
-     "trend": 4.55,
-     "low_risk": 3.78,
-     "volume": 0.95
-    },
-    "turnover": 30423961,
-    "sunrise": null,
-    "overall": null
+    "overall": 58.4
    },
    {
     "symbol": "SHEETAL",
@@ -7468,6 +7344,56 @@
     "overall": null
    },
    {
+    "symbol": "CHOICEIN",
+    "name": "Choice Intl.",
+    "add": false,
+    "buy_above": 788.32,
+    "max_open": 807.93,
+    "gap_pct": 3.0,
+    "stop": 751.41,
+    "qty": 98,
+    "amount": 77255.36,
+    "range_pct": 3.3,
+    "risk_pct": 4.7,
+    "as_of": "2026-12-15",
+    "score": {
+     "tight": 3.26,
+     "strength": 15.53,
+     "near_high": 9.58,
+     "trend": 3.42,
+     "low_risk": 4.68,
+     "volume": 1.41
+    },
+    "turnover": 565771641,
+    "sunrise": null,
+    "overall": null
+   },
+   {
+    "symbol": "ACE",
+    "name": "Action Const.Eq.",
+    "add": false,
+    "buy_above": 1364.49,
+    "max_open": 1398.43,
+    "gap_pct": 3.0,
+    "stop": 1299.67,
+    "qty": 57,
+    "amount": 77775.93,
+    "range_pct": 3.4,
+    "risk_pct": 4.8,
+    "as_of": "2026-12-15",
+    "score": {
+     "tight": 3.38,
+     "strength": 42.76,
+     "near_high": 2.84,
+     "trend": 8.87,
+     "low_risk": 4.75,
+     "volume": 1.07
+    },
+    "turnover": 557112756,
+    "sunrise": null,
+    "overall": null
+   },
+   {
     "symbol": "NEPHROPLUS",
     "name": "Nephrocare Health Services",
     "add": false,
@@ -7479,16 +7405,16 @@
     "amount": 77778.4,
     "range_pct": 3.7,
     "risk_pct": 5.1,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 3.73,
-     "strength": -4.49,
-     "near_high": 12.81,
-     "trend": 3.1,
+     "tight": 3.75,
+     "strength": -9.4,
+     "near_high": 13.27,
+     "trend": 2.68,
      "low_risk": 5.11,
-     "volume": 0.29
+     "volume": 0.31
     },
-    "turnover": 50046615,
+    "turnover": 53662886,
     "sunrise": null,
     "overall": null
    },
@@ -7504,16 +7430,16 @@
     "amount": 77791.3,
     "range_pct": 3.8,
     "risk_pct": 5.2,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 3.8,
-     "strength": 69.31,
-     "near_high": 8.19,
-     "trend": 3.9,
+     "tight": 3.76,
+     "strength": 72.36,
+     "near_high": 7.09,
+     "trend": 5.32,
      "low_risk": 5.16,
-     "volume": 0.85
+     "volume": 0.77
     },
-    "turnover": 163494951,
+    "turnover": 151407790,
     "sunrise": null,
     "overall": null
    },
@@ -7554,41 +7480,41 @@
     "amount": 77907.6,
     "range_pct": 4.3,
     "risk_pct": 5.6,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 4.26,
-     "strength": 13.19,
-     "near_high": 5.78,
-     "trend": 6.09,
+     "tight": 4.25,
+     "strength": 17.57,
+     "near_high": 5.55,
+     "trend": 6.61,
      "low_risk": 5.65,
-     "volume": 0.82
+     "volume": 0.81
     },
-    "turnover": 134306658,
+    "turnover": 134018754,
     "sunrise": null,
     "overall": null
    },
    {
-    "symbol": "CHALET",
-    "name": "Chalet Hotels",
+    "symbol": "LEMONTREE",
+    "name": "Lemon Tree Hotel",
     "add": false,
-    "buy_above": 916.41,
-    "max_open": 939.21,
+    "buy_above": 128.51,
+    "max_open": 131.71,
     "gap_pct": 3.0,
-    "stop": 862.19,
-    "qty": 85,
-    "amount": 77894.85,
+    "stop": 120.98,
+    "qty": 606,
+    "amount": 77877.06,
     "range_pct": 4.6,
     "risk_pct": 5.9,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 4.65,
-     "strength": 17.56,
-     "near_high": 6.28,
-     "trend": 3.24,
-     "low_risk": 5.92,
-     "volume": 1.32
+     "tight": 4.6,
+     "strength": 14.98,
+     "near_high": 26.12,
+     "trend": 3.65,
+     "low_risk": 5.86,
+     "volume": 0.91
     },
-    "turnover": 186373033,
+    "turnover": 414723835,
     "sunrise": null,
     "overall": null
    },
@@ -7618,31 +7544,6 @@
     "overall": null
    },
    {
-    "symbol": "ACE",
-    "name": "Action Const.Eq.",
-    "add": false,
-    "buy_above": 1362.48,
-    "max_open": 1396.37,
-    "gap_pct": 3.0,
-    "stop": 1280.73,
-    "qty": 57,
-    "amount": 77661.36,
-    "range_pct": 4.8,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-16",
-    "score": {
-     "tight": 4.8,
-     "strength": 42.29,
-     "near_high": 3.38,
-     "trend": 7.91,
-     "low_risk": 6.0,
-     "volume": 1.08
-    },
-    "turnover": 560880555,
-    "sunrise": null,
-    "overall": null
-   },
-   {
     "symbol": "AZAD",
     "name": "Azad Engineering",
     "add": false,
@@ -7663,82 +7564,82 @@
      "low_risk": 6.0,
      "volume": 1.17
     },
-    "turnover": 2044267405,
+    "turnover": 2044289579,
     "sunrise": null,
     "overall": null
    },
    {
-    "symbol": "CHOICEIN",
-    "name": "Choice Intl.",
+    "symbol": "CHALET",
+    "name": "Chalet Hotels",
     "add": false,
-    "buy_above": 809.02,
-    "max_open": 829.15,
+    "buy_above": 916.41,
+    "max_open": 939.21,
     "gap_pct": 3.0,
-    "stop": 760.48,
-    "qty": 96,
-    "amount": 77665.92,
-    "range_pct": 5.8,
+    "stop": 861.43,
+    "qty": 85,
+    "amount": 77894.85,
+    "range_pct": 5.4,
     "risk_pct": 6.0,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 5.82,
-     "strength": 12.47,
-     "near_high": 8.21,
-     "trend": 4.78,
+     "tight": 5.38,
+     "strength": 20.42,
+     "near_high": 6.39,
+     "trend": 3.26,
      "low_risk": 6.0,
-     "volume": 1.49
+     "volume": 1.31
     },
-    "turnover": 623740145,
+    "turnover": 184249514,
     "sunrise": null,
     "overall": null
    },
    {
-    "symbol": "LEMONTREE",
-    "name": "Lemon Tree Hotel",
+    "symbol": "JLHL",
+    "name": "Jupiter Life Lin",
     "add": false,
-    "buy_above": 128.51,
-    "max_open": 131.71,
+    "buy_above": 321.35,
+    "max_open": 329.34,
     "gap_pct": 3.0,
-    "stop": 120.8,
-    "qty": 606,
-    "amount": 77877.06,
-    "range_pct": 4.8,
-    "risk_pct": 6.0,
-    "as_of": "2026-12-16",
-    "score": {
-     "tight": 4.81,
-     "strength": 10.91,
-     "near_high": 26.31,
-     "trend": 3.02,
-     "low_risk": 6.0,
-     "volume": 0.85
-    },
-    "turnover": 382839256,
-    "sunrise": null,
-    "overall": null
-   },
-   {
-    "symbol": "TI",
-    "name": "Tilaknagar Inds.",
-    "add": false,
-    "buy_above": 579.58,
-    "max_open": 594.0,
-    "gap_pct": 3.0,
-    "stop": 544.81,
-    "qty": 134,
-    "amount": 77663.72,
+    "stop": 302.07,
+    "qty": 242,
+    "amount": 77766.7,
     "range_pct": 5.7,
     "risk_pct": 6.0,
-    "as_of": "2026-12-16",
+    "as_of": "2026-12-15",
     "score": {
-     "tight": 5.69,
-     "strength": 27.91,
-     "near_high": 8.66,
-     "trend": 3.48,
+     "tight": 5.67,
+     "strength": 17.66,
+     "near_high": 13.42,
+     "trend": 4.97,
      "low_risk": 6.0,
-     "volume": 0.82
+     "volume": 3.91
     },
-    "turnover": 413303704,
+    "turnover": 807135462,
+    "sunrise": null,
+    "overall": null
+   },
+   {
+    "symbol": "TINNARUBR",
+    "name": "Tinna Rubber",
+    "add": false,
+    "buy_above": 965.8,
+    "max_open": 989.83,
+    "gap_pct": 3.0,
+    "stop": 907.85,
+    "qty": 80,
+    "amount": 77264.0,
+    "range_pct": 5.2,
+    "risk_pct": 6.0,
+    "as_of": "2026-12-15",
+    "score": {
+     "tight": 5.21,
+     "strength": 10.44,
+     "near_high": 28.69,
+     "trend": 3.9,
+     "low_risk": 6.0,
+     "volume": 2.7
+    },
+    "turnover": 361241796,
     "sunrise": null,
     "overall": null
    }
@@ -8013,7 +7914,7 @@
      "near_high": 20.3,
      "trend": 16.31,
      "low_risk": 9.99,
-     "volume": 1.32
+     "volume": 1.31
     },
     "turnover": 2566961,
     "sunrise": 3.8,
@@ -8042,7 +7943,7 @@
     },
     "turnover": 68371417,
     "sunrise": 4.1,
-    "overall": 48.0
+    "overall": 47.8
    }
   ]
  },
@@ -8125,29 +8026,29 @@
  },
  "guard": {
   "swing": {
-   "peak": 1082272.92,
-   "equity": 1082272.92,
+   "peak": 1085250.12,
+   "equity": 1085250.12,
    "fall_pct": 0.0
   },
   "positional": {
    "peak": 1078374.41,
-   "equity": 1066015.07,
-   "fall_pct": 1.1
+   "equity": 1072589.64,
+   "fall_pct": 0.5
   },
   "switch": {
    "peak": 1078374.41,
-   "equity": 1066015.07,
-   "fall_pct": 1.1
+   "equity": 1072589.64,
+   "fall_pct": 0.5
   },
   "growth_switch": {
    "peak": 1034509.7,
-   "equity": 1024026.2,
-   "fall_pct": 1.0
+   "equity": 1027614.24,
+   "fall_pct": 0.7
   },
   "weekly": {
    "peak": 1028417.48,
-   "equity": 1024739.13,
-   "fall_pct": 0.4
+   "equity": 1028027.23,
+   "fall_pct": 0.0
   }
  }
 }
