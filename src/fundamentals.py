@@ -297,6 +297,7 @@ def parse_company_page(html):
     m["working_capital_days"] = _last(_row(r, "working capital days"))
 
     # Shareholding
+    prom = None
     _, sh = _table(soup, "quarterly-shp")
     if not sh:
         _, sh = _table(soup, "shareholding")
@@ -324,7 +325,87 @@ def parse_company_page(html):
         if holders and len(holders) >= 2 and holders[-1] is not None and holders[-2] is not None:
             m["shareholders_latest"], m["shareholders_prev"] = holders[-1], holders[-2]
 
+    _mgmt_metrics(m, pl_head, pl, bs, r, prom)
     return {k: v for k, v in m.items() if v is not None}
+
+
+def _avail(row, i):
+    """row[i] when it exists and is a number (i negative = from the end)."""
+    try:
+        v = row[i]
+    except (IndexError, TypeError):
+        return None
+    return v
+
+
+def _mgmt_metrics(m, pl_head, pl, bs, r, prom):
+    """Management checklist numbers the robot reads itself from the same Screener page (18 Dec 2026).
+    mg_other_inc_pct   other income as % of profit before tax (last full year)
+    mg_inc_roce        return on the NEW capital of the last 3 years: extra EBIT / extra capital employed (%)
+    mg_cwip_pct        capital work in progress as % of fixed assets + CWIP (latest balance sheet)
+    mg_cwip_years      of the last 3 balance sheets, how many had CWIP above 25% (a project that is not finishing)
+    mg_payout_3y       average dividend payout % of the last 3 full years
+    mg_roce_3y_ago     ROCE % three years ago (trend)        mg_debtor_days_3y_ago / mg_inv_days(_3y_ago)
+    mg_prom_change_3y  promoter holding change over 12 quarters (points)   mg_networth  equity + reserves (Rs cr)"""
+    try:
+        has_ttm = bool(pl_head) and pl_head[-1].upper() == "TTM"
+        skip = 1 if has_ttm else 0
+        oi, pbt, intr = _row(pl, "other income"), _row(pl, "profit before tax"), _row(pl, "interest")
+        o, b = _last(oi, skip), _last(pbt, skip)
+        if o is not None and b is not None and b > 0:
+            m["mg_other_inc_pct"] = round(o / b * 100, 1)
+        pay = _row(pl, "dividend payout %", "dividend payout")
+        if pay:
+            vals = [v for v in (pay[:len(pay) - skip] if skip else pay) if v is not None][-3:]
+            if vals:
+                m["mg_payout_3y"] = round(sum(vals) / len(vals), 1)
+        eq, res, bor = _row(bs, "equity capital"), _row(bs, "reserves"), _row(bs, "borrowings")
+        if eq and res:
+            nw = (_last(eq) or 0) + (_last(res) or 0)
+            m["mg_networth"] = round(nw, 1)
+
+        def ce(i):
+            e, rr, bb = _avail(eq, i), _avail(res, i), _avail(bor, i) if bor else 0
+            return None if e is None or rr is None else e + rr + (bb or 0)
+        # annual EBIT (PBT + interest), full years only
+        if pbt and intr:
+            yrs = len(pbt) - skip
+            if yrs >= 4 and eq and len(eq) >= 4:
+                e_now = (_avail(pbt, yrs - 1) or 0) + (_avail(intr, yrs - 1) or 0)
+                e_old = (_avail(pbt, yrs - 4) or 0) + (_avail(intr, yrs - 4) or 0)
+                c_now, c_old = ce(-1), ce(-4)
+                if c_now is not None and c_old is not None:
+                    dc = c_now - c_old
+                    if dc > 0.05 * max(c_old, 1):
+                        m["mg_inc_roce"] = round((e_now - e_old) / dc * 100, 1)
+        fa, cw = _row(bs, "fixed assets", "net block"), _row(bs, "cwip")
+        if fa and cw:
+            pct = []
+            for i in (-1, -2, -3):
+                f, c = _avail(fa, i), _avail(cw, i)
+                if f is not None and c is not None and (f + c) > 0:
+                    pct.append(c / (f + c) * 100)
+            if pct:
+                m["mg_cwip_pct"] = round(pct[0], 1)
+                m["mg_cwip_years"] = sum(1 for x in pct if x > 25)
+        roce = _row(r, "roce %", "roce")
+        if roce and len(roce) >= 4 and roce[-4] is not None:
+            m["mg_roce_3y_ago"] = roce[-4]
+        dd = _row(r, "debtor days")
+        if dd and len(dd) >= 4 and dd[-4] is not None:
+            m["mg_debtor_days_3y_ago"] = dd[-4]
+        inv = _row(r, "inventory days")
+        if inv:
+            m["mg_inv_days"] = _last(inv)
+            if len(inv) >= 4 and inv[-4] is not None:
+                m["mg_inv_days_3y_ago"] = inv[-4]
+        if prom:
+            vals = [v for v in prom if v is not None]
+            if len(vals) >= 13:
+                m["mg_prom_change_3y"] = round(vals[-1] - vals[-13], 2)
+        m["mg_v"] = 1
+    except Exception:   # a page layout surprise must never stop the normal marks
+        pass
 
 
 SNAPSHOT_KEYS = ("market_cap", "price", "high_52w", "low_52w", "pe", "book_value", "dividend_yield",
@@ -334,7 +415,9 @@ SNAPSHOT_KEYS = ("market_cap", "price", "high_52w", "low_52w", "pe", "book_value
                  "debt_to_equity", "interest_coverage", "cfo_to_profit_5y", "debtor_days",
                  "working_capital_days", "promoter_holding", "promoter_change_1y", "fii_dii_latest",
                  "shareholders_latest", "result_period_months", "sector_path", "about",
-                 "exq_sales_g", "exq_profit_g", "exq_op", "exq_profit", "exq_eps", "exq_sales")
+                 "exq_sales_g", "exq_profit_g", "exq_op", "exq_profit", "exq_eps", "exq_sales",
+                 "mg_other_inc_pct", "mg_inc_roce", "mg_cwip_pct", "mg_cwip_years", "mg_payout_3y", "mg_roce_3y_ago",
+                 "mg_debtor_days_3y_ago", "mg_inv_days", "mg_inv_days_3y_ago", "mg_prom_change_3y", "mg_networth", "mg_v")
 
 
 def snapshot(m, today=""):

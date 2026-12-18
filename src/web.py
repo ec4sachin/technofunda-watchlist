@@ -373,7 +373,7 @@ main.wide{max-width:max(1080px,80vw)}
 .steps{margin:12px 0 0;padding-left:20px;color:var(--muted);font-size:13.5px;display:flex;flex-direction:column;gap:4px}
 
 .cs.mg{margin-top:12px}.mgl{margin:4px 0 6px 18px;padding:0}.mgl li{margin:2px 0}.sun.lo{background:color-mix(in srgb,var(--down) 15%,transparent);color:var(--down)}
-.mgv{margin:4px 0 6px}.mgr{display:flex;gap:8px;font-size:13px;line-height:1.4;padding:3px 0;border-top:1px dashed var(--line)}.mgk{flex:0 0 118px;color:var(--muted);white-space:nowrap}.mgp{font-size:11px;font-weight:500;margin-left:6px;letter-spacing:.5px}.mgd{margin-top:6px}.mgd summary{cursor:pointer;color:var(--muted);font-size:12px}
+.mgv{margin:4px 0 6px}.mgr{display:flex;gap:8px;font-size:13px;line-height:1.4;padding:3px 0;border-top:1px dashed var(--line)}.mgk{flex:0 0 118px;color:var(--muted);white-space:nowrap}.mgp{font-size:11px;font-weight:500;margin-left:6px;letter-spacing:.5px}.mgd{margin-top:6px}.mgt{font-size:12px;border-collapse:collapse}.mgt td{padding:1px 8px 1px 0}.mgw{font-size:12px;margin:3px 0}.mgd summary{cursor:pointer;color:var(--muted);font-size:12px}
 </style>
 
 <header><div class="wrap">
@@ -564,42 +564,77 @@ function bizHTML(sym){
     ${list ? `<details><summary class="how">All ${(BIZ.list || []).length} sectors ranked (${esc(BIZ.as_of || "")})</summary><ol class="sunl">${list}</ol><div class="how">${esc(BIZ.how || "")}</div></details>` : ""}</div>`;
 }
 // Management (14 Dec 2026): written by Claude in data/management.json {CODE: {...}} (the "Management notes" scheduled task):
-//   {score 1-10, verdict, promoters: [{name, role, note}], pledge, track, integrity, flags: [..], walk_talk, walk: "kept"|"partly"|"missed",
-//    other_cos: [{name, listed, note}], other_count, date}. Promoter holding and its 1-year change come from Screener (robot).
+//   {verdict, promoters: [{name, role, note}], pledge, track, integrity, flags, walk_talk, walk, other_cos, other_count, date,
+//    brief {track, capital, walk, integrity, accounts}, facts {...checklist facts...}, results_upto}.
+// Score v2 (18 Dec 2026): D.mgsc[CODE] = src/mgmt_score.py fixed checklist {total, parts{capability 0-2, capital 0-2,
+//   walk 0-2, integrity 0-3, accounts 0-1}, why{part: [reasons]}, provisional, stale}.
 const mgCls = s => s >= 7 ? "hi" : s >= 4 ? "mid" : "lo";
+const MG_PARTS = [["capability", "Capability", 2, "📈"], ["capital", "Capital allocation", 2, "💰"], ["walk", "Walk the talk", 2, "🎯"],
+                  ["integrity", "Integrity & governance", 3, "🛡"], ["accounts", "Accounting quality", 1, "🧾"]];
+function mgScore(sym){
+  const s = (D.mgsc || {})[sym], m = (D.mgmt || {})[sym];
+  if (s && s.total != null) return s.total;
+  return m && m.score != null && !(s && s.parts) ? m.score : null;
+}
 function mgmtHTML(sym){
-  // Short view (15 Dec 2026): score with its 3 parts, one-line verdict, one line each for promoters & holding, track record,
-  // walk the talk, integrity and other companies; everything else under "Full details". m.brief {track, walk, integrity} and
-  // m.parts {track 0-3, walk 0-3, integrity 0-4} are written by the "Management notes" task.
-  const m = (D.mgmt || {})[sym], f = (D.fund || {})[sym] || {};
+  const m = (D.mgmt || {})[sym], f = (D.fund || {})[sym] || {}, S = (D.mgsc || {})[sym] || {};
   const ph = num(f.promoter_holding), pc = num(f.promoter_change_1y);
   const holdTxt = ph == null ? "" : `Holding <b>${ph.toFixed(1)}%</b>${pc == null || Math.abs(pc) < 0.05 ? "" : ` <span class="${pc > 0 ? "up" : "down"}">${pc > 0 ? "▲" : "▼"}${Math.abs(pc).toFixed(1)}</span>`}`;
-  if (!m) return `<div class="cs mg"><h4>Management</h4>${holdTxt ? `<div class="mgr">${holdTxt}</div>` : ""}<div class="mut">Not written yet – the "Management notes" task adds about 30 stocks a day.</div></div>`;
+  const dots = (v, n) => { if (v == null) return "–"; let o = ""; for (let i = 1; i <= n; i++) o += v >= i ? "●" : v >= i - 0.5 ? "◐" : "○"; return o; };
+  const P = S.parts || {}, Y = S.why || {};
+  const partsLine = S.parts ? `<span class="mut mgp">${MG_PARTS.map(([k, l, n]) => `<span title="${esc(l)} ${P[k] == null ? "not scored yet" : P[k] + "/" + n}: ${esc((Y[k] || []).join(" · "))}">${l.split(" ")[0]} ${dots(P[k], n)}</span>`).join(" · ")}</span>` : "";
+  const robotNums = () => {
+    const it = [["Return on new capital (3y)", f.mg_inc_roce, "%"], ["ROCE now / 3y ago", f.roce != null ? f.roce + (f.mg_roce_3y_ago != null ? " / " + f.mg_roce_3y_ago : "") : null, "%"],
+      ["Cash conversion CFO/profit (5y)", f.cfo_to_profit_5y, ""], ["Other income / profit before tax", f.mg_other_inc_pct, "%"],
+      ["Capital work in progress", f.mg_cwip_pct, "%"], ["Dividend payout (3y avg)", f.mg_payout_3y, "%"],
+      ["Debtor days now / 3y ago", f.debtor_days != null ? f.debtor_days + (f.mg_debtor_days_3y_ago != null ? " / " + f.mg_debtor_days_3y_ago : "") : null, ""],
+      ["Promoter holding change 1y / 3y", pc != null ? pc + (f.mg_prom_change_3y != null ? " / " + f.mg_prom_change_3y : "") : null, " pts"]];
+    const rows = it.filter(x => x[1] != null).map(x => `<tr><td>${x[0]}</td><td><b>${esc(x[1])}${x[2]}</b></td></tr>`).join("");
+    return rows ? `<h5>Numbers the robot reads from Screener</h5><table class="mgt">${rows}</table>` : "";
+  };
+  const howScore = S.parts ? `<h5>How the score was made (fixed checklist)</h5>${MG_PARTS.map(([k, l, n]) => `<div class="mgw"><b>${l} ${P[k] == null ? "–" : P[k]}/${n}</b>${(Y[k] || []).length ? "<br>" + (Y[k] || []).map(esc).join("<br>") : ""}</div>`).join("")}` : "";
+  const total = mgScore(sym);
+  const head = `Management ${total != null ? `<span class="sun ${mgCls(total)}" title="Management score: capability 0-2 + capital allocation 0-2 + walk the talk 0-2 + integrity 0-3 + accounting 0-1 (fixed checklist)">👤 ${esc(total)}/10</span>` : ""}${S.provisional ? ` <span class="mut mgp" title="Scored partly from the older note format; the Management notes task will re-check it">provisional</span>` : ""} ${partsLine}`;
+  if (!m) return `<div class="cs mg"><h4>${head}</h4>${holdTxt ? `<div class="mgr">${holdTxt}</div>` : ""}<div class="mut">Not written yet – the "Management notes" task adds stocks every day (walk the talk and integrity need it).</div>
+    <details class="mgd"><summary>Robot part of the score</summary>${howScore}${robotNums()}</details></div>`;
   const short = (t, n = 110) => { t = String(t || "").replace(/==/g, ""); const s1 = t.split(/(?<=\.)\s/)[0]; return s1.length > n ? s1.slice(0, n - 1).replace(/\s+\S*$/, "") + "…" : s1; };
-  const B = m.brief || {}, P = m.parts || {};
-  const dots = (v, n) => v == null ? "" : "●".repeat(Math.max(0, Math.min(n, v))) + "○".repeat(Math.max(0, n - v));
+  const B = m.brief || {}, X = m.facts || {}, WR = X.walk_record || {};
   const W = {kept: "✅", partly: "🟡", missed: "⚠"}[m.walk] || "";
-  const flags = m.flags || [], oc = m.other_cos || [], pr = m.promoters || [];
+  const nW = (WR.kept || 0) + (WR.partly || 0) + (WR.missed || 0);
+  const walkTxt = (nW ? `<b>kept ${WR.kept || 0} of ${nW}</b>${WR.partly ? ` (+${WR.partly} partly)` : ""} · ` : "") + esc(B.walk || short(m.walk_talk));
+  const flags = m.flags || [], oc = m.other_cos || [], pr = m.promoters || [], bad = X.past_bad_cos || [], reg = X.regulatory || [];
   const nOther = m.other_count != null ? m.other_count : oc.length;
   const prTxt = pr.length ? `<b>${esc(pr[0].name)}</b>${pr[0].role ? ` (${esc(pr[0].role)})` : ""}${pr.length > 1 ? ` +${pr.length - 1}` : ""}` : "";
-  const ocTxt = oc.length ? oc.slice(0, 3).map(o => esc(o.name) + (o.listed && !/unlisted/i.test(o.listed) ? ` <span class="mut">(${esc(o.listed)})</span>` : "")).join(", ") + (nOther > 3 ? ` +${nOther - 3} more` : "") : "none found";
+  const ocTxt = (oc.length ? oc.slice(0, 3).map(o => esc(o.name) + (o.listed && !/unlisted/i.test(o.listed) ? ` <span class="mut">(${esc(o.listed)})</span>` : "")).join(", ") + (nOther > 3 ? ` +${nOther - 3} more` : "") : "none found")
+    + (bad.length ? ` · <span class="down">⚠ past failures: ${esc(bad.slice(0, 2).join("; "))}</span>` : m.facts ? ` · <span class="up">no failed past companies found</span>` : "");
   const row = (icon, label, txt) => txt ? `<div class="mgr"><span class="mgk">${icon} ${label}</span><span>${txt}</span></div>` : "";
-  const parts = P.track != null ? `<span class="mut mgp" title="Capability (track record) ${P.track}/3 · Walk the talk ${P.walk}/3 · Integrity ${P.integrity}/4">Capability ${dots(P.track, 3)} · Walk ${dots(P.walk, 3)} · Integrity ${dots(P.integrity, 4)}</span>` : "";
-  return `<div class="cs mg"><h4>Management ${m.score != null ? `<span class="sun ${mgCls(m.score)}" title="Management score by Claude: capability (track record) 0-3 + walk the talk 0-3 + integrity 0-4">👤 ${esc(m.score)}/10</span>` : ""} ${parts}</h4>
+  const firstWhy = k => esc(((Y[k] || [])[0] || "").replace(/^[-+]?[\d.]+:?\s*/, ""));
+  const pledge = X.pledge_pct != null ? `${X.pledge_pct}%` : m.pledge;
+  const stale = S.stale && S.stale !== "no note" ? ` · <span class="mut">refresh due: ${esc(S.stale)}</span>` : "";
+  return `<div class="cs mg"><h4>${head}</h4>
     ${m.verdict ? `<p class="mgv">${hl(m.verdict)}</p>` : ""}
-    ${row("👥", "Promoter", [prTxt, holdTxt, m.pledge ? `Pledge <b class="${/^0\s*%|^nil|^none/i.test(m.pledge) ? "" : "down"}">${esc(short(m.pledge, 40))}</b>` : ""].filter(Boolean).join(" · "))}
-    ${row("📈", "Capability (track record)", esc(B.track || short(m.track)))}
-    ${row(W || "•", "Walk the talk", esc(B.walk || short(m.walk_talk)))}
-    ${row(flags.length ? "⚠" : "✅", "Integrity", flags.length ? `<span class="down">${flags.length} red flag${flags.length > 1 ? "s" : ""}: ${esc(flags.slice(0, 2).map(x => short(x, 60)).join("; "))}${flags.length > 2 ? ` +${flags.length - 2} more` : ""}</span>` : esc(B.integrity || "No red flags found"))}
+    ${row("👥", "Promoter", [prTxt, holdTxt, pledge ? `Pledge <b class="${/^0(\.0+)?\s*%|^nil|^none/i.test(pledge) ? "" : "down"}">${esc(short(pledge, 40))}</b>` : ""].filter(Boolean).join(" · "))}
+    ${row("📈", "Capability", esc(B.track || short(m.track)))}
+    ${row("💰", "Capital allocation", esc(B.capital || "") || firstWhy("capital"))}
+    ${row(W || "🎯", "Walk the talk", walkTxt)}
+    ${row(flags.length || reg.length ? "⚠" : "✅", "Integrity", flags.length ? `<span class="down">${flags.length} red flag${flags.length > 1 ? "s" : ""}: ${esc(flags.slice(0, 2).map(x => short(x, 60)).join("; "))}${flags.length > 2 ? ` +${flags.length - 2} more` : ""}</span>` : esc(B.integrity || "No red flags found"))}
+    ${row("🧾", "Accounting", esc(B.accounts || "") || firstWhy("accounts"))}
     ${row("🏢", `Other cos (${nOther})`, ocTxt)}
     <details class="mgd"><summary>Full details</summary>
+      ${howScore}
+      ${robotNums()}
       ${pr.length ? `<h5>Promoters / key people</h5><ul class="mgl">${pr.map(p => `<li><b>${esc(p.name)}</b>${p.role ? ` – ${esc(p.role)}` : ""}${p.note ? `: ${hl(p.note)}` : ""}</li>`).join("")}</ul>` : ""}
+      ${X.team ? `<div class="how">Team: <b>${esc(X.team)}</b> · successor: ${X.succession ? "yes" : "no"} · independent board: ${X.indep_board === false ? "no" : X.indep_board ? "yes" : "?"} · concalls: ${esc(X.concalls || "?")}</div>` : ""}
       ${m.track ? `<h5>Capability (track record)</h5><p>${hl(m.track)}</p>` : ""}
+      ${m.capital ? `<h5>Capital allocation</h5><p>${hl(m.capital)}</p>` : ""}
       ${m.walk_talk ? `<h5>Walk the talk ${W}</h5><p>${hl(m.walk_talk)}</p>` : ""}
+      ${(WR.items || []).length ? `<ul class="mgl">${WR.items.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
       ${m.integrity ? `<h5>Integrity & governance</h5><p>${hl(m.integrity)}</p>` : ""}
       ${flags.length ? `<div class="how down">${flags.map(x => "⚠ " + esc(x)).join("<br>")}</div>` : ""}
+      ${m.accounts ? `<h5>Accounting quality</h5><p>${hl(m.accounts)}</p>` : ""}
       ${oc.length ? `<h5>Promoter's other companies (${nOther})</h5><ul class="mgl">${oc.map(o => `<li>${esc(o.name)}${o.listed ? ` <span class="mut">(${esc(o.listed)})</span>` : ""}${o.note ? ` – ${esc(o.note)}` : ""}</li>`).join("")}</ul>` : ""}
-      <div class="how">Written ${esc(m.date || "")}${(m.sources || []).length ? " · " + m.sources.slice(0, 6).map(x => `<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(" · ") : ""}. Not investment advice.</div>
+      ${reg.length ? `<div class="how down">${reg.map(x => "⚖ " + esc(x)).join("<br>")}</div>` : ""}
+      <div class="how">Written ${esc(m.date || "")}${stale}${(m.sources || []).length ? " · " + m.sources.slice(0, 6).map(x => `<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(" · ") : ""}. Not investment advice.</div>
     </details></div>`;
 }
 function catBox(r){
@@ -607,7 +642,8 @@ function catBox(r){
   // one box (1 Dec 2026): "Business ☀ score / Catalyst" - sub-sector + sunrise score, then the catalyst note
   const b = (BIZ.stocks || {})[r.symbol], sc = b ? b.score || 0 : null;
   const mo = (D.mgmt || {})[r.symbol];
-  const mg = mo && mo.score != null ? ` <span class="sun ${mgCls(mo.score)}" title="Management score – tap for details">👤 ${esc(mo.score)}/10</span>` : "";
+  const mgv = mgScore(r.symbol);
+  const mg = mgv != null ? ` <span class="sun ${mgCls(mgv)}" title="Management score – tap for details">👤 ${esc(mgv)}/10</span>` : "";
   const bizHead = `Business${sc == null ? "" : ` <span class="sun ${sunCls(sc)}" title="${b.rank ? "Sunrise rank #" + b.rank + " of " + (BIZ.list || []).length + ": " + esc(b.name) + (b.by === "company" ? " (placed by what it sells)" : "") : "Sector not ranked yet"}">☀ ${sunTxt(sc)}/10</span>`}${mg}`;
   const subTxt = b && b.sub ? `<span class="sb">${esc(b.sub)}</span> · ` : "";
   if (!(k && k.text) && !(st && st.last)) {
@@ -2149,6 +2185,27 @@ function rankCheckHTML(){
         : `First finished month on the 1st of next month. This month's top 20 (from ${esc(open.start)}): ${esc((open.top || []).slice(0, 8).join(", "))}…`}
         Totals add the months up (compounded). A stock that leaves the lists counts at its last price. The rank works if the top 20 keeps winning month after month.</p></div>`;
 }
+// Does the management score work? (18 Dec 2026, src/mgmt_check.py): each month high (7+) vs middle vs low (<4) scores
+function mgmtCheckHTML(){
+  const R = D.mgck || {}, ps = R.periods || []; if (!ps.length) return "";
+  const f = v => v == null ? "—" : (v > 0 ? "+" : "") + (+v).toFixed(1) + "%";
+  const col = v => v == null ? "" : `style="color:var(--${v >= 0 ? "up" : "down"});font-weight:700"`;
+  const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const mname = d => MON[+d.slice(5, 7) - 1] + " " + d.slice(0, 4);
+  const PN = {capability: "Capability", capital: "Capital", walk: "Walk", integrity: "Integrity", accounts: "Accounts"};
+  const rows = ps.slice().reverse().map(p => { const r = p.result || {}, n = r.n || {}, pt = r.parts || {};
+    return `<tr><td><b>${mname(p.start)}</b>${p.end ? "" : " <small>(running)</small>"}</td>
+      <td ${col(r.high)}>${f(r.high)} <small class="mut">(${n.high || 0})</small></td><td ${col(r.mid)}>${f(r.mid)} <small class="mut">(${n.mid || 0})</small></td>
+      <td ${col(r.low)}>${f(r.low)} <small class="mut">(${n.low || 0})</small></td><td ${col(r.all)}>${f(r.all)}</td>
+      <td style="font-size:11px">${Object.entries(pt).map(([k, v]) => `${PN[k] || k}: <span ${col(v.top - v.bottom)}>${f(v.top - v.bottom)}</span>`).join(" · ")}</td></tr>`; }).join("");
+  const S = R.summary || {};
+  return `<div class="st-head"><div><h2 style="margin:0">Does the management score work?</h2>
+      <div class="meta">Each month all SP, DT and MR stocks with a management score: high (7+) vs middle (4–6.5) vs low (below 4), equal money each · last column: top half minus bottom half of each part</div></div></div>
+    <div class="aform" style="display:block;overflow-x:auto"><table class="rc" style="width:100%;border-collapse:collapse;font:500 13px var(--f-mono)">
+      <tr style="text-align:left;color:var(--muted)"><th>Month</th><th>High 7+</th><th>Middle</th><th>Low</th><th>All</th><th>Which part works (top − bottom half)</th></tr>${rows}</table>
+      <p class="src" style="margin:8px 0 0">${S.months ? `High scores beat low scores in <b>${S.high_beat_low} of ${S.months}</b> months (average month: high ${f(S.high_avg)}, low ${f(S.low_avg)}).`
+        : "The first month finishes on the 1st of next month."} It needs 6–12 months before it means much. If one part keeps showing a big gap, it matters most.</p></div>`;
+}
 function drawStrategies(){
   const on = STRAT.filter(t => t.on).length;
   document.getElementById("c-strategy").textContent = on;
@@ -2193,7 +2250,7 @@ function drawStrategies(){
       (${LOCAL_ST.map(l => esc(l.name)).join(", ")}). <button class="btn" data-st-migrate>Save to GitHub</button> <button class="btn" data-st-forget>Forget</button></div>` : "";
   setTimeout(() => document.querySelectorAll("#v-strategy tr.rcm").forEach(tr => tr.onclick = () => {
     const d = document.querySelector(`#v-strategy tr.rcd[data-m="${tr.dataset.m}"]`); if (d) d.hidden = !d.hidden; }), 0);
-  document.getElementById("v-strategy").innerHTML = reportCardHTML() + fyRecordHTML() + feedbackHTML() + rankCheckHTML() + `
+  document.getElementById("v-strategy").innerHTML = reportCardHTML() + fyRecordHTML() + feedbackHTML() + rankCheckHTML() + mgmtCheckHTML() + `
     <div class="st-head"><div><h2 style="margin:0">Strategies<span class="cnt">${STRAT.length}</span></h2>
       <div class="meta">${on} ON · data of ${esc((D.run || {}).price_date || "—")}</div></div>
       ${f ? "" : `<button class="btn pri" data-st-new>+ Add strategy</button>`}</div>
@@ -2510,6 +2567,29 @@ def _management(sp, dt):
         return {}
 
 
+def _mgmt_scores(sp, dt):
+    """data/mgmt_scores.json (src/mgmt_score.py, 18 Dec 2026): fixed-checklist management score of every listed stock."""
+    try:
+        import storage
+        sc = (storage.load_json("mgmt_scores.json", {}) or {}).get("scores") or {}
+        mr = _mr_list()
+        return {k: {kk: v.get(kk) for kk in ("total", "parts", "why", "provisional", "stale")}
+                for k, v in sc.items() if k in sp or k in dt or k in mr}
+    except Exception:
+        return {}
+
+
+def _mgmt_check():
+    """data/mgmt_check.json: does the management score work? (month results only, not the member lists)."""
+    try:
+        import storage
+        d = storage.load_json("mgmt_check.json", {}) or {}
+        return {"summary": d.get("summary"), "as_of": d.get("as_of"),
+                "periods": [{"start": p["start"], "end": p.get("end"), "result": p.get("result")} for p in d.get("periods") or []]}
+    except Exception:
+        return {}
+
+
 def _feedback():
     """Feedback loop of every strategy (src/feedback.py, 12 Dec 2026)."""
     try:
@@ -2620,7 +2700,7 @@ def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=Non
         "rank": _overall_rank(),
         "action": _action(),
         "rankcheck": _rank_check(),
-        "reportcard": _report_card(), "fyrec": _fy_record(), "mgmt": _management(sp, dt), "feedback": _feedback(),
+        "reportcard": _report_card(), "fyrec": _fy_record(), "mgmt": _management(sp, dt), "mgsc": _mgmt_scores(sp, dt), "mgck": _mgmt_check(), "feedback": _feedback(),
         "biz": _business(sp, dt, snaps),
         "strat": _strategy_view(strategies, sp, dt),
         "charts": charts,  # None on the live site: the page loads charts/SYMBOL.json instead

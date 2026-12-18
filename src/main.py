@@ -215,6 +215,11 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
         refresh_results(sp, dt, snaps, today)
     except Exception as e:   # never stop the run for this
         report["warnings"].append(f"Results refresh failed: {e}")
+    # Management checklist numbers (18 Dec 2026): stocks whose saved page has no mg_ numbers yet are re-read, 30 a run
+    try:
+        mgmt_backfill((sp, dt, mr or {}), snaps, today)
+    except Exception as e:   # never stop the run for this
+        report["warnings"].append(f"Management numbers refresh failed: {e}")
 
     # Business announcements (orders, capacity, acquisitions...) filed on BSE / NSE since the last run (13 Nov 2026)
     if not storage.out_of_time():
@@ -455,6 +460,33 @@ def refresh_results(sp, dt, snaps, today, limit=RESULTS_REFRESH_PER_RUN):
                 snaps[sym] = fx.snapshot(m, today)
             else:
                 snap["as_of"] = today      # page not readable today: try again in 3 days
+    return n
+
+
+MGMT_BACKFILL_PER_RUN = 30
+
+
+def mgmt_backfill(lists, snaps, today, limit=MGMT_BACKFILL_PER_RUN):
+    """Re-read the Screener page of stocks saved before the management checklist numbers existed (no "mg_v")."""
+    n = 0
+    for items in lists:
+        for sym, row in items.items():
+            snap = snaps.get(sym)
+            if not snap or snap.get("mg_v") or n >= limit or storage.screener_blocked():
+                continue
+            if snap.get("mg_try") == today:
+                continue
+            n += 1
+            m = fx.fetch_metrics(sym, row.get("consolidated", "yes") != "no")
+            if m and fx.completeness(m) >= 3:
+                new = fx.snapshot(m, today)
+                for k in ("about", "about_at", "exq_read"):      # keep what other steps saved
+                    if k in snap and k not in new:
+                        new[k] = snap[k]
+                new.setdefault("mg_v", 1)
+                snaps[sym] = new
+            else:
+                snap["mg_try"] = today
     return n
 
 
@@ -1247,9 +1279,22 @@ def main():
     storage.save_list("SP", sp)
     storage.save_list("MR", mr)
     storage.save_list("DT", dt)
-    listed = set(sp) | set(dt)
+    listed = set(sp) | set(dt) | set(mr)      # MR kept too (18 Dec 2026: management numbers of MR stocks)
     snaps = {k: v for k, v in snaps.items() if k in listed}
     storage.save_json("fundamentals.json", snaps)
+    # Management score v2 (18 Dec 2026): fixed checklist from robot numbers + Claude's facts, refresh queue for the
+    # "Management notes" task, and the monthly "does the management score work?" check
+    if mode != "charts":
+        try:
+            import mgmt_score
+            import mgmt_check
+            notes = storage.load_json("management.json", {}) or {}
+            ms_scores, ms_queue = mgmt_score.build((("SP", sp), ("DT", dt), ("MR", mr)), snaps, notes, today)
+            storage.save_json("mgmt_scores.json", {"as_of": today, "scores": ms_scores})
+            storage.save_json("mgmt_queue.json", {"as_of": today, "count": len(ms_queue), "queue": ms_queue})
+            mgmt_check.update((sp, dt, mr), ms_scores, today)
+        except Exception as e:   # never stop the run for this
+            report["warnings"].append(f"Management score failed: {e}")
     storage.log(history)
     if mode == "charts":
         state["last_charts"] = now.isoformat(timespec="minutes")
