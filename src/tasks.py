@@ -80,11 +80,13 @@ def build(sp, dt, snaps, state=None, cat=None, sun=None, robust=None, universe=N
         what="Exp Qtr Sales / Sales Var / NP / OP / EPS for Next Quarter Expected Numbers.", last=state.get("last_run", ""), every_h=30, nxt="daily 07:00",
         progress=_pct(have(lambda x: bool(x.get("exq_read"))), n, "stocks read"))
     add(id="catalyst", group="Daily", name="Catalyst daily update", who="Claude (scheduled task)", when="Every day 6:00 AM and 3:40 PM",
-        what="News + new results in catalyst notes, 50 structural-change notes and 15 next-quarter forecasts a day.",
+        what="News + new results in catalyst notes, 50 structural-change notes, 15 next-quarter forecasts and 40 catalyst "
+             "checklists (dated catalysts with ₹ size, guidance history, negatives, smart money) a run.",
         gh_path="data/catalysts.json", gh_msg="Catalyst notes", every_h=20, nxt="times 06:00,15:40",
         progress=[_pct(sum(1 for k in notes if k.get("text")), n, "catalyst notes"),
                   _pct(sum(1 for k in notes if k.get("structural")), n, "structural changes"),
-                  _pct(sum(1 for k in notes if k.get("nextq")), n, "Claude next-quarter forecasts")])
+                  _pct(sum(1 for k in notes if k.get("nextq")), n, "Claude next-quarter forecasts"),
+                  _pct(sum(1 for k in notes if k.get("cx")), n, "catalyst checklists")])
     # ---------------------------------------------------------------- weekly
     _mg = storage.load_json("management.json", {}) or {}
     _mq = (storage.load_json("mgmt_queue.json", {}) or {}).get("count")
