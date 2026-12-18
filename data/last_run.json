@@ -1,102 +1,14 @@
 {
- "added": [
-  [
-   "LOTUSDEV",
-   "Sri Lotus",
-   "marks 11.1/13 · 3-month RS 79 (vs 3600 BSE stocks) · TTM Profit > 30%, 52W High"
-  ],
-  [
-   "QPOWER",
-   "Quality Power El",
-   "marks 9.8/13 · 3-month RS 80 (vs 3600 BSE stocks) · 52W High"
-  ],
-  [
-   "METROPOLIS",
-   "Metropolis Healt",
-   "marks 11.7/13 · 3-month RS 77 (vs 3600 BSE stocks) · 52W High"
-  ],
-  [
-   "PARAS",
-   "Paras Defence",
-   "marks 10.4/13 · 3-month RS 81 (vs 3600 BSE stocks) · 52W High"
-  ],
-  [
-   "AKUMS",
-   "Akums Drugs",
-   "marks 13/13 · 3-month RS 90 (vs 3600 BSE stocks) · 52W High"
-  ]
- ],
- "rejected": [
-  [
-   "SKFINDUS",
-   "SKF India Indus.",
-   "9.8/13 · 3-month RS 48 (need above 70)"
-  ],
-  [
-   "VEEGALAND",
-   "Veegaland Developers",
-   "5.2/13"
-  ],
-  [
-   "PRUDENT",
-   "Prudent Corp.",
-   "11.1/13 · 3-month RS 37 (need above 70)"
-  ],
-  [
-   "ASKAUTOLTD",
-   "ASK Automotive",
-   "13/13 · 3-month RS 66 (need above 70)"
-  ]
- ],
+ "added": [],
+ "rejected": [],
  "to_dt": [
   [
-   "522294",
-   "T & I Global",
-   "close 172.7 < 200 EMA 180.87"
-  ],
-  [
-   "AJMERA",
-   "Ajmera Realty & Infra India Ltd",
-   "close 134.94 < 200 EMA 135.78"
-  ],
-  [
-   "GALAXYSURF",
-   "Galaxy Surfact.",
-   "close 2112.6 < 200 EMA 2133.13"
-  ],
-  [
-   "KANPRPLA",
-   "Kanpur Plastipa.",
-   "close 218.43 < 200 EMA 223.71"
-  ],
-  [
-   "KPL",
-   "Kwality Pharma",
-   "close 3954.4 < 20 EMA 4096.91"
-  ],
-  [
-   "SURAKSHA",
-   "Suraksha Diagno.",
-   "close 291.15 < 200 EMA 302.17"
-  ],
-  [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 302.6 < 20 EMA 320.19"
-  ],
-  [
-   "TIMEX",
-   "Timex Group",
-   "close 732.4 < 20 EMA 744.69"
+   "SWASTIKAIN",
+   "Swastika Infra",
+   "close 187.03 < 20 EMA 190.81"
   ]
  ],
- "to_sp": [
-  [
-   "513472",
-   "Simplex Castings",
-   "close 114.45 > 200 EMA 113.93"
-  ]
- ],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -152,7 +64,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 562 (too new for any EMA)"
+   "close 569.7 vs 20 EMA 517.56 → SP"
   ],
   [
    "APSISAERO",
@@ -177,17 +89,12 @@
   [
    "INTEGRIS",
    "Integris Medtech Ltd",
-   "close 486.85 (too new for any EMA)"
+   "close 487 (too new for any EMA)"
   ],
   [
    "INVPRECQ",
    "Inv.& Prec.Cast.",
    "close 1547.6 vs 20 EMA 1445.04 → SP"
-  ],
-  [
-   "KPL",
-   "Kwality Pharma",
-   "close 3954.4 vs 20 EMA 4096.91 → DT"
   ],
   [
    "MARSONS",
@@ -207,7 +114,7 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 536.5 (too new for any EMA)"
+   "close 536.5 vs 20 EMA 520.04 → SP"
   ],
   [
    "SONA",
@@ -217,12 +124,7 @@
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 192.1 (too new for any EMA)"
-  ],
-  [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 302.6 vs 20 EMA 320.19 → DT"
+   "close 187.03 vs 20 EMA 190.81 → DT"
   ],
   [
    "TANFACIND",
@@ -238,11 +140,6 @@
    "TECHNOCRAF",
    "Technocraft Ven.",
    "close 557.7 vs 20 EMA 539.84 → SP"
-  ],
-  [
-   "TIMEX",
-   "Timex Group",
-   "close 732.4 vs 20 EMA 744.69 → DT"
   ],
   [
    "TRANSPEK",
@@ -350,6 +247,11 @@
    "close 180.45 vs 20 EMA 183.06"
   ],
   [
+   "KPL",
+   "Kwality Pharma",
+   "close 3954.4 vs 20 EMA 4096.91"
+  ],
+  [
    "MARUSHIKA",
    "Marushika Tech.",
    "close 108.8 vs 20 EMA 118.51"
@@ -395,6 +297,16 @@
    "close 809.35 vs 20 EMA 875.9"
   ],
   [
+   "TAMBOLIIN",
+   "Tamboli Industri",
+   "close 302.6 vs 20 EMA 320.19"
+  ],
+  [
+   "TIMEX",
+   "Timex Group",
+   "close 732.4 vs 20 EMA 744.69"
+  ],
+  [
    "UDAYJEW",
    "Uday Jewellery",
    "close 200 vs 20 EMA 204.73"
@@ -406,19 +318,19 @@
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 10,
-  "52W High": 17,
-  "Daily Volume Scan": 2,
-  "Weekly Volume Scan": 2,
-  "Ready after 6 Months": 1,
+  "TTM Profit > 30%": 0,
+  "52W High": 0,
+  "Daily Volume Scan": 0,
+  "Weekly Volume Scan": 0,
+  "Ready after 6 Months": 0,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 22,
- "already_listed": 13,
+ "email_total": 0,
+ "already_listed": 0,
  "price_date": "17 Dec 2026",
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "18 Dec 2026, 08:53 AM IST"
+ "run_at": "18 Dec 2026, 09:16 AM IST"
 }
