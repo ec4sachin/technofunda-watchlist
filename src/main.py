@@ -1310,6 +1310,18 @@ def main():
             mgmt_check.update((sp, dt, mr), bz_scores, today, file="biz_check.json", parts=biz_score.PARTS)
         except Exception as e:   # never stop the run for this
             report["warnings"].append(f"Business score failed: {e}")
+        # Catalyst score + forecast scorecard (18 Dec 2026): forecasts saved before results and checked after,
+        # fixed-checklist catalyst score, refresh queue for the Catalyst task, monthly check
+        try:
+            import cat_score
+            import mgmt_check
+            cats = storage.load_json("catalysts.json", {}) or {}
+            ct_scores, ct_queue, ct_acc = cat_score.build((("SP", sp), ("DT", dt), ("MR", mr)), snaps, cats, today)
+            storage.save_json("cat_scores.json", {"as_of": today, "accuracy": ct_acc, "scores": ct_scores})
+            storage.save_json("cat_queue.json", {"as_of": today, "count": len(ct_queue), "queue": ct_queue})
+            mgmt_check.update((sp, dt, mr), ct_scores, today, file="cat_check.json", parts=cat_score.PARTS)
+        except Exception as e:   # never stop the run for this
+            report["warnings"].append(f"Catalyst score failed: {e}")
     storage.log(history)
     if mode == "charts":
         state["last_charts"] = now.isoformat(timespec="minutes")

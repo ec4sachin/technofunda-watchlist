@@ -699,7 +699,7 @@ function catBox(r){
   const body = k && k.text ? hl(k.text)
     : `Latest ${st.half ? "half-year" : "quarter"} (${esc(L.t)}): sales ${pctTxt(L.sales)} · profit ${L.lossToProfit ? "loss → profit" : pctTxt(L.profit)} · EPS ₹${esc(L.eps ?? "—")}`;
   return `<button class="cat" data-cat="${esc(r.symbol)}" aria-label="Business, catalyst, results and price target of ${esc(r.name || r.symbol)}">
-    <span class="ct">${bizHead} / ${k && k.text ? "Catalyst" : "Results"} · tap for details${newAnn(r.symbol, k).length ? ` <b class="nb">📢 ${newAnn(r.symbol, k).length} new</b>` : ""}</span><span class="cx">${subTxt}${body}</span></button>`;
+    <span class="ct">${bizHead} / ${k && k.text ? "Catalyst" : "Results"}${ctScore(r.symbol) != null ? ` <span class="sun ${mgCls(ctScore(r.symbol))}" title="Catalyst score – tap for details">⚡ ${esc(ctScore(r.symbol))}/10</span>` : ""} · tap for details${newAnn(r.symbol, k).length ? ` <b class="nb">📢 ${newAnn(r.symbol, k).length} new</b>` : ""}</span><span class="cx">${subTxt}${body}</span></button>`;
 }
 // Management guidance (added 13 Nov 2026), written by Claude in data/catalysts.json as
 //   "guide": {"rev": {"fy": "FY27", "cr": [lo, hi]} or {"fy", "pct": [lo, hi]}, "profit": {..., "kind": "PAT"|"EBITDA"},
@@ -911,6 +911,42 @@ function annHTML(sym, k){
       <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.t)}</a>${nw.has(x) ? ` <b class="nb">new</b>` : ""}</li>`).join("")}</ul>
     ${nw.size ? `<div class="how">“new” = filed after the catalyst note — Claude checks these next day and adds the real catalysts.</div>` : ""}</div>`;
 }
+// Catalyst checklist (18 Dec 2026): CAT[sym].cx = facts from the Catalyst task (items with ₹ impact and dates,
+// guidance history, negatives, smart money, re-rating, order-book quality, stage); D.ctsc[sym] = src/cat_score.py
+// {total, parts{size 0-3, timing 0-2, guidance 0-2, money 0-1, negatives 0-1, priced 0-1}, why, priced{}, forecast{}}.
+const CT_PARTS = [["size", "Catalyst size", 3], ["timing", "Timing", 2], ["guidance", "Guidance & surprises", 2], ["money", "Smart money & re-rating", 1], ["negatives", "Negatives", 1], ["priced", "Priced in?", 1]];
+const ctScore = sym => { const s = (D.ctsc || {})[sym]; return s && s.total != null ? s.total : null; };
+function cxHTML(sym){
+  const k = CAT[sym] || {}, X = k.cx || {}, S = (D.ctsc || {})[sym] || {}, P = S.parts || {}, Y = S.why || {}, PI = S.priced || {}, FC = S.forecast;
+  const dots = (v, n) => { if (v == null) return "–"; let o = ""; for (let i = 1; i <= n; i++) o += v >= i ? "●" : v >= i - 0.5 ? "◐" : "○"; return o; };
+  const srcTag = t => t ? ` <span class="mut">[${esc(t)}]</span>` : "";
+  const now = new Date().toISOString().slice(0, 10);
+  const isNew = d => d && (Date.parse(now) - Date.parse(d)) / 864e5 <= 7;
+  const items = (X.items || []).slice().sort((a, b) => String(a.expected || "9").localeCompare(String(b.expected || "9")));
+  const cal = items.length ? `<h5>Catalyst calendar</h5><table class="mgt">${items.map(it => `<tr><td>${it.sign === "-" ? "🔻" : "🔺"} ${esc(it.expected || "—")}</td>
+      <td>${isNew(it.since) ? `<b class="nb">NEW</b> ` : ""}${esc(it.what || "")}${it.impact_cr ? ` · <b>₹${Math.round(it.impact_cr).toLocaleString("en-IN")} cr</b>${S.sales_annual ? ` (${Math.round(it.impact_cr / S.sales_annual * 100)}% of sales)` : ""}` : ""}${it.status === "done" ? ` <span class="mut">(done)</span>` : ""}${srcTag(it.source)}</td></tr>`).join("")}</table>` : "";
+  const gh = (X.guide_hist || []).slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+  const ghTxt = gh.length ? `<h5>Guidance history</h5><ul class="mgl">${gh.slice(0, 5).map(g => `<li>${esc(g.date || "")}: <b class="${g.dir === "raised" ? "up" : g.dir === "cut" ? "down" : ""}">${esc(g.dir || "")}</b> ${esc(g.what || "")}${g.from != null || g.to != null ? ` (${esc(g.from ?? "?")} → ${esc(g.to ?? "?")})` : ""}</li>`).join("")}</ul>` : "";
+  const NG = X.negatives || {}, ngL = [NG.lockin_expiry ? "Share lock-in ends " + NG.lockin_expiry : "", NG.dilution_planned ? "Fresh share issue planned" : "", NG.order_book_falling ? "Order book falling" : "",
+    NG.rm_spike ? "Raw material price spike" : "", NG.customer_loss ? "Lost a big customer" : "", NG.plant_issue ? "Plant shutdown / fire / strike" : "", NG.policy_risk ? "Policy / duty risk" : "", ...(NG.other || [])].filter(Boolean);
+  const SM = X.smart_money || {};
+  const smL = [SM.mf_change_qtr != null ? `MF ${SM.mf_change_qtr > 0 ? "+" : ""}${SM.mf_change_qtr} pts` : "", SM.fii_change_qtr != null ? `FII ${SM.fii_change_qtr > 0 ? "+" : ""}${SM.fii_change_qtr} pts` : "",
+    SM.shareholders_change_pct != null ? `shareholders ${SM.shareholders_change_pct > 0 ? "+" : ""}${SM.shareholders_change_pct}%` : "", ...(SM.marquee_buy || [])].filter(Boolean);
+  const OQ = X.ob_quality || {};
+  const obq = OQ.book_to_bill != null || OQ.inflow_qtr_cr != null ? `Order inflow ₹${esc(OQ.inflow_qtr_cr ?? "?")} cr last quarter · book-to-bill <b>${esc(OQ.book_to_bill ?? "?")}</b>${OQ.exec_years != null ? ` · executes in ~${esc(OQ.exec_years)} yrs` : ""}${OQ.top_order_pct != null ? ` · top order ${esc(OQ.top_order_pct)}%` : ""}` : "";
+  const piL = [PI.ret_6m != null ? `6-month return <b class="${PI.ret_6m >= 0 ? "up" : "down"}">${PI.ret_6m > 0 ? "+" : ""}${PI.ret_6m}%</b>` : "",
+    PI.ret_since != null ? `since “${esc(PI.since_what || "")}” (${esc(PI.since)}) <b class="${PI.ret_since >= 0 ? "up" : "down"}">${PI.ret_since > 0 ? "+" : ""}${PI.ret_since}%</b>` : "", PI.peg != null ? `PEG <b>${PI.peg}</b>` : ""].filter(Boolean).join(" · ");
+  const fc = FC && (FC.claude[1] || FC.screener[1] || (FC.surprises || []).length) ? `<h5>Forecast check (after results)</h5><div class="how">${FC.claude[1] ? `Claude's forecasts right ${FC.claude[0]} of ${FC.claude[1]}` : ""}${FC.screener[1] ? ` · Screener's ${FC.screener[0]} of ${FC.screener[1]}` : ""}
+      ${(FC.surprises || []).length ? "<br>Results vs expected profit growth: " + FC.surprises.map(x => `${esc(x.q)} <b class="${x.s === "beat" ? "up" : x.s === "miss" ? "down" : ""}">${esc(x.s)}</b> (${x.exp > 0 ? "+" : ""}${esc(x.exp)}% exp, ${x.act > 0 ? "+" : ""}${esc(x.act)}% actual)`).join(" · ") : ""}</div>` : "";
+  const head = Object.keys(P).length ? `<div class="mgr"><span class="mgk">⚡ Catalyst score</span><span>${S.total != null ? `<span class="sun ${mgCls(S.total)}">${esc(S.total)}/10</span> ` : ""}<span class="mut mgp">${CT_PARTS.map(([kk, l, n]) => `<span title="${esc(l)} ${P[kk] == null ? "not scored yet" : P[kk] + "/" + n}: ${esc((Y[kk] || []).join(" · "))}">${l.split(" ")[0]} ${dots(P[kk], n)}</span>`).join(" · ")}</span></span></div>` : "";
+  const how = Object.keys(P).length ? `<details class="mgd"><summary>How the catalyst score was made</summary>${CT_PARTS.map(([kk, l, n]) => `<div class="mgw"><b>${l} ${P[kk] == null ? "–" : P[kk]}/${n}</b>${(Y[kk] || []).length ? "<br>" + Y[kk].map(esc).join("<br>") : ""}</div>`).join("")}</details>` : "";
+  const row = (icon, label, txt) => txt ? `<div class="mgr"><span class="mgk">${icon} ${label}</span><span>${txt}</span></div>` : "";
+  return head + (X.stage ? row("🧭", "Stage", `Structural change <b>${esc(X.stage)}</b> stage${X.stage_quarters ? ` · ${esc(X.stage_quarters)} quarters of proof` : ""}`) : "")
+    + cal + ghTxt + row("🔻", "Negatives", ngL.length ? `<span class="down">${esc(ngL.join(" · "))}</span>` : (X.negatives ? "None found" : ""))
+    + row("🏦", "Smart money", esc(smL.join(" · "))) + row("📈", "Re-rating", esc((X.rerating || []).join(" · "))) + row("📦", "Order book", obq)
+    + row("💸", "Priced in?", piL) + fc + how
+    + (X.date ? `<div class="how">Checklist ${esc(X.date)}${S.stale && !/^no /.test(S.stale) ? ` · <span class="mut">refresh due: ${esc(S.stale)}</span>` : ""}</div>` : (S.stale ? `<div class="mut">Catalyst checklist not written yet – the Catalyst task adds 40 stocks a run.</div>` : ""));
+}
 function openCat(sym){
   const [r] = findRow(sym); if (!r) return;
   const k = CAT[sym] || {}, f = (D.fund || {})[sym], st = qStats(f), pt = f && priceTarget(r, f);
@@ -932,8 +968,8 @@ function openCat(sym){
   o.innerHTML = `<div class="oh cat"><h3 id="o-title">${esc(r.name || sym)}</h3><button class="btn x" data-oclose aria-label="Close">✕</button></div>
     <div class="ob catbody">
       <div class="bizcat"><div>${bizHTML(sym)}${mgmtHTML(sym)}</div>
-      <div class="cs"><h4>Catalyst</h4>${k.text ? `<p>${hl(k.text)}</p>` : `<div class="mut">Not written yet — ask Claude for the next catalyst batch.</div>`}
-        ${k.structural ? `<h5>Strong structural changes</h5><p>${hl(k.structural)}</p>` : ""}${k.text ? guideHTML(k.guide, f, k.ob) : ""}</div></div>
+      <div class="cs"><h4>Catalyst${ctScore(sym) != null ? ` <span class="sun ${mgCls(ctScore(sym))}" title="Catalyst score (fixed checklist)">⚡ ${esc(ctScore(sym))}/10</span>` : ""}</h4>${k.text ? `<p>${hl(k.text)}</p>` : `<div class="mut">Not written yet — ask Claude for the next catalyst batch.</div>`}
+        ${k.structural ? `<h5>Strong structural changes</h5><p>${hl(k.structural)}</p>` : ""}${k.text ? guideHTML(k.guide, f, k.ob) : ""}${cxHTML(sym)}</div></div>
       ${annHTML(sym, k)}
       ${st ? nextQBlock(r, f, k, word) + qBlock(`Latest ${word} Numbers`, st.last, st.prev) + qBlock(`Previous ${word} Numbers`, st.prev, null) : ""}
       ${tgt}
@@ -2233,7 +2269,19 @@ function mgmtCheckHTML(){
   return scoreCheckHTML(D.mgck, "Does the management score work?", "management score",
     {capability: "Capability", capital: "Capital", walk: "Walk", integrity: "Integrity", accounts: "Accounts"})
     + scoreCheckHTML(D.bzck, "Does the business score work?", "business quality score",
-    {moat: "Moat", runway: "Runway", revenue: "Revenue", pricing: "Pricing", risks: "Risks"});
+    {moat: "Moat", runway: "Runway", revenue: "Revenue", pricing: "Pricing", risks: "Risks"})
+    + scoreCheckHTML(D.ctck, "Does the catalyst score work?", "catalyst score",
+    {size: "Size", timing: "Timing", guidance: "Guidance", money: "Smart money", negatives: "Negatives", priced: "Priced in"})
+    + forecastAccHTML();
+}
+// Forecast scorecard of the whole list (18 Dec 2026): Claude's and Screener's next-quarter forecasts vs actual results
+function forecastAccHTML(){
+  const A = (D.ctsc || {})._accuracy; if (!A) return "";
+  const t = w => A[w] && A[w].checked ? `<b>${A[w].hits} of ${A[w].checked}</b> (${A[w].pct}%)` : "none checked yet";
+  return `<div class="st-head"><div><h2 style="margin:0">Are the next-quarter forecasts right?</h2>
+    <div class="meta">Forecast is "right" when sales growth is within ±10 points, profit growth within ±20 points and EPS within ±15% of the actual result</div></div></div>
+    <div class="aform" style="display:block"><p style="margin:0">Claude's forecasts: ${t("claude")} · Screener's expected numbers: ${t("screener")}.
+    The first checks come with the Dec 2026 quarter results (Jan–Feb 2027).</p></div>`;
 }
 function scoreCheckHTML(R, title, what, PN){
   R = R || {}; const ps = R.periods || []; if (!ps.length) return "";
@@ -2649,6 +2697,20 @@ def _biz_scores(sp, dt):
         return {}
 
 
+def _cat_scores(sp, dt):
+    """data/cat_scores.json (src/cat_score.py, 18 Dec 2026)."""
+    try:
+        import storage
+        d = storage.load_json("cat_scores.json", {}) or {}
+        sc = d.get("scores") or {}
+        mr = _mr_list()
+        out = {k: v for k, v in sc.items() if k in sp or k in dt or k in mr}
+        out["_accuracy"] = d.get("accuracy")
+        return out
+    except Exception:
+        return {}
+
+
 def _mgmt_check(file="mgmt_check.json"):
     """data/mgmt_check.json / biz_check.json: does the score work? (month results only, not the member lists)."""
     try:
@@ -2770,7 +2832,7 @@ def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=Non
         "rank": _overall_rank(),
         "action": _action(),
         "rankcheck": _rank_check(),
-        "reportcard": _report_card(), "fyrec": _fy_record(), "mgmt": _management(sp, dt), "mgsc": _mgmt_scores(sp, dt), "mgck": _mgmt_check(), "bnote": _biz_notes(sp, dt), "bzsc": _biz_scores(sp, dt), "bzck": _mgmt_check("biz_check.json"), "feedback": _feedback(),
+        "reportcard": _report_card(), "fyrec": _fy_record(), "mgmt": _management(sp, dt), "mgsc": _mgmt_scores(sp, dt), "mgck": _mgmt_check(), "bnote": _biz_notes(sp, dt), "bzsc": _biz_scores(sp, dt), "bzck": _mgmt_check("biz_check.json"), "ctsc": _cat_scores(sp, dt), "ctck": _mgmt_check("cat_check.json"), "feedback": _feedback(),
         "biz": _business(sp, dt, snaps),
         "strat": _strategy_view(strategies, sp, dt),
         "charts": charts,  # None on the live site: the page loads charts/SYMBOL.json instead
