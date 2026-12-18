@@ -550,18 +550,59 @@ function bizBox(r){
     <span class="ct">Business${sc == null ? "" : ` <span class="sun ${sunCls(sc)}" title="${b.rank ? "Sunrise rank #" + b.rank + " of " + (BIZ.list || []).length + ": " + esc(b.name) + (b.by === "company" ? " (placed by what it sells)" : "") : "Sector not ranked yet"}">☀ ${sunTxt(sc)}/10</span>`}</span>
     <span class="cx">${b ? `<span class="sb">${esc(b.sub)}</span>${about ? " · " : ""}` : ""}${about ? esc(about) : ""}</span></button>`;
 }
+// Business quality (18 Dec 2026): D.bnote[CODE] = data/business.json ("Business notes" task: overview, segments, facts...),
+// D.bzsc[CODE] = src/biz_score.py fixed checklist {total, parts{moat 0-3, runway 0-2, revenue 0-2, pricing 0-2, risks 0-1},
+// why, sunrise, exposure_pct, sunrise_eff, stale}
+const BZ_PARTS = [["moat", "Moat", 3], ["runway", "Growth runway", 2], ["revenue", "Revenue quality", 2], ["pricing", "Pricing power & model", 2], ["risks", "Risks", 1]];
+const bzScore = sym => { const s = (D.bzsc || {})[sym]; return s && s.total != null ? s.total : null; };
 function bizHTML(sym){
-  const b = (BIZ.stocks || {})[sym], f = (D.fund || {})[sym], about = f && f.about;
+  const b = (BIZ.stocks || {})[sym], f = (D.fund || {})[sym] || {}, N = (D.bnote || {})[sym], S = (D.bzsc || {})[sym] || {};
+  const X = (N && N.facts) || {}, B = (N && N.brief) || {}, P = S.parts || {}, Y = S.why || {};
   const sc = b ? b.score || 0 : null;
+  const dots = (v, n) => { if (v == null) return "–"; let o = ""; for (let i = 1; i <= n; i++) o += v >= i ? "●" : v >= i - 0.5 ? "◐" : "○"; return o; };
   const list = (BIZ.list || []).map(s => `<li class="${b && b.rank === s.rank ? "me" : ""}" title="${esc(s.why)}">${esc(s.name)} — ${sunTxt(s.score)}/10</li>`).join("");
   const me = b && b.rank ? (BIZ.list || []).find(s => s.rank === b.rank) : null;
-  return `<div class="cs"><h4>Business Overview</h4>
-    ${about ? `<p class="about">${esc(about)}</p>` : `<div class="mut">Company description appears after the robot reads its Screener page (60 stocks a day).</div>`}
+  const total = bzScore(sym);
+  const partsLine = Object.keys(P).length ? `<span class="mut mgp">${BZ_PARTS.map(([k, l, n]) => `<span title="${esc(l)} ${P[k] == null ? "not scored yet" : P[k] + "/" + n}: ${esc((Y[k] || []).join(" · "))}">${l.split(" ")[0]} ${dots(P[k], n)}</span>`).join(" · ")}</span>` : "";
+  const head = `Business Overview ${total != null ? `<span class="sun ${mgCls(total)}" title="Business quality: moat 0-3 + growth runway 0-2 + revenue quality 0-2 + pricing power & model 0-2 + risks 0-1 (fixed checklist)">🏭 ${esc(total)}/10</span>` : ""} ${partsLine}`;
+  const about = N && N.overview ? N.overview : f.about;
+  const row = (icon, label, txt) => txt ? `<div class="mgr"><span class="mgk">${icon} ${label}</span><span>${txt}</span></div>` : "";
+  const firstWhy = k => esc(((Y[k] || [])[0] || "").replace(/^[-+]?[\d.]+:?\s*/, ""));
+  const seg = (X.segments || []).filter(x => x && x.name);
+  const segTbl = seg.length ? `<table class="mgt"><tr class="mut"><td>Segment / product</td><td>Share</td><td>Growth</td></tr>${seg.map(x => `<tr><td>${esc(x.name)}</td><td><b>${x.pct != null ? esc(x.pct) + "%" : "–"}</b></td><td>${x.growth != null ? `<span class="${x.growth >= 0 ? "up" : "down"}">${x.growth > 0 ? "+" : ""}${esc(x.growth)}%</span>` : "–"}</td></tr>`).join("")}</table>` : "";
+  const geo = X.export_pct != null ? `Domestic ${100 - X.export_pct}% · Export ${X.export_pct}%` : "";
+  const cust = [X.customer_type ? esc(X.customer_type) : "", X.top5_customers_pct != null ? `top 5 customers ${X.top5_customers_pct}%` : "", X.govt_pct ? `government ${X.govt_pct}%` : ""].filter(Boolean).join(" · ");
+  const expo = S.exposure_pct != null && sc != null ? `<div class="pt">Sunrise exposure <b>${S.exposure_pct}%</b> of revenue → effective <b>${sunTxt(S.sunrise_eff)}/10</b> <span class="mut">(sector ${sunTxt(sc)}/10 × ${S.exposure_pct}%)</span></div>` : "";
+  const robot = [["OPM avg / swing (yrs)", f.bz_opm_avg != null ? `${f.bz_opm_avg}% / ±${f.bz_opm_sd} (${f.bz_opm_years})` : null], ["Margin in FY22-23 cost spike", f.bz_pricing != null ? (f.bz_pricing > 0 ? "+" : "") + f.bz_pricing + " pts" : null],
+    ["Years sales fell", f.bz_sales_down != null ? `${f.bz_sales_down} of ${f.bz_sales_years}` : null], ["Sales per ₹1 of plant", f.bz_asset_turn], ["Working capital days", f.working_capital_days]]
+    .filter(x => x[1] != null).map(x => `<tr><td>${x[0]}</td><td><b>${esc(x[1])}</b></td></tr>`).join("");
+  const how = Object.keys(P).length ? `<h5>How the business score was made (fixed checklist)</h5>${BZ_PARTS.map(([k, l, n]) => `<div class="mgw"><b>${l} ${P[k] == null ? "–" : P[k]}/${n}</b>${(Y[k] || []).length ? "<br>" + Y[k].map(esc).join("<br>") : ""}</div>`).join("")}` : "";
+  const ul = (t, a) => (a || []).length ? `<h5>${t}</h5><ul class="mgl">${a.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
+  return `<div class="cs"><h4>${head}</h4>
+    ${about ? `<p class="about">${esc(about)}</p>` : `<div class="mut">Company description appears after the robot reads its Screener page.</div>`}
+    ${N ? `${row("🧩", "Revenue mix", segTbl ? "" : esc(B.mix || ""))}${segTbl}
+      ${row("🌍", "Markets", [geo, cust].filter(Boolean).join(" · "))}
+      ${row("🏰", "Moat", esc(B.moat || "") || firstWhy("moat"))}
+      ${row("🚀", "Runway", esc(B.runway || "") || firstWhy("runway"))}
+      ${row("📒", "Visibility", esc(B.visibility || "") || firstWhy("revenue"))}
+      ${row("💲", "Pricing power", esc(B.pricing || "") || firstWhy("pricing"))}
+      ${row((X.risks || []).length ? "⚠" : "✅", "Risks", esc((X.risks || []).slice(0, 2).join("; ")) || "No big risk found")}`
+      : `<div class="mut">Business checklist not written yet – the "Business notes" task adds stocks twice a day.</div>`}
     ${b ? `<h5>Sub-sector</h5><div class="nv"><span>${esc(b.sector)} › <b>${esc(b.sub)}</b></span></div>
-    <h5>Sunrise sector score</h5><div class="pt">${sunTxt(sc)}/10 <span class="sun ${sunCls(sc)}">${b.rank ? "rank #" + b.rank + " of " + (BIZ.list || []).length + " · " + esc(b.name) : "not ranked yet"}</span></div>
+    <h5>Sunrise sector score</h5><div class="pt">${sunTxt(sc)}/10 <span class="sun ${sunCls(sc)}">${b.rank ? "rank #" + b.rank + " of " + (BIZ.list || []).length + " · " + esc(b.name) : "not ranked yet"}</span></div>${expo}
     ${b.by === "company" ? `<div class="how">Placed by what the company really sells: ${esc(b.why || "")}</div>` : ""}
     ${me ? `<div class="how">Why this rank: ${esc(me.why)}</div>` : ""}` : ""}
-    ${list ? `<details><summary class="how">All ${(BIZ.list || []).length} sectors ranked (${esc(BIZ.as_of || "")})</summary><ol class="sunl">${list}</ol><div class="how">${esc(BIZ.how || "")}</div></details>` : ""}</div>`;
+    <details class="mgd"><summary>Full business details</summary>
+      ${how}
+      ${robot ? `<h5>Numbers the robot reads from Screener</h5><table class="mgt">${robot}</table>` : ""}
+      ${N && N.moat ? `<h5>Moat & competition</h5><p>${hl(N.moat)}</p>` : ""}
+      ${(X.peers || []).length ? `<div class="how">Peers: ${esc(X.peers.join(", "))}${X.market_share_pct != null ? ` · market share ${esc(X.market_share_pct)}%` : ""}${X.market_rank != null ? ` · rank #${esc(X.market_rank)}` : ""}</div>` : ""}
+      ${N && N.runway ? `<h5>Growth runway</h5><p>${hl(N.runway)}</p>` : ""}
+      ${N && N.revenue_quality ? `<h5>Revenue quality & visibility</h5><p>${hl(N.revenue_quality)}</p>` : ""}
+      ${ul("Tailwinds", X.tailwinds)}${ul("Risks", X.risks)}
+      ${N ? `<div class="how">Written ${esc(N.date || "")}${S.stale && S.stale !== "no note" ? ` · <span class="mut">refresh due: ${esc(S.stale)}</span>` : ""}${(N.sources || []).length ? " · " + N.sources.slice(0, 6).map(x => `<a href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}</a>`).join(" · ") : ""}. Not investment advice.</div>` : ""}
+      ${list ? `<details><summary class="how">All ${(BIZ.list || []).length} sectors ranked (${esc(BIZ.as_of || "")})</summary><ol class="sunl">${list}</ol><div class="how">${esc(BIZ.how || "")}</div></details>` : ""}
+    </details></div>`;
 }
 // Management (14 Dec 2026): written by Claude in data/management.json {CODE: {...}} (the "Management notes" scheduled task):
 //   {verdict, promoters: [{name, role, note}], pledge, track, integrity, flags, walk_talk, walk, other_cos, other_count, date,
@@ -644,7 +685,9 @@ function catBox(r){
   const mo = (D.mgmt || {})[r.symbol];
   const mgv = mgScore(r.symbol);
   const mg = mgv != null ? ` <span class="sun ${mgCls(mgv)}" title="Management score – tap for details">👤 ${esc(mgv)}/10</span>` : "";
-  const bizHead = `Business${sc == null ? "" : ` <span class="sun ${sunCls(sc)}" title="${b.rank ? "Sunrise rank #" + b.rank + " of " + (BIZ.list || []).length + ": " + esc(b.name) + (b.by === "company" ? " (placed by what it sells)" : "") : "Sector not ranked yet"}">☀ ${sunTxt(sc)}/10</span>`}${mg}`;
+  const bzv = bzScore(r.symbol);
+  const bz = bzv != null ? ` <span class="sun ${mgCls(bzv)}" title="Business quality score – tap for details">🏭 ${esc(bzv)}/10</span>` : "";
+  const bizHead = `Business${bz}${sc == null ? "" : ` <span class="sun ${sunCls(sc)}" title="${b.rank ? "Sunrise rank #" + b.rank + " of " + (BIZ.list || []).length + ": " + esc(b.name) + (b.by === "company" ? " (placed by what it sells)" : "") : "Sector not ranked yet"}">☀ ${sunTxt(sc)}/10</span>`}${mg}`;
   const subTxt = b && b.sub ? `<span class="sb">${esc(b.sub)}</span> · ` : "";
   if (!(k && k.text) && !(st && st.last)) {
     const about = f && f.about;
@@ -2187,20 +2230,25 @@ function rankCheckHTML(){
 }
 // Does the management score work? (18 Dec 2026, src/mgmt_check.py): each month high (7+) vs middle vs low (<4) scores
 function mgmtCheckHTML(){
-  const R = D.mgck || {}, ps = R.periods || []; if (!ps.length) return "";
+  return scoreCheckHTML(D.mgck, "Does the management score work?", "management score",
+    {capability: "Capability", capital: "Capital", walk: "Walk", integrity: "Integrity", accounts: "Accounts"})
+    + scoreCheckHTML(D.bzck, "Does the business score work?", "business quality score",
+    {moat: "Moat", runway: "Runway", revenue: "Revenue", pricing: "Pricing", risks: "Risks"});
+}
+function scoreCheckHTML(R, title, what, PN){
+  R = R || {}; const ps = R.periods || []; if (!ps.length) return "";
   const f = v => v == null ? "—" : (v > 0 ? "+" : "") + (+v).toFixed(1) + "%";
   const col = v => v == null ? "" : `style="color:var(--${v >= 0 ? "up" : "down"});font-weight:700"`;
   const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
   const mname = d => MON[+d.slice(5, 7) - 1] + " " + d.slice(0, 4);
-  const PN = {capability: "Capability", capital: "Capital", walk: "Walk", integrity: "Integrity", accounts: "Accounts"};
   const rows = ps.slice().reverse().map(p => { const r = p.result || {}, n = r.n || {}, pt = r.parts || {};
     return `<tr><td><b>${mname(p.start)}</b>${p.end ? "" : " <small>(running)</small>"}</td>
       <td ${col(r.high)}>${f(r.high)} <small class="mut">(${n.high || 0})</small></td><td ${col(r.mid)}>${f(r.mid)} <small class="mut">(${n.mid || 0})</small></td>
       <td ${col(r.low)}>${f(r.low)} <small class="mut">(${n.low || 0})</small></td><td ${col(r.all)}>${f(r.all)}</td>
       <td style="font-size:11px">${Object.entries(pt).map(([k, v]) => `${PN[k] || k}: <span ${col(v.top - v.bottom)}>${f(v.top - v.bottom)}</span>`).join(" · ")}</td></tr>`; }).join("");
   const S = R.summary || {};
-  return `<div class="st-head"><div><h2 style="margin:0">Does the management score work?</h2>
-      <div class="meta">Each month all SP, DT and MR stocks with a management score: high (7+) vs middle (4–6.5) vs low (below 4), equal money each · last column: top half minus bottom half of each part</div></div></div>
+  return `<div class="st-head"><div><h2 style="margin:0">${title}</h2>
+      <div class="meta">Each month all SP, DT and MR stocks with a ${what}: high (7+) vs middle (4–6.5) vs low (below 4), equal money each · last column: top half minus bottom half of each part</div></div></div>
     <div class="aform" style="display:block;overflow-x:auto"><table class="rc" style="width:100%;border-collapse:collapse;font:500 13px var(--f-mono)">
       <tr style="text-align:left;color:var(--muted)"><th>Month</th><th>High 7+</th><th>Middle</th><th>Low</th><th>All</th><th>Which part works (top − bottom half)</th></tr>${rows}</table>
       <p class="src" style="margin:8px 0 0">${S.months ? `High scores beat low scores in <b>${S.high_beat_low} of ${S.months}</b> months (average month: high ${f(S.high_avg)}, low ${f(S.low_avg)}).`
@@ -2579,11 +2627,33 @@ def _mgmt_scores(sp, dt):
         return {}
 
 
-def _mgmt_check():
-    """data/mgmt_check.json: does the management score work? (month results only, not the member lists)."""
+def _biz_notes(sp, dt):
+    """data/business.json ('Business notes' task, 18 Dec 2026)."""
     try:
         import storage
-        d = storage.load_json("mgmt_check.json", {}) or {}
+        m = storage.load_json("business.json", {}) or {}
+        mr = _mr_list()
+        return {k: v for k, v in m.items() if (k in sp or k in dt or k in mr) and isinstance(v, dict)}
+    except Exception:
+        return {}
+
+
+def _biz_scores(sp, dt):
+    """data/biz_scores.json (src/biz_score.py, 18 Dec 2026)."""
+    try:
+        import storage
+        sc = (storage.load_json("biz_scores.json", {}) or {}).get("scores") or {}
+        mr = _mr_list()
+        return {k: v for k, v in sc.items() if k in sp or k in dt or k in mr}
+    except Exception:
+        return {}
+
+
+def _mgmt_check(file="mgmt_check.json"):
+    """data/mgmt_check.json / biz_check.json: does the score work? (month results only, not the member lists)."""
+    try:
+        import storage
+        d = storage.load_json(file, {}) or {}
         return {"summary": d.get("summary"), "as_of": d.get("as_of"),
                 "periods": [{"start": p["start"], "end": p.get("end"), "result": p.get("result")} for p in d.get("periods") or []]}
     except Exception:
@@ -2700,7 +2770,7 @@ def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=Non
         "rank": _overall_rank(),
         "action": _action(),
         "rankcheck": _rank_check(),
-        "reportcard": _report_card(), "fyrec": _fy_record(), "mgmt": _management(sp, dt), "mgsc": _mgmt_scores(sp, dt), "mgck": _mgmt_check(), "feedback": _feedback(),
+        "reportcard": _report_card(), "fyrec": _fy_record(), "mgmt": _management(sp, dt), "mgsc": _mgmt_scores(sp, dt), "mgck": _mgmt_check(), "bnote": _biz_notes(sp, dt), "bzsc": _biz_scores(sp, dt), "bzck": _mgmt_check("biz_check.json"), "feedback": _feedback(),
         "biz": _business(sp, dt, snaps),
         "strat": _strategy_view(strategies, sp, dt),
         "charts": charts,  # None on the live site: the page loads charts/SYMBOL.json instead

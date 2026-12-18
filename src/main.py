@@ -467,14 +467,14 @@ MGMT_BACKFILL_PER_RUN = 30
 
 
 def mgmt_backfill(lists, snaps, today, limit=MGMT_BACKFILL_PER_RUN):
-    """Re-read the Screener page of stocks saved before the management checklist numbers existed (no "mg_v")."""
+    """Re-read the Screener page of stocks saved before the management + business checklist numbers existed (mg_v < 2)."""
     n = 0
     for items in lists:
         for sym, row in items.items():
             snap = snaps.get(sym)
             if snap is None:            # MR stocks had no saved page before 18 Dec 2026
                 snap = snaps[sym] = {}
-            if snap.get("mg_v") or n >= limit or storage.screener_blocked():
+            if (snap.get("mg_v") or 0) >= 2 or n >= limit or storage.screener_blocked():   # 2 = management + business numbers
                 continue
             if snap.get("mg_try") == today:
                 continue
@@ -1297,6 +1297,19 @@ def main():
             mgmt_check.update((sp, dt, mr), ms_scores, today)
         except Exception as e:   # never stop the run for this
             report["warnings"].append(f"Management score failed: {e}")
+        # Business quality score (18 Dec 2026): same idea - fixed checklist, refresh queue for "Business notes", monthly check
+        try:
+            import biz_score
+            import mgmt_check
+            import sunrise
+            bnotes = storage.load_json("business.json", {}) or {}
+            sv = sunrise.view(sp, {**dt, **mr}, snaps)
+            bz_scores, bz_queue = biz_score.build((("SP", sp), ("DT", dt), ("MR", mr)), snaps, bnotes, today, sv)
+            storage.save_json("biz_scores.json", {"as_of": today, "scores": bz_scores})
+            storage.save_json("biz_queue.json", {"as_of": today, "count": len(bz_queue), "queue": bz_queue})
+            mgmt_check.update((sp, dt, mr), bz_scores, today, file="biz_check.json", parts=biz_score.PARTS)
+        except Exception as e:   # never stop the run for this
+            report["warnings"].append(f"Business score failed: {e}")
     storage.log(history)
     if mode == "charts":
         state["last_charts"] = now.isoformat(timespec="minutes")

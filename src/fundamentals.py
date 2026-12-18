@@ -403,7 +403,34 @@ def _mgmt_metrics(m, pl_head, pl, bs, r, prom):
             vals = [v for v in prom if v is not None]
             if len(vals) >= 13:
                 m["mg_prom_change_3y"] = round(vals[-1] - vals[-13], 2)
-        m["mg_v"] = 1
+        # Business checklist numbers (18 Dec 2026): margin stability, pricing power, down years, asset turnover
+        sales, opm = _row(pl, "sales", "revenue"), _row(pl, "opm %", "financing margin %")
+        full = len(pl_head) - skip
+        heads = pl_head[:full]
+        if opm and len(opm) >= full:
+            ov = [(h, v) for h, v in zip(heads, opm[:full]) if v is not None][-10:]
+            if len(ov) >= 4:
+                vals = [v for _, v in ov]
+                avg = sum(vals) / len(vals)
+                m["bz_opm_avg"] = round(avg, 1)
+                m["bz_opm_sd"] = round((sum((v - avg) ** 2 for v in vals) / len(vals)) ** 0.5, 1)
+                m["bz_opm_years"] = len(vals)
+                by = {h[-4:]: v for h, v in ov}
+                base = [by[y] for y in ("2019", "2020", "2021") if y in by]
+                hit = [by[y] for y in ("2022", "2023") if y in by]
+                if base and hit:
+                    m["bz_pricing"] = round(min(hit) - sum(base) / len(base), 1)
+        if sales and len(sales) >= full:
+            sv = [v for v in sales[:full] if v is not None][-11:]
+            if len(sv) >= 4:
+                m["bz_sales_down"] = sum(1 for a_, b_ in zip(sv, sv[1:]) if b_ < a_)
+                m["bz_sales_years"] = len(sv) - 1
+            last_sales = _last(sales, skip)
+            if fa and last_sales:
+                f0, c0 = _avail(fa, -1), (_avail(cw, -1) if cw else 0) or 0
+                if f0 is not None and f0 + c0 > 0:
+                    m["bz_asset_turn"] = round(last_sales / (f0 + c0), 2)
+        m["mg_v"] = 2       # 1 = management numbers, 2 = + business numbers
     except Exception:   # a page layout surprise must never stop the normal marks
         pass
 
@@ -417,7 +444,8 @@ SNAPSHOT_KEYS = ("market_cap", "price", "high_52w", "low_52w", "pe", "book_value
                  "shareholders_latest", "result_period_months", "sector_path", "about",
                  "exq_sales_g", "exq_profit_g", "exq_op", "exq_profit", "exq_eps", "exq_sales",
                  "mg_other_inc_pct", "mg_inc_roce", "mg_cwip_pct", "mg_cwip_years", "mg_payout_3y", "mg_roce_3y_ago",
-                 "mg_debtor_days_3y_ago", "mg_inv_days", "mg_inv_days_3y_ago", "mg_prom_change_3y", "mg_networth", "mg_v")
+                 "mg_debtor_days_3y_ago", "mg_inv_days", "mg_inv_days_3y_ago", "mg_prom_change_3y", "mg_networth", "mg_v",
+                 "bz_opm_avg", "bz_opm_sd", "bz_opm_years", "bz_pricing", "bz_sales_down", "bz_sales_years", "bz_asset_turn")
 
 
 def snapshot(m, today=""):

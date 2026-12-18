@@ -32,13 +32,13 @@ def band(t):
     return "high" if t >= 7 else "mid" if t >= 4 else "low"
 
 
-def result(p):
+def result(p, parts=PARTS):
     ms = p["members"]
     out = {b: _avg([_r(m) for m in ms if band(m["t"]) == b]) for b in ("high", "mid", "low")}
     out["all"] = _avg([_r(m) for m in ms])
     out["n"] = {b: sum(1 for m in ms if band(m["t"]) == b) for b in ("high", "mid", "low")}
     parts = {}
-    for k, _, _ in PARTS:
+    for k, _, _ in parts:
         vals = sorted(m["p"].get(k) for m in ms if m["p"].get(k) is not None)
         if len(vals) < 6:
             continue
@@ -51,8 +51,9 @@ def result(p):
     return out
 
 
-def update(lists, scores, today, data=None):
-    data = storage.load_json(FILE, {"periods": []}) if data is None else data
+def update(lists, scores, today, data=None, file=FILE, parts=PARTS):
+    """Also used for the business score (file="biz_check.json", parts=biz_score.PARTS)."""
+    data = storage.load_json(file, {"periods": []}) if data is None else data
     price = {s: _f(r.get("last_close")) for items in lists for s, r in items.items()}
     periods = data.setdefault("periods", [])
     cur = periods[-1] if periods and not periods[-1].get("end") else None
@@ -60,7 +61,7 @@ def update(lists, scores, today, data=None):
         for m in cur["members"]:
             if price.get(m["s"]):
                 m["last"] = price[m["s"]]
-        cur["result"] = result(cur)
+        cur["result"] = result(cur, parts)
         if today[:7] > cur["start"][:7]:
             cur["end"] = today
             cur = None
@@ -69,7 +70,7 @@ def update(lists, scores, today, data=None):
               for s, v in scores.items() if v.get("total") is not None and price.get(s)]
         if ms:
             periods.append({"start": today, "members": ms, "result": None})
-            periods[-1]["result"] = result(periods[-1])
+            periods[-1]["result"] = result(periods[-1], parts)
     closed = [p for p in periods if p.get("end")]
     data["summary"] = {"months": len(closed),
                        "high_beat_low": sum(1 for p in closed if (p["result"]["high"] or 0) > (p["result"]["low"] or 0)),
@@ -77,5 +78,5 @@ def update(lists, scores, today, data=None):
                        "low_avg": _avg([p["result"]["low"] for p in closed]),
                        "all_avg": _avg([p["result"]["all"] for p in closed])}
     data["as_of"] = today
-    storage.save_json(FILE, data)
+    storage.save_json(file, data)
     return data
