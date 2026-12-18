@@ -86,6 +86,19 @@ def build(sp, dt, snaps, state=None, cat=None, sun=None, robust=None, universe=N
                   _pct(sum(1 for k in notes if k.get("structural")), n, "structural changes"),
                   _pct(sum(1 for k in notes if k.get("nextq")), n, "Claude next-quarter forecasts")])
     # ---------------------------------------------------------------- weekly
+    _mg = storage.load_json("management.json", {}) or {}
+    _mq = (storage.load_json("mgmt_queue.json", {}) or {}).get("count")
+    add(id="mgmtnotes", group="Daily", name="Management notes", who="Claude (scheduled task)", when="Every day 1:13 PM and 9:13 PM",
+        what="Collects management checklist facts (pledge, selling, related-party deals, promises kept, past companies...) for 25 stocks "
+             "a run; the robot turns them into the management score.",
+        gh_path="data/management.json", gh_msg="Management notes", every_h=14, nxt="times 13:13,21:13",
+        progress=[_pct(sum(1 for v in _mg.values() if isinstance(v, dict) and v.get("facts")), n, "management checklists")] if n else None)
+    _bz = storage.load_json("business.json", {}) or {}
+    add(id="biznotes", group="Daily", name="Business notes", who="Claude (scheduled task)", when="Every day 11:37 AM and 7:37 PM",
+        what="Fresh business overview, revenue mix, sunrise exposure %, moat, runway, customers and risks for 25 stocks a run; "
+             "the robot turns them into the business quality score.",
+        gh_path="data/business.json", gh_msg="Business notes", every_h=14, nxt="times 11:37,19:37",
+        progress=[_pct(sum(1 for v in _bz.values() if isinstance(v, dict) and v.get("facts")), n, "business checklists")] if n else None)
     add(id="universe", group="Weekly", name="Growth-list backtest", who="Robot (GitHub)", when="Weekly (inside the daily run)",
         what="Backtest of your strategies on the growth stock list.", last=universe.get("as_of", ""), every_h=9 * 24, nxt="weekly")
     add(id="robust", group="Weekly", name="Smart Switch fair test", who="Robot (GitHub)", when="Weekly (inside the daily run)",
