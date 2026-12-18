@@ -6351,6 +6351,33 @@
    "robot": false,
    "stale": "old format (v1)"
   },
+  "SWASTIKAIN": {
+   "parts": {
+    "capability": 2.0,
+    "capital": 0.5,
+    "walk": null,
+    "integrity": null,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 59%/yr (3y)",
+     "+1 ROCE 31.4%"
+    ],
+    "capital": [
+     "+0.5 return on new capital 15.5% (3y)"
+    ],
+    "walk": [],
+    "integrity": [],
+    "accounts": [
+     "-1 operating cash flow negative (CFO/profit -0.72, 5y)"
+    ]
+   },
+   "total": null,
+   "provisional": false,
+   "robot": true,
+   "stale": "no note"
+  },
   "513502": {
    "parts": {
     "capability": 2.0,
@@ -9412,33 +9439,6 @@
     "accounts": [
      "-0.5 weak cash conversion (CFO/profit 0.41, 5y)",
      "-0.5 inventory days up 79→128"
-    ]
-   },
-   "total": null,
-   "provisional": false,
-   "robot": true,
-   "stale": "no note"
-  },
-  "SWASTIKAIN": {
-   "parts": {
-    "capability": 2.0,
-    "capital": 0.5,
-    "walk": null,
-    "integrity": null,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 59%/yr (3y)",
-     "+1 ROCE 31.4%"
-    ],
-    "capital": [
-     "+0.5 return on new capital 15.5% (3y)"
-    ],
-    "walk": [],
-    "integrity": [],
-    "accounts": [
-     "-1 operating cash flow negative (CFO/profit -0.72, 5y)"
     ]
    },
    "total": null,

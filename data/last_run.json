@@ -1,14 +1,14 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [
+ "to_dt": [],
+ "to_sp": [
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 187.03 < 20 EMA 190.81"
+   "close 192.1 > 20 EMA 190.9"
   ]
  ],
- "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -64,7 +64,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 569.7 vs 20 EMA 517.56 → SP"
+   "close 562 vs 20 EMA 521.84 → SP"
   ],
   [
    "APSISAERO",
@@ -89,7 +89,7 @@
   [
    "INTEGRIS",
    "Integris Medtech Ltd",
-   "close 487 (too new for any EMA)"
+   "close 486.85 (too new for any EMA)"
   ],
   [
    "INVPRECQ",
@@ -114,17 +114,12 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 536.5 vs 20 EMA 520.04 → SP"
+   "close 536.5 vs 20 EMA 520.34 → SP"
   ],
   [
    "SONA",
    "Sonaselection India",
    "close 140.07 vs 20 EMA 134.86 → SP"
-  ],
-  [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 187.03 vs 20 EMA 190.81 → DT"
   ],
   [
    "TANFACIND",
@@ -292,6 +287,11 @@
    "close 480 vs 20 EMA 487.26"
   ],
   [
+   "SWASTIKAIN",
+   "Swastika Infra",
+   "close 192.1 vs 20 EMA 190.9"
+  ],
+  [
    "TAALTECH",
    "TAAL Tech Ltd",
    "close 809.35 vs 20 EMA 875.9"
@@ -332,5 +332,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "18 Dec 2026, 09:16 AM IST"
+ "run_at": "18 Dec 2026, 09:52 AM IST"
 }
