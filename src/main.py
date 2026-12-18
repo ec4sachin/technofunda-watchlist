@@ -1286,7 +1286,7 @@ def main():
     storage.save_json("fundamentals.json", snaps)
     # Management score v2 (18 Dec 2026): fixed checklist from robot numbers + Claude's facts, refresh queue for the
     # "Management notes" task, and the monthly "does the management score work?" check
-    if mode != "charts":
+    if True:   # every run incl. the 3:40 PM charts run, so the queue is fresh for the 9:13 PM Management notes run
         try:
             import mgmt_score
             import mgmt_check
