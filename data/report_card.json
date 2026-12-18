@@ -63,7 +63,7 @@
    ],
    [
     "2026-12-18",
-    1054195.93
+    1067996.8
    ]
   ],
   "positional": [
@@ -319,8 +319,8 @@
    "list": "SP",
    "live": {
     "since": "2026-11-05",
-    "return_pct": 5.42,
-    "equity": 1054196,
+    "return_pct": 6.8,
+    "equity": 1067997,
     "closed": 14,
     "wins": 6,
     "win_rate": 42.9,
@@ -329,18 +329,18 @@
     "avg_return_pct": 2.2,
     "profit_factor": 1.79,
     "max_drawdown_pct": 0.7,
-    "open": 8,
+    "open": 9,
     "index_pct": 3.7
    },
    "backtest": {
-    "win_rate": 41.8,
-    "profit_factor": 1.63,
-    "avg_return_pct": 1.86,
-    "trades": 273,
-    "per_year": 15.8,
+    "win_rate": 41.5,
+    "profit_factor": 1.62,
+    "avg_return_pct": 1.83,
+    "trades": 275,
+    "per_year": 16.1,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 64.2,
+   "unusual_pct": 65.0,
    "verdict": "early",
    "why": "Too early – 14 of 20 closed trades needed for a fair verdict"
   },
@@ -364,14 +364,14 @@
     "index_pct": 3.7
    },
    "backtest": {
-    "win_rate": 33.3,
+    "win_rate": 33.0,
     "profit_factor": 2.12,
-    "avg_return_pct": 4.39,
-    "trades": 213,
-    "per_year": 20.3,
+    "avg_return_pct": 4.32,
+    "trades": 215,
+    "per_year": 26.0,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 3.9,
+   "unusual_pct": 4.1,
    "verdict": "early",
    "why": "Too early – 8 of 20 closed trades needed for a fair verdict"
   },
@@ -395,14 +395,14 @@
     "index_pct": 3.7
    },
    "backtest": {
-    "win_rate": 35.9,
-    "profit_factor": 2.16,
-    "avg_return_pct": 4.38,
-    "trades": 234,
-    "per_year": 15.9,
+    "win_rate": 35.4,
+    "profit_factor": 2.14,
+    "avg_return_pct": 4.28,
+    "trades": 237,
+    "per_year": 23.1,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 2.9,
+   "unusual_pct": 3.0,
    "verdict": "early",
    "why": "Too early – 8 of 20 closed trades needed for a fair verdict"
   },
@@ -458,10 +458,10 @@
    },
    "backtest": {
     "win_rate": 24.0,
-    "profit_factor": 1.21,
-    "avg_return_pct": 1.68,
+    "profit_factor": 1.24,
+    "avg_return_pct": 1.78,
     "trades": 125,
-    "per_year": 9.1,
+    "per_year": 9.8,
     "source": "SP list, last 2 years"
    },
    "unusual_pct": null,

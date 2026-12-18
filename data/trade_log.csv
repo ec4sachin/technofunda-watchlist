@@ -134,3 +134,5 @@ date,strategy,mode,action,symbol,name,qty,price,value,reason,pnl,pnl_pct,hold_da
 2026-12-14,Positional Trading,paper,BUY,RATNAVEER,Ratnaveer Precision Engineering,241,496.87,119745.67,"Breakout above ₹491.95 + 1% (stop ₹467.06, target ₹645.93)",,,,positional-RATNAVEER-2026-12-14
 2026-12-14,Smart Switch,paper,SELL,544529,Aptus Pharma,252,455.4,114760.8,Stop loss (1% below 5-candle base),-5650.53,-4.32,33,switch-544529-2026-11-11
 2026-12-14,Smart Switch,paper,BUY,RATNAVEER,Ratnaveer Precision Engineering,241,496.87,119745.67,"Breakout above ₹491.95 + 1% (stop ₹467.06, target ₹645.93) · Smallcap 100 19,844 above EMA 50 19,436 → Positional exits",,,,switch-RATNAVEER-2026-12-14
+2026-12-18,Swing Strategy,paper,SELL,USHAFIN,Usha Financial,2186,37.4,81756.4,Target +20% (50% booked),13800.87,20.84,7,swing-USHAFIN-2026-12-11
+2026-12-18,Swing Strategy,paper,BUY,MTARTECH,MTAR Technologies,19,7282.1,138359.9,"Breakout above ₹7210 + 1% (stop ₹6845.17, target ₹8738.52)",,,,swing-MTARTECH-2026-12-18

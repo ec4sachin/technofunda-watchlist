@@ -3,6 +3,27 @@
  "count": 365,
  "queue": [
   {
+   "symbol": "519097",
+   "name": "Ritesh Intl.",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": false
+  },
+  {
+   "symbol": "543542",
+   "name": "Kesar India",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": true
+  },
+  {
+   "symbol": "AJMERA",
+   "name": "Ajmera Realty & Infra India Ltd",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": true
+  },
+  {
    "symbol": "COMSYN",
    "name": "Commerl. Synbags",
    "list": "SP",
@@ -52,13 +73,6 @@
    "consolidated": true
   },
   {
-   "symbol": "FEDDERSHOL",
-   "name": "Fedders Holding",
-   "list": "SP",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
    "symbol": "FORCAS",
    "name": "Forcas Studio",
    "list": "SP",
@@ -96,13 +110,6 @@
   {
    "symbol": "LOTUSDEV",
    "name": "Sri Lotus",
-   "list": "SP",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
-   "symbol": "MANINDS",
-   "name": "Man Industries (India) Ltd",
    "list": "SP",
    "why": "no note",
    "consolidated": true
@@ -276,18 +283,18 @@
    "consolidated": false
   },
   {
+   "symbol": "SIMCA",
+   "name": "Simca Advertis.",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": false
+  },
+  {
    "symbol": "SMT",
    "name": "Sahajanand Medical Technologies Ltd",
    "list": "SP",
    "why": "no note",
    "consolidated": true
-  },
-  {
-   "symbol": "SONA",
-   "name": "Sonaselection India",
-   "list": "SP",
-   "why": "no note",
-   "consolidated": false
   },
   {
    "symbol": "SPECTRUM",
@@ -299,6 +306,13 @@
   {
    "symbol": "SUDEEPPHRM",
    "name": "Sudeep Pharma Ltd",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": true
+  },
+  {
+   "symbol": "SURAKSHA",
+   "name": "Suraksha Diagno.",
    "list": "SP",
    "why": "no note",
    "consolidated": true
@@ -316,6 +330,13 @@
    "list": "SP",
    "why": "no note",
    "consolidated": false
+  },
+  {
+   "symbol": "TAMBOLIIN",
+   "name": "Tamboli Industri",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": true
   },
   {
    "symbol": "TANFACIND",
@@ -367,6 +388,13 @@
    "consolidated": false
   },
   {
+   "symbol": "VENUSREM",
+   "name": "Venus Remedies",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": true
+  },
+  {
    "symbol": "500220",
    "name": "Jasch Industries",
    "list": "MR",
@@ -383,13 +411,6 @@
   {
    "symbol": "513502",
    "name": "Baroda Extrusion",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "519097",
-   "name": "Ritesh Intl.",
    "list": "DT",
    "why": "no note",
    "consolidated": false
@@ -498,13 +519,6 @@
    "list": "MR",
    "why": "no note",
    "consolidated": false
-  },
-  {
-   "symbol": "543542",
-   "name": "Kesar India",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": true
   },
   {
    "symbol": "543895",
@@ -689,13 +703,6 @@
    "consolidated": true
   },
   {
-   "symbol": "AJMERA",
-   "name": "Ajmera Realty & Infra India Ltd",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
    "symbol": "ALLCARGO",
    "name": "Allcargo Logistics Ltd",
    "list": "DT",
@@ -873,6 +880,13 @@
   {
    "symbol": "ESDS",
    "name": "ESDS Software Solution Ltd",
+   "list": "DT",
+   "why": "no note",
+   "consolidated": true
+  },
+  {
+   "symbol": "FEDDERSHOL",
+   "name": "Fedders Holding",
    "list": "DT",
    "why": "no note",
    "consolidated": true
@@ -1072,6 +1086,13 @@
    "list": "DT",
    "why": "no note",
    "consolidated": false
+  },
+  {
+   "symbol": "MANINDS",
+   "name": "Man Industries (India) Ltd",
+   "list": "DT",
+   "why": "no note",
+   "consolidated": true
   },
   {
    "symbol": "MARUSHIKA",
@@ -1312,8 +1333,8 @@
    "consolidated": false
   },
   {
-   "symbol": "SIMCA",
-   "name": "Simca Advertis.",
+   "symbol": "SONA",
+   "name": "Sonaselection India",
    "list": "DT",
    "why": "no note",
    "consolidated": false
@@ -1347,13 +1368,6 @@
    "consolidated": false
   },
   {
-   "symbol": "SURAKSHA",
-   "name": "Suraksha Diagno.",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
    "symbol": "SURYODAY",
    "name": "Suryoday Small Finance Bank Ltd",
    "list": "DT",
@@ -1363,13 +1377,6 @@
   {
    "symbol": "TAALTECH",
    "name": "TAAL Tech Ltd",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
-   "symbol": "TAMBOLIIN",
-   "name": "Tamboli Industri",
    "list": "DT",
    "why": "no note",
    "consolidated": true
@@ -1436,13 +1443,6 @@
    "list": "DT",
    "why": "no note",
    "consolidated": false
-  },
-  {
-   "symbol": "VENUSREM",
-   "name": "Venus Remedies",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": true
   },
   {
    "symbol": "VETO",
@@ -1667,13 +1667,6 @@
    "list": "SP",
    "why": "old format (v1)",
    "consolidated": false
-  },
-  {
-   "symbol": "544442",
-   "name": "Chemkart India",
-   "list": "SP",
-   "why": "old format (v1)",
-   "consolidated": true
   },
   {
    "symbol": "544468",
@@ -1970,15 +1963,15 @@
    "consolidated": true
   },
   {
-   "symbol": "GANDHAR",
-   "name": "Gandhar Oil Ref.",
+   "symbol": "GALAXYSURF",
+   "name": "Galaxy Surfact.",
    "list": "SP",
    "why": "old format (v1)",
    "consolidated": true
   },
   {
-   "symbol": "GNA",
-   "name": "GNA Axles",
+   "symbol": "GANDHAR",
+   "name": "Gandhar Oil Ref.",
    "list": "SP",
    "why": "old format (v1)",
    "consolidated": true
@@ -2215,13 +2208,6 @@
    "consolidated": false
   },
   {
-   "symbol": "PRECOT",
-   "name": "Precot",
-   "list": "SP",
-   "why": "old format (v1)",
-   "consolidated": true
-  },
-  {
    "symbol": "PRIZOR",
    "name": "Prizor Viztech",
    "list": "SP",
@@ -2241,6 +2227,13 @@
    "list": "SP",
    "why": "old format (v1)",
    "consolidated": true
+  },
+  {
+   "symbol": "RAPIDFLEET",
+   "name": "Rapid Fleet",
+   "list": "SP",
+   "why": "old format (v1)",
+   "consolidated": false
   },
   {
    "symbol": "RAYMOND",
@@ -2488,6 +2481,13 @@
    "consolidated": true
   },
   {
+   "symbol": "544442",
+   "name": "Chemkart India",
+   "list": "DT",
+   "why": "old format (v1)",
+   "consolidated": true
+  },
+  {
    "symbol": "ACETEC",
    "name": "Acetech E-Commerce",
    "list": "DT",
@@ -2516,8 +2516,8 @@
    "consolidated": false
   },
   {
-   "symbol": "GALAXYSURF",
-   "name": "Galaxy Surfact.",
+   "symbol": "GNA",
+   "name": "GNA Axles",
    "list": "DT",
    "why": "old format (v1)",
    "consolidated": true
@@ -2551,11 +2551,11 @@
    "consolidated": true
   },
   {
-   "symbol": "RAPIDFLEET",
-   "name": "Rapid Fleet",
+   "symbol": "PRECOT",
+   "name": "Precot",
    "list": "DT",
    "why": "old format (v1)",
-   "consolidated": false
+   "consolidated": true
   }
  ]
 }

@@ -3,6 +3,28 @@
  "count": 365,
  "queue": [
   {
+   "symbol": "519097",
+   "name": "Ritesh Intl.",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Chemicals",
+   "sub_sector": "Specialty chemicals – others",
+   "sunrise_name": "Commodity chemicals & dyes",
+   "sunrise_score": 1.0,
+   "consolidated": false
+  },
+  {
+   "symbol": "543542",
+   "name": "Kesar India",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Realty",
+   "sub_sector": "Residential developers",
+   "sunrise_name": "Real estate",
+   "sunrise_score": 3.1,
+   "consolidated": true
+  },
+  {
    "symbol": "544091",
    "name": "Qualitek Labs Ltd",
    "list": "SP",
@@ -56,17 +78,6 @@
    "sunrise_name": "Gold jewellery manufacturing",
    "sunrise_score": 1.7,
    "consolidated": false
-  },
-  {
-   "symbol": "544442",
-   "name": "Chemkart India",
-   "list": "SP",
-   "why": "no note",
-   "sector": "Pharma & Healthcare",
-   "sub_sector": "Nutraceutical ingredients & nutrition",
-   "sunrise_name": "Pharma – generics, APIs & nutrition",
-   "sunrise_score": 5.9,
-   "consolidated": true
   },
   {
    "symbol": "544464",
@@ -396,6 +407,17 @@
    "sub_sector": "Electronics manufacturing services (EMS)",
    "sunrise_name": "Electronics & semiconductors",
    "sunrise_score": 9.7,
+   "consolidated": true
+  },
+  {
+   "symbol": "AJMERA",
+   "name": "Ajmera Realty & Infra India Ltd",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Realty",
+   "sub_sector": "Residential developers",
+   "sunrise_name": "Real estate",
+   "sunrise_score": 3.1,
    "consolidated": true
   },
   {
@@ -795,17 +817,6 @@
    "consolidated": true
   },
   {
-   "symbol": "FEDDERSHOL",
-   "name": "Fedders Holding",
-   "list": "SP",
-   "why": "no note",
-   "sector": "Financial Services",
-   "sub_sector": "NBFC – lending",
-   "sunrise_name": "Banking & lending",
-   "sunrise_score": 5.2,
-   "consolidated": true
-  },
-  {
    "symbol": "FORCAS",
    "name": "Forcas Studio",
    "list": "SP",
@@ -825,6 +836,17 @@
    "sub_sector": "Precision engineered components",
    "sunrise_name": "Power & energy transition",
    "sunrise_score": 10.0,
+   "consolidated": true
+  },
+  {
+   "symbol": "GALAXYSURF",
+   "name": "Galaxy Surfact.",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Chemicals",
+   "sub_sector": "Specialty chemicals – others",
+   "sunrise_name": "Specialty chemicals (China+1)",
+   "sunrise_score": 6.6,
    "consolidated": true
   },
   {
@@ -848,17 +870,6 @@
    "sunrise_name": "Business services, testing & entertainment",
    "sunrise_score": 3.4,
    "consolidated": false
-  },
-  {
-   "symbol": "GNA",
-   "name": "GNA Axles",
-   "list": "SP",
-   "why": "no note",
-   "sector": "Auto & Auto Parts",
-   "sub_sector": "Axles & drivetrain",
-   "sunrise_name": "Auto components",
-   "sunrise_score": 4.8,
-   "consolidated": true
   },
   {
    "symbol": "GRCL",
@@ -1079,17 +1090,6 @@
    "sunrise_name": "Metals & steel",
    "sunrise_score": 0.7,
    "consolidated": false
-  },
-  {
-   "symbol": "MANINDS",
-   "name": "Man Industries (India) Ltd",
-   "list": "SP",
-   "why": "no note",
-   "sector": "Metals",
-   "sub_sector": "Steel pipes & tubes",
-   "sunrise_name": "Metals & steel",
-   "sunrise_score": 0.7,
-   "consolidated": true
   },
   {
    "symbol": "MARINE",
@@ -1433,17 +1433,6 @@
    "consolidated": true
   },
   {
-   "symbol": "PRECOT",
-   "name": "Precot",
-   "list": "SP",
-   "why": "no note",
-   "sector": "Textiles & Apparel",
-   "sub_sector": "Denim, suiting & specialty fabrics",
-   "sunrise_name": "Textiles & apparel",
-   "sunrise_score": 0.3,
-   "consolidated": true
-  },
-  {
    "symbol": "PRIMECAB",
    "name": "Prime Cable Ind.",
    "list": "SP",
@@ -1508,6 +1497,17 @@
    "sunrise_name": "Power & energy transition",
    "sunrise_score": 10.0,
    "consolidated": true
+  },
+  {
+   "symbol": "RAPIDFLEET",
+   "name": "Rapid Fleet",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Logistics",
+   "sub_sector": "Trucking & fleet services",
+   "sunrise_name": "Trucking & road transport",
+   "sunrise_score": 2.1,
+   "consolidated": false
   },
   {
    "symbol": "RATNAVEER",
@@ -1708,6 +1708,17 @@
    "consolidated": true
   },
   {
+   "symbol": "SIMCA",
+   "name": "Simca Advertis.",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Media & Services",
+   "sub_sector": "Advertising & digital marketing",
+   "sunrise_name": "IT services & digital services",
+   "sunrise_score": 4.5,
+   "consolidated": false
+  },
+  {
    "symbol": "SMT",
    "name": "Sahajanand Medical Technologies Ltd",
    "list": "SP",
@@ -1717,17 +1728,6 @@
    "sunrise_name": "Healthcare – hospitals, devices, CDMO & diagnostics",
    "sunrise_score": 8.6,
    "consolidated": true
-  },
-  {
-   "symbol": "SONA",
-   "name": "Sonaselection India",
-   "list": "SP",
-   "why": "no note",
-   "sector": "Textiles & Apparel",
-   "sub_sector": "Denim, suiting & specialty fabrics",
-   "sunrise_name": "Textiles & apparel",
-   "sunrise_score": 0.3,
-   "consolidated": false
   },
   {
    "symbol": "SPECTRUM",
@@ -1796,6 +1796,17 @@
    "consolidated": true
   },
   {
+   "symbol": "SURAKSHA",
+   "name": "Suraksha Diagno.",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Pharma & Healthcare",
+   "sub_sector": "Diagnostics",
+   "sunrise_name": "Healthcare – hospitals, devices, CDMO & diagnostics",
+   "sunrise_score": 8.6,
+   "consolidated": true
+  },
+  {
    "symbol": "SWARAJ",
    "name": "Swaraj Suiting",
    "list": "SP",
@@ -1816,6 +1827,17 @@
    "sunrise_name": "Power & energy transition",
    "sunrise_score": 10.0,
    "consolidated": false
+  },
+  {
+   "symbol": "TAMBOLIIN",
+   "name": "Tamboli Industri",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Metals",
+   "sub_sector": "Castings (investment & steel)",
+   "sunrise_name": "Metals & steel",
+   "sunrise_score": 0.7,
+   "consolidated": true
   },
   {
    "symbol": "TANFACIND",
@@ -2016,6 +2038,17 @@
    "consolidated": true
   },
   {
+   "symbol": "VENUSREM",
+   "name": "Venus Remedies",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Pharma & Healthcare",
+   "sub_sector": "Injectables",
+   "sunrise_name": "Healthcare – hospitals, devices, CDMO & diagnostics",
+   "sunrise_score": 8.6,
+   "consolidated": true
+  },
+  {
    "symbol": "VRLLOG",
    "name": "VRL Logistics",
    "list": "SP",
@@ -2134,17 +2167,6 @@
    "sub_sector": "Metal containers",
    "sunrise_name": "Packaging & plastics",
    "sunrise_score": 2.4,
-   "consolidated": false
-  },
-  {
-   "symbol": "519097",
-   "name": "Ritesh Intl.",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Chemicals",
-   "sub_sector": "Specialty chemicals – others",
-   "sunrise_name": "Commodity chemicals & dyes",
-   "sunrise_score": 1.0,
    "consolidated": false
   },
   {
@@ -2313,17 +2335,6 @@
    "consolidated": false
   },
   {
-   "symbol": "543542",
-   "name": "Kesar India",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Realty",
-   "sub_sector": "Residential developers",
-   "sunrise_name": "Real estate",
-   "sunrise_score": 3.1,
-   "consolidated": true
-  },
-  {
    "symbol": "543619",
    "name": "Concord Control",
    "list": "DT",
@@ -2431,6 +2442,17 @@
    "sub_sector": "Advertising & digital marketing",
    "sunrise_name": "IT services & digital services",
    "sunrise_score": 4.5,
+   "consolidated": true
+  },
+  {
+   "symbol": "544442",
+   "name": "Chemkart India",
+   "list": "DT",
+   "why": "no note",
+   "sector": "Pharma & Healthcare",
+   "sub_sector": "Nutraceutical ingredients & nutrition",
+   "sunrise_name": "Pharma – generics, APIs & nutrition",
+   "sunrise_score": 5.9,
    "consolidated": true
   },
   {
@@ -2629,17 +2651,6 @@
    "sub_sector": "Bitumen & tanker logistics",
    "sunrise_name": "Oil & gas",
    "sunrise_score": 1.4,
-   "consolidated": true
-  },
-  {
-   "symbol": "AJMERA",
-   "name": "Ajmera Realty & Infra India Ltd",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Realty",
-   "sub_sector": "Residential developers",
-   "sunrise_name": "Real estate",
-   "sunrise_score": 3.1,
    "consolidated": true
   },
   {
@@ -2940,6 +2951,17 @@
    "consolidated": true
   },
   {
+   "symbol": "FEDDERSHOL",
+   "name": "Fedders Holding",
+   "list": "DT",
+   "why": "no note",
+   "sector": "Financial Services",
+   "sub_sector": "NBFC – lending",
+   "sunrise_name": "Banking & lending",
+   "sunrise_score": 5.2,
+   "consolidated": true
+  },
+  {
    "symbol": "FONEBOX",
    "name": "Fonebox Retail",
    "list": "DT",
@@ -2962,17 +2984,6 @@
    "consolidated": false
   },
   {
-   "symbol": "GALAXYSURF",
-   "name": "Galaxy Surfact.",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Chemicals",
-   "sub_sector": "Specialty chemicals – others",
-   "sunrise_name": "Specialty chemicals (China+1)",
-   "sunrise_score": 6.6,
-   "consolidated": true
-  },
-  {
    "symbol": "GKSL",
    "name": "Gujarat Kidney",
    "list": "DT",
@@ -2992,6 +3003,17 @@
    "sub_sector": "Façades & glazing",
    "sunrise_name": "Infrastructure construction & building materials",
    "sunrise_score": 5.5,
+   "consolidated": true
+  },
+  {
+   "symbol": "GNA",
+   "name": "GNA Axles",
+   "list": "DT",
+   "why": "no note",
+   "sector": "Auto & Auto Parts",
+   "sub_sector": "Axles & drivetrain",
+   "sunrise_name": "Auto components",
+   "sunrise_score": 4.8,
    "consolidated": true
   },
   {
@@ -3303,6 +3325,17 @@
    "consolidated": false
   },
   {
+   "symbol": "MANINDS",
+   "name": "Man Industries (India) Ltd",
+   "list": "DT",
+   "why": "no note",
+   "sector": "Metals",
+   "sub_sector": "Steel pipes & tubes",
+   "sunrise_name": "Metals & steel",
+   "sunrise_score": 0.7,
+   "consolidated": true
+  },
+  {
    "symbol": "MARUSHIKA",
    "name": "Marushika Tech.",
    "list": "DT",
@@ -3523,6 +3556,17 @@
    "consolidated": true
   },
   {
+   "symbol": "PRECOT",
+   "name": "Precot",
+   "list": "DT",
+   "why": "no note",
+   "sector": "Textiles & Apparel",
+   "sub_sector": "Denim, suiting & specialty fabrics",
+   "sunrise_name": "Textiles & apparel",
+   "sunrise_score": 0.3,
+   "consolidated": true
+  },
+  {
    "symbol": "PREMIERPOL",
    "name": "Premier Polyfilm",
    "list": "DT",
@@ -3553,17 +3597,6 @@
    "sub_sector": "Gold jewellery manufacturing",
    "sunrise_name": "Gold jewellery manufacturing",
    "sunrise_score": 1.7,
-   "consolidated": false
-  },
-  {
-   "symbol": "RAPIDFLEET",
-   "name": "Rapid Fleet",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Logistics",
-   "sub_sector": "Trucking & fleet services",
-   "sunrise_name": "Trucking & road transport",
-   "sunrise_score": 2.1,
    "consolidated": false
   },
   {
@@ -3710,14 +3743,14 @@
    "consolidated": false
   },
   {
-   "symbol": "SIMCA",
-   "name": "Simca Advertis.",
+   "symbol": "SONA",
+   "name": "Sonaselection India",
    "list": "DT",
    "why": "no note",
-   "sector": "Media & Services",
-   "sub_sector": "Advertising & digital marketing",
-   "sunrise_name": "IT services & digital services",
-   "sunrise_score": 4.5,
+   "sector": "Textiles & Apparel",
+   "sub_sector": "Denim, suiting & specialty fabrics",
+   "sunrise_name": "Textiles & apparel",
+   "sunrise_score": 0.3,
    "consolidated": false
   },
   {
@@ -3765,17 +3798,6 @@
    "consolidated": false
   },
   {
-   "symbol": "SURAKSHA",
-   "name": "Suraksha Diagno.",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Pharma & Healthcare",
-   "sub_sector": "Diagnostics",
-   "sunrise_name": "Healthcare – hospitals, devices, CDMO & diagnostics",
-   "sunrise_score": 8.6,
-   "consolidated": true
-  },
-  {
    "symbol": "SURYODAY",
    "name": "Suryoday Small Finance Bank Ltd",
    "list": "DT",
@@ -3795,17 +3817,6 @@
    "sub_sector": "Engineering R&D services",
    "sunrise_name": "Defence & aerospace",
    "sunrise_score": 9.3,
-   "consolidated": true
-  },
-  {
-   "symbol": "TAMBOLIIN",
-   "name": "Tamboli Industri",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Metals",
-   "sub_sector": "Castings (investment & steel)",
-   "sunrise_name": "Metals & steel",
-   "sunrise_score": 0.7,
    "consolidated": true
   },
   {
@@ -3906,17 +3917,6 @@
    "sunrise_name": "Packaged food & FMCG brands",
    "sunrise_score": 4.1,
    "consolidated": false
-  },
-  {
-   "symbol": "VENUSREM",
-   "name": "Venus Remedies",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Pharma & Healthcare",
-   "sub_sector": "Injectables",
-   "sunrise_name": "Healthcare – hospitals, devices, CDMO & diagnostics",
-   "sunrise_score": 8.6,
-   "consolidated": true
   },
   {
    "symbol": "VETO",
