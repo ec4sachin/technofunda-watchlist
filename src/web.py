@@ -584,17 +584,17 @@ function mgmtHTML(sym){
   const prTxt = pr.length ? `<b>${esc(pr[0].name)}</b>${pr[0].role ? ` (${esc(pr[0].role)})` : ""}${pr.length > 1 ? ` +${pr.length - 1}` : ""}` : "";
   const ocTxt = oc.length ? oc.slice(0, 3).map(o => esc(o.name) + (o.listed && !/unlisted/i.test(o.listed) ? ` <span class="mut">(${esc(o.listed)})</span>` : "")).join(", ") + (nOther > 3 ? ` +${nOther - 3} more` : "") : "none found";
   const row = (icon, label, txt) => txt ? `<div class="mgr"><span class="mgk">${icon} ${label}</span><span>${txt}</span></div>` : "";
-  const parts = P.track != null ? `<span class="mut mgp" title="Track record ${P.track}/3 · Walk the talk ${P.walk}/3 · Integrity ${P.integrity}/4">Track ${dots(P.track, 3)} · Walk ${dots(P.walk, 3)} · Integrity ${dots(P.integrity, 4)}</span>` : "";
-  return `<div class="cs mg"><h4>Management ${m.score != null ? `<span class="sun ${mgCls(m.score)}" title="Management score by Claude: track record 0-3 + walk the talk 0-3 + integrity 0-4">👤 ${esc(m.score)}/10</span>` : ""} ${parts}</h4>
+  const parts = P.track != null ? `<span class="mut mgp" title="Capability (track record) ${P.track}/3 · Walk the talk ${P.walk}/3 · Integrity ${P.integrity}/4">Capability ${dots(P.track, 3)} · Walk ${dots(P.walk, 3)} · Integrity ${dots(P.integrity, 4)}</span>` : "";
+  return `<div class="cs mg"><h4>Management ${m.score != null ? `<span class="sun ${mgCls(m.score)}" title="Management score by Claude: capability (track record) 0-3 + walk the talk 0-3 + integrity 0-4">👤 ${esc(m.score)}/10</span>` : ""} ${parts}</h4>
     ${m.verdict ? `<p class="mgv">${hl(m.verdict)}</p>` : ""}
     ${row("👥", "Promoter", [prTxt, holdTxt, m.pledge ? `Pledge <b class="${/^0\s*%|^nil|^none/i.test(m.pledge) ? "" : "down"}">${esc(short(m.pledge, 40))}</b>` : ""].filter(Boolean).join(" · "))}
-    ${row("📈", "Track", esc(B.track || short(m.track)))}
+    ${row("📈", "Capability (track record)", esc(B.track || short(m.track)))}
     ${row(W || "•", "Walk the talk", esc(B.walk || short(m.walk_talk)))}
     ${row(flags.length ? "⚠" : "✅", "Integrity", flags.length ? `<span class="down">${flags.length} red flag${flags.length > 1 ? "s" : ""}: ${esc(flags.slice(0, 2).map(x => short(x, 60)).join("; "))}${flags.length > 2 ? ` +${flags.length - 2} more` : ""}</span>` : esc(B.integrity || "No red flags found"))}
     ${row("🏢", `Other cos (${nOther})`, ocTxt)}
     <details class="mgd"><summary>Full details</summary>
       ${pr.length ? `<h5>Promoters / key people</h5><ul class="mgl">${pr.map(p => `<li><b>${esc(p.name)}</b>${p.role ? ` – ${esc(p.role)}` : ""}${p.note ? `: ${hl(p.note)}` : ""}</li>`).join("")}</ul>` : ""}
-      ${m.track ? `<h5>Track record</h5><p>${hl(m.track)}</p>` : ""}
+      ${m.track ? `<h5>Capability (track record)</h5><p>${hl(m.track)}</p>` : ""}
       ${m.walk_talk ? `<h5>Walk the talk ${W}</h5><p>${hl(m.walk_talk)}</p>` : ""}
       ${m.integrity ? `<h5>Integrity & governance</h5><p>${hl(m.integrity)}</p>` : ""}
       ${flags.length ? `<div class="how down">${flags.map(x => "⚠ " + esc(x)).join("<br>")}</div>` : ""}
