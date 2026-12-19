@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-19",
  "weights": {
   "marks": 25,
   "rs": 20,
@@ -9,34 +9,34 @@
  },
  "stocks": {
   "504240": {
-   "score": 87.5,
+   "score": 83.5,
    "parts": {
     "marks": 19.8,
-    "rs": 12.7,
+    "rs": 13.7,
     "nextq": 20.0,
     "sector": 20.0,
-    "setup": 15
+    "setup": 10.0
    },
-   "rs3": 63,
+   "rs3": 68,
    "pg": 144.5,
    "sun": 10.0,
-   "rank": 12,
-   "of": 218
+   "rank": 28,
+   "of": 222
   },
   "509597": {
-   "score": 83.9,
+   "score": 84.1,
    "parts": {
     "marks": 17.7,
-    "rs": 18.0,
+    "rs": 18.2,
     "nextq": 20.0,
     "sector": 13.2,
     "setup": 15
    },
-   "rs3": 89,
+   "rs3": 90,
    "pg": 82.3,
    "sun": 6.6,
-   "rank": 27,
-   "of": 218
+   "rank": 26,
+   "of": 222
   },
   "512399": {
    "score": 71.9,
@@ -50,53 +50,53 @@
    "rs3": 93,
    "pg": 1912.2,
    "sun": 5.2,
-   "rank": 101,
-   "of": 218
+   "rank": 105,
+   "of": 222
   },
   "513472": {
-   "score": 61.0,
+   "score": 56.8,
    "parts": {
     "marks": 16.7,
-    "rs": 12.9,
+    "rs": 8.7,
     "nextq": 20.0,
     "sector": 1.4,
     "setup": 10.0
    },
-   "rs3": 64,
+   "rs3": 43,
    "pg": 60.0,
    "sun": 0.7,
-   "rank": 180,
-   "of": 218
+   "rank": 196,
+   "of": 222
   },
   "514280": {
-   "score": 60.9,
+   "score": 67.7,
    "parts": {
     "marks": 19.8,
-    "rs": 10.5,
+    "rs": 12.3,
     "nextq": 20.0,
     "sector": 0.6,
-    "setup": 10.0
+    "setup": 15
    },
-   "rs3": 52,
+   "rs3": 61,
    "pg": 131.0,
    "sun": 0.3,
-   "rank": 181,
-   "of": 218
+   "rank": 126,
+   "of": 222
   },
   "515008": {
-   "score": 88.3,
+   "score": 87.9,
    "parts": {
     "marks": 22.9,
-    "rs": 19.4,
+    "rs": 19.0,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 6.0
    },
-   "rs3": 96,
+   "rs3": 94,
    "pg": 74.1,
    "sun": 10.0,
-   "rank": 9,
-   "of": 218
+   "rank": 10,
+   "of": 222
   },
   "517336": {
    "score": 85.8,
@@ -111,52 +111,67 @@
    "pg": 146.1,
    "sun": 10.0,
    "rank": 16,
-   "of": 218
+   "of": 222
   },
-  "523289": {
-   "score": 66.8,
-   "parts": {
-    "marks": 18.8,
-    "rs": 16.2,
-    "nextq": 13.6,
-    "sector": 8.2,
-    "setup": 10.0
-   },
-   "rs3": 80,
-   "pg": 27.2,
-   "sun": 4.1,
-   "rank": 130,
-   "of": 218
-  },
-  "524218": {
-   "score": 82.2,
+  "519097": {
+   "score": 59.3,
    "parts": {
     "marks": 20.8,
-    "rs": 18.2,
-    "nextq": 20.0,
-    "sector": 13.2,
-    "setup": 10.0
-   },
-   "rs3": 90,
-   "pg": 192.8,
-   "sun": 6.6,
-   "rank": 35,
-   "of": 218
-  },
-  "524336": {
-   "score": 61.9,
-   "parts": {
-    "marks": 18.8,
-    "rs": 11.1,
+    "rs": 6.5,
     "nextq": 20.0,
     "sector": 2.0,
     "setup": 10.0
    },
-   "rs3": 55,
+   "rs3": 32,
+   "pg": 171.4,
+   "sun": 1.0,
+   "rank": 189,
+   "of": 222
+  },
+  "523289": {
+   "score": 64.9,
+   "parts": {
+    "marks": 18.8,
+    "rs": 14.3,
+    "nextq": 13.6,
+    "sector": 8.2,
+    "setup": 10.0
+   },
+   "rs3": 71,
+   "pg": 27.2,
+   "sun": 4.1,
+   "rank": 155,
+   "of": 222
+  },
+  "524218": {
+   "score": 80.8,
+   "parts": {
+    "marks": 20.8,
+    "rs": 16.8,
+    "nextq": 20.0,
+    "sector": 13.2,
+    "setup": 10.0
+   },
+   "rs3": 83,
+   "pg": 192.8,
+   "sun": 6.6,
+   "rank": 40,
+   "of": 222
+  },
+  "524336": {
+   "score": 60.1,
+   "parts": {
+    "marks": 18.8,
+    "rs": 9.3,
+    "nextq": 20.0,
+    "sector": 2.0,
+    "setup": 10.0
+   },
+   "rs3": 46,
    "pg": 619.0,
    "sun": 1.0,
-   "rank": 174,
-   "of": 218
+   "rank": 183,
+   "of": 222
   },
   "524717": {
    "score": 84.7,
@@ -170,83 +185,83 @@
    "rs3": 77,
    "pg": 46.7,
    "sun": 8.6,
-   "rank": 18,
-   "of": 218
+   "rank": 19,
+   "of": 222
   },
   "526433": {
-   "score": 84.2,
+   "score": 82.3,
    "parts": {
     "marks": 24.0,
-    "rs": 16.2,
+    "rs": 14.3,
     "nextq": 20.0,
     "sector": 18.0,
     "setup": 6.0
    },
-   "rs3": 80,
+   "rs3": 71,
    "pg": 233.3,
    "sun": 9.0,
-   "rank": 24,
-   "of": 218
+   "rank": 35,
+   "of": 222
   },
   "530477": {
-   "score": 75.2,
+   "score": 72.2,
    "parts": {
     "marks": 22.9,
-    "rs": 10.5,
+    "rs": 7.5,
     "nextq": 20.0,
     "sector": 11.8,
     "setup": 10.0
    },
-   "rs3": 52,
+   "rs3": 37,
    "pg": 58.2,
    "sun": 5.9,
-   "rank": 75,
-   "of": 218
+   "rank": 104,
+   "of": 222
   },
   "531279": {
-   "score": 76.0,
+   "score": 76.6,
    "parts": {
     "marks": 20.0,
-    "rs": 19.0,
+    "rs": 19.6,
     "nextq": 20.0,
     "sector": 11.0,
     "setup": 6.0
    },
-   "rs3": 94,
+   "rs3": 97,
    "pg": 144.8,
    "sun": 5.5,
-   "rank": 67,
-   "of": 218
+   "rank": 66,
+   "of": 222
   },
   "532329": {
-   "score": 84.2,
+   "score": 85.0,
    "parts": {
     "marks": 22.9,
-    "rs": 11.9,
+    "rs": 12.7,
     "nextq": 20.0,
     "sector": 19.4,
     "setup": 10.0
    },
-   "rs3": 59,
+   "rs3": 63,
    "pg": 42.9,
    "sun": 9.7,
-   "rank": 25,
-   "of": 218
+   "rank": 17,
+   "of": 222
   },
   "538401": {
-   "score": 84.7,
+   "score": 84.5,
    "parts": {
     "marks": 21.9,
-    "rs": 15.6,
+    "rs": 15.4,
     "nextq": 20.0,
     "sector": 17.2,
     "setup": 10.0
    },
-   "rs3": 77,
+   "rs3": 76,
    "pg": 72.2,
    "sun": 8.6,
-   "rank": 19,
-   "of": 218
+   "rank": 23,
+   "of": 222
   },
   "538546": {
    "score": 73.2,
@@ -260,8 +275,8 @@
    "rs3": 87,
    "pg": 43.4,
    "sun": 5.5,
-   "rank": 91,
-   "of": 218
+   "rank": 96,
+   "of": 222
   },
   "539984": {
    "score": 84.9,
@@ -275,308 +290,323 @@
    "rs3": 99,
    "pg": 246.7,
    "sun": 10.0,
-   "rank": 17,
-   "of": 218
+   "rank": 18,
+   "of": 222
   },
   "540956": {
-   "score": 71.1,
+   "score": 70.3,
    "parts": {
     "marks": 21.3,
-    "rs": 19.2,
+    "rs": 18.4,
     "nextq": 20.0,
     "sector": 7.6,
     "setup": 3.0
    },
-   "rs3": 95,
+   "rs3": 91,
    "pg": 68.8,
    "sun": 3.8,
-   "rank": 105,
-   "of": 218
+   "rank": 113,
+   "of": 222
+  },
+  "543542": {
+   "score": 64.1,
+   "parts": {
+    "marks": 14.6,
+    "rs": 13.3,
+    "nextq": 20.0,
+    "sector": 6.2,
+    "setup": 10.0
+   },
+   "rs3": 66,
+   "pg": 578.8,
+   "sun": 3.1,
+   "rank": 163,
+   "of": 222
   },
   "543616": {
-   "score": 61.1,
+   "score": 60.7,
    "parts": {
     "marks": 18.8,
-    "rs": 18.6,
+    "rs": 18.2,
     "nextq": 1.9,
     "sector": 11.8,
     "setup": 10.0
    },
-   "rs3": 92,
+   "rs3": 90,
    "pg": 3.9,
    "sun": 5.9,
-   "rank": 177,
-   "of": 218
+   "rank": 180,
+   "of": 222
   },
   "543787": {
-   "score": 80.1,
+   "score": 79.9,
    "parts": {
     "marks": 17.7,
-    "rs": 18.0,
+    "rs": 17.8,
     "nextq": 20.0,
     "sector": 14.4,
     "setup": 10.0
    },
-   "rs3": 89,
+   "rs3": 88,
    "pg": 91.8,
    "sun": 7.2,
-   "rank": 46,
-   "of": 218
+   "rank": 47,
+   "of": 222
   },
   "543916": {
-   "score": 64.2,
+   "score": 64.8,
    "parts": {
     "marks": 20.8,
-    "rs": 16.2,
+    "rs": 16.8,
     "nextq": 0.0,
     "sector": 17.2,
     "setup": 10.0
    },
-   "rs3": 80,
+   "rs3": 83,
    "pg": -53.8,
    "sun": 8.6,
-   "rank": 161,
-   "of": 218
+   "rank": 156,
+   "of": 222
   },
   "543920": {
-   "score": 62.8,
+   "score": 63.2,
    "parts": {
     "marks": 13.5,
-    "rs": 18.0,
+    "rs": 18.4,
     "nextq": 6.7,
     "sector": 18.6,
     "setup": 6.0
    },
-   "rs3": 89,
+   "rs3": 91,
    "pg": null,
    "sun": 9.3,
-   "rank": 170,
-   "of": 218
+   "rank": 168,
+   "of": 222
   },
   "543963": {
-   "score": 80.8,
+   "score": 75.4,
    "parts": {
     "marks": 15.4,
-    "rs": 18.6,
+    "rs": 18.2,
     "nextq": 20.0,
     "sector": 11.8,
-    "setup": 15
+    "setup": 10.0
    },
-   "rs3": 92,
+   "rs3": 90,
    "pg": 41.0,
    "sun": 5.9,
-   "rank": 42,
-   "of": 218
+   "rank": 75,
+   "of": 222
   },
   "544037": {
-   "score": 75.5,
+   "score": 70.9,
    "parts": {
     "marks": 17.5,
-    "rs": 13.1,
+    "rs": 13.5,
     "nextq": 17.5,
     "sector": 12.4,
-    "setup": 15
+    "setup": 10.0
    },
-   "rs3": 65,
+   "rs3": 67,
    "pg": 35.0,
    "sun": 6.2,
-   "rank": 73,
-   "of": 218
+   "rank": 111,
+   "of": 222
   },
   "544091": {
-   "score": 52.9,
+   "score": 54.8,
    "parts": {
     "marks": 18.8,
-    "rs": 4.8,
+    "rs": 6.7,
     "nextq": 12.5,
     "sector": 6.8,
     "setup": 10.0
    },
-   "rs3": 24,
+   "rs3": 33,
    "pg": 25.0,
    "sun": 3.4,
-   "rank": 208,
-   "of": 218
+   "rank": 207,
+   "of": 222
   },
   "544141": {
-   "score": 79.0,
+   "score": 78.4,
    "parts": {
     "marks": 19.8,
-    "rs": 17.6,
+    "rs": 17.0,
     "nextq": 15.0,
     "sector": 16.6,
     "setup": 10.0
    },
-   "rs3": 87,
+   "rs3": 84,
    "pg": 30.0,
    "sun": 8.3,
-   "rank": 51,
-   "of": 218
+   "rank": 55,
+   "of": 222
   },
   "544310": {
-   "score": 86.9,
+   "score": 87.3,
    "parts": {
     "marks": 22.9,
-    "rs": 18.0,
+    "rs": 18.4,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 6.0
    },
-   "rs3": 89,
+   "rs3": 91,
    "pg": 79.0,
    "sun": 10.0,
-   "rank": 13,
-   "of": 218
+   "rank": 12,
+   "of": 222
   },
   "544335": {
-   "score": 73.8,
+   "score": 74.6,
    "parts": {
     "marks": 12.5,
-    "rs": 16.8,
+    "rs": 17.6,
     "nextq": 18.5,
     "sector": 11.0,
     "setup": 15
    },
-   "rs3": 83,
+   "rs3": 87,
    "pg": 36.9,
    "sun": 5.5,
-   "rank": 87,
-   "of": 218
+   "rank": 84,
+   "of": 222
   },
   "544391": {
-   "score": 69.3,
+   "score": 69.1,
    "parts": {
     "marks": 11.5,
-    "rs": 19.4,
+    "rs": 19.2,
     "nextq": 20.0,
     "sector": 3.4,
     "setup": 15
    },
-   "rs3": 96,
+   "rs3": 95,
    "pg": 783.6,
    "sun": 1.7,
-   "rank": 118,
-   "of": 218
+   "rank": 117,
+   "of": 222
   },
   "544464": {
-   "score": 60.8,
+   "score": 61.0,
    "parts": {
     "marks": 12.5,
-    "rs": 19.0,
+    "rs": 19.2,
     "nextq": 6.7,
     "sector": 7.6,
     "setup": 15
    },
-   "rs3": 94,
+   "rs3": 95,
    "pg": null,
    "sun": 3.8,
-   "rank": 182,
-   "of": 218
+   "rank": 178,
+   "of": 222
   },
   "544468": {
-   "score": 64.9,
+   "score": 65.1,
    "parts": {
     "marks": 17.7,
-    "rs": 18.0,
+    "rs": 18.2,
     "nextq": 9.4,
     "sector": 4.8,
     "setup": 15
    },
-   "rs3": 89,
+   "rs3": 90,
    "pg": 18.8,
    "sun": 2.4,
-   "rank": 153,
-   "of": 218
+   "rank": 152,
+   "of": 222
   },
   "544501": {
-   "score": 72.0,
+   "score": 73.9,
    "parts": {
     "marks": 18.8,
-    "rs": 3.2,
+    "rs": 5.1,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 10.0
    },
-   "rs3": 16,
+   "rs3": 25,
    "pg": 58.8,
    "sun": 10.0,
-   "rank": 100,
-   "of": 218
+   "rank": 90,
+   "of": 222
   },
   "544504": {
-   "score": 82.7,
+   "score": 82.5,
    "parts": {
     "marks": 16.7,
-    "rs": 20.0,
+    "rs": 19.8,
     "nextq": 20.0,
     "sector": 11.0,
     "setup": 15
    },
-   "rs3": 99,
+   "rs3": 98,
    "pg": 40.0,
    "sun": 5.5,
-   "rank": 30,
-   "of": 218
+   "rank": 32,
+   "of": 222
   },
   "544516": {
-   "score": 56.7,
+   "score": 55.9,
    "parts": {
     "marks": 17.7,
-    "rs": 4.2,
+    "rs": 3.4,
     "nextq": 9.0,
     "sector": 15.8,
     "setup": 10.0
    },
-   "rs3": 21,
+   "rs3": 17,
    "pg": 18.0,
    "sun": 7.9,
-   "rank": 194,
-   "of": 218
+   "rank": 200,
+   "of": 222
   },
   "544518": {
-   "score": 66.6,
+   "score": 67.8,
    "parts": {
     "marks": 16.7,
-    "rs": 7.5,
+    "rs": 8.7,
     "nextq": 20.0,
     "sector": 12.4,
     "setup": 10.0
    },
-   "rs3": 37,
+   "rs3": 43,
    "pg": 54.0,
    "sun": 6.2,
-   "rank": 134,
-   "of": 218
+   "rank": 125,
+   "of": 222
   },
   "544529": {
-   "score": 76.2,
+   "score": 76.0,
    "parts": {
     "marks": 19.2,
-    "rs": 19.2,
+    "rs": 19.0,
     "nextq": 20.0,
     "sector": 11.8,
     "setup": 6.0
    },
-   "rs3": 95,
+   "rs3": 94,
    "pg": 201.9,
    "sun": 5.9,
-   "rank": 66,
-   "of": 218
+   "rank": 68,
+   "of": 222
   },
   "544538": {
-   "score": 62.3,
+   "score": 62.5,
    "parts": {
     "marks": 19.8,
-    "rs": 4.2,
+    "rs": 4.4,
     "nextq": 12.5,
     "sector": 15.8,
     "setup": 10.0
    },
-   "rs3": 21,
+   "rs3": 22,
    "pg": 25.0,
    "sun": 7.9,
-   "rank": 172,
-   "of": 218
+   "rank": 174,
+   "of": 222
   },
   "544563": {
    "score": 74.5,
@@ -590,8 +620,8 @@
    "rs3": 97,
    "pg": 110.0,
    "sun": 7.6,
-   "rank": 81,
-   "of": 218
+   "rank": 85,
+   "of": 222
   },
   "544567": {
    "score": 91.6,
@@ -606,7 +636,7 @@
    "pg": 133.4,
    "sun": 9.0,
    "rank": 4,
-   "of": 218
+   "of": 222
   },
   "544607": {
    "score": 84.1,
@@ -620,23 +650,23 @@
    "rs3": 99,
    "pg": 70.6,
    "sun": 6.2,
-   "rank": 26,
-   "of": 218
+   "rank": 27,
+   "of": 222
   },
   "544623": {
-   "score": 65.9,
+   "score": 66.7,
    "parts": {
     "marks": 12.5,
-    "rs": 15.2,
+    "rs": 16.0,
     "nextq": 20.0,
     "sector": 8.2,
     "setup": 10.0
    },
-   "rs3": 75,
+   "rs3": 79,
    "pg": 59.8,
    "sun": 4.1,
-   "rank": 140,
-   "of": 218
+   "rank": 134,
+   "of": 222
   },
   "544627": {
    "score": 59.6,
@@ -651,22 +681,22 @@
    "pg": -0.7,
    "sun": 4.5,
    "rank": 187,
-   "of": 218
+   "of": 222
   },
   "544667": {
-   "score": 65.5,
+   "score": 61.0,
    "parts": {
     "marks": 11.5,
-    "rs": 17.2,
+    "rs": 12.7,
     "nextq": 20.0,
     "sector": 6.8,
     "setup": 10.0
    },
-   "rs3": 85,
+   "rs3": 63,
    "pg": 67.2,
    "sun": 3.4,
-   "rank": 144,
-   "of": 218
+   "rank": 179,
+   "of": 222
   },
   "544669": {
    "score": 69.8,
@@ -680,38 +710,38 @@
    "rs3": 98,
    "pg": 45.0,
    "sun": 6.2,
-   "rank": 114,
-   "of": 218
+   "rank": 116,
+   "of": 222
   },
   "544675": {
-   "score": 57.4,
+   "score": 58.2,
    "parts": {
     "marks": 14.6,
-    "rs": 1.8,
+    "rs": 2.6,
     "nextq": 20.0,
     "sector": 11.0,
     "setup": 10.0
    },
-   "rs3": 9,
+   "rs3": 13,
    "pg": 48.2,
    "sun": 5.5,
    "rank": 191,
-   "of": 218
+   "of": 222
   },
   "544682": {
-   "score": 77.5,
+   "score": 78.7,
    "parts": {
     "marks": 15.6,
-    "rs": 11.9,
+    "rs": 13.1,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 10.0
    },
-   "rs3": 59,
+   "rs3": 65,
    "pg": 103.1,
    "sun": 10.0,
-   "rank": 58,
-   "of": 218
+   "rank": 53,
+   "of": 222
   },
   "544694": {
    "score": 72.4,
@@ -725,23 +755,23 @@
    "rs3": 92,
    "pg": 111.0,
    "sun": 4.1,
-   "rank": 97,
-   "of": 218
+   "rank": 102,
+   "of": 222
   },
   "544735": {
-   "score": 79.4,
+   "score": 80.0,
    "parts": {
     "marks": 17.7,
-    "rs": 13.7,
+    "rs": 14.3,
     "nextq": 20.0,
     "sector": 18.0,
     "setup": 10.0
    },
-   "rs3": 68,
+   "rs3": 71,
    "pg": 47.9,
    "sun": 9.0,
-   "rank": 49,
-   "of": 218
+   "rank": 45,
+   "of": 222
   },
   "544740": {
    "score": 78.9,
@@ -755,8 +785,8 @@
    "rs3": 98,
    "pg": 73.7,
    "sun": 6.2,
-   "rank": 52,
-   "of": 218
+   "rank": 51,
+   "of": 222
   },
   "544765": {
    "score": 82.5,
@@ -770,8 +800,8 @@
    "rs3": 98,
    "pg": 56.4,
    "sun": 7.2,
-   "rank": 31,
-   "of": 218
+   "rank": 33,
+   "of": 222
   },
   "544844": {
    "score": 73.6,
@@ -785,8 +815,8 @@
    "rs3": 99,
    "pg": 36.9,
    "sun": 4.8,
-   "rank": 89,
-   "of": 218
+   "rank": 93,
+   "of": 222
   },
   "544971": {
    "score": 60.2,
@@ -800,68 +830,68 @@
    "rs3": null,
    "pg": null,
    "sun": 10.0,
-   "rank": 184,
-   "of": 218
+   "rank": 181,
+   "of": 222
   },
   "ACCENTMIC": {
-   "score": 71.8,
+   "score": 67.0,
    "parts": {
     "marks": 17.7,
-    "rs": 7.3,
+    "rs": 7.5,
     "nextq": 20.0,
     "sector": 11.8,
-    "setup": 15
+    "setup": 10.0
    },
-   "rs3": 36,
+   "rs3": 37,
    "pg": 68.3,
    "sun": 5.9,
-   "rank": 102,
-   "of": 218
+   "rank": 131,
+   "of": 222
   },
   "AEROENTER": {
+   "score": 75.9,
+   "parts": {
+    "marks": 12.5,
+    "rs": 16.0,
+    "nextq": 20.0,
+    "sector": 12.4,
+    "setup": 15
+   },
+   "rs3": 79,
+   "pg": 60.0,
+   "sun": 6.2,
+   "rank": 69,
+   "of": 222
+  },
+  "AEROFLEX": {
+   "score": 76.8,
+   "parts": {
+    "marks": 21.9,
+    "rs": 12.5,
+    "nextq": 20.0,
+    "sector": 12.4,
+    "setup": 10.0
+   },
+   "rs3": 62,
+   "pg": 88.0,
+   "sun": 6.2,
+   "rank": 65,
+   "of": 222
+  },
+  "AEROPLANE": {
    "score": 70.1,
    "parts": {
     "marks": 12.5,
-    "rs": 15.2,
-    "nextq": 20.0,
-    "sector": 12.4,
-    "setup": 10.0
-   },
-   "rs3": 75,
-   "pg": 60.0,
-   "sun": 6.2,
-   "rank": 112,
-   "of": 218
-  },
-  "AEROFLEX": {
-   "score": 75.2,
-   "parts": {
-    "marks": 21.9,
-    "rs": 10.9,
-    "nextq": 20.0,
-    "sector": 12.4,
-    "setup": 10.0
-   },
-   "rs3": 54,
-   "pg": 88.0,
-   "sun": 6.2,
-   "rank": 76,
-   "of": 218
-  },
-  "AEROPLANE": {
-   "score": 70.3,
-   "parts": {
-    "marks": 12.5,
-    "rs": 19.6,
+    "rs": 19.4,
     "nextq": 20.0,
     "sector": 8.2,
     "setup": 10.0
    },
-   "rs3": 97,
+   "rs3": 96,
    "pg": 68.3,
    "sun": 4.1,
-   "rank": 110,
-   "of": 218
+   "rank": 114,
+   "of": 222
   },
   "AGARWALEYE": {
    "score": 83.4,
@@ -875,38 +905,53 @@
    "rs3": 86,
    "pg": 40.0,
    "sun": 8.6,
-   "rank": 29,
-   "of": 218
+   "rank": 31,
+   "of": 222
   },
   "AHCL": {
-   "score": 74.4,
+   "score": 73.6,
    "parts": {
     "marks": 18.8,
-    "rs": 17.8,
+    "rs": 17.0,
     "nextq": 20.0,
     "sector": 11.8,
     "setup": 6.0
    },
-   "rs3": 88,
+   "rs3": 84,
    "pg": 200.0,
    "sun": 5.9,
-   "rank": 83,
-   "of": 218
+   "rank": 94,
+   "of": 222
   },
   "AIMTRON": {
-   "score": 89.3,
+   "score": 88.7,
    "parts": {
     "marks": 22.5,
-    "rs": 17.4,
+    "rs": 16.8,
     "nextq": 20.0,
     "sector": 19.4,
     "setup": 10.0
    },
-   "rs3": 86,
+   "rs3": 83,
    "pg": 58.7,
    "sun": 9.7,
-   "rank": 6,
-   "of": 218
+   "rank": 7,
+   "of": 222
+  },
+  "AJMERA": {
+   "score": 73.2,
+   "parts": {
+    "marks": 18.8,
+    "rs": 18.2,
+    "nextq": 20.0,
+    "sector": 6.2,
+    "setup": 10.0
+   },
+   "rs3": 90,
+   "pg": 50.0,
+   "sun": 3.1,
+   "rank": 97,
+   "of": 222
   },
   "AKUMS": {
    "score": 81.0,
@@ -921,52 +966,52 @@
    "pg": 73.5,
    "sun": 5.9,
    "rank": 39,
-   "of": 218
+   "of": 222
   },
   "AMCL": {
-   "score": 61.1,
+   "score": 61.3,
    "parts": {
     "marks": 13.5,
-    "rs": 16.2,
+    "rs": 16.4,
     "nextq": 20.0,
     "sector": 1.4,
     "setup": 10.0
    },
-   "rs3": 80,
+   "rs3": 81,
    "pg": 77.2,
    "sun": 0.7,
-   "rank": 178,
-   "of": 218
+   "rank": 177,
+   "of": 222
   },
   "AONESTEELS": {
-   "score": 61.2,
+   "score": 51.2,
    "parts": {
     "marks": 19.8,
     "rs": 10.0,
     "nextq": 20.0,
     "sector": 1.4,
-    "setup": 10.0
+    "setup": 0.0
    },
    "rs3": null,
    "pg": 447.3,
    "sun": 0.7,
-   "rank": 176,
-   "of": 218
+   "rank": 211,
+   "of": 222
   },
   "APSISAERO": {
-   "score": 70.2,
+   "score": 72.3,
    "parts": {
     "marks": 14.6,
-    "rs": 13.7,
+    "rs": 15.8,
     "nextq": 13.3,
     "sector": 18.6,
     "setup": 10.0
    },
-   "rs3": 68,
+   "rs3": 78,
    "pg": 26.6,
    "sun": 9.3,
-   "rank": 111,
-   "of": 218
+   "rank": 103,
+   "of": 222
   },
   "ARFIN": {
    "score": 74.4,
@@ -980,23 +1025,23 @@
    "rs3": 95,
    "pg": 194.6,
    "sun": 0.7,
-   "rank": 84,
-   "of": 218
+   "rank": 86,
+   "of": 222
   },
   "ARIES": {
-   "score": 64.9,
+   "score": 65.3,
    "parts": {
     "marks": 21.9,
-    "rs": 16.4,
+    "rs": 16.8,
     "nextq": 11.0,
     "sector": 5.6,
     "setup": 10.0
    },
-   "rs3": 81,
+   "rs3": 83,
    "pg": 22.0,
    "sun": 2.8,
-   "rank": 154,
-   "of": 218
+   "rank": 148,
+   "of": 222
   },
   "ARIS": {
    "score": 68.3,
@@ -1010,23 +1055,23 @@
    "rs3": 98,
    "pg": 39.8,
    "sun": 5.5,
-   "rank": 122,
-   "of": 218
+   "rank": 123,
+   "of": 222
   },
   "ARROWGREEN": {
-   "score": 66.0,
+   "score": 66.8,
    "parts": {
     "marks": 18.8,
-    "rs": 3.4,
+    "rs": 4.2,
     "nextq": 20.0,
     "sector": 13.8,
     "setup": 10.0
    },
-   "rs3": 17,
+   "rs3": 21,
    "pg": 116.9,
    "sun": 6.9,
-   "rank": 137,
-   "of": 218
+   "rank": 133,
+   "of": 222
   },
   "ASHIANA": {
    "score": 65.3,
@@ -1040,23 +1085,23 @@
    "rs3": 67,
    "pg": 49.0,
    "sun": 3.1,
-   "rank": 148,
-   "of": 218
+   "rank": 149,
+   "of": 222
   },
   "ASTRAMICRO": {
-   "score": 72.1,
+   "score": 77.5,
    "parts": {
     "marks": 18.8,
-    "rs": 16.2,
+    "rs": 16.6,
     "nextq": 8.5,
     "sector": 18.6,
-    "setup": 10.0
+    "setup": 15
    },
-   "rs3": 80,
+   "rs3": 82,
    "pg": 17.0,
    "sun": 9.3,
-   "rank": 99,
-   "of": 218
+   "rank": 63,
+   "of": 222
   },
   "AVTNPL": {
    "score": 77.8,
@@ -1070,38 +1115,38 @@
    "rs3": 93,
    "pg": 134.1,
    "sun": 6.6,
-   "rank": 56,
-   "of": 218
+   "rank": 59,
+   "of": 222
   },
   "AYMSYNTEX": {
-   "score": 58.3,
+   "score": 58.5,
    "parts": {
     "marks": 20.8,
-    "rs": 6.9,
+    "rs": 7.1,
     "nextq": 20.0,
     "sector": 0.6,
     "setup": 10.0
    },
-   "rs3": 34,
+   "rs3": 35,
    "pg": 882.0,
    "sun": 0.3,
    "rank": 190,
-   "of": 218
+   "of": 222
   },
   "BHAGERIA": {
-   "score": 66.4,
+   "score": 64.6,
    "parts": {
     "marks": 21.9,
-    "rs": 12.5,
+    "rs": 10.7,
     "nextq": 20.0,
     "sector": 2.0,
     "setup": 10.0
    },
-   "rs3": 62,
+   "rs3": 53,
    "pg": 297.5,
    "sun": 1.0,
-   "rank": 136,
-   "of": 218
+   "rank": 158,
+   "of": 222
   },
   "BHARATSE": {
    "score": 71.3,
@@ -1115,8 +1160,8 @@
    "rs3": 59,
    "pg": 113.0,
    "sun": 4.8,
-   "rank": 103,
-   "of": 218
+   "rank": 109,
+   "of": 222
   },
   "BIKEWO": {
    "score": 77.6,
@@ -1130,38 +1175,38 @@
    "rs3": 97,
    "pg": 258.6,
    "sun": 7.6,
-   "rank": 57,
-   "of": 218
+   "rank": 60,
+   "of": 222
   },
   "BLSE": {
-   "score": 80.7,
+   "score": 83.5,
    "parts": {
     "marks": 22.5,
-    "rs": 17.2,
+    "rs": 17.0,
     "nextq": 20.0,
     "sector": 18.0,
-    "setup": 3.0
+    "setup": 6.0
    },
-   "rs3": 85,
+   "rs3": 84,
    "pg": 43.3,
    "sun": 9.0,
-   "rank": 43,
-   "of": 218
+   "rank": 29,
+   "of": 222
   },
   "BLUESTONE": {
-   "score": 30.5,
+   "score": 31.3,
    "parts": {
     "marks": 8.8,
-    "rs": 8.3,
+    "rs": 9.1,
     "nextq": 0.0,
     "sector": 3.4,
     "setup": 10.0
    },
-   "rs3": 41,
+   "rs3": 45,
    "pg": -42.6,
    "sun": 1.7,
-   "rank": 218,
-   "of": 218
+   "rank": 222,
+   "of": 222
   },
   "BPLPHARMA": {
    "score": 66.0,
@@ -1175,203 +1220,203 @@
    "rs3": 98,
    "pg": null,
    "sun": 5.9,
-   "rank": 138,
-   "of": 218
+   "rank": 141,
+   "of": 222
   },
   "CARRARO": {
-   "score": 67.1,
+   "score": 66.9,
    "parts": {
     "marks": 22.5,
-    "rs": 18.0,
+    "rs": 17.8,
     "nextq": 7.0,
     "sector": 9.6,
     "setup": 10.0
    },
-   "rs3": 89,
+   "rs3": 88,
    "pg": 14.0,
    "sun": 4.8,
-   "rank": 129,
-   "of": 218
+   "rank": 132,
+   "of": 222
   },
   "CEIGALL": {
-   "score": 72.9,
+   "score": 75.1,
    "parts": {
     "marks": 21.9,
-    "rs": 12.5,
+    "rs": 14.7,
     "nextq": 12.5,
     "sector": 11.0,
     "setup": 15
    },
-   "rs3": 62,
+   "rs3": 73,
    "pg": 25.0,
    "sun": 5.5,
-   "rank": 94,
-   "of": 218
+   "rank": 77,
+   "of": 222
   },
   "CNL": {
-   "score": 69.3,
+   "score": 68.7,
    "parts": {
     "marks": 17.7,
-    "rs": 18.0,
+    "rs": 17.4,
     "nextq": 20.0,
     "sector": 7.6,
     "setup": 6.0
    },
-   "rs3": 89,
+   "rs3": 86,
    "pg": 73.9,
    "sun": 3.8,
-   "rank": 119,
-   "of": 218
+   "rank": 120,
+   "of": 222
   },
   "COMSYN": {
-   "score": 52.6,
+   "score": 51.5,
    "parts": {
     "marks": 12.5,
-    "rs": 5.3,
+    "rs": 4.2,
     "nextq": 20.0,
     "sector": 4.8,
     "setup": 10.0
    },
-   "rs3": 26,
+   "rs3": 21,
    "pg": 51.5,
    "sun": 2.4,
-   "rank": 209,
-   "of": 218
+   "rank": 210,
+   "of": 222
   },
   "CORDSCABLE": {
-   "score": 74.5,
+   "score": 74.3,
    "parts": {
     "marks": 21.9,
-    "rs": 2.6,
+    "rs": 2.4,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 10.0
    },
-   "rs3": 13,
+   "rs3": 12,
    "pg": 83.3,
    "sun": 10.0,
-   "rank": 82,
-   "of": 218
+   "rank": 87,
+   "of": 222
   },
   "DANISH": {
-   "score": 82.3,
+   "score": 83.5,
    "parts": {
     "marks": 24.0,
-    "rs": 11.9,
+    "rs": 8.1,
     "nextq": 16.4,
     "sector": 20.0,
-    "setup": 10.0
+    "setup": 15
    },
-   "rs3": 59,
+   "rs3": 40,
    "pg": 32.9,
    "sun": 10.0,
-   "rank": 34,
-   "of": 218
+   "rank": 30,
+   "of": 222
   },
   "DCI": {
-   "score": 69.7,
+   "score": 75.1,
    "parts": {
     "marks": 13.5,
-    "rs": 17.8,
+    "rs": 18.2,
     "nextq": 19.4,
     "sector": 9.0,
-    "setup": 10.0
+    "setup": 15
    },
-   "rs3": 88,
+   "rs3": 90,
    "pg": 38.9,
    "sun": 4.5,
-   "rank": 115,
-   "of": 218
+   "rank": 78,
+   "of": 222
   },
   "DEEDEV": {
-   "score": 65.5,
+   "score": 63.7,
    "parts": {
     "marks": 15.6,
-    "rs": 7.5,
+    "rs": 5.7,
     "nextq": 20.0,
     "sector": 12.4,
     "setup": 10.0
    },
-   "rs3": 37,
+   "rs3": 28,
    "pg": 53.4,
    "sun": 6.2,
-   "rank": 145,
-   "of": 218
+   "rank": 165,
+   "of": 222
   },
   "DEEPAKFERT": {
-   "score": 67.9,
+   "score": 67.5,
    "parts": {
     "marks": 16.7,
-    "rs": 15.6,
+    "rs": 15.2,
     "nextq": 20.0,
     "sector": 5.6,
     "setup": 10.0
    },
-   "rs3": 77,
+   "rs3": 75,
    "pg": 176.6,
    "sun": 2.8,
-   "rank": 125,
-   "of": 218
+   "rank": 129,
+   "of": 222
   },
   "DIFFNKG": {
-   "score": 58.4,
+   "score": 58.0,
    "parts": {
     "marks": 15.6,
-    "rs": 16.2,
+    "rs": 15.8,
     "nextq": 4.2,
     "sector": 12.4,
     "setup": 10.0
    },
-   "rs3": 80,
+   "rs3": 78,
    "pg": 8.3,
    "sun": 6.2,
-   "rank": 189,
-   "of": 218
+   "rank": 192,
+   "of": 222
   },
   "DOLPHIN": {
-   "score": 56.2,
+   "score": 57.0,
    "parts": {
     "marks": 19.8,
-    "rs": 3.6,
+    "rs": 4.4,
     "nextq": 20.0,
     "sector": 2.8,
     "setup": 10.0
    },
-   "rs3": 18,
+   "rs3": 22,
    "pg": 110.8,
    "sun": 1.4,
-   "rank": 197,
-   "of": 218
+   "rank": 195,
+   "of": 222
   },
   "DPABHUSHAN": {
-   "score": 75.7,
+   "score": 75.3,
    "parts": {
     "marks": 15.6,
-    "rs": 19.6,
+    "rs": 19.2,
     "nextq": 16.1,
     "sector": 14.4,
     "setup": 10.0
    },
-   "rs3": 97,
+   "rs3": 95,
    "pg": 32.3,
    "sun": 7.2,
-   "rank": 69,
-   "of": 218
+   "rank": 76,
+   "of": 222
   },
   "DURLAX": {
-   "score": 76.0,
+   "score": 71.9,
    "parts": {
     "marks": 19.8,
-    "rs": 15.2,
+    "rs": 11.1,
     "nextq": 20.0,
     "sector": 11.0,
     "setup": 10.0
    },
-   "rs3": 75,
+   "rs3": 55,
    "pg": 297.2,
    "sun": 5.5,
-   "rank": 68,
-   "of": 218
+   "rank": 106,
+   "of": 222
   },
   "EIMCOELECO": {
    "score": 54.7,
@@ -1385,23 +1430,23 @@
    "rs3": 92,
    "pg": -16.1,
    "sun": 6.2,
-   "rank": 205,
-   "of": 218
+   "rank": 208,
+   "of": 222
   },
   "ENTERO": {
-   "score": 77.1,
+   "score": 75.7,
    "parts": {
     "marks": 20.8,
-    "rs": 14.5,
+    "rs": 13.1,
     "nextq": 20.0,
     "sector": 11.8,
     "setup": 10.0
    },
-   "rs3": 72,
+   "rs3": 65,
    "pg": 76.0,
    "sun": 5.9,
-   "rank": 60,
-   "of": 218
+   "rank": 72,
+   "of": 222
   },
   "ESCONET": {
    "score": 65.7,
@@ -1415,8 +1460,8 @@
    "rs3": 96,
    "pg": null,
    "sun": 9.0,
-   "rank": 143,
-   "of": 218
+   "rank": 145,
+   "of": 222
   },
   "FAZE3Q": {
    "score": 66.0,
@@ -1430,38 +1475,38 @@
    "rs3": 97,
    "pg": 167.0,
    "sun": 0.3,
-   "rank": 139,
-   "of": 218
+   "rank": 142,
+   "of": 222
   },
   "FCL": {
-   "score": 65.9,
+   "score": 64.1,
    "parts": {
     "marks": 15.6,
-    "rs": 7.1,
+    "rs": 5.3,
     "nextq": 20.0,
     "sector": 13.2,
     "setup": 10.0
    },
-   "rs3": 35,
+   "rs3": 26,
    "pg": 57.0,
    "sun": 6.6,
-   "rank": 141,
-   "of": 218
+   "rank": 164,
+   "of": 222
   },
   "FORCAS": {
-   "score": 39.7,
+   "score": 39.9,
    "parts": {
     "marks": 14.6,
-    "rs": 5.7,
+    "rs": 5.9,
     "nextq": 8.8,
     "sector": 0.6,
     "setup": 10.0
    },
-   "rs3": 28,
+   "rs3": 29,
    "pg": 17.7,
    "sun": 0.3,
-   "rank": 217,
-   "of": 218
+   "rank": 221,
+   "of": 222
   },
   "GALAPREC": {
    "score": 86.0,
@@ -1476,22 +1521,37 @@
    "pg": 41.0,
    "sun": 10.0,
    "rank": 14,
-   "of": 218
+   "of": 222
+  },
+  "GALAXYSURF": {
+   "score": 75.5,
+   "parts": {
+    "marks": 20.0,
+    "rs": 12.3,
+    "nextq": 20.0,
+    "sector": 13.2,
+    "setup": 10.0
+   },
+   "rs3": 61,
+   "pg": 69.0,
+   "sun": 6.6,
+   "rank": 73,
+   "of": 222
   },
   "GANDHAR": {
-   "score": 66.7,
+   "score": 66.5,
    "parts": {
     "marks": 20.8,
-    "rs": 8.1,
+    "rs": 7.9,
     "nextq": 20.0,
     "sector": 2.8,
     "setup": 15
    },
-   "rs3": 40,
+   "rs3": 39,
    "pg": 415.0,
    "sun": 1.4,
-   "rank": 131,
-   "of": 218
+   "rank": 136,
+   "of": 222
   },
   "GLOBAL": {
    "score": 65.0,
@@ -1505,53 +1565,53 @@
    "rs3": 95,
    "pg": 85.0,
    "sun": 3.4,
-   "rank": 151,
-   "of": 218
+   "rank": 153,
+   "of": 222
   },
   "GRCL": {
-   "score": 84.4,
+   "score": 84.6,
    "parts": {
     "marks": 20.8,
-    "rs": 17.8,
+    "rs": 18.0,
     "nextq": 20.0,
     "sector": 15.8,
     "setup": 10.0
    },
-   "rs3": 88,
+   "rs3": 89,
    "pg": 41.0,
    "sun": 7.9,
-   "rank": 22,
-   "of": 218
+   "rank": 20,
+   "of": 222
   },
   "GUFICBIO": {
-   "score": 80.9,
+   "score": 80.3,
    "parts": {
     "marks": 22.9,
-    "rs": 11.3,
+    "rs": 10.7,
     "nextq": 19.9,
     "sector": 11.8,
     "setup": 15
    },
-   "rs3": 56,
+   "rs3": 53,
    "pg": 39.7,
    "sun": 5.9,
-   "rank": 41,
-   "of": 218
+   "rank": 44,
+   "of": 222
   },
   "HALDYNGL": {
-   "score": 71.0,
+   "score": 71.4,
    "parts": {
     "marks": 19.8,
-    "rs": 16.4,
+    "rs": 16.8,
     "nextq": 20.0,
     "sector": 4.8,
     "setup": 10.0
    },
-   "rs3": 81,
+   "rs3": 83,
    "pg": 112.0,
    "sun": 2.4,
-   "rank": 106,
-   "of": 218
+   "rank": 107,
+   "of": 222
   },
   "HMAAGRO": {
    "score": 50.7,
@@ -1565,23 +1625,23 @@
    "rs3": 98,
    "pg": -14.6,
    "sun": 4.1,
-   "rank": 211,
-   "of": 218
+   "rank": 212,
+   "of": 222
   },
   "HOACFOODS": {
-   "score": 66.5,
+   "score": 68.1,
    "parts": {
     "marks": 18.8,
-    "rs": 9.5,
+    "rs": 11.1,
     "nextq": 20.0,
     "sector": 8.2,
     "setup": 10.0
    },
-   "rs3": 47,
+   "rs3": 55,
    "pg": 175.0,
    "sun": 4.1,
-   "rank": 135,
-   "of": 218
+   "rank": 124,
+   "of": 222
   },
   "ICIL": {
    "score": 63.2,
@@ -1595,23 +1655,23 @@
    "rs3": 98,
    "pg": 254.0,
    "sun": 0.3,
-   "rank": 167,
-   "of": 218
+   "rank": 169,
+   "of": 222
   },
   "INFINIUM": {
-   "score": 75.1,
+   "score": 75.5,
    "parts": {
     "marks": 20.8,
-    "rs": 16.8,
+    "rs": 17.2,
     "nextq": 15.7,
     "sector": 11.8,
     "setup": 10.0
    },
-   "rs3": 83,
+   "rs3": 85,
    "pg": 31.3,
    "sun": 5.9,
-   "rank": 77,
-   "of": 218
+   "rank": 74,
+   "of": 222
   },
   "INTEGRIS": {
    "score": 47.4,
@@ -1625,8 +1685,8 @@
    "rs3": null,
    "pg": null,
    "sun": 8.6,
-   "rank": 213,
-   "of": 218
+   "rank": 217,
+   "of": 222
   },
   "INVPRECQ": {
    "score": 70.1,
@@ -1640,8 +1700,8 @@
    "rs3": 86,
    "pg": 115.1,
    "sun": 0.7,
-   "rank": 113,
-   "of": 218
+   "rank": 115,
+   "of": 222
   },
   "KDDL": {
    "score": 89.3,
@@ -1655,23 +1715,23 @@
    "rs3": 86,
    "pg": 37.4,
    "sun": 7.2,
-   "rank": 7,
-   "of": 218
+   "rank": 6,
+   "of": 222
   },
   "KEN": {
-   "score": 47.0,
+   "score": 47.6,
    "parts": {
     "marks": 13.5,
-    "rs": 16.2,
+    "rs": 16.8,
     "nextq": 6.7,
     "sector": 0.6,
     "setup": 10.0
    },
-   "rs3": 80,
+   "rs3": 83,
    "pg": null,
    "sun": 0.3,
-   "rank": 214,
-   "of": 218
+   "rank": 216,
+   "of": 222
   },
   "KMEW": {
    "score": 84.6,
@@ -1686,112 +1746,112 @@
    "pg": 56.5,
    "sun": 7.9,
    "rank": 21,
-   "of": 218
+   "of": 222
   },
   "KORE": {
-   "score": 75.6,
+   "score": 75.8,
    "parts": {
     "marks": 18.8,
-    "rs": 19.2,
+    "rs": 19.4,
     "nextq": 20.0,
     "sector": 7.6,
     "setup": 10.0
    },
-   "rs3": 95,
+   "rs3": 96,
    "pg": 95.0,
    "sun": 3.8,
-   "rank": 70,
-   "of": 218
+   "rank": 71,
+   "of": 222
   },
   "KOVAI": {
-   "score": 93.8,
+   "score": 84.6,
    "parts": {
     "marks": 23.8,
-    "rs": 17.8,
+    "rs": 17.6,
     "nextq": 20.0,
     "sector": 17.2,
-    "setup": 15
+    "setup": 6.0
    },
-   "rs3": 88,
+   "rs3": 87,
    "pg": 45.4,
    "sun": 8.6,
-   "rank": 1,
-   "of": 218
+   "rank": 22,
+   "of": 222
   },
   "KRISHNADEF": {
-   "score": 88.2,
+   "score": 88.0,
    "parts": {
     "marks": 24.0,
-    "rs": 19.6,
+    "rs": 19.4,
     "nextq": 20.0,
     "sector": 18.6,
     "setup": 6.0
    },
-   "rs3": 97,
+   "rs3": 96,
    "pg": 85.5,
    "sun": 9.3,
-   "rank": 10,
-   "of": 218
+   "rank": 9,
+   "of": 222
   },
   "KROSS": {
-   "score": 67.8,
+   "score": 68.5,
    "parts": {
     "marks": 18.8,
-    "rs": 14.9,
+    "rs": 15.6,
     "nextq": 14.5,
     "sector": 9.6,
     "setup": 10.0
    },
-   "rs3": 74,
+   "rs3": 77,
    "pg": 29.0,
    "sun": 4.8,
-   "rank": 126,
-   "of": 218
+   "rank": 121,
+   "of": 222
   },
   "KSHINTL": {
-   "score": 79.4,
+   "score": 80.4,
    "parts": {
     "marks": 16.7,
-    "rs": 12.7,
+    "rs": 13.7,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 10.0
    },
-   "rs3": 63,
+   "rs3": 68,
    "pg": 117.0,
    "sun": 10.0,
-   "rank": 50,
-   "of": 218
+   "rank": 43,
+   "of": 222
   },
   "LOTUSDEV": {
-   "score": 73.5,
+   "score": 78.5,
    "parts": {
     "marks": 21.3,
     "rs": 16.0,
     "nextq": 20.0,
     "sector": 6.2,
-    "setup": 10.0
+    "setup": 15
    },
    "rs3": 79,
    "pg": 102.9,
    "sun": 3.1,
-   "rank": 90,
-   "of": 218
+   "rank": 54,
+   "of": 222
   },
   "MACPOWER": {
-   "score": 66.7,
+   "score": 65.9,
    "parts": {
     "marks": 20.8,
-    "rs": 19.0,
+    "rs": 18.2,
     "nextq": 11.5,
     "sector": 12.4,
     "setup": 3.0
    },
-   "rs3": 94,
+   "rs3": 90,
    "pg": 23.0,
    "sun": 6.2,
-   "rank": 132,
-   "of": 218
+   "rank": 143,
+   "of": 222
   },
   "MANAKSTEEL": {
    "score": 65.0,
@@ -1805,8 +1865,8 @@
    "rs3": 98,
    "pg": 166.7,
    "sun": 0.7,
-   "rank": 152,
-   "of": 218
+   "rank": 154,
+   "of": 222
   },
   "MARINE": {
    "score": 81.7,
@@ -1820,8 +1880,8 @@
    "rs3": 83,
    "pg": 119.2,
    "sun": 6.2,
-   "rank": 37,
-   "of": 218
+   "rank": 38,
+   "of": 222
   },
   "MARSONS": {
    "score": 92.7,
@@ -1836,7 +1896,7 @@
    "pg": 50.0,
    "sun": 10.0,
    "rank": 3,
-   "of": 218
+   "of": 222
   },
   "MATRIMONY": {
    "score": 74.2,
@@ -1850,23 +1910,23 @@
    "rs3": 61,
    "pg": 143.8,
    "sun": 4.5,
-   "rank": 86,
-   "of": 218
+   "rank": 88,
+   "of": 222
   },
   "MAZDA": {
-   "score": 81.4,
+   "score": 86.4,
    "parts": {
     "marks": 23.8,
     "rs": 15.2,
     "nextq": 20.0,
     "sector": 12.4,
-    "setup": 10.0
+    "setup": 15
    },
    "rs3": 75,
    "pg": 57.8,
    "sun": 6.2,
-   "rank": 38,
-   "of": 218
+   "rank": 13,
+   "of": 222
   },
   "MEGAFLEX": {
    "score": 44.1,
@@ -1880,38 +1940,38 @@
    "rs3": 99,
    "pg": 9.7,
    "sun": 2.4,
-   "rank": 216,
-   "of": 218
+   "rank": 219,
+   "of": 222
   },
   "MENONBE": {
-   "score": 75.4,
+   "score": 75.0,
    "parts": {
     "marks": 23.8,
-    "rs": 19.0,
+    "rs": 18.6,
     "nextq": 20.0,
     "sector": 9.6,
     "setup": 3.0
    },
-   "rs3": 94,
+   "rs3": 92,
    "pg": 63.0,
    "sun": 4.8,
-   "rank": 74,
-   "of": 218
+   "rank": 80,
+   "of": 222
   },
   "METROPOLIS": {
-   "score": 90.1,
+   "score": 89.6,
    "parts": {
     "marks": 22.5,
-    "rs": 15.4,
+    "rs": 14.9,
     "nextq": 20.0,
     "sector": 17.2,
     "setup": 15
    },
-   "rs3": 76,
+   "rs3": 74,
    "pg": 82.1,
    "sun": 8.6,
    "rank": 5,
-   "of": 218
+   "of": 222
   },
   "MKJEWELS": {
    "score": 55.7,
@@ -1925,23 +1985,23 @@
    "rs3": null,
    "pg": null,
    "sun": 7.2,
-   "rank": 199,
-   "of": 218
+   "rank": 201,
+   "of": 222
   },
   "MMP": {
-   "score": 44.6,
+   "score": 45.2,
    "parts": {
     "marks": 18.8,
-    "rs": 6.9,
+    "rs": 7.5,
     "nextq": 7.5,
     "sector": 1.4,
     "setup": 10.0
    },
-   "rs3": 34,
+   "rs3": 37,
    "pg": 15.0,
    "sun": 0.7,
-   "rank": 215,
-   "of": 218
+   "rank": 218,
+   "of": 222
   },
   "MODIS": {
    "score": 57.1,
@@ -1955,23 +2015,23 @@
    "rs3": 91,
    "pg": 4.6,
    "sun": 3.1,
-   "rank": 193,
-   "of": 218
+   "rank": 194,
+   "of": 222
   },
   "MONOLITH": {
-   "score": 56.1,
+   "score": 56.5,
    "parts": {
     "marks": 13.5,
-    "rs": 18.2,
+    "rs": 18.6,
     "nextq": 20.0,
     "sector": 1.4,
     "setup": 3.0
    },
-   "rs3": 90,
+   "rs3": 92,
    "pg": 145.4,
    "sun": 0.7,
    "rank": 198,
-   "of": 218
+   "of": 222
   },
   "MTARTECH": {
    "score": 85.9,
@@ -1986,7 +2046,7 @@
    "pg": 70.3,
    "sun": 9.3,
    "rank": 15,
-   "of": 218
+   "of": 222
   },
   "NELCAST": {
    "score": 55.5,
@@ -2000,23 +2060,23 @@
    "rs3": 99,
    "pg": -2.8,
    "sun": 4.8,
-   "rank": 201,
-   "of": 218
+   "rank": 205,
+   "of": 222
   },
   "NGLFINE": {
-   "score": 62.0,
+   "score": 61.8,
    "parts": {
     "marks": 18.8,
-    "rs": 16.4,
+    "rs": 16.2,
     "nextq": 0.0,
     "sector": 11.8,
     "setup": 15
    },
-   "rs3": 81,
+   "rs3": 80,
    "pg": -6.2,
    "sun": 5.9,
-   "rank": 173,
-   "of": 218
+   "rank": 175,
+   "of": 222
   },
   "NINSYS": {
    "score": 64.5,
@@ -2030,83 +2090,83 @@
    "rs3": 99,
    "pg": 62.5,
    "sun": 4.5,
-   "rank": 158,
-   "of": 218
+   "rank": 160,
+   "of": 222
   },
   "NPST": {
-   "score": 70.7,
+   "score": 73.3,
    "parts": {
     "marks": 15.6,
-    "rs": 8.5,
+    "rs": 11.1,
     "nextq": 20.0,
     "sector": 16.6,
     "setup": 10.0
    },
-   "rs3": 42,
+   "rs3": 55,
    "pg": 63.5,
    "sun": 8.3,
-   "rank": 109,
-   "of": 218
+   "rank": 95,
+   "of": 222
   },
   "NRAIL": {
-   "score": 71.2,
+   "score": 71.4,
    "parts": {
     "marks": 20.8,
-    "rs": 15.6,
+    "rs": 15.8,
     "nextq": 20.0,
     "sector": 4.8,
     "setup": 10.0
    },
-   "rs3": 77,
+   "rs3": 78,
    "pg": 198.6,
    "sun": 2.4,
-   "rank": 104,
-   "of": 218
+   "rank": 108,
+   "of": 222
   },
   "NRL": {
-   "score": 80.2,
+   "score": 80.0,
    "parts": {
     "marks": 23.8,
-    "rs": 19.6,
+    "rs": 19.4,
     "nextq": 20.0,
     "sector": 13.8,
     "setup": 3.0
    },
-   "rs3": 97,
+   "rs3": 96,
    "pg": 78.0,
    "sun": 6.9,
-   "rank": 45,
-   "of": 218
+   "rank": 46,
+   "of": 222
   },
   "OBSCP": {
-   "score": 64.3,
+   "score": 63.5,
    "parts": {
     "marks": 15.6,
-    "rs": 9.1,
+    "rs": 8.3,
     "nextq": 20.0,
     "sector": 9.6,
     "setup": 10.0
    },
-   "rs3": 45,
+   "rs3": 41,
    "pg": 56.0,
    "sun": 4.8,
-   "rank": 160,
-   "of": 218
+   "rank": 166,
+   "of": 222
   },
   "OMAXAUTO": {
-   "score": 56.4,
+   "score": 56.0,
    "parts": {
     "marks": 18.8,
-    "rs": 18.0,
+    "rs": 17.6,
     "nextq": 0.0,
     "sector": 9.6,
     "setup": 10.0
    },
-   "rs3": 89,
+   "rs3": 87,
    "pg": -1.7,
    "sun": 4.8,
-   "rank": 196,
-   "of": 218
+   "rank": 199,
+   "of": 222
   },
   "OMFREIGHT": {
    "score": 93.1,
@@ -2121,7 +2181,7 @@
    "pg": 83.0,
    "sun": 7.9,
    "rank": 2,
-   "of": 218
+   "of": 222
   },
   "ONEPOINT": {
    "score": 82.4,
@@ -2135,38 +2195,38 @@
    "rs3": 98,
    "pg": 100.0,
    "sun": 3.4,
-   "rank": 32,
-   "of": 218
+   "rank": 34,
+   "of": 222
   },
   "OPTIEMUS": {
-   "score": 73.7,
+   "score": 74.1,
    "parts": {
     "marks": 18.8,
-    "rs": 18.2,
+    "rs": 18.6,
     "nextq": 20.0,
     "sector": 6.7,
     "setup": 10.0
    },
-   "rs3": 90,
+   "rs3": 92,
    "pg": 62.0,
    "sun": null,
-   "rank": 88,
-   "of": 218
+   "rank": 89,
+   "of": 222
   },
   "ORBTEXP": {
-   "score": 64.6,
+   "score": 64.4,
    "parts": {
     "marks": 15.6,
-    "rs": 18.4,
+    "rs": 18.2,
     "nextq": 20.0,
     "sector": 0.6,
     "setup": 10.0
    },
-   "rs3": 91,
+   "rs3": 90,
    "pg": 62.9,
    "sun": 0.3,
-   "rank": 156,
-   "of": 218
+   "rank": 161,
+   "of": 222
   },
   "PANACHE": {
    "score": 87.7,
@@ -2181,52 +2241,52 @@
    "pg": 341.3,
    "sun": 9.7,
    "rank": 11,
-   "of": 218
+   "of": 222
   },
   "PANAMAPET": {
-   "score": 61.1,
+   "score": 65.5,
    "parts": {
     "marks": 15.6,
-    "rs": 12.7,
+    "rs": 12.1,
     "nextq": 20.0,
     "sector": 2.8,
-    "setup": 10.0
+    "setup": 15
    },
-   "rs3": 63,
+   "rs3": 60,
    "pg": 367.4,
    "sun": 1.4,
-   "rank": 179,
-   "of": 218
+   "rank": 146,
+   "of": 222
   },
   "PARAS": {
-   "score": 81.0,
+   "score": 80.8,
    "parts": {
     "marks": 20.0,
-    "rs": 16.4,
+    "rs": 16.2,
     "nextq": 20.0,
     "sector": 18.6,
     "setup": 6.0
    },
-   "rs3": 81,
+   "rs3": 80,
    "pg": 101.2,
    "sun": 9.3,
-   "rank": 40,
-   "of": 218
+   "rank": 41,
+   "of": 222
   },
   "PARTH": {
-   "score": 79.6,
+   "score": 77.6,
    "parts": {
     "marks": 16.7,
-    "rs": 12.9,
+    "rs": 10.9,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 10.0
    },
-   "rs3": 64,
+   "rs3": 54,
    "pg": 55.0,
    "sun": 10.0,
-   "rank": 48,
-   "of": 218
+   "rank": 61,
+   "of": 222
   },
   "PATELRMART": {
    "score": 78.4,
@@ -2240,8 +2300,8 @@
    "rs3": 91,
    "pg": 61.7,
    "sun": 7.2,
-   "rank": 54,
-   "of": 218
+   "rank": 56,
+   "of": 222
   },
   "PCCL": {
    "score": 55.4,
@@ -2255,38 +2315,38 @@
    "rs3": 21,
    "pg": 197.1,
    "sun": 0.7,
-   "rank": 202,
-   "of": 218
+   "rank": 206,
+   "of": 222
   },
   "PDSL": {
-   "score": 64.2,
+   "score": 60.2,
    "parts": {
     "marks": 14.6,
     "rs": 19.0,
     "nextq": 20.0,
     "sector": 0.6,
-    "setup": 10.0
+    "setup": 6.0
    },
    "rs3": 94,
    "pg": 49.0,
    "sun": 0.3,
-   "rank": 162,
-   "of": 218
+   "rank": 182,
+   "of": 222
   },
   "PRIMECAB": {
-   "score": 78.7,
+   "score": 79.8,
    "parts": {
     "marks": 14.6,
-    "rs": 14.1,
+    "rs": 15.2,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 10.0
    },
-   "rs3": 70,
+   "rs3": 75,
    "pg": 87.1,
    "sun": 10.0,
-   "rank": 53,
-   "of": 218
+   "rank": 48,
+   "of": 222
   },
   "PRIZOR": {
    "score": 77.9,
@@ -2300,68 +2360,83 @@
    "rs3": 95,
    "pg": 24.7,
    "sun": 9.7,
-   "rank": 55,
-   "of": 218
+   "rank": 58,
+   "of": 222
   },
   "PROV": {
-   "score": 80.6,
+   "score": 79.4,
    "parts": {
     "marks": 20.8,
-    "rs": 16.6,
+    "rs": 15.4,
     "nextq": 20.0,
     "sector": 8.2,
     "setup": 15
    },
-   "rs3": 82,
+   "rs3": 76,
    "pg": 56.3,
    "sun": 4.1,
-   "rank": 44,
-   "of": 218
+   "rank": 50,
+   "of": 222
   },
   "PTCIL": {
-   "score": 84.7,
+   "score": 88.5,
    "parts": {
     "marks": 23.1,
-    "rs": 17.0,
+    "rs": 16.8,
     "nextq": 20.0,
     "sector": 18.6,
-    "setup": 6.0
+    "setup": 10.0
    },
-   "rs3": 84,
+   "rs3": 83,
    "pg": 115.3,
    "sun": 9.3,
-   "rank": 20,
-   "of": 218
+   "rank": 8,
+   "of": 222
   },
   "PUSHPA": {
-   "score": 65.4,
+   "score": 64.4,
    "parts": {
     "marks": 14.6,
-    "rs": 17.4,
+    "rs": 16.4,
     "nextq": 20.0,
     "sector": 3.4,
     "setup": 10.0
    },
-   "rs3": 86,
+   "rs3": 81,
    "pg": 86.4,
    "sun": 1.7,
-   "rank": 146,
-   "of": 218
+   "rank": 162,
+   "of": 222
   },
   "QPOWER": {
-   "score": 82.4,
+   "score": 82.0,
    "parts": {
     "marks": 18.8,
-    "rs": 17.6,
+    "rs": 17.2,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 6.0
    },
-   "rs3": 87,
+   "rs3": 85,
    "pg": 74.6,
    "sun": 10.0,
-   "rank": 33,
-   "of": 218
+   "rank": 36,
+   "of": 222
+  },
+  "RAPIDFLEET": {
+   "score": 55.7,
+   "parts": {
+    "marks": 22.1,
+    "rs": 11.9,
+    "nextq": 7.5,
+    "sector": 4.2,
+    "setup": 10.0
+   },
+   "rs3": 59,
+   "pg": 15.0,
+   "sun": 2.1,
+   "rank": 202,
+   "of": 222
   },
   "RATNAVEER": {
    "score": 56.7,
@@ -2375,53 +2450,53 @@
    "rs3": 98,
    "pg": 53.6,
    "sun": 0.7,
-   "rank": 195,
-   "of": 218
+   "rank": 197,
+   "of": 222
   },
   "RAYMOND": {
-   "score": 72.8,
+   "score": 73.0,
    "parts": {
     "marks": 19.8,
-    "rs": 17.4,
+    "rs": 17.6,
     "nextq": 20.0,
     "sector": 9.6,
     "setup": 6.0
    },
-   "rs3": 86,
+   "rs3": 87,
    "pg": 75.7,
    "sun": 4.8,
-   "rank": 95,
-   "of": 218
+   "rank": 98,
+   "of": 222
   },
   "RAYMONDREL": {
-   "score": 49.1,
+   "score": 48.9,
    "parts": {
     "marks": 13.8,
-    "rs": 14.3,
+    "rs": 14.1,
     "nextq": 4.8,
     "sector": 6.2,
     "setup": 10.0
    },
-   "rs3": 71,
+   "rs3": 70,
    "pg": 9.5,
    "sun": 3.1,
-   "rank": 212,
-   "of": 218
+   "rank": 213,
+   "of": 222
   },
   "ROLEXRINGS": {
-   "score": 73.2,
+   "score": 73.0,
    "parts": {
     "marks": 20.8,
-    "rs": 18.2,
+    "rs": 18.0,
     "nextq": 14.6,
     "sector": 9.6,
     "setup": 10.0
    },
-   "rs3": 90,
+   "rs3": 89,
    "pg": 29.2,
    "sun": 4.8,
-   "rank": 93,
-   "of": 218
+   "rank": 99,
+   "of": 222
   },
   "ROTO": {
    "score": 81.8,
@@ -2435,128 +2510,128 @@
    "rs3": 92,
    "pg": 127.1,
    "sun": 6.2,
-   "rank": 36,
-   "of": 218
+   "rank": 37,
+   "of": 222
   },
   "RPEL": {
-   "score": 65.2,
+   "score": 65.4,
    "parts": {
     "marks": 20.0,
-    "rs": 17.8,
+    "rs": 18.0,
     "nextq": 20.0,
     "sector": 1.4,
     "setup": 6.0
    },
-   "rs3": 88,
+   "rs3": 89,
    "pg": 60.0,
    "sun": 0.7,
-   "rank": 149,
-   "of": 218
+   "rank": 147,
+   "of": 222
   },
   "SAAKSHI": {
-   "score": 53.8,
+   "score": 52.2,
    "parts": {
     "marks": 17.3,
-    "rs": 9.9,
+    "rs": 8.3,
     "nextq": 4.2,
     "sector": 12.4,
     "setup": 10.0
    },
-   "rs3": 49,
+   "rs3": 41,
    "pg": 8.3,
    "sun": 6.2,
-   "rank": 206,
-   "of": 218
+   "rank": 209,
+   "of": 222
   },
   "SAHANA": {
-   "score": 77.4,
+   "score": 77.6,
    "parts": {
     "marks": 15.6,
-    "rs": 17.8,
+    "rs": 18.0,
     "nextq": 20.0,
     "sector": 9.0,
     "setup": 15
    },
-   "rs3": 88,
+   "rs3": 89,
    "pg": 79.3,
    "sun": 4.5,
-   "rank": 59,
-   "of": 218
+   "rank": 62,
+   "of": 222
   },
   "SAMAY": {
-   "score": 59.9,
+   "score": 60.1,
    "parts": {
     "marks": 11.5,
-    "rs": 10.9,
+    "rs": 11.1,
     "nextq": 16.5,
     "sector": 11.0,
     "setup": 10.0
    },
-   "rs3": 54,
+   "rs3": 55,
    "pg": 32.9,
    "sun": 5.5,
-   "rank": 185,
-   "of": 218
+   "rank": 184,
+   "of": 222
   },
   "SAMBHV": {
-   "score": 75.6,
+   "score": 74.8,
    "parts": {
     "marks": 19.8,
-    "rs": 19.4,
+    "rs": 18.6,
     "nextq": 20.0,
     "sector": 1.4,
     "setup": 15
    },
-   "rs3": 96,
+   "rs3": 92,
    "pg": 137.0,
    "sun": 0.7,
-   "rank": 71,
-   "of": 218
+   "rank": 81,
+   "of": 222
   },
   "SCPL": {
-   "score": 61.9,
+   "score": 73.9,
    "parts": {
     "marks": 12.5,
     "rs": 18.2,
     "nextq": 20.0,
     "sector": 8.2,
-    "setup": 3.0
+    "setup": 15
    },
    "rs3": 90,
    "pg": 60.1,
    "sun": 4.1,
-   "rank": 175,
-   "of": 218
+   "rank": 91,
+   "of": 222
   },
   "SGFIN": {
-   "score": 75.1,
+   "score": 73.9,
    "parts": {
     "marks": 19.8,
-    "rs": 14.9,
+    "rs": 13.7,
     "nextq": 20.0,
     "sector": 10.4,
     "setup": 10.0
    },
-   "rs3": 74,
+   "rs3": 68,
    "pg": 199.4,
    "sun": 5.2,
-   "rank": 78,
-   "of": 218
+   "rank": 92,
+   "of": 222
   },
   "SHAILY": {
-   "score": 83.5,
+   "score": 84.3,
    "parts": {
     "marks": 22.9,
-    "rs": 17.4,
+    "rs": 18.2,
     "nextq": 20.0,
     "sector": 17.2,
     "setup": 6.0
    },
-   "rs3": 86,
+   "rs3": 90,
    "pg": 82.1,
    "sun": 8.6,
-   "rank": 28,
-   "of": 218
+   "rank": 24,
+   "of": 222
   },
   "SHETHJI": {
    "score": 68.5,
@@ -2570,53 +2645,53 @@
    "rs3": 97,
    "pg": 135.5,
    "sun": 4.1,
-   "rank": 120,
-   "of": 218
+   "rank": 122,
+   "of": 222
   },
   "SHREEPUSHK": {
-   "score": 62.8,
+   "score": 63.0,
    "parts": {
     "marks": 21.9,
-    "rs": 8.9,
+    "rs": 9.1,
     "nextq": 20.0,
     "sector": 2.0,
     "setup": 10.0
    },
-   "rs3": 44,
+   "rs3": 45,
    "pg": 53.0,
    "sun": 1.0,
    "rank": 171,
-   "of": 218
+   "of": 222
   },
   "SHRIAHIMSA": {
-   "score": 63.1,
+   "score": 61.6,
    "parts": {
     "marks": 15.6,
-    "rs": 16.2,
+    "rs": 14.7,
     "nextq": 8.1,
     "sector": 13.2,
     "setup": 10.0
    },
-   "rs3": 80,
+   "rs3": 73,
    "pg": 16.2,
    "sun": 6.6,
-   "rank": 168,
-   "of": 218
+   "rank": 176,
+   "of": 222
   },
   "SHRINGARMS": {
-   "score": 64.5,
+   "score": 64.7,
    "parts": {
     "marks": 12.5,
-    "rs": 18.6,
+    "rs": 18.8,
     "nextq": 20.0,
     "sector": 3.4,
     "setup": 10.0
    },
-   "rs3": 92,
+   "rs3": 93,
    "pg": 133.0,
    "sun": 1.7,
-   "rank": 159,
-   "of": 218
+   "rank": 157,
+   "of": 222
   },
   "SHUKRAMED": {
    "score": 84.3,
@@ -2630,593 +2705,8 @@
    "rs3": 99,
    "pg": 440.0,
    "sun": 5.9,
-   "rank": 23,
-   "of": 218
-  },
-  "SMT": {
-   "score": 58.5,
-   "parts": {
-    "marks": 14.6,
-    "rs": 10.0,
-    "nextq": 6.7,
-    "sector": 17.2,
-    "setup": 10.0
-   },
-   "rs3": null,
-   "pg": null,
-   "sun": 8.6,
-   "rank": 188,
-   "of": 218
-  },
-  "SPECTRUM": {
-   "score": 72.3,
-   "parts": {
-    "marks": 16.7,
-    "rs": 17.2,
-    "nextq": 20.0,
-    "sector": 12.4,
-    "setup": 6.0
-   },
-   "rs3": 85,
-   "pg": 150.0,
-   "sun": 6.2,
-   "rank": 98,
-   "of": 218
-  },
-  "SPORTKING": {
-   "score": 65.8,
-   "parts": {
-    "marks": 20.8,
-    "rs": 18.4,
-    "nextq": 20.0,
-    "sector": 0.6,
-    "setup": 6.0
-   },
-   "rs3": 91,
-   "pg": 260.0,
-   "sun": 0.3,
-   "rank": 142,
-   "of": 218
-  },
-  "SSFL": {
-   "score": 68.3,
-   "parts": {
-    "marks": 18.8,
-    "rs": 11.3,
-    "nextq": 20.0,
-    "sector": 8.2,
-    "setup": 10.0
-   },
-   "rs3": 56,
-   "pg": 65.6,
-   "sun": 4.1,
-   "rank": 123,
-   "of": 218
-  },
-  "SSWL": {
-   "score": 76.3,
-   "parts": {
-    "marks": 21.3,
-    "rs": 19.4,
-    "nextq": 20.0,
-    "sector": 9.6,
-    "setup": 6.0
-   },
-   "rs3": 96,
-   "pg": 134.7,
-   "sun": 4.8,
-   "rank": 65,
-   "of": 218
-  },
-  "SUDEEPPHRM": {
-   "score": 66.7,
-   "parts": {
-    "marks": 12.5,
-    "rs": 19.4,
-    "nextq": 20.0,
-    "sector": 11.8,
-    "setup": 3.0
-   },
-   "rs3": 96,
-   "pg": 41.9,
-   "sun": 5.9,
-   "rank": 133,
-   "of": 218
-  },
-  "SUPREMEPWR": {
-   "score": 88.6,
-   "parts": {
-    "marks": 22.9,
-    "rs": 17.6,
-    "nextq": 18.1,
-    "sector": 20.0,
-    "setup": 10.0
-   },
-   "rs3": 87,
-   "pg": 36.1,
-   "sun": 10.0,
-   "rank": 8,
-   "of": 218
-  },
-  "SWARAJ": {
-   "score": 62.9,
-   "parts": {
-    "marks": 16.7,
-    "rs": 19.6,
-    "nextq": 20.0,
-    "sector": 0.6,
-    "setup": 6.0
-   },
-   "rs3": 97,
-   "pg": 64.0,
-   "sun": 0.3,
-   "rank": 169,
-   "of": 218
-  },
-  "SWASTIKAIN": {
-   "score": 76.7,
-   "parts": {
-    "marks": 16.7,
-    "rs": 10.0,
-    "nextq": 20.0,
-    "sector": 20.0,
-    "setup": 10.0
-   },
-   "rs3": null,
-   "pg": 62.9,
-   "sun": 10.0,
-   "rank": 64,
-   "of": 218
-  },
-  "TANFACIND": {
-   "score": 55.7,
-   "parts": {
-    "marks": 12.5,
-    "rs": 10.0,
-    "nextq": 20.0,
-    "sector": 13.2,
-    "setup": 0.0
-   },
-   "rs3": null,
-   "pg": 40.0,
-   "sun": 6.6,
-   "rank": 200,
-   "of": 218
-  },
-  "TASTYBITE": {
-   "score": 53.2,
-   "parts": {
-    "marks": 17.5,
-    "rs": 12.5,
-    "nextq": 0.0,
-    "sector": 8.2,
-    "setup": 15
-   },
-   "rs3": 62,
-   "pg": -37.7,
-   "sun": 4.1,
-   "rank": 207,
-   "of": 218
-  },
-  "TATVA": {
-   "score": 77.0,
-   "parts": {
-    "marks": 22.9,
-    "rs": 10.9,
-    "nextq": 20.0,
-    "sector": 13.2,
-    "setup": 10.0
-   },
-   "rs3": 54,
-   "pg": 52.5,
-   "sun": 6.6,
-   "rank": 61,
-   "of": 218
-  },
-  "TAURIAN": {
-   "score": 67.5,
-   "parts": {
-    "marks": 12.5,
-    "rs": 19.6,
-    "nextq": 20.0,
-    "sector": 12.4,
-    "setup": 3.0
-   },
-   "rs3": 97,
-   "pg": 43.6,
-   "sun": 6.2,
-   "rank": 127,
-   "of": 218
-  },
-  "TEAMTECH": {
-   "score": 64.8,
-   "parts": {
-    "marks": 14.6,
-    "rs": 19.6,
-    "nextq": 8.2,
-    "sector": 12.4,
-    "setup": 10.0
-   },
-   "rs3": 97,
-   "pg": 16.3,
-   "sun": 6.2,
-   "rank": 155,
-   "of": 218
-  },
-  "TECHNOCRAF": {
-   "score": 74.9,
-   "parts": {
-    "marks": 13.5,
-    "rs": 19.0,
-    "nextq": 18.6,
-    "sector": 13.8,
-    "setup": 10.0
-   },
-   "rs3": 94,
-   "pg": 37.3,
-   "sun": 6.9,
-   "rank": 79,
-   "of": 218
-  },
-  "THOMASCOTT": {
-   "score": 63.5,
-   "parts": {
-    "marks": 13.5,
-    "rs": 19.4,
-    "nextq": 20.0,
-    "sector": 0.6,
-    "setup": 10.0
-   },
-   "rs3": 96,
-   "pg": 92.0,
-   "sun": 0.3,
-   "rank": 165,
-   "of": 218
-  },
-  "TIMETECHNO": {
-   "score": 67.2,
-   "parts": {
-    "marks": 25.0,
-    "rs": 16.4,
-    "nextq": 11.0,
-    "sector": 4.8,
-    "setup": 10.0
-   },
-   "rs3": 81,
-   "pg": 22.0,
-   "sun": 2.4,
-   "rank": 128,
-   "of": 218
-  },
-  "TIPSMUSIC": {
-   "score": 57.2,
-   "parts": {
-    "marks": 21.3,
-    "rs": 17.6,
-    "nextq": 1.5,
-    "sector": 6.8,
-    "setup": 10.0
-   },
-   "rs3": 87,
-   "pg": 3.0,
-   "sun": 3.4,
-   "rank": 192,
-   "of": 218
-  },
-  "TPLPLASTEH": {
-   "score": 55.3,
-   "parts": {
-    "marks": 22.5,
-    "rs": 18.0,
-    "nextq": 0.0,
-    "sector": 4.8,
-    "setup": 10.0
-   },
-   "rs3": 89,
-   "pg": -5.2,
-   "sun": 2.4,
-   "rank": 203,
-   "of": 218
-  },
-  "TRANSPEK": {
-   "score": 76.9,
-   "parts": {
-    "marks": 20.8,
-    "rs": 12.9,
-    "nextq": 20.0,
-    "sector": 13.2,
-    "setup": 10.0
-   },
-   "rs3": 64,
-   "pg": 58.9,
-   "sun": 6.6,
-   "rank": 62,
-   "of": 218
-  },
-  "UHTL": {
-   "score": 60.7,
-   "parts": {
-    "marks": 13.8,
-    "rs": 17.0,
-    "nextq": 11.5,
-    "sector": 12.4,
-    "setup": 6.0
-   },
-   "rs3": 84,
-   "pg": 23.0,
-   "sun": 6.2,
-   "rank": 183,
-   "of": 218
-  },
-  "UNITEDPOLY": {
-   "score": 63.3,
-   "parts": {
-    "marks": 17.7,
-    "rs": 19.0,
-    "nextq": 20.0,
-    "sector": 0.6,
-    "setup": 6.0
-   },
-   "rs3": 94,
-   "pg": 110.0,
-   "sun": 0.3,
-   "rank": 166,
-   "of": 218
-  },
-  "UNIVASTU": {
-   "score": 68.1,
-   "parts": {
-    "marks": 18.8,
-    "rs": 8.3,
-    "nextq": 20.0,
-    "sector": 11.0,
-    "setup": 10.0
-   },
-   "rs3": 41,
-   "pg": 300.0,
-   "sun": 5.5,
-   "rank": 124,
-   "of": 218
-  },
-  "USHAFIN": {
-   "score": 70.9,
-   "parts": {
-    "marks": 20.8,
-    "rs": 19.6,
-    "nextq": 17.1,
-    "sector": 10.4,
-    "setup": 3.0
-   },
-   "rs3": 97,
-   "pg": 34.3,
-   "sun": 5.2,
-   "rank": 108,
-   "of": 218
-  },
-  "UTSSAV": {
-   "score": 59.9,
-   "parts": {
-    "marks": 12.5,
-    "rs": 18.0,
-    "nextq": 20.0,
-    "sector": 3.4,
-    "setup": 6.0
-   },
-   "rs3": 89,
-   "pg": 42.0,
-   "sun": 1.7,
-   "rank": 186,
-   "of": 218
-  },
-  "UYFINCORP": {
-   "score": 74.8,
-   "parts": {
-    "marks": 18.8,
-    "rs": 19.6,
-    "nextq": 20.0,
-    "sector": 10.4,
-    "setup": 6.0
-   },
-   "rs3": 97,
-   "pg": 246.5,
-   "sun": 5.2,
-   "rank": 80,
-   "of": 218
-  },
-  "VADILALIND": {
-   "score": 64.0,
-   "parts": {
-    "marks": 17.5,
-    "rs": 14.5,
-    "nextq": 8.8,
-    "sector": 8.2,
-    "setup": 15
-   },
-   "rs3": 72,
-   "pg": 17.5,
-   "sun": 4.1,
-   "rank": 163,
-   "of": 218
-  },
-  "VRLLOG": {
-   "score": 69.4,
-   "parts": {
-    "marks": 19.8,
-    "rs": 16.2,
-    "nextq": 19.2,
-    "sector": 4.2,
-    "setup": 10.0
-   },
-   "rs3": 80,
-   "pg": 38.5,
-   "sun": 2.1,
-   "rank": 117,
-   "of": 218
-  },
-  "VSSL": {
-   "score": 64.6,
-   "parts": {
-    "marks": 21.3,
-    "rs": 13.9,
-    "nextq": 18.0,
-    "sector": 1.4,
-    "setup": 10.0
-   },
-   "rs3": 69,
-   "pg": 36.0,
-   "sun": 0.7,
-   "rank": 157,
-   "of": 218
-  },
-  "WHEELS": {
-   "score": 75.6,
-   "parts": {
-    "marks": 21.9,
-    "rs": 14.1,
-    "nextq": 20.0,
-    "sector": 9.6,
-    "setup": 10.0
-   },
-   "rs3": 70,
-   "pg": 53.0,
-   "sun": 4.8,
-   "rank": 72,
-   "of": 218
-  },
-  "WSTCSTPAPR": {
-   "score": 65.4,
-   "parts": {
-    "marks": 21.9,
-    "rs": 8.7,
-    "nextq": 20.0,
-    "sector": 4.8,
-    "setup": 10.0
-   },
-   "rs3": 43,
-   "pg": 147.3,
-   "sun": 2.4,
-   "rank": 147,
-   "of": 218
-  },
-  "XPROINDIA": {
-   "score": 65.2,
-   "parts": {
-    "marks": 18.8,
-    "rs": 15.8,
-    "nextq": 1.2,
-    "sector": 19.4,
-    "setup": 10.0
-   },
-   "rs3": 78,
-   "pg": 2.5,
-   "sun": 9.7,
-   "rank": 150,
-   "of": 218
-  },
-  "YASHO": {
-   "score": 71.0,
-   "parts": {
-    "marks": 21.9,
-    "rs": 5.9,
-    "nextq": 20.0,
-    "sector": 13.2,
-    "setup": 10.0
-   },
-   "rs3": 29,
-   "pg": 625.0,
-   "sun": 6.6,
-   "rank": 107,
-   "of": 218
-  },
-  "YATHARTH": {
-   "score": 76.9,
-   "parts": {
-    "marks": 22.9,
-    "rs": 13.7,
-    "nextq": 8.1,
-    "sector": 17.2,
-    "setup": 15
-   },
-   "rs3": 68,
-   "pg": 16.1,
-   "sun": 8.6,
-   "rank": 63,
-   "of": 218
-  },
-  "519097": {
-   "score": 55.2,
-   "parts": {
-    "marks": 20.8,
-    "rs": 2.4,
-    "nextq": 20.0,
-    "sector": 2.0,
-    "setup": 10.0
-   },
-   "rs3": 12,
-   "pg": 171.4,
-   "sun": 1.0,
-   "rank": 204,
-   "of": 218
-  },
-  "543542": {
-   "score": 63.7,
-   "parts": {
-    "marks": 14.6,
-    "rs": 12.9,
-    "nextq": 20.0,
-    "sector": 6.2,
-    "setup": 10.0
-   },
-   "rs3": 64,
-   "pg": 578.8,
-   "sun": 3.1,
-   "rank": 164,
-   "of": 218
-  },
-  "AJMERA": {
-   "score": 73.2,
-   "parts": {
-    "marks": 18.8,
-    "rs": 18.2,
-    "nextq": 20.0,
-    "sector": 6.2,
-    "setup": 10.0
-   },
-   "rs3": 90,
-   "pg": 50.0,
-   "sun": 3.1,
-   "rank": 92,
-   "of": 218
-  },
-  "GALAXYSURF": {
-   "score": 74.3,
-   "parts": {
-    "marks": 20.0,
-    "rs": 11.1,
-    "nextq": 20.0,
-    "sector": 13.2,
-    "setup": 10.0
-   },
-   "rs3": 55,
-   "pg": 69.0,
-   "sun": 6.6,
-   "rank": 85,
-   "of": 218
-  },
-  "RAPIDFLEET": {
-   "score": 51.5,
-   "parts": {
-    "marks": 22.1,
-    "rs": 7.7,
-    "nextq": 7.5,
-    "sector": 4.2,
-    "setup": 10.0
-   },
-   "rs3": 38,
-   "pg": 15.0,
-   "sun": 2.1,
-   "rank": 210,
-   "of": 218
+   "rank": 25,
+   "of": 222
   },
   "SIMCA": {
    "score": 72.5,
@@ -3230,98 +2720,668 @@
    "rs3": 99,
    "pg": 111.6,
    "sun": 4.5,
-   "rank": 96,
-   "of": 218
+   "rank": 100,
+   "of": 222
   },
-  "SURAKSHA": {
-   "score": 80.0,
+  "SMT": {
+   "score": 48.5,
+   "parts": {
+    "marks": 14.6,
+    "rs": 10.0,
+    "nextq": 6.7,
+    "sector": 17.2,
+    "setup": 0.0
+   },
+   "rs3": null,
+   "pg": null,
+   "sun": 8.6,
+   "rank": 215,
+   "of": 222
+  },
+  "SPECTRUM": {
+   "score": 72.5,
+   "parts": {
+    "marks": 16.7,
+    "rs": 17.4,
+    "nextq": 20.0,
+    "sector": 12.4,
+    "setup": 6.0
+   },
+   "rs3": 86,
+   "pg": 150.0,
+   "sun": 6.2,
+   "rank": 101,
+   "of": 222
+  },
+  "SPORTKING": {
+   "score": 65.8,
+   "parts": {
+    "marks": 20.8,
+    "rs": 18.4,
+    "nextq": 20.0,
+    "sector": 0.6,
+    "setup": 6.0
+   },
+   "rs3": 91,
+   "pg": 260.0,
+   "sun": 0.3,
+   "rank": 144,
+   "of": 222
+  },
+  "SSFL": {
+   "score": 67.7,
+   "parts": {
+    "marks": 18.8,
+    "rs": 10.7,
+    "nextq": 20.0,
+    "sector": 8.2,
+    "setup": 10.0
+   },
+   "rs3": 53,
+   "pg": 65.6,
+   "sun": 4.1,
+   "rank": 127,
+   "of": 222
+  },
+  "SSWL": {
+   "score": 75.9,
+   "parts": {
+    "marks": 21.3,
+    "rs": 19.0,
+    "nextq": 20.0,
+    "sector": 9.6,
+    "setup": 6.0
+   },
+   "rs3": 94,
+   "pg": 134.7,
+   "sun": 4.8,
+   "rank": 70,
+   "of": 222
+  },
+  "SUDEEPPHRM": {
+   "score": 66.5,
+   "parts": {
+    "marks": 12.5,
+    "rs": 19.2,
+    "nextq": 20.0,
+    "sector": 11.8,
+    "setup": 3.0
+   },
+   "rs3": 95,
+   "pg": 41.9,
+   "sun": 5.9,
+   "rank": 137,
+   "of": 222
+  },
+  "SUPREMEPWR": {
+   "score": 94.0,
    "parts": {
     "marks": 22.9,
-    "rs": 9.9,
+    "rs": 18.0,
+    "nextq": 18.1,
+    "sector": 20.0,
+    "setup": 15
+   },
+   "rs3": 89,
+   "pg": 36.1,
+   "sun": 10.0,
+   "rank": 1,
+   "of": 222
+  },
+  "SURAKSHA": {
+   "score": 79.6,
+   "parts": {
+    "marks": 22.9,
+    "rs": 9.5,
     "nextq": 20.0,
     "sector": 17.2,
     "setup": 10.0
    },
-   "rs3": 49,
+   "rs3": 47,
    "pg": 73.9,
    "sun": 8.6,
-   "rank": 47,
-   "of": 218
+   "rank": 49,
+   "of": 222
+  },
+  "SWARAJ": {
+   "score": 63.1,
+   "parts": {
+    "marks": 16.7,
+    "rs": 19.8,
+    "nextq": 20.0,
+    "sector": 0.6,
+    "setup": 6.0
+   },
+   "rs3": 98,
+   "pg": 64.0,
+   "sun": 0.3,
+   "rank": 170,
+   "of": 222
+  },
+  "SWASTIKAIN": {
+   "score": 66.7,
+   "parts": {
+    "marks": 16.7,
+    "rs": 10.0,
+    "nextq": 20.0,
+    "sector": 20.0,
+    "setup": 0.0
+   },
+   "rs3": null,
+   "pg": 62.9,
+   "sun": 10.0,
+   "rank": 135,
+   "of": 222
   },
   "TAMBOLIIN": {
-   "score": 69.4,
+   "score": 68.8,
    "parts": {
     "marks": 20.8,
-    "rs": 17.2,
+    "rs": 16.6,
     "nextq": 20.0,
     "sector": 1.4,
     "setup": 10.0
    },
-   "rs3": 85,
+   "rs3": 82,
    "pg": 75.2,
    "sun": 0.7,
-   "rank": 116,
-   "of": 218
+   "rank": 119,
+   "of": 222
   },
-  "VENUSREM": {
-   "score": 68.5,
+  "TANFACIND": {
+   "score": 55.7,
    "parts": {
-    "marks": 15.0,
-    "rs": 6.3,
+    "marks": 12.5,
+    "rs": 10.0,
     "nextq": 20.0,
-    "sector": 17.2,
+    "sector": 13.2,
+    "setup": 0.0
+   },
+   "rs3": null,
+   "pg": 40.0,
+   "sun": 6.6,
+   "rank": 203,
+   "of": 222
+  },
+  "TASTYBITE": {
+   "score": 48.8,
+   "parts": {
+    "marks": 17.5,
+    "rs": 13.1,
+    "nextq": 0.0,
+    "sector": 8.2,
     "setup": 10.0
    },
-   "rs3": 31,
-   "pg": 42.3,
-   "sun": 8.6,
-   "rank": 121,
-   "of": 218
+   "rs3": 65,
+   "pg": -37.7,
+   "sun": 4.1,
+   "rank": 214,
+   "of": 222
   },
-  "513502": {
-   "score": 43.0,
+  "TATVA": {
+   "score": 78.2,
+   "parts": {
+    "marks": 22.9,
+    "rs": 12.1,
+    "nextq": 20.0,
+    "sector": 13.2,
+    "setup": 10.0
+   },
+   "rs3": 60,
+   "pg": 52.5,
+   "sun": 6.6,
+   "rank": 57,
+   "of": 222
+  },
+  "TAURIAN": {
+   "score": 67.3,
+   "parts": {
+    "marks": 12.5,
+    "rs": 19.4,
+    "nextq": 20.0,
+    "sector": 12.4,
+    "setup": 3.0
+   },
+   "rs3": 96,
+   "pg": 43.6,
+   "sun": 6.2,
+   "rank": 130,
+   "of": 222
+  },
+  "TEAMTECH": {
+   "score": 64.6,
+   "parts": {
+    "marks": 14.6,
+    "rs": 19.4,
+    "nextq": 8.2,
+    "sector": 12.4,
+    "setup": 10.0
+   },
+   "rs3": 96,
+   "pg": 16.3,
+   "sun": 6.2,
+   "rank": 159,
+   "of": 222
+  },
+  "TECHNOCRAF": {
+   "score": 75.1,
    "parts": {
     "marks": 13.5,
-    "rs": 8.1,
+    "rs": 19.2,
+    "nextq": 18.6,
+    "sector": 13.8,
+    "setup": 10.0
+   },
+   "rs3": 95,
+   "pg": 37.3,
+   "sun": 6.9,
+   "rank": 79,
+   "of": 222
+  },
+  "THOMASCOTT": {
+   "score": 63.5,
+   "parts": {
+    "marks": 13.5,
+    "rs": 19.4,
+    "nextq": 20.0,
+    "sector": 0.6,
+    "setup": 10.0
+   },
+   "rs3": 96,
+   "pg": 92.0,
+   "sun": 0.3,
+   "rank": 167,
+   "of": 222
+  },
+  "TIMETECHNO": {
+   "score": 67.6,
+   "parts": {
+    "marks": 25.0,
+    "rs": 16.8,
+    "nextq": 11.0,
+    "sector": 4.8,
+    "setup": 10.0
+   },
+   "rs3": 83,
+   "pg": 22.0,
+   "sun": 2.4,
+   "rank": 128,
+   "of": 222
+  },
+  "TIPSMUSIC": {
+   "score": 57.4,
+   "parts": {
+    "marks": 21.3,
+    "rs": 17.8,
+    "nextq": 1.5,
+    "sector": 6.8,
+    "setup": 10.0
+   },
+   "rs3": 88,
+   "pg": 3.0,
+   "sun": 3.4,
+   "rank": 193,
+   "of": 222
+  },
+  "TPLPLASTEH": {
+   "score": 55.7,
+   "parts": {
+    "marks": 22.5,
+    "rs": 18.4,
+    "nextq": 0.0,
+    "sector": 4.8,
+    "setup": 10.0
+   },
+   "rs3": 91,
+   "pg": -5.2,
+   "sun": 2.4,
+   "rank": 204,
+   "of": 222
+  },
+  "TRANSPEK": {
+   "score": 77.1,
+   "parts": {
+    "marks": 20.8,
+    "rs": 13.1,
+    "nextq": 20.0,
+    "sector": 13.2,
+    "setup": 10.0
+   },
+   "rs3": 65,
+   "pg": 58.9,
+   "sun": 6.6,
+   "rank": 64,
+   "of": 222
+  },
+  "UHTL": {
+   "score": 59.9,
+   "parts": {
+    "marks": 13.8,
+    "rs": 16.2,
+    "nextq": 11.5,
+    "sector": 12.4,
+    "setup": 6.0
+   },
+   "rs3": 80,
+   "pg": 23.0,
+   "sun": 6.2,
+   "rank": 186,
+   "of": 222
+  },
+  "UNITEDPOLY": {
+   "score": 60.1,
+   "parts": {
+    "marks": 17.7,
+    "rs": 18.8,
+    "nextq": 20.0,
+    "sector": 0.6,
+    "setup": 3.0
+   },
+   "rs3": 93,
+   "pg": 110.0,
+   "sun": 0.3,
+   "rank": 185,
+   "of": 222
+  },
+  "UNIVASTU": {
+   "score": 66.3,
+   "parts": {
+    "marks": 18.8,
+    "rs": 6.5,
+    "nextq": 20.0,
+    "sector": 11.0,
+    "setup": 10.0
+   },
+   "rs3": 32,
+   "pg": 300.0,
+   "sun": 5.5,
+   "rank": 139,
+   "of": 222
+  },
+  "USHAFIN": {
+   "score": 70.9,
+   "parts": {
+    "marks": 20.8,
+    "rs": 19.6,
+    "nextq": 17.1,
+    "sector": 10.4,
+    "setup": 3.0
+   },
+   "rs3": 97,
+   "pg": 34.3,
+   "sun": 5.2,
+   "rank": 112,
+   "of": 222
+  },
+  "UTSSAV": {
+   "score": 59.5,
+   "parts": {
+    "marks": 12.5,
+    "rs": 17.6,
+    "nextq": 20.0,
+    "sector": 3.4,
+    "setup": 6.0
+   },
+   "rs3": 87,
+   "pg": 42.0,
+   "sun": 1.7,
+   "rank": 188,
+   "of": 222
+  },
+  "UYFINCORP": {
+   "score": 74.8,
+   "parts": {
+    "marks": 18.8,
+    "rs": 19.6,
+    "nextq": 20.0,
+    "sector": 10.4,
+    "setup": 6.0
+   },
+   "rs3": 97,
+   "pg": 246.5,
+   "sun": 5.2,
+   "rank": 82,
+   "of": 222
+  },
+  "VADILALIND": {
+   "score": 63.0,
+   "parts": {
+    "marks": 17.5,
+    "rs": 13.5,
+    "nextq": 8.8,
+    "sector": 8.2,
+    "setup": 15
+   },
+   "rs3": 67,
+   "pg": 17.5,
+   "sun": 4.1,
+   "rank": 172,
+   "of": 222
+  },
+  "VRLLOG": {
+   "score": 69.0,
+   "parts": {
+    "marks": 19.8,
+    "rs": 15.8,
+    "nextq": 19.2,
+    "sector": 4.2,
+    "setup": 10.0
+   },
+   "rs3": 78,
+   "pg": 38.5,
+   "sun": 2.1,
+   "rank": 118,
+   "of": 222
+  },
+  "VSSL": {
+   "score": 65.2,
+   "parts": {
+    "marks": 21.3,
+    "rs": 14.5,
+    "nextq": 18.0,
+    "sector": 1.4,
+    "setup": 10.0
+   },
+   "rs3": 72,
+   "pg": 36.0,
+   "sun": 0.7,
+   "rank": 151,
+   "of": 222
+  },
+  "WHEELS": {
+   "score": 74.8,
+   "parts": {
+    "marks": 21.9,
+    "rs": 13.3,
+    "nextq": 20.0,
+    "sector": 9.6,
+    "setup": 10.0
+   },
+   "rs3": 66,
+   "pg": 53.0,
+   "sun": 4.8,
+   "rank": 83,
+   "of": 222
+  },
+  "WSTCSTPAPR": {
+   "score": 62.6,
+   "parts": {
+    "marks": 21.9,
+    "rs": 5.9,
+    "nextq": 20.0,
+    "sector": 4.8,
+    "setup": 10.0
+   },
+   "rs3": 29,
+   "pg": 147.3,
+   "sun": 2.4,
+   "rank": 173,
+   "of": 222
+  },
+  "XPROINDIA": {
+   "score": 66.2,
+   "parts": {
+    "marks": 18.8,
+    "rs": 16.8,
+    "nextq": 1.2,
+    "sector": 19.4,
+    "setup": 10.0
+   },
+   "rs3": 83,
+   "pg": 2.5,
+   "sun": 9.7,
+   "rank": 140,
+   "of": 222
+  },
+  "YASHO": {
+   "score": 71.2,
+   "parts": {
+    "marks": 21.9,
+    "rs": 6.1,
+    "nextq": 20.0,
+    "sector": 13.2,
+    "setup": 10.0
+   },
+   "rs3": 30,
+   "pg": 625.0,
+   "sun": 6.6,
+   "rank": 110,
+   "of": 222
+  },
+  "YATHARTH": {
+   "score": 76.3,
+   "parts": {
+    "marks": 22.9,
+    "rs": 13.1,
+    "nextq": 8.1,
+    "sector": 17.2,
+    "setup": 15
+   },
+   "rs3": 65,
+   "pg": 16.1,
+   "sun": 8.6,
+   "rank": 67,
+   "of": 222
+  },
+  "KANPRPLA": {
+   "score": 65.3,
+   "parts": {
+    "marks": 20.8,
+    "rs": 9.7,
+    "nextq": 20.0,
+    "sector": 4.8,
+    "setup": 10.0
+   },
+   "rs3": 48,
+   "pg": 50.0,
+   "sun": 2.4,
+   "rank": 150,
+   "of": 222
+  },
+  "KPL": {
+   "score": 80.6,
+   "parts": {
+    "marks": 20.8,
+    "rs": 18.0,
+    "nextq": 20.0,
+    "sector": 11.8,
+    "setup": 10.0
+   },
+   "rs3": 89,
+   "pg": 100.0,
+   "sun": 5.9,
+   "rank": 42,
+   "of": 222
+  },
+  "PRECOT": {
+   "score": 66.4,
+   "parts": {
+    "marks": 22.5,
+    "rs": 13.3,
+    "nextq": 20.0,
+    "sector": 0.6,
+    "setup": 10.0
+   },
+   "rs3": 66,
+   "pg": 350.0,
+   "sun": 0.3,
+   "rank": 138,
+   "of": 222
+  },
+  "SONA": {
+   "score": 41.3,
+   "parts": {
+    "marks": 11.5,
+    "rs": 10.0,
+    "nextq": 9.2,
+    "sector": 0.6,
+    "setup": 10.0
+   },
+   "rs3": null,
+   "pg": 18.4,
+   "sun": 0.3,
+   "rank": 220,
+   "of": 222
+  },
+  "TIMEX": {
+   "score": 78.8,
+   "parts": {
+    "marks": 18.8,
+    "rs": 15.6,
+    "nextq": 20.0,
+    "sector": 14.4,
+    "setup": 10.0
+   },
+   "rs3": 77,
+   "pg": 233.3,
+   "sun": 7.2,
+   "rank": 52,
+   "of": 222
+  },
+  "513502": {
+   "score": 42.6,
+   "parts": {
+    "marks": 13.5,
+    "rs": 7.7,
     "nextq": 20.0,
     "sector": 1.4,
     "setup": 0.0
    },
-   "rs3": 40,
+   "rs3": 38,
    "pg": 82.5,
    "sun": 0.7,
-   "rank": 84,
-   "of": 109
+   "rank": 83,
+   "of": 106
   },
   "513507": {
-   "score": 51.4,
+   "score": 52.0,
    "parts": {
     "marks": 17.7,
-    "rs": 8.9,
+    "rs": 9.5,
     "nextq": 20.0,
     "sector": 4.8,
     "setup": 0.0
    },
-   "rs3": 44,
+   "rs3": 47,
    "pg": 114.4,
    "sun": 2.4,
-   "rank": 49,
-   "of": 109
+   "rank": 42,
+   "of": 106
   },
   "522294": {
-   "score": 45.7,
+   "score": 46.1,
    "parts": {
     "marks": 20.8,
-    "rs": 11.9,
+    "rs": 12.3,
     "nextq": 0.6,
     "sector": 12.4,
     "setup": 0.0
    },
-   "rs3": 59,
+   "rs3": 61,
    "pg": 1.2,
    "sun": 6.2,
-   "rank": 72,
-   "of": 109
+   "rank": 68,
+   "of": 106
   },
   "531569": {
    "score": 56.7,
@@ -3335,98 +3395,98 @@
    "rs3": 30,
    "pg": 72.7,
    "sun": 5.9,
-   "rank": 34,
-   "of": 109
+   "rank": 32,
+   "of": 106
   },
   "536565": {
-   "score": 48.8,
+   "score": 48.0,
    "parts": {
     "marks": 14.6,
-    "rs": 2.4,
+    "rs": 1.6,
     "nextq": 20.0,
     "sector": 11.8,
     "setup": 0.0
    },
-   "rs3": 12,
+   "rs3": 8,
    "pg": 302.0,
    "sun": 5.9,
-   "rank": 63,
-   "of": 109
+   "rank": 60,
+   "of": 106
   },
   "539522": {
-   "score": 27.1,
+   "score": 28.4,
    "parts": {
     "marks": 16.7,
-    "rs": 4.2,
+    "rs": 5.5,
     "nextq": 0.0,
     "sector": 6.2,
     "setup": 0.0
    },
-   "rs3": 21,
+   "rs3": 27,
    "pg": -68.5,
    "sun": 3.1,
-   "rank": 108,
-   "of": 109
+   "rank": 104,
+   "of": 106
   },
   "542669": {
-   "score": 34.7,
+   "score": 35.1,
    "parts": {
     "marks": 12.5,
-    "rs": 7.7,
+    "rs": 8.1,
     "nextq": 13.1,
     "sector": 1.4,
     "setup": 0.0
    },
-   "rs3": 38,
+   "rs3": 40,
    "pg": 26.1,
    "sun": 0.7,
-   "rank": 97,
-   "of": 109
+   "rank": 95,
+   "of": 106
   },
   "543619": {
-   "score": 73.1,
+   "score": 74.1,
    "parts": {
     "marks": 21.9,
-    "rs": 15.4,
+    "rs": 16.4,
     "nextq": 20.0,
     "sector": 15.8,
     "setup": 0.0
    },
-   "rs3": 76,
+   "rs3": 81,
    "pg": 56.0,
    "sun": 7.9,
    "rank": 6,
-   "of": 109
+   "of": 106
   },
   "543991": {
-   "score": 48.8,
+   "score": 46.0,
    "parts": {
     "marks": 14.6,
-    "rs": 9.5,
+    "rs": 6.7,
     "nextq": 10.9,
     "sector": 13.8,
     "setup": 0.0
    },
-   "rs3": 47,
+   "rs3": 33,
    "pg": 21.8,
    "sun": 6.9,
-   "rank": 64,
-   "of": 109
+   "rank": 69,
+   "of": 106
   },
   "544330": {
-   "score": 53.2,
+   "score": 53.0,
    "parts": {
     "marks": 18.8,
-    "rs": 0.6,
+    "rs": 0.4,
     "nextq": 20.0,
     "sector": 13.8,
     "setup": 0.0
    },
-   "rs3": 3,
+   "rs3": 2,
    "pg": 42.8,
    "sun": 6.9,
-   "rank": 38,
-   "of": 109
+   "rank": 40,
+   "of": 106
   },
   "544406": {
    "score": 62.2,
@@ -3440,188 +3500,203 @@
    "rs3": 47,
    "pg": 19.4,
    "sun": 9.0,
-   "rank": 19,
-   "of": 109
+   "rank": 18,
+   "of": 106
   },
   "544434": {
-   "score": 52.2,
+   "score": 51.6,
    "parts": {
     "marks": 14.6,
-    "rs": 1.8,
+    "rs": 1.2,
     "nextq": 20.0,
     "sector": 15.8,
     "setup": 0.0
    },
-   "rs3": 9,
+   "rs3": 6,
    "pg": 167.0,
    "sun": 7.9,
-   "rank": 46,
-   "of": 109
+   "rank": 45,
+   "of": 106
   },
   "544435": {
-   "score": 35.9,
+   "score": 36.3,
    "parts": {
     "marks": 11.5,
-    "rs": 1.4,
+    "rs": 1.8,
     "nextq": 14.0,
     "sector": 9.0,
     "setup": 0.0
    },
-   "rs3": 7,
+   "rs3": 9,
    "pg": 28.1,
    "sun": 4.5,
-   "rank": 95,
-   "of": 109
+   "rank": 93,
+   "of": 106
+  },
+  "544442": {
+   "score": 62.3,
+   "parts": {
+    "marks": 19.8,
+    "rs": 10.7,
+    "nextq": 20.0,
+    "sector": 11.8,
+    "setup": 0.0
+   },
+   "rs3": 53,
+   "pg": 82.5,
+   "sun": 5.9,
+   "rank": 17,
+   "of": 106
   },
   "544463": {
-   "score": 42.1,
+   "score": 41.9,
    "parts": {
     "marks": 14.6,
-    "rs": 3.4,
+    "rs": 3.2,
     "nextq": 8.3,
     "sector": 15.8,
     "setup": 0.0
    },
-   "rs3": 17,
+   "rs3": 16,
    "pg": 16.7,
    "sun": 7.9,
    "rank": 88,
-   "of": 109
+   "of": 106
   },
   "544531": {
-   "score": 28.2,
+   "score": 28.0,
    "parts": {
     "marks": 11.5,
-    "rs": 2.4,
+    "rs": 2.2,
     "nextq": 13.7,
     "sector": 0.6,
     "setup": 0.0
    },
-   "rs3": 12,
+   "rs3": 11,
    "pg": 27.5,
    "sun": 0.3,
-   "rank": 107,
-   "of": 109
+   "rank": 105,
+   "of": 106
   },
   "544551": {
-   "score": 49.8,
+   "score": 50.2,
    "parts": {
     "marks": 16.7,
-    "rs": 11.1,
+    "rs": 11.5,
     "nextq": 20.0,
     "sector": 2.0,
     "setup": 0.0
    },
-   "rs3": 55,
+   "rs3": 57,
    "pg": 176.7,
    "sun": 1.0,
-   "rank": 55,
-   "of": 109
+   "rank": 49,
+   "of": 106
   },
   "544695": {
-   "score": 49.2,
+   "score": 49.4,
    "parts": {
     "marks": 15.6,
-    "rs": 1.2,
+    "rs": 1.4,
     "nextq": 20.0,
     "sector": 12.4,
     "setup": 0.0
    },
-   "rs3": 6,
+   "rs3": 7,
    "pg": 56.3,
    "sun": 6.2,
-   "rank": 58,
-   "of": 109
+   "rank": 56,
+   "of": 106
   },
   "544746": {
-   "score": 66.1,
+   "score": 69.5,
    "parts": {
     "marks": 15.4,
-    "rs": 10.7,
+    "rs": 14.1,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 0.0
    },
-   "rs3": 53,
+   "rs3": 70,
    "pg": 81.8,
    "sun": 10.0,
-   "rank": 10,
-   "of": 109
+   "rank": 7,
+   "of": 106
   },
   "544755": {
-   "score": 37.8,
+   "score": 38.2,
    "parts": {
     "marks": 12.5,
-    "rs": 2.4,
+    "rs": 2.8,
     "nextq": 8.5,
     "sector": 14.4,
     "setup": 0.0
    },
-   "rs3": 12,
+   "rs3": 14,
    "pg": 17.0,
    "sun": 7.2,
-   "rank": 94,
-   "of": 109
+   "rank": 91,
+   "of": 106
   },
   "544773": {
-   "score": 66.0,
+   "score": 63.4,
    "parts": {
     "marks": 12.5,
-    "rs": 14.1,
+    "rs": 11.5,
     "nextq": 20.0,
     "sector": 19.4,
     "setup": 0.0
    },
-   "rs3": 70,
+   "rs3": 57,
    "pg": 83.9,
    "sun": 9.7,
-   "rank": 11,
-   "of": 109
+   "rank": 13,
+   "of": 106
   },
   "544774": {
-   "score": 35.7,
+   "score": 35.5,
    "parts": {
     "marks": 12.5,
-    "rs": 1.8,
+    "rs": 1.6,
     "nextq": 18.0,
     "sector": 3.4,
     "setup": 0.0
    },
-   "rs3": 9,
+   "rs3": 8,
    "pg": 35.9,
    "sun": 1.7,
-   "rank": 96,
-   "of": 109
+   "rank": 94,
+   "of": 106
   },
   "544810": {
-   "score": 57.3,
+   "score": 56.7,
    "parts": {
     "marks": 12.5,
-    "rs": 16.8,
+    "rs": 16.2,
     "nextq": 12.2,
     "sector": 15.8,
     "setup": 0.0
    },
-   "rs3": 83,
+   "rs3": 80,
    "pg": 24.3,
    "sun": 7.9,
-   "rank": 30,
-   "of": 109
+   "rank": 33,
+   "of": 106
   },
   "544812": {
-   "score": 43.0,
+   "score": 42.8,
    "parts": {
     "marks": 12.5,
-    "rs": 19.0,
+    "rs": 18.8,
     "nextq": 6.7,
     "sector": 4.8,
     "setup": 0.0
    },
-   "rs3": 94,
+   "rs3": 93,
    "pg": null,
    "sun": 2.4,
-   "rank": 85,
-   "of": 109
+   "rank": 82,
+   "of": 106
   },
   "544980": {
    "score": 43.7,
@@ -3635,53 +3710,53 @@
    "rs3": null,
    "pg": null,
    "sun": 6.2,
-   "rank": 80,
-   "of": 109
+   "rank": 79,
+   "of": 106
   },
   "ACETEC": {
-   "score": 49.7,
+   "score": 50.1,
    "parts": {
     "marks": 19.8,
-    "rs": 7.9,
+    "rs": 8.3,
     "nextq": 7.6,
     "sector": 14.4,
     "setup": 0.0
    },
-   "rs3": 39,
+   "rs3": 41,
    "pg": 15.3,
    "sun": 7.2,
-   "rank": 56,
-   "of": 109
+   "rank": 50,
+   "of": 106
   },
   "ADISOFT": {
-   "score": 58.5,
+   "score": 57.5,
    "parts": {
     "marks": 12.5,
-    "rs": 16.2,
+    "rs": 15.2,
     "nextq": 17.4,
     "sector": 12.4,
     "setup": 0.0
    },
-   "rs3": 80,
+   "rs3": 75,
    "pg": 34.9,
    "sun": 6.2,
-   "rank": 28,
-   "of": 109
+   "rank": 30,
+   "of": 106
   },
   "ADVAIT": {
-   "score": 64.6,
+   "score": 64.8,
    "parts": {
     "marks": 16.7,
-    "rs": 7.9,
+    "rs": 8.1,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 0.0
    },
-   "rs3": 39,
+   "rs3": 40,
    "pg": 65.5,
    "sun": 10.0,
-   "rank": 13,
-   "of": 109
+   "rank": 8,
+   "of": 106
   },
   "ADVENTHTL": {
    "score": 34.4,
@@ -3695,23 +3770,23 @@
    "rs3": 42,
    "pg": -25.8,
    "sun": 7.2,
-   "rank": 98,
-   "of": 109
+   "rank": 96,
+   "of": 106
   },
   "AGARIND": {
-   "score": 51.6,
+   "score": 51.4,
    "parts": {
     "marks": 17.7,
-    "rs": 11.1,
+    "rs": 10.9,
     "nextq": 20.0,
     "sector": 2.8,
     "setup": 0.0
    },
-   "rs3": 55,
+   "rs3": 54,
    "pg": 232.3,
    "sun": 1.4,
-   "rank": 48,
-   "of": 109
+   "rank": 46,
+   "of": 106
   },
   "ALLCARGO": {
    "score": 49.0,
@@ -3725,98 +3800,98 @@
    "rs3": 13,
    "pg": 21.5,
    "sun": 7.9,
-   "rank": 60,
-   "of": 109
+   "rank": 58,
+   "of": 106
   },
   "ANAWIL": {
-   "score": 49.0,
+   "score": 47.8,
    "parts": {
     "marks": 15.6,
-    "rs": 6.7,
+    "rs": 5.5,
     "nextq": 6.7,
     "sector": 20.0,
     "setup": 0.0
    },
-   "rs3": 33,
+   "rs3": 27,
    "pg": null,
    "sun": 10.0,
-   "rank": 61,
-   "of": 109
+   "rank": 64,
+   "of": 106
   },
   "ANLON": {
-   "score": 47.3,
+   "score": 46.5,
    "parts": {
     "marks": 17.7,
-    "rs": 2.8,
+    "rs": 2.0,
     "nextq": 20.0,
     "sector": 6.8,
     "setup": 0.0
    },
-   "rs3": 14,
+   "rs3": 10,
    "pg": 74.0,
    "sun": 3.4,
-   "rank": 69,
-   "of": 109
+   "rank": 67,
+   "of": 106
   },
   "ANTELOPUS": {
-   "score": 44.4,
+   "score": 44.6,
    "parts": {
     "marks": 20.8,
-    "rs": 0.8,
+    "rs": 1.0,
     "nextq": 20.0,
     "sector": 2.8,
     "setup": 0.0
    },
-   "rs3": 4,
+   "rs3": 5,
    "pg": 104.0,
    "sun": 1.4,
-   "rank": 79,
-   "of": 109
+   "rank": 75,
+   "of": 106
   },
   "APOLLOPIPE": {
-   "score": 44.6,
+   "score": 44.0,
    "parts": {
     "marks": 16.7,
-    "rs": 4.4,
+    "rs": 3.8,
     "nextq": 12.5,
     "sector": 11.0,
     "setup": 0.0
    },
-   "rs3": 22,
+   "rs3": 19,
    "pg": 25.0,
    "sun": 5.5,
    "rank": 78,
-   "of": 109
+   "of": 106
   },
   "ARMANFIN": {
-   "score": 53.0,
+   "score": 53.2,
    "parts": {
     "marks": 19.8,
-    "rs": 2.8,
+    "rs": 3.0,
     "nextq": 20.0,
     "sector": 10.4,
     "setup": 0.0
    },
-   "rs3": 14,
+   "rs3": 15,
    "pg": 90.0,
    "sun": 5.2,
-   "rank": 42,
-   "of": 109
+   "rank": 38,
+   "of": 106
   },
   "ASHWINI": {
-   "score": 41.3,
+   "score": 42.0,
    "parts": {
     "marks": 14.4,
-    "rs": 4.4,
+    "rs": 5.1,
     "nextq": 6.7,
     "sector": 15.8,
     "setup": 0.0
    },
-   "rs3": 22,
+   "rs3": 25,
    "pg": null,
    "sun": 7.9,
-   "rank": 90,
-   "of": 109
+   "rank": 87,
+   "of": 106
   },
   "ASIANENE": {
    "score": 43.2,
@@ -3830,158 +3905,173 @@
    "rs3": 3,
    "pg": 370.6,
    "sun": 1.4,
-   "rank": 83,
-   "of": 109
+   "rank": 80,
+   "of": 106
   },
   "BETA": {
-   "score": 53.6,
+   "score": 54.5,
    "parts": {
     "marks": 17.7,
-    "rs": 4.2,
+    "rs": 5.1,
     "nextq": 19.9,
     "sector": 11.8,
     "setup": 0.0
    },
-   "rs3": 21,
+   "rs3": 25,
    "pg": 39.8,
    "sun": 5.9,
    "rank": 36,
-   "of": 109
+   "of": 106
   },
   "BRANDMAN": {
-   "score": 43.6,
+   "score": 44.5,
    "parts": {
     "marks": 16.7,
-    "rs": 4.6,
+    "rs": 5.5,
     "nextq": 7.9,
     "sector": 14.4,
     "setup": 0.0
    },
-   "rs3": 23,
+   "rs3": 27,
    "pg": 15.8,
    "sun": 7.2,
-   "rank": 81,
-   "of": 109
+   "rank": 76,
+   "of": 106
   },
   "CONNPLEX": {
-   "score": 50.1,
+   "score": 49.5,
    "parts": {
     "marks": 14.6,
-    "rs": 8.7,
+    "rs": 8.1,
     "nextq": 20.0,
     "sector": 6.8,
     "setup": 0.0
    },
-   "rs3": 43,
+   "rs3": 40,
    "pg": 60.2,
    "sun": 3.4,
-   "rank": 53,
-   "of": 109
+   "rank": 54,
+   "of": 106
   },
   "DHABRIYA": {
-   "score": 59.7,
+   "score": 58.1,
    "parts": {
     "marks": 17.7,
-    "rs": 14.5,
+    "rs": 12.9,
     "nextq": 16.5,
     "sector": 11.0,
     "setup": 0.0
    },
-   "rs3": 72,
+   "rs3": 64,
    "pg": 33.0,
    "sun": 5.5,
-   "rank": 23,
-   "of": 109
+   "rank": 26,
+   "of": 106
   },
   "DHARARAIL": {
-   "score": 49.9,
+   "score": 49.5,
    "parts": {
     "marks": 16.7,
-    "rs": 10.1,
+    "rs": 9.7,
     "nextq": 7.3,
     "sector": 15.8,
     "setup": 0.0
    },
-   "rs3": 50,
+   "rs3": 48,
    "pg": 14.5,
    "sun": 7.9,
-   "rank": 54,
-   "of": 109
+   "rank": 55,
+   "of": 106
   },
   "DMCC": {
-   "score": 53.1,
+   "score": 51.2,
    "parts": {
     "marks": 14.6,
-    "rs": 5.3,
+    "rs": 3.4,
     "nextq": 20.0,
     "sector": 13.2,
     "setup": 0.0
    },
-   "rs3": 26,
+   "rs3": 17,
    "pg": 137.0,
    "sun": 6.6,
-   "rank": 41,
-   "of": 109
+   "rank": 47,
+   "of": 106
   },
   "EBGNG": {
-   "score": 49.2,
+   "score": 49.0,
    "parts": {
     "marks": 14.6,
-    "rs": 0.8,
+    "rs": 0.6,
     "nextq": 20.0,
     "sector": 13.8,
     "setup": 0.0
    },
-   "rs3": 4,
+   "rs3": 3,
    "pg": 52.7,
    "sun": 6.9,
    "rank": 59,
-   "of": 109
+   "of": 106
   },
   "EPACKPEB": {
-   "score": 48.2,
+   "score": 47.6,
    "parts": {
     "marks": 14.6,
-    "rs": 9.5,
+    "rs": 8.9,
     "nextq": 13.1,
     "sector": 11.0,
     "setup": 0.0
    },
-   "rs3": 47,
+   "rs3": 44,
    "pg": 26.2,
    "sun": 5.5,
    "rank": 65,
-   "of": 109
+   "of": 106
   },
   "ESDS": {
-   "score": 49.0,
+   "score": 49.2,
    "parts": {
     "marks": 16.7,
-    "rs": 0.6,
+    "rs": 0.8,
     "nextq": 13.7,
     "sector": 18.0,
     "setup": 0.0
    },
-   "rs3": 3,
+   "rs3": 4,
    "pg": 27.3,
    "sun": 9.0,
-   "rank": 62,
-   "of": 109
+   "rank": 57,
+   "of": 106
+  },
+  "FEDDERSHOL": {
+   "score": 38.0,
+   "parts": {
+    "marks": 13.5,
+    "rs": 14.1,
+    "nextq": 0.0,
+    "sector": 10.4,
+    "setup": 0.0
+   },
+   "rs3": 70,
+   "pg": -32.7,
+   "sun": 5.2,
+   "rank": 92,
+   "of": 106
   },
   "FONEBOX": {
-   "score": 50.8,
+   "score": 50.0,
    "parts": {
     "marks": 19.8,
-    "rs": 3.4,
+    "rs": 2.6,
     "nextq": 20.0,
     "sector": 7.6,
     "setup": 0.0
    },
-   "rs3": 17,
+   "rs3": 13,
    "pg": 84.6,
    "sun": 3.8,
    "rank": 51,
-   "of": 109
+   "of": 106
   },
   "FRONTSP": {
    "score": 77.2,
@@ -3996,7 +4086,7 @@
    "pg": 39.3,
    "sun": 7.9,
    "rank": 3,
-   "of": 109
+   "of": 106
   },
   "GKSL": {
    "score": 58.6,
@@ -4010,83 +4100,98 @@
    "rs3": 8,
    "pg": 256.8,
    "sun": 8.6,
-   "rank": 27,
-   "of": 109
+   "rank": 23,
+   "of": 106
   },
   "GLASSWALL": {
-   "score": 60.6,
+   "score": 58.0,
    "parts": {
     "marks": 17.7,
-    "rs": 11.9,
+    "rs": 9.3,
     "nextq": 20.0,
     "sector": 11.0,
     "setup": 0.0
    },
-   "rs3": 59,
+   "rs3": 46,
    "pg": 45.0,
    "sun": 5.5,
-   "rank": 22,
-   "of": 109
+   "rank": 27,
+   "of": 106
+  },
+  "GNA": {
+   "score": 49.7,
+   "parts": {
+    "marks": 21.9,
+    "rs": 6.7,
+    "nextq": 11.5,
+    "sector": 9.6,
+    "setup": 0.0
+   },
+   "rs3": 33,
+   "pg": 23.0,
+   "sun": 4.8,
+   "rank": 52,
+   "of": 106
   },
   "GOLDIAM": {
-   "score": 49.3,
+   "score": 49.7,
    "parts": {
     "marks": 14.6,
-    "rs": 8.7,
+    "rs": 9.1,
     "nextq": 11.6,
     "sector": 14.4,
     "setup": 0.0
    },
-   "rs3": 43,
+   "rs3": 45,
    "pg": 23.2,
    "sun": 7.2,
-   "rank": 57,
-   "of": 109
+   "rank": 53,
+   "of": 106
   },
   "HEXAGON": {
-   "score": 33.5,
+   "score": 32.1,
    "parts": {
     "marks": 12.5,
-    "rs": 8.7,
+    "rs": 7.3,
     "nextq": 0.5,
     "sector": 11.8,
     "setup": 0.0
    },
-   "rs3": 43,
+   "rs3": 36,
    "pg": 1.0,
    "sun": 5.9,
-   "rank": 99,
-   "of": 109
+   "rank": 100,
+   "of": 106
   },
   "HUHTAMAKI": {
-   "score": 42.3,
+   "score": 42.5,
    "parts": {
     "marks": 13.5,
-    "rs": 8.7,
+    "rs": 8.9,
     "nextq": 15.3,
     "sector": 4.8,
     "setup": 0.0
    },
-   "rs3": 43,
+   "rs3": 44,
    "pg": 30.7,
    "sun": 2.4,
-   "rank": 87,
-   "of": 109
+   "rank": 84,
+   "of": 106
   },
   "IMFA": {
-   "score": 41.5,
+   "score": 42.3,
    "parts": {
     "marks": 17.7,
-    "rs": 2.4,
+    "rs": 3.2,
     "nextq": 20.0,
     "sector": 1.4,
     "setup": 0.0
    },
-   "rs3": 12,
+   "rs3": 16,
    "pg": 48.9,
    "sun": 0.7,
-   "rank": 89,
-   "of": 109
+   "rank": 85,
+   "of": 106
   },
   "INFOBEAN": {
    "score": 61.9,
@@ -4100,23 +4205,23 @@
    "rs3": 63,
    "pg": 38.9,
    "sun": 4.5,
-   "rank": 20,
-   "of": 109
+   "rank": 19,
+   "of": 106
   },
   "JAYBARMARU": {
-   "score": 58.7,
+   "score": 58.3,
    "parts": {
     "marks": 14.6,
-    "rs": 14.5,
+    "rs": 14.1,
     "nextq": 20.0,
     "sector": 9.6,
     "setup": 0.0
    },
-   "rs3": 72,
+   "rs3": 70,
    "pg": 128.9,
    "sun": 4.8,
-   "rank": 26,
-   "of": 109
+   "rank": 25,
+   "of": 106
   },
   "JSIPL": {
    "score": 29.6,
@@ -4130,38 +4235,23 @@
    "rs3": null,
    "pg": null,
    "sun": 0.7,
-   "rank": 106,
-   "of": 109
+   "rank": 103,
+   "of": 106
   },
   "KANOHAR": {
-   "score": 78.0,
+   "score": 78.6,
    "parts": {
     "marks": 20.8,
-    "rs": 17.2,
+    "rs": 17.8,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 0.0
    },
-   "rs3": 85,
+   "rs3": 88,
    "pg": 54.0,
    "sun": 10.0,
    "rank": 2,
-   "of": 109
-  },
-  "KANPRPLA": {
-   "score": 52.3,
-   "parts": {
-    "marks": 20.8,
-    "rs": 6.7,
-    "nextq": 20.0,
-    "sector": 4.8,
-    "setup": 0.0
-   },
-   "rs3": 33,
-   "pg": 50.0,
-   "sun": 2.4,
-   "rank": 44,
-   "of": 109
+   "of": 106
   },
   "KHAZANCHI": {
    "score": 40.4,
@@ -4175,233 +4265,233 @@
    "rs3": null,
    "pg": 29.0,
    "sun": 1.7,
-   "rank": 92,
-   "of": 109
+   "rank": 89,
+   "of": 106
   },
   "KMCSHIL": {
-   "score": 75.9,
+   "score": 76.7,
    "parts": {
     "marks": 21.3,
-    "rs": 17.4,
+    "rs": 18.2,
     "nextq": 20.0,
     "sector": 17.2,
     "setup": 0.0
    },
-   "rs3": 86,
+   "rs3": 90,
    "pg": 69.3,
    "sun": 8.6,
-   "rank": 5,
-   "of": 109
-  },
-  "KPL": {
-   "score": 70.6,
-   "parts": {
-    "marks": 20.8,
-    "rs": 18.0,
-    "nextq": 20.0,
-    "sector": 11.8,
-    "setup": 0.0
-   },
-   "rs3": 89,
-   "pg": 100.0,
-   "sun": 5.9,
-   "rank": 8,
-   "of": 109
+   "rank": 4,
+   "of": 106
   },
   "KRN": {
-   "score": 47.5,
+   "score": 47.9,
    "parts": {
     "marks": 12.5,
-    "rs": 2.6,
+    "rs": 3.0,
     "nextq": 20.0,
     "sector": 12.4,
     "setup": 0.0
    },
-   "rs3": 13,
+   "rs3": 15,
    "pg": 85.7,
    "sun": 6.2,
-   "rank": 68,
-   "of": 109
+   "rank": 61,
+   "of": 106
   },
   "KRYSTAL": {
-   "score": 31.5,
+   "score": 33.9,
    "parts": {
     "marks": 18.8,
-    "rs": 5.9,
+    "rs": 8.3,
     "nextq": 0.0,
     "sector": 6.8,
     "setup": 0.0
    },
-   "rs3": 29,
+   "rs3": 41,
    "pg": -6.2,
    "sun": 3.4,
-   "rank": 103,
-   "of": 109
+   "rank": 97,
+   "of": 106
   },
   "LAXMIINDIA": {
-   "score": 45.6,
+   "score": 45.2,
    "parts": {
     "marks": 14.6,
-    "rs": 1.8,
+    "rs": 1.4,
     "nextq": 18.8,
     "sector": 10.4,
     "setup": 0.0
    },
-   "rs3": 9,
+   "rs3": 7,
    "pg": 37.5,
    "sun": 5.2,
-   "rank": 73,
-   "of": 109
+   "rank": 72,
+   "of": 106
   },
   "LRRPL": {
-   "score": 45.1,
+   "score": 45.5,
    "parts": {
     "marks": 18.8,
-    "rs": 12.5,
+    "rs": 12.9,
     "nextq": 0.0,
     "sector": 13.8,
     "setup": 0.0
    },
-   "rs3": 62,
+   "rs3": 64,
    "pg": -6.7,
    "sun": 6.9,
-   "rank": 75,
-   "of": 109
+   "rank": 71,
+   "of": 106
   },
   "MANAV": {
-   "score": 44.7,
+   "score": 45.1,
    "parts": {
     "marks": 14.6,
-    "rs": 2.6,
+    "rs": 3.0,
     "nextq": 16.5,
     "sector": 11.0,
     "setup": 0.0
    },
-   "rs3": 13,
+   "rs3": 15,
    "pg": 33.1,
    "sun": 5.5,
-   "rank": 77,
-   "of": 109
+   "rank": 73,
+   "of": 106
+  },
+  "MANINDS": {
+   "score": 31.0,
+   "parts": {
+    "marks": 19.8,
+    "rs": 2.6,
+    "nextq": 7.2,
+    "sector": 1.4,
+    "setup": 0.0
+   },
+   "rs3": 13,
+   "pg": 14.5,
+   "sun": 0.7,
+   "rank": 101,
+   "of": 106
   },
   "MARUSHIKA": {
-   "score": 64.2,
+   "score": 64.4,
    "parts": {
     "marks": 17.7,
-    "rs": 8.5,
+    "rs": 8.7,
     "nextq": 20.0,
     "sector": 18.0,
     "setup": 0.0
    },
-   "rs3": 42,
+   "rs3": 43,
    "pg": 65.6,
    "sun": 9.0,
-   "rank": 14,
-   "of": 109
+   "rank": 10,
+   "of": 106
   },
   "MAYURUNIQ": {
-   "score": 57.1,
+   "score": 57.9,
    "parts": {
     "marks": 19.8,
-    "rs": 7.7,
+    "rs": 8.5,
     "nextq": 20.0,
     "sector": 9.6,
     "setup": 0.0
    },
-   "rs3": 38,
+   "rs3": 42,
    "pg": 58.3,
    "sun": 4.8,
-   "rank": 32,
-   "of": 109
+   "rank": 28,
+   "of": 106
   },
   "MONARCH": {
-   "score": 63.1,
+   "score": 62.9,
    "parts": {
     "marks": 20.8,
-    "rs": 5.7,
+    "rs": 5.5,
     "nextq": 20.0,
     "sector": 16.6,
     "setup": 0.0
    },
-   "rs3": 28,
+   "rs3": 27,
    "pg": 68.0,
    "sun": 8.3,
-   "rank": 16,
-   "of": 109
+   "rank": 14,
+   "of": 106
   },
   "MPIMANIPAL": {
-   "score": 53.2,
+   "score": 54.6,
    "parts": {
     "marks": 17.7,
-    "rs": 5.9,
+    "rs": 7.3,
     "nextq": 13.0,
     "sector": 16.6,
     "setup": 0.0
    },
-   "rs3": 29,
+   "rs3": 36,
    "pg": 26.0,
    "sun": 8.3,
-   "rank": 39,
-   "of": 109
+   "rank": 35,
+   "of": 106
   },
   "NEOCHEM": {
-   "score": 41.0,
+   "score": 39.6,
    "parts": {
     "marks": 13.5,
-    "rs": 6.7,
+    "rs": 5.3,
     "nextq": 7.6,
     "sector": 13.2,
     "setup": 0.0
    },
-   "rs3": 33,
+   "rs3": 26,
    "pg": 15.2,
    "sun": 6.6,
-   "rank": 91,
-   "of": 109
+   "rank": 90,
+   "of": 106
   },
   "OCCLLTD": {
-   "score": 56.8,
+   "score": 57.5,
    "parts": {
     "marks": 18.8,
-    "rs": 4.8,
+    "rs": 5.5,
     "nextq": 20.0,
     "sector": 13.2,
     "setup": 0.0
    },
-   "rs3": 24,
+   "rs3": 27,
    "pg": 300.0,
    "sun": 6.6,
-   "rank": 33,
-   "of": 109
+   "rank": 31,
+   "of": 106
   },
   "ORIRAIL": {
-   "score": 61.8,
+   "score": 62.6,
    "parts": {
     "marks": 21.9,
-    "rs": 12.1,
+    "rs": 12.9,
     "nextq": 12.0,
     "sector": 15.8,
     "setup": 0.0
    },
-   "rs3": 60,
+   "rs3": 64,
    "pg": 24.0,
    "sun": 7.9,
-   "rank": 21,
-   "of": 109
+   "rank": 16,
+   "of": 106
   },
   "PASUPTAC": {
-   "score": 47.3,
+   "score": 47.9,
    "parts": {
     "marks": 19.8,
-    "rs": 6.9,
+    "rs": 7.5,
     "nextq": 20.0,
     "sector": 0.6,
     "setup": 0.0
    },
-   "rs3": 34,
+   "rs3": 37,
    "pg": 66.2,
    "sun": 0.3,
-   "rank": 70,
-   "of": 109
+   "rank": 62,
+   "of": 106
   },
   "PERMAGN": {
    "score": 81.1,
@@ -4416,157 +4506,157 @@
    "pg": 160.0,
    "sun": 9.7,
    "rank": 1,
-   "of": 109
+   "of": 106
   },
   "PPL": {
-   "score": 46.7,
+   "score": 47.1,
    "parts": {
     "marks": 16.7,
-    "rs": 2.0,
+    "rs": 2.4,
     "nextq": 17.0,
     "sector": 11.0,
     "setup": 0.0
    },
-   "rs3": 10,
+   "rs3": 12,
    "pg": 34.0,
    "sun": 5.5,
-   "rank": 71,
-   "of": 109
+   "rank": 66,
+   "of": 106
   },
   "PRASOLCHEM": {
-   "score": 65.6,
+   "score": 64.6,
    "parts": {
     "marks": 17.7,
-    "rs": 14.7,
+    "rs": 13.7,
     "nextq": 20.0,
     "sector": 13.2,
     "setup": 0.0
    },
-   "rs3": 73,
+   "rs3": 68,
    "pg": 43.0,
    "sun": 6.6,
-   "rank": 12,
-   "of": 109
+   "rank": 9,
+   "of": 106
   },
   "PREMIERPOL": {
-   "score": 50.7,
+   "score": 51.9,
    "parts": {
     "marks": 18.8,
-    "rs": 7.1,
+    "rs": 8.3,
     "nextq": 20.0,
     "sector": 4.8,
     "setup": 0.0
    },
-   "rs3": 35,
+   "rs3": 41,
    "pg": 57.3,
    "sun": 2.4,
-   "rank": 52,
-   "of": 109
+   "rank": 43,
+   "of": 106
   },
   "RAMBHAJO": {
-   "score": 48.2,
+   "score": 45.7,
    "parts": {
     "marks": 12.5,
-    "rs": 16.4,
+    "rs": 13.9,
     "nextq": 15.9,
     "sector": 3.4,
     "setup": 0.0
    },
-   "rs3": 81,
+   "rs3": 69,
    "pg": 31.9,
    "sun": 1.7,
-   "rank": 66,
-   "of": 109
+   "rank": 70,
+   "of": 106
   },
   "RAYMONDLSL": {
-   "score": 31.9,
+   "score": 32.9,
    "parts": {
     "marks": 18.8,
-    "rs": 12.5,
+    "rs": 13.5,
     "nextq": 0.0,
     "sector": 0.6,
     "setup": 0.0
    },
-   "rs3": 62,
+   "rs3": 67,
    "pg": -47.7,
    "sun": 0.3,
-   "rank": 101,
-   "of": 109
+   "rank": 98,
+   "of": 106
   },
   "ROCKINGDCE": {
-   "score": 51.1,
+   "score": 50.5,
    "parts": {
     "marks": 13.5,
-    "rs": 3.8,
+    "rs": 3.2,
     "nextq": 20.0,
     "sector": 13.8,
     "setup": 0.0
    },
-   "rs3": 19,
+   "rs3": 16,
    "pg": 86.2,
    "sun": 6.9,
-   "rank": 50,
-   "of": 109
+   "rank": 48,
+   "of": 106
   },
   "RSL": {
-   "score": 47.7,
+   "score": 47.9,
    "parts": {
     "marks": 19.8,
-    "rs": 6.5,
+    "rs": 6.7,
     "nextq": 20.0,
     "sector": 1.4,
     "setup": 0.0
    },
-   "rs3": 32,
+   "rs3": 33,
    "pg": 111.7,
    "sun": 0.7,
-   "rank": 67,
-   "of": 109
+   "rank": 63,
+   "of": 106
   },
   "SAHASRA": {
-   "score": 76.3,
+   "score": 74.5,
    "parts": {
     "marks": 24.0,
-    "rs": 12.9,
+    "rs": 11.1,
     "nextq": 20.0,
     "sector": 19.4,
     "setup": 0.0
    },
-   "rs3": 64,
+   "rs3": 55,
    "pg": 95.0,
    "sun": 9.7,
-   "rank": 4,
-   "of": 109
+   "rank": 5,
+   "of": 106
   },
   "SEAMECLTD": {
-   "score": 17.5,
+   "score": 17.9,
    "parts": {
     "marks": 11.5,
-    "rs": 3.2,
+    "rs": 3.6,
     "nextq": 0.0,
     "sector": 2.8,
     "setup": 0.0
    },
-   "rs3": 16,
+   "rs3": 18,
    "pg": -8.8,
    "sun": 1.4,
-   "rank": 109,
-   "of": 109
+   "rank": 106,
+   "of": 106
   },
   "SOTL": {
-   "score": 43.3,
+   "score": 42.9,
    "parts": {
     "marks": 16.7,
-    "rs": 3.8,
+    "rs": 3.4,
     "nextq": 20.0,
     "sector": 2.8,
     "setup": 0.0
    },
-   "rs3": 19,
+   "rs3": 17,
    "pg": 307.3,
    "sun": 1.4,
-   "rank": 82,
-   "of": 109
+   "rank": 81,
+   "of": 106
   },
   "STAR": {
    "score": 30.4,
@@ -4580,23 +4670,23 @@
    "rs3": 15,
    "pg": -28.8,
    "sun": 5.9,
-   "rank": 105,
-   "of": 109
+   "rank": 102,
+   "of": 106
   },
   "STOVEKRAFT": {
-   "score": 53.5,
+   "score": 53.9,
    "parts": {
     "marks": 21.9,
-    "rs": 4.0,
+    "rs": 4.4,
     "nextq": 20.0,
     "sector": 7.6,
     "setup": 0.0
    },
-   "rs3": 20,
+   "rs3": 22,
    "pg": 340.0,
    "sun": 3.8,
    "rank": 37,
-   "of": 109
+   "of": 106
   },
   "SUNLITE": {
    "score": 53.2,
@@ -4610,98 +4700,83 @@
    "rs3": 3,
    "pg": 101.5,
    "sun": 6.9,
-   "rank": 40,
-   "of": 109
+   "rank": 39,
+   "of": 106
   },
   "SURYODAY": {
-   "score": 57.9,
+   "score": 58.5,
    "parts": {
     "marks": 18.8,
-    "rs": 8.7,
+    "rs": 9.3,
     "nextq": 20.0,
     "sector": 10.4,
     "setup": 0.0
    },
-   "rs3": 43,
+   "rs3": 46,
    "pg": 121.4,
    "sun": 5.2,
-   "rank": 29,
-   "of": 109
+   "rank": 24,
+   "of": 106
   },
   "TAALTECH": {
-   "score": 62.7,
+   "score": 63.9,
    "parts": {
     "marks": 21.9,
-    "rs": 2.2,
+    "rs": 3.4,
     "nextq": 20.0,
     "sector": 18.6,
     "setup": 0.0
    },
-   "rs3": 11,
+   "rs3": 17,
    "pg": 45.8,
    "sun": 9.3,
-   "rank": 17,
-   "of": 109
+   "rank": 12,
+   "of": 106
   },
   "TBI": {
-   "score": 42.9,
+   "score": 42.3,
    "parts": {
     "marks": 12.5,
-    "rs": 2.2,
+    "rs": 1.6,
     "nextq": 20.0,
     "sector": 8.2,
     "setup": 0.0
    },
-   "rs3": 11,
+   "rs3": 8,
    "pg": 64.9,
    "sun": 4.1,
    "rank": 86,
-   "of": 109
-  },
-  "TIMEX": {
-   "score": 71.8,
-   "parts": {
-    "marks": 18.8,
-    "rs": 18.6,
-    "nextq": 20.0,
-    "sector": 14.4,
-    "setup": 0.0
-   },
-   "rs3": 92,
-   "pg": 233.3,
-   "sun": 7.2,
-   "rank": 7,
-   "of": 109
+   "of": 106
   },
   "TRUALT": {
-   "score": 51.9,
+   "score": 51.7,
    "parts": {
     "marks": 11.3,
-    "rs": 0.6,
+    "rs": 0.4,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 0.0
    },
-   "rs3": 3,
+   "rs3": 2,
    "pg": 414.5,
    "sun": 10.0,
-   "rank": 47,
-   "of": 109
+   "rank": 44,
+   "of": 106
   },
   "UDAYJEW": {
-   "score": 58.9,
+   "score": 59.1,
    "parts": {
     "marks": 16.7,
-    "rs": 18.8,
+    "rs": 19.0,
     "nextq": 20.0,
     "sector": 3.4,
     "setup": 0.0
    },
-   "rs3": 93,
+   "rs3": 94,
    "pg": 216.7,
    "sun": 1.7,
-   "rank": 25,
-   "of": 109
+   "rank": 22,
+   "of": 106
   },
   "VENKEYS": {
    "score": 32.5,
@@ -4715,68 +4790,68 @@
    "rs3": 20,
    "pg": 11.3,
    "sun": 4.1,
-   "rank": 100,
-   "of": 109
+   "rank": 99,
+   "of": 106
   },
   "VETO": {
-   "score": 57.2,
+   "score": 55.4,
    "parts": {
     "marks": 21.9,
-    "rs": 7.7,
+    "rs": 5.9,
     "nextq": 20.0,
     "sector": 7.6,
     "setup": 0.0
    },
-   "rs3": 38,
+   "rs3": 29,
    "pg": 83.4,
    "sun": 3.8,
-   "rank": 31,
-   "of": 109
+   "rank": 34,
+   "of": 106
   },
   "VIDHIING": {
-   "score": 59.5,
+   "score": 60.1,
    "parts": {
     "marks": 22.9,
-    "rs": 3.4,
+    "rs": 4.0,
     "nextq": 20.0,
     "sector": 13.2,
     "setup": 0.0
    },
-   "rs3": 17,
+   "rs3": 20,
    "pg": 106.7,
    "sun": 6.6,
-   "rank": 24,
-   "of": 109
+   "rank": 20,
+   "of": 106
   },
   "VIDYAWIRES": {
-   "score": 45.1,
+   "score": 44.5,
    "parts": {
     "marks": 15.6,
-    "rs": 3.6,
+    "rs": 3.0,
     "nextq": 5.9,
     "sector": 20.0,
     "setup": 0.0
    },
-   "rs3": 18,
+   "rs3": 15,
    "pg": 11.8,
    "sun": 10.0,
-   "rank": 76,
-   "of": 109
+   "rank": 77,
+   "of": 106
   },
   "VIVIANA": {
-   "score": 63.3,
+   "score": 64.3,
    "parts": {
     "marks": 15.6,
-    "rs": 7.7,
+    "rs": 8.7,
     "nextq": 20.0,
     "sector": 20.0,
     "setup": 0.0
    },
-   "rs3": 38,
+   "rs3": 43,
    "pg": 281.8,
    "sun": 10.0,
-   "rank": 15,
-   "of": 109
+   "rank": 11,
+   "of": 106
   },
   "VMARCIND": {
    "score": 62.7,
@@ -4790,128 +4865,68 @@
    "rs3": 4,
    "pg": 145.0,
    "sun": 10.0,
-   "rank": 18,
-   "of": 109
+   "rank": 15,
+   "of": 106
   },
   "WENDT": {
-   "score": 52.3,
+   "score": 52.5,
    "parts": {
     "marks": 17.7,
-    "rs": 2.2,
+    "rs": 2.4,
     "nextq": 20.0,
     "sector": 12.4,
     "setup": 0.0
    },
-   "rs3": 11,
+   "rs3": 12,
    "pg": 108.1,
    "sun": 6.2,
-   "rank": 45,
-   "of": 109
+   "rank": 41,
+   "of": 106
   },
   "XTRANET": {
-   "score": 45.2,
+   "score": 44.8,
    "parts": {
     "marks": 14.6,
-    "rs": 1.6,
+    "rs": 1.2,
     "nextq": 20.0,
     "sector": 9.0,
     "setup": 0.0
    },
-   "rs3": 8,
+   "rs3": 6,
    "pg": 89.1,
    "sun": 4.5,
    "rank": 74,
-   "of": 109
+   "of": 106
   },
-  "544442": {
-   "score": 66.5,
+  "VENUSREM": {
+   "score": 57.9,
    "parts": {
-    "marks": 19.8,
-    "rs": 14.9,
+    "marks": 15.0,
+    "rs": 5.7,
     "nextq": 20.0,
-    "sector": 11.8,
+    "sector": 17.2,
     "setup": 0.0
    },
-   "rs3": 74,
-   "pg": 82.5,
-   "sun": 5.9,
-   "rank": 9,
-   "of": 109
+   "rs3": 28,
+   "pg": 42.3,
+   "sun": 8.6,
+   "rank": 29,
+   "of": 106
   },
-  "FEDDERSHOL": {
-   "score": 38.2,
+  "OMNI": {
+   "score": 59.6,
    "parts": {
-    "marks": 13.5,
-    "rs": 14.3,
-    "nextq": 0.0,
-    "sector": 10.4,
-    "setup": 0.0
-   },
-   "rs3": 71,
-   "pg": -32.7,
-   "sun": 5.2,
-   "rank": 93,
-   "of": 109
-  },
-  "GNA": {
-   "score": 52.5,
-   "parts": {
-    "marks": 21.9,
-    "rs": 9.5,
-    "nextq": 11.5,
-    "sector": 9.6,
-    "setup": 0.0
-   },
-   "rs3": 47,
-   "pg": 23.0,
-   "sun": 4.8,
-   "rank": 43,
-   "of": 109
-  },
-  "MANINDS": {
-   "score": 31.8,
-   "parts": {
-    "marks": 19.8,
-    "rs": 3.4,
-    "nextq": 7.2,
-    "sector": 1.4,
-    "setup": 0.0
-   },
-   "rs3": 17,
-   "pg": 14.5,
-   "sun": 0.7,
-   "rank": 102,
-   "of": 109
-  },
-  "PRECOT": {
-   "score": 56.2,
-   "parts": {
-    "marks": 22.5,
-    "rs": 13.1,
+    "marks": 12.5,
+    "rs": 14.7,
     "nextq": 20.0,
-    "sector": 0.6,
+    "sector": 12.4,
     "setup": 0.0
    },
-   "rs3": 65,
-   "pg": 350.0,
-   "sun": 0.3,
-   "rank": 35,
-   "of": 109
-  },
-  "SONA": {
-   "score": 31.3,
-   "parts": {
-    "marks": 11.5,
-    "rs": 10.0,
-    "nextq": 9.2,
-    "sector": 0.6,
-    "setup": 0.0
-   },
-   "rs3": null,
-   "pg": 18.4,
-   "sun": 0.3,
-   "rank": 104,
-   "of": 109
+   "rs3": 73,
+   "pg": 90.0,
+   "sun": 6.2,
+   "rank": 21,
+   "of": 106
   }
  }
 }

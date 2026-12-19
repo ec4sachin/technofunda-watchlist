@@ -64,6 +64,10 @@
    [
     "2026-12-18",
     1067996.8
+   ],
+   [
+    "2026-12-19",
+    1067996.8
    ]
   ],
   "positional": [
@@ -129,6 +133,10 @@
    ],
    [
     "2026-12-18",
+    1000675.04
+   ],
+   [
+    "2026-12-19",
     1000675.04
    ]
   ],
@@ -196,6 +204,10 @@
    [
     "2026-12-18",
     1000675.04
+   ],
+   [
+    "2026-12-19",
+    1000675.04
    ]
   ],
   "growth_switch": [
@@ -262,6 +274,10 @@
    [
     "2026-12-18",
     973856.78
+   ],
+   [
+    "2026-12-19",
+    973856.78
    ]
   ],
   "weekly": [
@@ -308,10 +324,14 @@
    [
     "2026-12-18",
     1000000.0
+   ],
+   [
+    "2026-12-19",
+    1000000.0
    ]
   ]
  },
- "as_of": "2026-12-18",
+ "as_of": "2026-12-19",
  "cards": [
   {
    "id": "swing",
@@ -334,10 +354,10 @@
    },
    "backtest": {
     "win_rate": 41.5,
-    "profit_factor": 1.62,
-    "avg_return_pct": 1.83,
-    "trades": 275,
-    "per_year": 16.1,
+    "profit_factor": 1.61,
+    "avg_return_pct": 1.8,
+    "trades": 277,
+    "per_year": 15.7,
     "source": "SP list, last 2 years"
    },
    "unusual_pct": 65.0,
@@ -364,11 +384,11 @@
     "index_pct": 3.7
    },
    "backtest": {
-    "win_rate": 33.0,
-    "profit_factor": 2.12,
-    "avg_return_pct": 4.32,
-    "trades": 215,
-    "per_year": 26.0,
+    "win_rate": 32.9,
+    "profit_factor": 2.1,
+    "avg_return_pct": 4.27,
+    "trades": 216,
+    "per_year": 25.2,
     "source": "SP list, last 2 years"
    },
    "unusual_pct": 4.1,
@@ -395,14 +415,14 @@
     "index_pct": 3.7
    },
    "backtest": {
-    "win_rate": 35.4,
+    "win_rate": 35.7,
     "profit_factor": 2.14,
-    "avg_return_pct": 4.28,
-    "trades": 237,
-    "per_year": 23.1,
+    "avg_return_pct": 4.27,
+    "trades": 238,
+    "per_year": 22.3,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 3.0,
+   "unusual_pct": 2.9,
    "verdict": "early",
    "why": "Too early – 8 of 20 closed trades needed for a fair verdict"
   },
@@ -453,15 +473,15 @@
     "avg_return_pct": null,
     "profit_factor": null,
     "max_drawdown_pct": 0.0,
-    "open": 4,
+    "open": 6,
     "index_pct": -0.6
    },
    "backtest": {
     "win_rate": 24.0,
-    "profit_factor": 1.24,
-    "avg_return_pct": 1.78,
-    "trades": 125,
-    "per_year": 9.8,
+    "profit_factor": 1.22,
+    "avg_return_pct": 1.7,
+    "trades": 129,
+    "per_year": 10.4,
     "source": "SP list, last 2 years"
    },
    "unusual_pct": null,
