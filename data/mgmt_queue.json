@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-19",
+ "as_of": "2026-12-20",
  "count": 366,
  "queue": [
   {
@@ -164,6 +164,13 @@
    "consolidated": false
   },
   {
+   "symbol": "OMNI",
+   "name": "Omnitech Engg.",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": true
+  },
+  {
    "symbol": "OPTIEMUS",
    "name": "Optiemus Infracom",
    "list": "SP",
@@ -297,13 +304,6 @@
    "consolidated": true
   },
   {
-   "symbol": "SONA",
-   "name": "Sonaselection India",
-   "list": "SP",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
    "symbol": "SPECTRUM",
    "name": "Spectrum Electr.",
    "list": "SP",
@@ -381,13 +381,6 @@
    "consolidated": false
   },
   {
-   "symbol": "TIMEX",
-   "name": "Timex Group",
-   "list": "SP",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
    "symbol": "UHTL",
    "name": "United Heat",
    "list": "SP",
@@ -400,6 +393,13 @@
    "list": "SP",
    "why": "no note",
    "consolidated": false
+  },
+  {
+   "symbol": "VENUSREM",
+   "name": "Venus Remedies",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": true
   },
   {
    "symbol": "500220",
@@ -1186,13 +1186,6 @@
    "consolidated": false
   },
   {
-   "symbol": "OMNI",
-   "name": "Omnitech Engg.",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
    "symbol": "ORIRAIL",
    "name": "Oriental Rail Infrastructure Ltd",
    "list": "DT",
@@ -1347,6 +1340,13 @@
    "consolidated": false
   },
   {
+   "symbol": "SONA",
+   "name": "Sonaselection India",
+   "list": "DT",
+   "why": "no note",
+   "consolidated": false
+  },
+  {
    "symbol": "SOTL",
    "name": "Savita Oil Tech",
    "list": "DT",
@@ -1410,6 +1410,13 @@
    "consolidated": true
   },
   {
+   "symbol": "TIMEX",
+   "name": "Timex Group",
+   "list": "DT",
+   "why": "no note",
+   "consolidated": false
+  },
+  {
    "symbol": "TRACXN",
    "name": "Tracxn Technologies Ltd",
    "list": "MR",
@@ -1443,13 +1450,6 @@
    "list": "DT",
    "why": "no note",
    "consolidated": false
-  },
-  {
-   "symbol": "VENUSREM",
-   "name": "Venus Remedies",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": true
   },
   {
    "symbol": "VETO",
@@ -2040,13 +2040,6 @@
    "consolidated": true
   },
   {
-   "symbol": "KANPRPLA",
-   "name": "Kanpur Plastipa.",
-   "list": "SP",
-   "why": "old format (v1)",
-   "consolidated": false
-  },
-  {
    "symbol": "KDDL",
    "name": "KDDL Ltd",
    "list": "SP",
@@ -2066,13 +2059,6 @@
    "list": "SP",
    "why": "old format (v1)",
    "consolidated": false
-  },
-  {
-   "symbol": "KPL",
-   "name": "Kwality Pharma",
-   "list": "SP",
-   "why": "old format (v1)",
-   "consolidated": true
   },
   {
    "symbol": "KRISHNADEF",
@@ -2227,13 +2213,6 @@
    "list": "SP",
    "why": "old format (v1)",
    "consolidated": false
-  },
-  {
-   "symbol": "PRECOT",
-   "name": "Precot",
-   "list": "SP",
-   "why": "old format (v1)",
-   "consolidated": true
   },
   {
    "symbol": "PRIZOR",
@@ -2551,6 +2530,20 @@
    "consolidated": true
   },
   {
+   "symbol": "KANPRPLA",
+   "name": "Kanpur Plastipa.",
+   "list": "DT",
+   "why": "old format (v1)",
+   "consolidated": false
+  },
+  {
+   "symbol": "KPL",
+   "name": "Kwality Pharma",
+   "list": "DT",
+   "why": "old format (v1)",
+   "consolidated": true
+  },
+  {
    "symbol": "PASUPTAC",
    "name": "Pasupati Acrylon",
    "list": "DT",
@@ -2560,6 +2553,13 @@
   {
    "symbol": "PERMAGN",
    "name": "Permanent Magnet",
+   "list": "DT",
+   "why": "old format (v1)",
+   "consolidated": true
+  },
+  {
+   "symbol": "PRECOT",
+   "name": "Precot",
    "list": "DT",
    "why": "old format (v1)",
    "consolidated": true

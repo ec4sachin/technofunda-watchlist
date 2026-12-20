@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-19",
+ "as_of": "2026-12-20",
  "count": 366,
  "queue": [
   {
@@ -971,17 +971,6 @@
    "consolidated": true
   },
   {
-   "symbol": "KANPRPLA",
-   "name": "Kanpur Plastipa.",
-   "list": "SP",
-   "why": "no note",
-   "sector": "Packaging",
-   "sub_sector": "FIBC & woven sacks",
-   "sunrise_name": "Packaging & plastics",
-   "sunrise_score": 2.4,
-   "consolidated": false
-  },
-  {
    "symbol": "KDDL",
    "name": "KDDL Ltd",
    "list": "SP",
@@ -1035,17 +1024,6 @@
    "sunrise_name": "Healthcare – hospitals, devices, CDMO & diagnostics",
    "sunrise_score": 8.6,
    "consolidated": false
-  },
-  {
-   "symbol": "KPL",
-   "name": "Kwality Pharma",
-   "list": "SP",
-   "why": "no note",
-   "sector": "Pharma & Healthcare",
-   "sub_sector": "Branded & export formulations",
-   "sunrise_name": "Pharma – generics, APIs & nutrition",
-   "sunrise_score": 5.9,
-   "consolidated": true
   },
   {
    "symbol": "KRISHNADEF",
@@ -1345,6 +1323,17 @@
    "consolidated": false
   },
   {
+   "symbol": "OMNI",
+   "name": "Omnitech Engg.",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Capital Goods",
+   "sub_sector": "Factory automation & special-purpose machines",
+   "sunrise_name": "Capital goods & factory automation",
+   "sunrise_score": 6.2,
+   "consolidated": true
+  },
+  {
    "symbol": "ONEPOINT",
    "name": "One Point One Solutions",
    "list": "SP",
@@ -1450,17 +1439,6 @@
    "why": "no note",
    "sector": "Textiles & Apparel",
    "sub_sector": "Apparel – sourcing, brands & innerwear",
-   "sunrise_name": "Textiles & apparel",
-   "sunrise_score": 0.3,
-   "consolidated": true
-  },
-  {
-   "symbol": "PRECOT",
-   "name": "Precot",
-   "list": "SP",
-   "why": "no note",
-   "sector": "Textiles & Apparel",
-   "sub_sector": "Denim, suiting & specialty fabrics",
    "sunrise_name": "Textiles & apparel",
    "sunrise_score": 0.3,
    "consolidated": true
@@ -1763,17 +1741,6 @@
    "consolidated": true
   },
   {
-   "symbol": "SONA",
-   "name": "Sonaselection India",
-   "list": "SP",
-   "why": "no note",
-   "sector": "Textiles & Apparel",
-   "sub_sector": "Denim, suiting & specialty fabrics",
-   "sunrise_name": "Textiles & apparel",
-   "sunrise_score": 0.3,
-   "consolidated": false
-  },
-  {
    "symbol": "SPECTRUM",
    "name": "Spectrum Electr.",
    "list": "SP",
@@ -1972,17 +1939,6 @@
    "consolidated": true
   },
   {
-   "symbol": "TIMEX",
-   "name": "Timex Group",
-   "list": "SP",
-   "why": "no note",
-   "sector": "Retail",
-   "sub_sector": "Watches (retail & brands)",
-   "sunrise_name": "Premium consumption & organised retail",
-   "sunrise_score": 7.2,
-   "consolidated": false
-  },
-  {
    "symbol": "TIPSMUSIC",
    "name": "Tips Music",
    "list": "SP",
@@ -2090,6 +2046,17 @@
    "sub_sector": "Dairy & ice cream",
    "sunrise_name": "Packaged food & FMCG brands",
    "sunrise_score": 4.1,
+   "consolidated": true
+  },
+  {
+   "symbol": "VENUSREM",
+   "name": "Venus Remedies",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Pharma & Healthcare",
+   "sub_sector": "Injectables",
+   "sunrise_name": "Healthcare – hospitals, devices, CDMO & diagnostics",
+   "sunrise_score": 8.6,
    "consolidated": true
   },
   {
@@ -3226,6 +3193,17 @@
    "consolidated": false
   },
   {
+   "symbol": "KANPRPLA",
+   "name": "Kanpur Plastipa.",
+   "list": "DT",
+   "why": "no note",
+   "sector": "Packaging",
+   "sub_sector": "FIBC & woven sacks",
+   "sunrise_name": "Packaging & plastics",
+   "sunrise_score": 2.4,
+   "consolidated": false
+  },
+  {
    "symbol": "KHAZANCHI",
    "name": "Khazanchi Jewell",
    "list": "DT",
@@ -3268,6 +3246,17 @@
    "sunrise_name": "Healthcare – hospitals, devices, CDMO & diagnostics",
    "sunrise_score": 8.6,
    "consolidated": false
+  },
+  {
+   "symbol": "KPL",
+   "name": "Kwality Pharma",
+   "list": "DT",
+   "why": "no note",
+   "sector": "Pharma & Healthcare",
+   "sub_sector": "Branded & export formulations",
+   "sunrise_name": "Pharma – generics, APIs & nutrition",
+   "sunrise_score": 5.9,
+   "consolidated": true
   },
   {
    "symbol": "KRN",
@@ -3490,17 +3479,6 @@
    "consolidated": false
   },
   {
-   "symbol": "OMNI",
-   "name": "Omnitech Engg.",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Capital Goods",
-   "sub_sector": "Factory automation & special-purpose machines",
-   "sunrise_name": "Capital goods & factory automation",
-   "sunrise_score": 6.2,
-   "consolidated": true
-  },
-  {
    "symbol": "ORIRAIL",
    "name": "Oriental Rail Infrastructure Ltd",
    "list": "DT",
@@ -3586,6 +3564,17 @@
    "sub_sector": "Pipeline EPC (oil, gas & water)",
    "sunrise_name": "Infrastructure construction & building materials",
    "sunrise_score": 5.5,
+   "consolidated": true
+  },
+  {
+   "symbol": "PRECOT",
+   "name": "Precot",
+   "list": "DT",
+   "why": "no note",
+   "sector": "Textiles & Apparel",
+   "sub_sector": "Denim, suiting & specialty fabrics",
+   "sunrise_name": "Textiles & apparel",
+   "sunrise_score": 0.3,
    "consolidated": true
   },
   {
@@ -3765,6 +3754,17 @@
    "consolidated": false
   },
   {
+   "symbol": "SONA",
+   "name": "Sonaselection India",
+   "list": "DT",
+   "why": "no note",
+   "sector": "Textiles & Apparel",
+   "sub_sector": "Denim, suiting & specialty fabrics",
+   "sunrise_name": "Textiles & apparel",
+   "sunrise_score": 0.3,
+   "consolidated": false
+  },
+  {
    "symbol": "SOTL",
    "name": "Savita Oil Tech",
    "list": "DT",
@@ -3864,6 +3864,17 @@
    "consolidated": true
   },
   {
+   "symbol": "TIMEX",
+   "name": "Timex Group",
+   "list": "DT",
+   "why": "no note",
+   "sector": "Retail",
+   "sub_sector": "Watches (retail & brands)",
+   "sunrise_name": "Premium consumption & organised retail",
+   "sunrise_score": 7.2,
+   "consolidated": false
+  },
+  {
    "symbol": "TRACXN",
    "name": "Tracxn Technologies Ltd",
    "list": "MR",
@@ -3917,17 +3928,6 @@
    "sunrise_name": "Packaged food & FMCG brands",
    "sunrise_score": 4.1,
    "consolidated": false
-  },
-  {
-   "symbol": "VENUSREM",
-   "name": "Venus Remedies",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Pharma & Healthcare",
-   "sub_sector": "Injectables",
-   "sunrise_name": "Healthcare – hospitals, devices, CDMO & diagnostics",
-   "sunrise_score": 8.6,
-   "consolidated": true
   },
   {
    "symbol": "VETO",
