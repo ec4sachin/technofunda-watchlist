@@ -5851,10 +5851,10 @@
   "SUPREMEPWR": {
    "parts": {
     "capability": 2.0,
-    "capital": 1.0,
+    "capital": 0.5,
     "walk": 1.5,
     "integrity": 2.0,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
     "capability": [
@@ -5862,7 +5862,7 @@
      "+1 ROCE 22%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 13.2% (3y)"
     ],
     "walk": [
      "1.5: from the older note (walk 2/3) - provisional"
@@ -5871,12 +5871,12 @@
      "2: from the older note (integrity 3/4) - provisional"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 inventory days up 98→167"
     ]
    },
-   "total": 7.5,
+   "total": 6.5,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "SURAKSHA": {
@@ -5893,7 +5893,7 @@
      "+0.5 ROCE 17.3%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 25.5% (3y)"
     ],
     "walk": [],
     "integrity": [],
@@ -5903,16 +5903,16 @@
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "SWARAJ": {
    "parts": {
     "capability": 1.5,
-    "capital": 1.0,
+    "capital": 0.5,
     "walk": null,
     "integrity": null,
-    "accounts": 0.5
+    "accounts": 0.0
    },
    "why": {
     "capability": [
@@ -5920,17 +5920,18 @@
      "+0.5 ROCE 17.5%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 17.5% (3y)"
     ],
     "walk": [],
     "integrity": [],
     "accounts": [
-     "-0.5 weak cash conversion (CFO/profit 0.61, 5y)"
+     "-0.5 weak cash conversion (CFO/profit 0.61, 5y)",
+     "-0.5 inventory days up 160→232"
     ]
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "SWASTIKAIN": {
@@ -5963,10 +5964,10 @@
   "TAMBOLIIN": {
    "parts": {
     "capability": 0.5,
-    "capital": 1.0,
+    "capital": 0.5,
     "walk": null,
     "integrity": null,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
     "capability": [
@@ -5974,23 +5975,24 @@
      "+0.5 ROCE 12%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "0 return on new capital -14.3% (3y)",
+     "+0.5 dividend payout 12.7% (3y avg)"
     ],
     "walk": [],
     "integrity": [],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 debtor days up 46→101"
     ]
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "TANFACIND": {
    "parts": {
-    "capability": 2.0,
-    "capital": 1.0,
+    "capability": 1.5,
+    "capital": 0.5,
     "walk": null,
     "integrity": null,
     "accounts": 0.5
@@ -5998,10 +6000,12 @@
    "why": {
     "capability": [
      "+1 profit growth 32%/yr (5y)",
-     "+1 ROCE 23.9%"
+     "+1 ROCE 23.9%",
+     "-0.5 ROCE falling (48% 3 years ago)"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "0 return on new capital 3.4% (3y)",
+     "+0.5 dividend payout 10% (3y avg)"
     ],
     "walk": [],
     "integrity": [],
@@ -6011,16 +6015,16 @@
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "TASTYBITE": {
    "parts": {
     "capability": 0.5,
-    "capital": 1.0,
+    "capital": 0.5,
     "walk": 0.5,
     "integrity": 1.5,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
     "capability": [
@@ -6028,7 +6032,7 @@
      "+0.5 ROCE 14%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 14.8% (3y)"
     ],
     "walk": [
      "0.5: from the older note (walk 1/3) - provisional"
@@ -6037,21 +6041,21 @@
      "1.5: from the older note (integrity 2/4) - provisional"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 other income 45.8% of profit before tax"
     ]
    },
-   "total": 4.5,
+   "total": 3.5,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "TATVA": {
    "parts": {
     "capability": 0.0,
-    "capital": 1.0,
+    "capital": 0.5,
     "walk": 0.5,
     "integrity": 3.0,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
     "capability": [
@@ -6059,7 +6063,8 @@
      "0 ROCE 7.18%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "0 return on new capital 2.6% (3y)",
+     "+0.5 dividend payout 22.3% (3y avg)"
     ],
     "walk": [
      "0.5: from the older note (walk 1/3) - provisional"
@@ -6068,12 +6073,12 @@
      "3: from the older note (integrity 4/4) - provisional"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 inventory days up 262→319"
     ]
    },
-   "total": 5.5,
+   "total": 4.5,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "TAURIAN": {
@@ -6090,7 +6095,7 @@
      "+1 ROCE 29.7%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 23% (3y)"
     ],
     "walk": [],
     "integrity": [],
@@ -6100,7 +6105,7 @@
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "TEAMTECH": {
@@ -6161,7 +6166,7 @@
   "THOMASCOTT": {
    "parts": {
     "capability": 2.0,
-    "capital": 1.0,
+    "capital": 0.5,
     "walk": null,
     "integrity": null,
     "accounts": 0.0
@@ -6172,17 +6177,18 @@
      "+1 ROCE 20.4%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 17.4% (3y)"
     ],
     "walk": [],
     "integrity": [],
     "accounts": [
-     "-1 operating cash flow negative (CFO/profit -1.93, 5y)"
+     "-1 operating cash flow negative (CFO/profit -1.93, 5y)",
+     "-0.5 inventory days up 198→249"
     ]
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "TIMETECHNO": {
@@ -6199,7 +6205,8 @@
      "+0.5 ROCE 16.5%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 19.7% (3y)",
+     "+0.5 dividend payout 15.3% (3y avg)"
     ],
     "walk": [
      "1.5: from the older note (walk 2/3) - provisional"
@@ -6213,13 +6220,13 @@
    },
    "total": 7.0,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "TIPSMUSIC": {
    "parts": {
     "capability": 2.0,
-    "capital": 1.0,
+    "capital": 1.5,
     "walk": 2.0,
     "integrity": 2.0,
     "accounts": 1.0
@@ -6230,7 +6237,8 @@
      "+1 ROCE 118%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 129.2% (3y)",
+     "+0.5 dividend payout 64% (3y avg)"
     ],
     "walk": [
      "2: from the older note (walk 3/3) - provisional"
@@ -6242,15 +6250,15 @@
      "1: clean (cash conversion and other checks fine)"
     ]
    },
-   "total": 8.0,
+   "total": 8.5,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "TPLPLASTEH": {
    "parts": {
     "capability": 2.0,
-    "capital": 1.0,
+    "capital": 1.5,
     "walk": 1.5,
     "integrity": 2.0,
     "accounts": 1.0
@@ -6261,7 +6269,8 @@
      "+1 ROCE 22.3%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 34.7% (3y)",
+     "+0.5 dividend payout 33% (3y avg)"
     ],
     "walk": [
      "1.5: from the older note (walk 2/3) - provisional"
@@ -6273,26 +6282,28 @@
      "1: clean (cash conversion and other checks fine)"
     ]
    },
-   "total": 7.5,
+   "total": 8.0,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "TRANSPEK": {
    "parts": {
-    "capability": 0.5,
-    "capital": 1.0,
+    "capability": 0.0,
+    "capital": 0.5,
     "walk": 0.5,
     "integrity": 2.0,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
     "capability": [
      "+0.5 profit growth 16%/yr (5y)",
-     "0 ROCE 8.37%"
+     "0 ROCE 8.37%",
+     "-0.5 ROCE falling (20% 3 years ago)"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "0 return on new capital -70.8% (3y)",
+     "+0.5 dividend payout 22.3% (3y avg)"
     ],
     "walk": [
      "0.5: from the older note (walk 1/3) - provisional"
@@ -6301,21 +6312,21 @@
      "2: from the older note (integrity 3/4) - provisional"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 other income 37.7% of profit before tax"
     ]
    },
-   "total": 5.0,
+   "total": 3.5,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "UHTL": {
    "parts": {
     "capability": 1.0,
-    "capital": 1.0,
+    "capital": 0.0,
     "walk": null,
     "integrity": null,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
     "capability": [
@@ -6323,17 +6334,17 @@
      "0 ROCE 11.8%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "0 return on new capital 8.3% (3y)"
     ],
     "walk": [],
     "integrity": [],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 inventory days up 134.88→263.11"
     ]
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "UNITEDPOLY": {
@@ -6350,7 +6361,7 @@
      "+0.5 ROCE 17.7%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 32.9% (3y)"
     ],
     "walk": [
      "0.5: from the older note (walk 1/3) - provisional"
@@ -6364,7 +6375,7 @@
    },
    "total": 6.0,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "UNIVASTU": {
@@ -6373,7 +6384,7 @@
     "capital": 1.0,
     "walk": 1.5,
     "integrity": 1.5,
-    "accounts": 0.5
+    "accounts": 0.0
    },
    "why": {
     "capability": [
@@ -6381,7 +6392,7 @@
      "+1 ROCE 30%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 20% (3y)"
     ],
     "walk": [
      "1.5: from the older note (walk 2/3) - provisional"
@@ -6390,18 +6401,19 @@
      "1.5: from the older note (integrity 2/4) - provisional"
     ],
     "accounts": [
-     "-0.5 weak cash conversion (CFO/profit 0.61, 5y)"
+     "-0.5 weak cash conversion (CFO/profit 0.61, 5y)",
+     "-0.5 debtor days up 77→121"
     ]
    },
-   "total": 6.0,
+   "total": 5.5,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "USHAFIN": {
    "parts": {
     "capability": 1.5,
-    "capital": 1.0,
+    "capital": 0.5,
     "walk": 0.5,
     "integrity": 2.0,
     "accounts": 0.0
@@ -6412,7 +6424,7 @@
      "+0.5 ROCE 13.5%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 12.9% (3y)"
     ],
     "walk": [
      "0.5: from the older note (walk 1/3) - provisional"
@@ -6424,15 +6436,15 @@
      "-1 operating cash flow negative (CFO/profit -3.56, 5y)"
     ]
    },
-   "total": 5.0,
+   "total": 4.5,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "UTSSAV": {
    "parts": {
     "capability": 2.0,
-    "capital": 1.0,
+    "capital": 0.5,
     "walk": null,
     "integrity": null,
     "accounts": 0.0
@@ -6443,7 +6455,7 @@
      "+1 ROCE 28.8%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 19.2% (3y)"
     ],
     "walk": [],
     "integrity": [],
@@ -6453,7 +6465,7 @@
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "UYFINCORP": {
@@ -6470,7 +6482,7 @@
      "+0.5 ROCE 19.9%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 54.9% (3y)"
     ],
     "walk": [
      "0.5: from the older note (walk 1/3) - provisional"
@@ -6484,7 +6496,7 @@
    },
    "total": 4.0,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "VADILALIND": {
@@ -6501,7 +6513,8 @@
      "+1 ROCE 22%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 14.7% (3y)",
+     "+0.5 dividend payout 10.3% (3y avg)"
     ],
     "walk": [
      "1.5: from the older note (walk 2/3) - provisional"
@@ -6515,7 +6528,7 @@
    },
    "total": 7.0,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "VENUSREM": {
@@ -6528,11 +6541,11 @@
    },
    "why": {
     "capability": [
-     "+0.5 profit growth 20%/yr (5y)",
+     "+0.5 profit growth 21%/yr (5y)",
      "+1 ROCE 20.7%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 51.1% (3y)"
     ],
     "walk": [],
     "integrity": [],
@@ -6542,13 +6555,13 @@
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "VRLLOG": {
    "parts": {
     "capability": 1.5,
-    "capital": 1.0,
+    "capital": 0.5,
     "walk": 1.5,
     "integrity": 2.0,
     "accounts": 1.0
@@ -6559,7 +6572,8 @@
      "+0.5 ROCE 18.3%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "0 return on new capital -0.2% (3y)",
+     "+0.5 dividend payout 36.3% (3y avg)"
     ],
     "walk": [
      "1.5: from the older note (walk 2/3) - provisional"
@@ -6571,18 +6585,18 @@
      "1: clean (cash conversion and other checks fine)"
     ]
    },
-   "total": 7.0,
+   "total": 6.5,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "VSSL": {
    "parts": {
     "capability": 1.5,
-    "capital": 1.0,
+    "capital": 0.5,
     "walk": 2.0,
     "integrity": 3.0,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
     "capability": [
@@ -6590,7 +6604,8 @@
      "+0.5 ROCE 15.3%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "0 return on new capital 3.4% (3y)",
+     "+0.5 dividend payout 24% (3y avg)"
     ],
     "walk": [
      "2: from the older note (walk 3/3) - provisional"
@@ -6599,18 +6614,18 @@
      "3: from the older note (integrity 4/4) - provisional"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 other income 25.6% of profit before tax"
     ]
    },
-   "total": 8.5,
+   "total": 7.5,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "WHEELS": {
    "parts": {
     "capability": 1.5,
-    "capital": 1.0,
+    "capital": 1.5,
     "walk": 2.0,
     "integrity": 3.0,
     "accounts": 1.0
@@ -6621,7 +6636,8 @@
      "+0.5 ROCE 18.8%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 23.7% (3y)",
+     "+0.5 dividend payout 25.7% (3y avg)"
     ],
     "walk": [
      "2: from the older note (walk 3/3) - provisional"
@@ -6633,26 +6649,28 @@
      "1: clean (cash conversion and other checks fine)"
     ]
    },
-   "total": 8.5,
+   "total": 9.0,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "WSTCSTPAPR": {
    "parts": {
-    "capability": 1.0,
-    "capital": 1.0,
+    "capability": 0.5,
+    "capital": 0.5,
     "walk": 1.5,
     "integrity": 2.0,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
     "capability": [
      "+1 profit growth 115%/yr (5y)",
-     "0 ROCE 6.17%"
+     "0 ROCE 6.17%",
+     "-0.5 ROCE falling (53% 3 years ago)"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "0 return on new capital -152.6% (3y)",
+     "+0.5 dividend payout 10.7% (3y avg)"
     ],
     "walk": [
      "1.5: from the older note (walk 2/3) - provisional"
@@ -6661,29 +6679,31 @@
      "2: from the older note (integrity 3/4) - provisional"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 other income 48.1% of profit before tax"
     ]
    },
-   "total": 6.5,
+   "total": 5.0,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "XPROINDIA": {
    "parts": {
-    "capability": 0.5,
-    "capital": 1.0,
+    "capability": 0.0,
+    "capital": 0.5,
     "walk": 0.5,
     "integrity": 3.0,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
     "capability": [
      "+0.5 profit growth 18%/yr (5y)",
-     "0 ROCE 3.78%"
+     "0 ROCE 3.78%",
+     "-0.5 ROCE falling (25% 3 years ago)"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "0 return on new capital -5.9% (3y)",
+     "+0.5 dividend payout 15.3% (3y avg)"
     ],
     "walk": [
      "0.5: from the older note (walk 1/3) - provisional"
@@ -6692,18 +6712,18 @@
      "3: from the older note (integrity 4/4) - provisional"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 other income 60% of profit before tax"
     ]
    },
-   "total": 6.0,
+   "total": 4.5,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "YASHO": {
    "parts": {
     "capability": 0.0,
-    "capital": 1.0,
+    "capital": 0.0,
     "walk": 0.5,
     "integrity": 3.0,
     "accounts": 1.0
@@ -6714,7 +6734,7 @@
      "0 ROCE 8.44%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "0 return on new capital -6.5% (3y)"
     ],
     "walk": [
      "0.5: from the older note (walk 1/3) - provisional"
@@ -6726,26 +6746,27 @@
      "1: clean (cash conversion and other checks fine)"
     ]
    },
-   "total": 5.5,
+   "total": 4.5,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "YATHARTH": {
    "parts": {
-    "capability": 1.5,
-    "capital": 1.0,
+    "capability": 1.0,
+    "capital": 0.0,
     "walk": 1.5,
     "integrity": 1.5,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
     "capability": [
      "+1 profit growth 57%/yr (5y)",
-     "+0.5 ROCE 12.9%"
+     "+0.5 ROCE 12.9%",
+     "-0.5 ROCE falling (27% 3 years ago)"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "0 return on new capital 9.5% (3y)"
     ],
     "walk": [
      "1.5: from the older note (walk 2/3) - provisional"
@@ -6754,12 +6775,12 @@
      "1.5: from the older note (integrity 2/4) - provisional"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 debtor days up 82→113"
     ]
    },
-   "total": 6.5,
+   "total": 4.5,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "513502": {
@@ -6776,7 +6797,7 @@
      "+1 ROCE 56.2%"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 82.4% (3y)"
     ],
     "walk": [],
     "integrity": [],
@@ -6786,12 +6807,12 @@
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "513507": {
    "parts": {
-    "capability": 1.0,
+    "capability": 0.5,
     "capital": 1.0,
     "walk": 1.5,
     "integrity": 3.0,
@@ -6800,10 +6821,12 @@
    "why": {
     "capability": [
      "+0.5 profit growth 21%/yr (5y)",
-     "+0.5 ROCE 16.3%"
+     "+0.5 ROCE 16.3%",
+     "-0.5 ROCE falling (31% 3 years ago)"
     ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 grew without much new capital",
+     "+0.5 dividend payout 10.3% (3y avg)"
     ],
     "walk": [
      "1.5: from the older note (walk 2/3) - provisional"
@@ -6815,9 +6838,9 @@
      "1: clean (cash conversion and other checks fine)"
     ]
    },
-   "total": 7.5,
+   "total": 7.0,
    "provisional": true,
-   "robot": false,
+   "robot": true,
    "stale": "old format (v1)"
   },
   "522294": {
