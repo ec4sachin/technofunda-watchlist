@@ -1,58 +1,13 @@
 {
  "added": [],
- "rejected": [
-  [
-   "SHALPAINTS",
-   "Shalimar Paints Ltd",
-   "2.6/13 (Ashish Kacholia)"
-  ]
- ],
- "to_dt": [
-  [
-   "KANPRPLA",
-   "Kanpur Plastipa.",
-   "close 222.81 < 200 EMA 223.73"
-  ],
-  [
-   "KPL",
-   "Kwality Pharma",
-   "close 4078.1 < 20 EMA 4097.75"
-  ],
-  [
-   "PRECOT",
-   "Precot",
-   "close 643.35 < 200 EMA 644.42"
-  ],
-  [
-   "SONA",
-   "Sonaselection India",
-   "close 134.03 < 20 EMA 135.05"
-  ],
-  [
-   "TIMEX",
-   "Timex Group",
-   "close 732.85 < 20 EMA 744.87"
-  ]
- ],
- "to_sp": [
-  [
-   "OMNI",
-   "Omnitech Engg.",
-   "close 602.55 > 20 EMA 581.33"
-  ],
-  [
-   "VENUSREM",
-   "Venus Remedies",
-   "close 1409.2 > 200 EMA 1359.51"
-  ]
- ],
+ "rejected": [],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
  "no_price": [],
- "warnings": [
-  "Exchange announcements could not be read today — will try again next run"
- ],
+ "warnings": [],
  "first_marked": [],
  "new_listing": [
   [
@@ -98,7 +53,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 571.1 (too new for any EMA)"
+   "close 570.9 vs 20 EMA 526.52 → SP"
   ],
   [
    "APSISAERO",
@@ -118,17 +73,12 @@
   [
    "INTEGRIS",
    "Integris Medtech Ltd",
-   "close 487 (too new for any EMA)"
+   "close 485.85 (too new for any EMA)"
   ],
   [
    "INVPRECQ",
    "Inv.& Prec.Cast.",
    "close 1553.3 vs 20 EMA 1464.68 → SP"
-  ],
-  [
-   "KPL",
-   "Kwality Pharma",
-   "close 4078.1 vs 20 EMA 4097.75 → DT"
   ],
   [
    "MARSONS",
@@ -139,6 +89,11 @@
    "MKJEWELS",
    "M. K. Sons Fine",
    "close 162.98 vs 20 EMA 158.65 → SP"
+  ],
+  [
+   "OMNI",
+   "Omnitech Engg.",
+   "close 602.55 vs 20 EMA 581.33 → SP"
   ],
   [
    "SHUKRAMED",
@@ -153,17 +108,12 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 532.2 (too new for any EMA)"
-  ],
-  [
-   "SONA",
-   "Sonaselection India",
-   "close 134.03 vs 20 EMA 135.05 → DT"
+   "close 530.75 vs 20 EMA 521.08 → SP"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 190.5 (too new for any EMA)"
+   "close 191.28 vs 20 EMA 190.97 → SP"
   ],
   [
    "TAMBOLIIN",
@@ -184,11 +134,6 @@
    "TECHNOCRAF",
    "Technocraft Ven.",
    "close 584.8 vs 20 EMA 547.11 → SP"
-  ],
-  [
-   "TIMEX",
-   "Timex Group",
-   "close 732.85 vs 20 EMA 744.87 → DT"
   ],
   [
    "TRANSPEK",
@@ -301,6 +246,11 @@
    "close 180.57 vs 20 EMA 182.83"
   ],
   [
+   "KPL",
+   "Kwality Pharma",
+   "close 4078.1 vs 20 EMA 4097.75"
+  ],
+  [
    "MARUSHIKA",
    "Marushika Tech.",
    "close 106 vs 20 EMA 117.32"
@@ -309,11 +259,6 @@
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
    "close 299.35 vs 20 EMA 305.71"
-  ],
-  [
-   "OMNI",
-   "Omnitech Engg.",
-   "close 602.55 vs 20 EMA 581.33"
   ],
   [
    "ORIRAIL",
@@ -341,9 +286,19 @@
    "close 159.64 vs 20 EMA 161.43"
   ],
   [
+   "SONA",
+   "Sonaselection India",
+   "close 134.03 vs 20 EMA 135.05"
+  ],
+  [
    "TAALTECH",
    "TAAL Tech Ltd",
    "close 855.25 vs 20 EMA 873.93"
+  ],
+  [
+   "TIMEX",
+   "Timex Group",
+   "close 732.85 vs 20 EMA 744.87"
   ],
   [
    "UDAYJEW",
@@ -360,16 +315,16 @@
   "TTM Profit > 30%": 0,
   "52W High": 0,
   "Daily Volume Scan": 0,
-  "Weekly Volume Scan": 0,
+  "Weekly Volume Scan": 2,
   "Ready after 6 Months": 0,
   "Mukul Mahavir Agrawal": 0,
-  "Ashish Kacholia": 1
+  "Ashish Kacholia": 0
  },
- "email_total": 1,
- "already_listed": 0,
+ "email_total": 2,
+ "already_listed": 2,
  "price_date": "18 Dec 2026",
  "monthly_pass": 0,
  "mode": "auto",
  "monthly_done": false,
- "run_at": "20 Dec 2026, 12:15 PM IST"
+ "run_at": "21 Dec 2026, 10:24 AM IST"
 }

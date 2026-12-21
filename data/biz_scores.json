@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "scores": {
   "504240": {
    "parts": {
@@ -2966,6 +2966,22 @@
    "total": null,
    "stale": "no note"
   },
+  "OMNI": {
+   "parts": {
+    "pricing": 0.5
+   },
+   "why": {
+    "pricing": [
+     "+1 steady margin (OPM moves ±1.2 pts over 5 years)",
+     "-0.5 heavy working capital (179 days)"
+    ]
+   },
+   "sunrise": 6.2,
+   "exposure_pct": null,
+   "sunrise_eff": null,
+   "total": null,
+   "stale": "no note"
+  },
   "ONEPOINT": {
    "parts": {
     "pricing": 0.5
@@ -3137,11 +3153,14 @@
   },
   "PRIMECAB": {
    "parts": {
-    "pricing": null
+    "pricing": 2.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±2.6 pts over 6 years)",
+     "0 margin fell -2.4 pts in the FY22-23 cost spike",
+     "+0.5 sales fell in only 0 of 5 years",
+     "+0.5 asset-light (₹4.7 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 10.0,
@@ -3152,11 +3171,12 @@
   },
   "PRIZOR": {
    "parts": {
-    "pricing": null
+    "pricing": 0.5
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "0 margin swings a lot (±9.5 pts) - cyclical",
+     "+0.5 asset-light (₹3.36 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 9.7,
@@ -3167,11 +3187,14 @@
   },
   "PROV": {
    "parts": {
-    "pricing": null
+    "pricing": 2.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±0.3 pts over 6 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+0 pts)",
+     "+0.5 sales fell in only 0 of 5 years",
+     "+0.5 asset-light (₹35.58 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 4.1,
@@ -3182,10 +3205,13 @@
   },
   "PTCIL": {
    "parts": {
-    "pricing": null
+    "pricing": 0.0
    },
    "why": {
     "pricing": [
+     "+0.5 fairly steady margin (±4.5 pts)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+3.5 pts)",
+     "-0.5 asset-heavy (₹0.52 sales per ₹1 of plant)",
      "-0.5 heavy working capital (302 days)"
     ]
    },
@@ -3197,11 +3223,14 @@
   },
   "PUSHPA": {
    "parts": {
-    "pricing": null
+    "pricing": 2.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±1.5 pts over 6 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+2 pts)",
+     "+0.5 sales fell in only 0 of 5 years",
+     "+0.5 asset-light (₹16.08 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 1.7,
@@ -3212,11 +3241,13 @@
   },
   "QPOWER": {
    "parts": {
-    "pricing": null
+    "pricing": 2.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±2.8 pts over 9 years)",
+     "+0.5 sales fell in only 0 of 8 years",
+     "+0.5 asset-light (₹2.36 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 10.0,
@@ -3227,11 +3258,12 @@
   },
   "RAPIDFLEET": {
    "parts": {
-    "pricing": null
+    "pricing": 1.5
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±2.3 pts over 5 years)",
+     "+0.5 asset-light (₹3.34 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 2.1,
@@ -3242,11 +3274,13 @@
   },
   "RATNAVEER": {
    "parts": {
-    "pricing": null
+    "pricing": 2.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±1.7 pts over 7 years)",
+     "+0.5 sales fell in only 0 of 6 years",
+     "+0.5 asset-light (₹2.69 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 0.7,
@@ -3257,11 +3291,12 @@
   },
   "RAYMOND": {
    "parts": {
-    "pricing": null
+    "pricing": 1.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+0.5 fairly steady margin (±4.5 pts)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+5.9 pts)"
     ]
    },
    "sunrise": 4.8,
@@ -3272,10 +3307,11 @@
   },
   "RAYMONDREL": {
    "parts": {
-    "pricing": null
+    "pricing": 0.0
    },
    "why": {
     "pricing": [
+     "+0.5 asset-light (₹29.32 sales per ₹1 of plant)",
      "-0.5 heavy working capital (225 days)"
     ]
    },
@@ -3287,11 +3323,13 @@
   },
   "ROLEXRINGS": {
    "parts": {
-    "pricing": null
+    "pricing": 2.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±1.6 pts over 10 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+2.7 pts)",
+     "+0.5 asset-light (₹2.4 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 4.8,
@@ -3302,11 +3340,13 @@
   },
   "ROTO": {
    "parts": {
-    "pricing": null
+    "pricing": 2.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±2.8 pts over 10 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+3.7 pts)",
+     "+0.5 asset-light (₹2.07 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 6.2,
@@ -3317,11 +3357,13 @@
   },
   "RPEL": {
    "parts": {
-    "pricing": null
+    "pricing": 1.5
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+0.5 fairly steady margin (±4.3 pts)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+2 pts)",
+     "+0.5 asset-light (₹2.34 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 0.7,
@@ -3332,11 +3374,12 @@
   },
   "SAAKSHI": {
    "parts": {
-    "pricing": null
+    "pricing": 1.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+0.5 fairly steady margin (±3.2 pts)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+3 pts)"
     ]
    },
    "sunrise": 6.2,
@@ -3347,11 +3390,13 @@
   },
   "SAHANA": {
    "parts": {
-    "pricing": null
+    "pricing": 1.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "0 margin swings a lot (±8.5 pts) - cyclical",
+     "+0.5 sales fell in only 1 of 6 years",
+     "+0.5 asset-light (₹2.76 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 4.5,
@@ -3362,10 +3407,14 @@
   },
   "SAMAY": {
    "parts": {
-    "pricing": null
+    "pricing": 1.5
    },
    "why": {
     "pricing": [
+     "+0.5 fairly steady margin (±3.5 pts)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+8.6 pts)",
+     "+0.5 sales fell in only 1 of 5 years",
+     "+0.5 asset-light (₹5.79 sales per ₹1 of plant)",
      "-0.5 heavy working capital (184.1 days)"
     ]
    },
@@ -3377,11 +3426,14 @@
   },
   "SAMBHV": {
    "parts": {
-    "pricing": null
+    "pricing": 2.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±1.6 pts over 6 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+0 pts)",
+     "+0.5 sales fell in only 0 of 5 years",
+     "+0.5 asset-light (₹2.12 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 0.7,
@@ -3392,11 +3444,13 @@
   },
   "SCPL": {
    "parts": {
-    "pricing": null
+    "pricing": 2.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±2.7 pts over 10 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+1.7 pts)",
+     "+0.5 asset-light (₹8.13 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 4.1,
@@ -3407,11 +3461,13 @@
   },
   "SGFIN": {
    "parts": {
-    "pricing": null
+    "pricing": 1.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "0 margin swings a lot (±131.5 pts) - cyclical",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+204 pts)",
+     "+0.5 asset-light (₹111.33 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 5.2,
@@ -3422,11 +3478,13 @@
   },
   "SHAILY": {
    "parts": {
-    "pricing": null
+    "pricing": 1.5
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+0.5 fairly steady margin (±3.7 pts)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (-1.7 pts)",
+     "+0.5 sales fell in only 1 of 10 years"
     ]
    },
    "sunrise": 8.6,
@@ -3437,11 +3495,12 @@
   },
   "SHETHJI": {
    "parts": {
-    "pricing": null
+    "pricing": 1.5
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±1.1 pts over 5 years)",
+     "+0.5 asset-light (₹85 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 4.1,
@@ -3452,11 +3511,14 @@
   },
   "SHREEPUSHK": {
    "parts": {
-    "pricing": null
+    "pricing": 2.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±2.8 pts over 10 years)",
+     "0 margin fell -4 pts in the FY22-23 cost spike",
+     "+0.5 sales fell in only 1 of 10 years",
+     "+0.5 asset-light (₹2 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 1.0,
@@ -3467,10 +3529,14 @@
   },
   "SHRIAHIMSA": {
    "parts": {
-    "pricing": null
+    "pricing": 1.0
    },
    "why": {
     "pricing": [
+     "0 margin swings a lot (±10.2 pts) - cyclical",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+14 pts)",
+     "+0.5 sales fell in only 1 of 6 years",
+     "+0.5 asset-light (₹3.24 sales per ₹1 of plant)",
      "-0.5 heavy working capital (186 days)"
     ]
    },
@@ -3482,11 +3548,14 @@
   },
   "SHRINGARMS": {
    "parts": {
-    "pricing": null
+    "pricing": 2.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±1.2 pts over 6 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (-0.3 pts)",
+     "+0.5 sales fell in only 0 of 5 years",
+     "+0.5 asset-light (₹29.95 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 1.7,
@@ -3497,10 +3566,11 @@
   },
   "SHUKRAMED": {
    "parts": {
-    "pricing": null
+    "pricing": 0.0
    },
    "why": {
     "pricing": [
+     "0 margin swings a lot (±12.6 pts) - cyclical",
      "-0.5 heavy working capital (352 days)"
     ]
    },
@@ -3545,11 +3615,13 @@
   },
   "SPECTRUM": {
    "parts": {
-    "pricing": null
+    "pricing": 1.5
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±2.8 pts over 10 years)",
+     "0 margin fell -2.3 pts in the FY22-23 cost spike",
+     "+0.5 sales fell in only 1 of 10 years"
     ]
    },
    "sunrise": 6.2,
@@ -3560,11 +3632,13 @@
   },
   "SPORTKING": {
    "parts": {
-    "pricing": null
+    "pricing": 1.5
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+0.5 fairly steady margin (±5.3 pts)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+0.7 pts)",
+     "+0.5 asset-light (₹3.02 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 0.3,
@@ -3575,11 +3649,14 @@
   },
   "SSFL": {
    "parts": {
-    "pricing": null
+    "pricing": 1.5
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "0 margin swings a lot (±9.5 pts) - cyclical",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+11 pts)",
+     "+0.5 sales fell in only 0 of 6 years",
+     "+0.5 asset-light (₹9.06 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 4.1,
@@ -3590,11 +3667,14 @@
   },
   "SSWL": {
    "parts": {
-    "pricing": null
+    "pricing": 2.0
    },
    "why": {
     "pricing": [
-     "robot numbers not read yet"
+     "+1 steady margin (OPM moves ±0.9 pts over 10 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (-0.7 pts)",
+     "+0.5 sales fell in only 1 of 10 years",
+     "+0.5 asset-light (₹2.57 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 4.8,
@@ -3605,10 +3685,13 @@
   },
   "SUDEEPPHRM": {
    "parts": {
-    "pricing": null
+    "pricing": 0.5
    },
    "why": {
     "pricing": [
+     "0 margin swings a lot (±8.6 pts) - cyclical",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (-0.5 pts)",
+     "+0.5 sales fell in only 0 of 6 years",
      "-0.5 heavy working capital (175 days)"
     ]
    },
@@ -3967,6 +4050,21 @@
    "total": null,
    "stale": "no note"
   },
+  "VENUSREM": {
+   "parts": {
+    "pricing": null
+   },
+   "why": {
+    "pricing": [
+     "robot numbers not read yet"
+    ]
+   },
+   "sunrise": 8.6,
+   "exposure_pct": null,
+   "sunrise_eff": null,
+   "total": null,
+   "stale": "no note"
+  },
   "VRLLOG": {
    "parts": {
     "pricing": null
@@ -4058,37 +4156,6 @@
    "stale": "no note"
   },
   "YATHARTH": {
-   "parts": {
-    "pricing": null
-   },
-   "why": {
-    "pricing": [
-     "robot numbers not read yet"
-    ]
-   },
-   "sunrise": 8.6,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
-  },
-  "OMNI": {
-   "parts": {
-    "pricing": 0.5
-   },
-   "why": {
-    "pricing": [
-     "+1 steady margin (OPM moves ±1.2 pts over 5 years)",
-     "-0.5 heavy working capital (179 days)"
-    ]
-   },
-   "sunrise": 6.2,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
-  },
-  "VENUSREM": {
    "parts": {
     "pricing": null
    },
@@ -5032,6 +5099,23 @@
    "total": null,
    "stale": "no note"
   },
+  "KANPRPLA": {
+   "parts": {
+    "pricing": 1.5
+   },
+   "why": {
+    "pricing": [
+     "+1 steady margin (OPM moves ±2.9 pts over 10 years)",
+     "0 margin fell -3.3 pts in the FY22-23 cost spike",
+     "+0.5 asset-light (₹2.83 sales per ₹1 of plant)"
+    ]
+   },
+   "sunrise": 2.4,
+   "exposure_pct": null,
+   "sunrise_eff": null,
+   "total": null,
+   "stale": "no note"
+  },
   "KHAZANCHI": {
    "parts": {
     "pricing": null
@@ -5057,6 +5141,23 @@
     ]
    },
    "sunrise": 8.6,
+   "exposure_pct": null,
+   "sunrise_eff": null,
+   "total": null,
+   "stale": "no note"
+  },
+  "KPL": {
+   "parts": {
+    "pricing": 1.0
+   },
+   "why": {
+    "pricing": [
+     "0 margin swings a lot (±9.4 pts) - cyclical",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+14 pts)",
+     "+0.5 asset-light (₹2.5 sales per ₹1 of plant)"
+    ]
+   },
+   "sunrise": 5.9,
    "exposure_pct": null,
    "sunrise_eff": null,
    "total": null,
@@ -5320,6 +5421,22 @@
    "total": null,
    "stale": "no note"
   },
+  "PRECOT": {
+   "parts": {
+    "pricing": 0.5
+   },
+   "why": {
+    "pricing": [
+     "+0.5 fairly steady margin (±5 pts)",
+     "0 margin fell -6.1 pts in the FY22-23 cost spike"
+    ]
+   },
+   "sunrise": 0.3,
+   "exposure_pct": null,
+   "sunrise_eff": null,
+   "total": null,
+   "stale": "no note"
+  },
   "PREMIERPOL": {
    "parts": {
     "pricing": null
@@ -5425,6 +5542,22 @@
    "total": null,
    "stale": "no note"
   },
+  "SONA": {
+   "parts": {
+    "pricing": 1.5
+   },
+   "why": {
+    "pricing": [
+     "+1 steady margin (OPM moves ±2.3 pts over 4 years)",
+     "+0.5 asset-light (₹2.67 sales per ₹1 of plant)"
+    ]
+   },
+   "sunrise": 0.3,
+   "exposure_pct": null,
+   "sunrise_eff": null,
+   "total": null,
+   "stale": "no note"
+  },
   "SOTL": {
    "parts": {
     "pricing": null
@@ -5525,6 +5658,21 @@
     ]
    },
    "sunrise": 4.1,
+   "exposure_pct": null,
+   "sunrise_eff": null,
+   "total": null,
+   "stale": "no note"
+  },
+  "TIMEX": {
+   "parts": {
+    "pricing": null
+   },
+   "why": {
+    "pricing": [
+     "robot numbers not read yet"
+    ]
+   },
+   "sunrise": 7.2,
    "exposure_pct": null,
    "sunrise_eff": null,
    "total": null,
@@ -5676,87 +5824,6 @@
     ]
    },
    "sunrise": 4.5,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
-  },
-  "KANPRPLA": {
-   "parts": {
-    "pricing": 1.5
-   },
-   "why": {
-    "pricing": [
-     "+1 steady margin (OPM moves ±2.9 pts over 10 years)",
-     "0 margin fell -3.3 pts in the FY22-23 cost spike",
-     "+0.5 asset-light (₹2.83 sales per ₹1 of plant)"
-    ]
-   },
-   "sunrise": 2.4,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
-  },
-  "KPL": {
-   "parts": {
-    "pricing": 1.0
-   },
-   "why": {
-    "pricing": [
-     "0 margin swings a lot (±9.4 pts) - cyclical",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (+14 pts)",
-     "+0.5 asset-light (₹2.5 sales per ₹1 of plant)"
-    ]
-   },
-   "sunrise": 5.9,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
-  },
-  "PRECOT": {
-   "parts": {
-    "pricing": 0.5
-   },
-   "why": {
-    "pricing": [
-     "+0.5 fairly steady margin (±5 pts)",
-     "0 margin fell -6.1 pts in the FY22-23 cost spike"
-    ]
-   },
-   "sunrise": 0.3,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
-  },
-  "SONA": {
-   "parts": {
-    "pricing": 1.5
-   },
-   "why": {
-    "pricing": [
-     "+1 steady margin (OPM moves ±2.3 pts over 4 years)",
-     "+0.5 asset-light (₹2.67 sales per ₹1 of plant)"
-    ]
-   },
-   "sunrise": 0.3,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
-  },
-  "TIMEX": {
-   "parts": {
-    "pricing": null
-   },
-   "why": {
-    "pricing": [
-     "robot numbers not read yet"
-    ]
-   },
-   "sunrise": 7.2,
    "exposure_pct": null,
    "sunrise_eff": null,
    "total": null,

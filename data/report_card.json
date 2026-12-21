@@ -72,6 +72,10 @@
    [
     "2026-12-20",
     1067996.8
+   ],
+   [
+    "2026-12-21",
+    1067996.8
    ]
   ],
   "positional": [
@@ -145,6 +149,10 @@
    ],
    [
     "2026-12-20",
+    1000675.04
+   ],
+   [
+    "2026-12-21",
     1000675.04
    ]
   ],
@@ -220,6 +228,10 @@
    [
     "2026-12-20",
     1000675.04
+   ],
+   [
+    "2026-12-21",
+    1000675.04
    ]
   ],
   "growth_switch": [
@@ -294,6 +306,10 @@
    [
     "2026-12-20",
     973856.78
+   ],
+   [
+    "2026-12-21",
+    973856.78
    ]
   ],
   "weekly": [
@@ -348,10 +364,14 @@
    [
     "2026-12-20",
     1000000.0
+   ],
+   [
+    "2026-12-21",
+    1000000.0
    ]
   ]
  },
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "cards": [
   {
    "id": "swing",
@@ -370,7 +390,7 @@
     "profit_factor": 1.79,
     "max_drawdown_pct": 0.7,
     "open": 9,
-    "index_pct": 3.7
+    "index_pct": 4.6
    },
    "backtest": {
     "win_rate": 41.6,
@@ -401,7 +421,7 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 1.3,
     "open": 10,
-    "index_pct": 3.7
+    "index_pct": 4.6
    },
    "backtest": {
     "win_rate": 33.2,
@@ -432,7 +452,7 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 1.3,
     "open": 10,
-    "index_pct": 3.7
+    "index_pct": 4.6
    },
    "backtest": {
     "win_rate": 35.6,
@@ -463,7 +483,7 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 2.6,
     "open": 14,
-    "index_pct": 3.7
+    "index_pct": 4.6
    },
    "backtest": {
     "win_rate": 33.3,
@@ -494,7 +514,7 @@
     "profit_factor": null,
     "max_drawdown_pct": 0.0,
     "open": 6,
-    "index_pct": -0.6
+    "index_pct": 0.3
    },
    "backtest": {
     "win_rate": 24.6,

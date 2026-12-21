@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "accuracy": {
   "claude": {
    "hits": 0,
@@ -15,243 +15,595 @@
  "scores": {
   "504240": {
    "parts": {
+    "size": 0.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 1.0,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "+0.5 smart money buying (MF +0.69, DII stake 0.02%→0.71% and FII 0%→0.13% in Sep 2026 quarter)",
+     "+0.5 re-rating trigger: Credit rating upgrade to BBB+/Stable (Nov 2026)"
+    ],
+    "negatives": [
+     "-0.5 Material cost +71% in H1 – copper/aluminium price risk",
+     "-0.5 Finance cost +55% to ₹26 cr; borrowings ₹183 cr, inventory ₹271 cr"
+    ],
     "priced": [
      "-0.5 already up 67.6% in 6 months"
     ]
    },
    "priced": {
     "ret_6m": 67.6,
+    "ret_since": 0.0,
+    "since": "2026-09-30",
+    "since_what": "Executing ₹471.5 cr order book (87% EPC) as of Sep 2026",
     "peg": 0.12
    },
    "sales_annual": 1232.0,
-   "total": null,
+   "total": 4.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "509597": {
    "parts": {
+    "size": 0.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "+0.5 smart money buying (Promoter group Starlight Trust small buys (863 and 1,255 sha)"
+    ],
+    "negatives": [
+     "-0.5 Very small (₹3 cr quarterly sales), illiquid stock with ~1,550 shareholders",
+     "-0.5 Registered office change (Nov 2026) – no business detail"
+    ],
     "priced": [
      "1: not priced in yet (6m +11.8%, PEG 0.17)"
     ]
    },
    "priced": {
     "ret_6m": 11.8,
+    "ret_since": 18.8,
+    "since": "2026-11-01",
+    "since_what": "Q2 FY27: sales +36%, PAT +92% YoY",
     "peg": 0.17
    },
    "sales_annual": 11.940000000000001,
-   "total": null,
+   "total": 4.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "512399": {
    "parts": {
+    "size": 0.0,
+    "timing": 1.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Profit is lumpy investment/market gains, not steady operations",
+     "-0.5 Promoter stake slipping: 58.15% (Mar) → 57.69% (Jun) → 57.50% (Sep 2026); fresh SAST disclosures 17 Dec"
+    ],
     "priced": [
      "-0.5 already up 82.3% in 6 months"
     ]
    },
    "priced": {
     "ret_6m": 82.3,
+    "ret_since": 32.4,
+    "since": "2026-10-31",
+    "since_what": "Q2 FY27 consolidated revenue ₹41 cr, PAT ₹30 cr – mainly inv",
     "peg": 0.05
    },
    "sales_annual": 167.0,
-   "total": null,
+   "total": 2.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "513472": {
    "parts": {
+    "size": 3.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 1.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "3: catalysts worth ₹220 cr = 97% of yearly sales (₹226 cr)"
+    ],
+    "timing": [
+     "+1.5 3 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 smart money buying (Capri Global Ventures, Real Capital Financial Services, Nort)",
+     "+0.5 re-rating trigger: Wider shareholder base after preferential issue (shareholders 4,376→7,485 in Sep 2026 quarter)"
+    ],
+    "negatives": [
+     "-0.5 fresh share issue / dilution planned",
+     "-0.5 Railway wagon order delayed (expected Jul–Sep 2026, slipped)",
+     "-0.5 H2 needs ₹176 cr sales to hit ₹300 cr guidance"
+    ],
     "priced": [
      "1: not priced in yet (6m +5%, PEG 0.24)"
     ]
    },
    "priced": {
     "ret_6m": 5.0,
+    "ret_since": -16.0,
+    "since": "2026-11-16",
+    "since_what": "Coke-oven battery castings (Bokaro, Bhilai, IISCO) – ~₹120 c",
     "peg": 0.24
    },
    "sales_annual": 226.25,
-   "total": null,
+   "total": 8.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "514280": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Operating cash outflow ₹6.7 cr in H1 FY27",
+     "-0.5 Q2 revenue lower than Q1"
+    ],
     "priced": [
      "1: not priced in yet (6m +17.9%, PEG 0.34)"
     ]
    },
    "priced": {
     "ret_6m": 17.9,
+    "ret_since": -7.6,
+    "since": "2026-11-06",
+    "since_what": "H1 FY27: revenue +43%, PAT +134%; Q2 PAT +175%",
     "peg": 0.34
    },
    "sales_annual": 96.12,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "515008": {
    "parts": {
+    "size": 0.0,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 fresh share issue / dilution planned",
+     "-0.5 Modern Denim merger: new shares issued, unprovided tax/interest ₹5.55 cr in H1 linked to scheme; auditor qualification",
+     "-0.5 Gas/fuel price swings (fuel & power cost doubled YoY per forum)"
+    ],
     "priced": [
      "1: not priced in yet (6m +12%, PEG 0.55)"
     ]
    },
    "priced": {
     "ret_6m": 12.0,
+    "ret_since": 24.1,
+    "since": "2026-11-14",
+    "since_what": "Q2 FY27: revenue +36–42%, PAT +211%, margin ~22% on export d",
     "peg": 0.55
    },
    "sales_annual": 839.0,
-   "total": null,
+   "total": 3.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "517336": {
    "parts": {
-    "priced": 1.0
+    "size": 0.0,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
+    "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Borrowings rose in FY26",
+     "-0.5 No guidance or order book disclosed"
+    ],
     "priced": [
-     "1: not priced in yet (6m -2.7%, PEG 0.7)"
+     "-0.5 up 51.5% since 'Q2 FY27: revenue +65%, PAT ~3× on power T&D demand' (2026-11-01)"
     ]
    },
    "priced": {
     "ret_6m": -2.7,
+    "ret_since": 51.5,
+    "since": "2026-11-01",
+    "since_what": "Q2 FY27: revenue +65%, PAT ~3× on power T&D demand",
     "peg": 0.7
    },
    "sales_annual": 202.0,
-   "total": null,
+   "total": 3.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "519097": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "+0.5 smart money buying (Promoters raised stake ~5 pts to 48.03% (Jun 2026 quarter))"
+    ],
+    "negatives": [
+     "-0.5 Thin margins (~5–7%); raw oil/fat price swings",
+     "-0.5 No guidance"
+    ],
     "priced": [
      "1: not priced in yet (6m +19.5%, PEG 0.23)"
     ]
    },
    "priced": {
     "ret_6m": 19.5,
+    "ret_since": -2.5,
+    "since": "2026-08-17",
+    "since_what": "50% capacity expansion at Ahmedgarh (stearic acid, fatty aci",
     "peg": 0.23
    },
    "sales_annual": 214.09,
-   "total": null,
+   "total": 4.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "523289": {
    "parts": {
+    "size": 0.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Thin margins (~4% PAT); mostly trading/distribution",
+     "-0.5 Kai deal one-year term – renewal risk"
+    ],
     "priced": [
      "1: not priced in yet (6m +24.1%, PEG 0.61)"
     ]
    },
    "priced": {
     "ret_6m": 24.1,
+    "ret_since": 43.9,
+    "since": "2025-11-13",
+    "since_what": "Exclusive super-stockist deal with Kai (knives, shavers, gro",
     "peg": 0.61
    },
    "sales_annual": 195.18,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "524218": {
    "parts": {
+    "size": 3.0,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "3: catalysts worth ₹51 cr = 45% of yearly sales (₹114 cr)"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 fresh share issue / dilution planned",
+     "-0.5 Merger issues 18.3 lakh new shares (+15.9%); promoter holding falls 54.25%→40.01%",
+     "-0.5 Both deals are related-party (Makers holds 45.5% of Resonance)"
+    ],
     "priced": [
      "1: not priced in yet (6m +40.6%, PEG 0.39)"
     ]
    },
    "priced": {
     "ret_6m": 40.6,
+    "ret_since": -16.4,
+    "since": "2026-12-07",
+    "since_what": "Merger of Makers Laboratories (injectables, eye drops; FY26 ",
     "peg": 0.39
    },
    "sales_annual": 114.31,
-   "total": null,
+   "total": 6.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "524336": {
    "parts": {
+    "size": 0.5,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "+0.5 smart money buying (Promoter group subscribing to ₹40 cr warrants at ₹176.10)"
+    ],
+    "negatives": [
+     "-0.5 fresh share issue / dilution planned",
+     "-0.5 Promoter warrants ~36% dilution",
+     "-0.5 Profit jump driven by H-acid prices"
+    ],
     "priced": [
      "-0.5 already up 123.3% in 6 months"
     ]
    },
    "priced": {
     "ret_6m": 123.3,
+    "ret_since": -27.4,
+    "since": "2026-11-13",
+    "since_what": "Q2 FY27 PAT ₹15 cr vs ₹3.5 cr on better H-acid margins (OPM ",
     "peg": 0.23
    },
    "sales_annual": 219.0,
-   "total": null,
+   "total": 3.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "524717": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 No management guidance or concall",
+     "-0.5 Quarterly sales swing a lot"
+    ],
     "priced": [
      "-0.5 expensive for its growth (PEG 7.7)"
     ]
    },
    "priced": {
     "ret_6m": 1.6,
+    "ret_since": 5.6,
+    "since": "2026-11-05",
+    "since_what": "Q2 FY27 revenue +41% to ₹76 cr, PAT +62%",
     "peg": 7.7
    },
    "sales_annual": 241.0,
-   "total": null,
+   "total": 2.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "526433": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 1.0,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "+0.5 smart money buying (MF +5.25, SBI Mutual Fund 5.25%; Derive Trading (R.K. Damani entity) 0)",
+     "+0.5 re-rating trigger: Institutional holding up to 8.26% from 2.43% after SBI MF entry"
+    ],
+    "negatives": [
+     "-0.5 Negative operating cash flow / receivables doubled",
+     "-0.5 Promoter stake 57.4%→53.5% (preferential dilution ~7%)"
+    ],
     "priced": [
      "-0.5 already up 72.4% in 6 months"
     ]
    },
    "priced": {
     "ret_6m": 72.4,
+    "ret_since": 5.8,
+    "since": "2026-10-16",
+    "since_what": "₹526 cr preferential issue at ₹4,875 to SBI MF, SBI Emergent",
     "peg": 1.48
    },
    "sales_annual": 718.0,
-   "total": null,
+   "total": 3.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "530477": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 No capacity addition or guidance announced",
+     "-0.5 Margins slipped in Q2 (OPM 41% vs 48% in Q1)"
+    ],
     "priced": [
      "1: not priced in yet (6m +22.7%, PEG 0.65)"
     ]
@@ -261,33 +613,79 @@
     "peg": 0.65
    },
    "sales_annual": 154.0,
-   "total": null,
+   "total": 2.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "531279": {
    "parts": {
+    "size": 3.0,
+    "timing": 2.0,
+    "guidance": 2.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "3: catalysts worth ₹65 cr = 138% of yearly sales (₹47 cr)"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "+1 guidance raised (2026-10: FY27 revenue (₹ cr, target ₹75–80 cr ex other income))"
+    ],
+    "money": [
+     "+0.5 smart money buying (Starlight Capital adding (61,200 shares, Nov 2026))"
+    ],
+    "negatives": [
+     "-0.5 Debt-funded capex – interest cost rising",
+     "-0.5 Debtor days need to fall back to 60–65"
+    ],
     "priced": [
      "-0.5 already up 135.6% in 6 months"
     ]
    },
    "priced": {
     "ret_6m": 135.6,
+    "ret_since": 26.9,
+    "since": "2026-10-23",
+    "since_what": "~₹125 cr XCMG cranes for 5.2 MW wind turbines, arriving from",
     "peg": 0.25
    },
    "sales_annual": 47.06,
-   "total": null,
+   "total": 8.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "532329": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Depends on overseas auto/telematics customers",
+     "-0.5 No numeric guidance"
+    ],
     "priced": [
      "1: not priced in yet (6m +50.8%, PEG 0.6)"
     ]
@@ -297,321 +695,778 @@
     "peg": 0.6
    },
    "sales_annual": 301.98,
-   "total": null,
+   "total": 2.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "538401": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: catalysts worth ₹1 cr = 2% of yearly sales (₹48 cr)",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Tiny company, lumpy govt/defence orders",
+     "-0.5 No order book or guidance disclosed"
+    ],
     "priced": [
      "1: not priced in yet (6m +24.4%, PEG 0.28)"
     ]
    },
    "priced": {
     "ret_6m": 24.4,
+    "ret_since": -3.6,
+    "since": "2026-11-23",
+    "since_what": "GRSE order: 12 telemedicine products for Indian Navy, ₹1.19 ",
     "peg": 0.28
    },
    "sales_annual": 47.94,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "538546": {
    "parts": {
+    "size": 2.5,
+    "timing": 2.0,
+    "guidance": 2.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "2: catalysts worth ₹50 cr = 28% of yearly sales (₹180 cr)",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "+1 guidance raised (2026-11: FY27 revenue (₹ cr, ~₹200 cr 'conservative'))"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 DIPPL is a related party with no revenue yet",
+     "-0.5 Thin margins (~8% EBITDA)"
+    ],
     "priced": [
      "1: not priced in yet (6m +44.7%, PEG 0.56)"
     ]
    },
    "priced": {
     "ret_6m": 44.7,
+    "ret_since": 3.6,
+    "since": "2026-11-01",
+    "since_what": "Commercial production at Phase V & VI of Unit-II (Savli); ut",
     "peg": 0.56
    },
    "sales_annual": 179.59,
-   "total": null,
+   "total": 7.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "539984": {
    "parts": {
-    "priced": 0.5
+    "size": 0.0,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
+    "priced": 0.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 ₹155 cr related-party loan",
+     "-0.5 Exchange sought clarification on volume movement (17 Dec 2026)"
+    ],
     "priced": [
-     "-0.5 already up 250.6% in 6 months"
+     "-0.5 already up 250.6% in 6 months",
+     "-0.5 up 240.7% since 'Insulator capacity (16,236 MTPA) being doubled via new kilns' (2026-07-12)"
     ]
    },
    "priced": {
     "ret_6m": 250.6,
+    "ret_since": 240.7,
+    "since": "2026-07-12",
+    "since_what": "Insulator capacity (16,236 MTPA) being doubled via new kilns",
     "peg": 0.41
    },
    "sales_annual": 492.0,
-   "total": null,
+   "total": 2.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "540956": {
    "parts": {
+    "size": 0.0,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "+0.5 smart money buying (FII stake rose to 7.54% in Jun 2026 quarter (from 4.30%))"
+    ],
+    "negatives": [
+     "-0.5 Working-capital / inventory build",
+     "-0.5 Store additions slow sharply in H2"
+    ],
     "priced": [
      "-0.5 already up 84.1% in 6 months"
     ]
    },
    "priced": {
     "ret_6m": 84.1,
+    "ret_since": 22.9,
+    "since": "2026-09-30",
+    "since_what": "90 stores added in Jul–Sep 2026; 428 stores vs 253 a year ag",
     "peg": 1.13
    },
    "sales_annual": 739.26,
-   "total": null,
+   "total": 3.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "543542": {
    "parts": {
+    "size": 0.5,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "+0.5 re-rating trigger: SME → main board migration flagged (pending)"
+    ],
+    "negatives": [
+     "-0.5 73% of H1 revenue from low-margin overseas trading",
+     "-0.5 lumpy real-estate income; acquisitions make periods not comparable"
+    ],
     "priced": [
      "1: not priced in yet (6m -3.4%, PEG 0.23)"
     ]
    },
    "priced": {
     "ret_6m": -3.4,
+    "ret_since": -7.3,
+    "since": "2026-07-29",
+    "since_what": "100% Kesar Lands Pvt Ltd bought via share swap (₹155.9 cr; 1",
     "peg": 0.23
    },
    "sales_annual": 448.0,
-   "total": null,
+   "total": 3.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "543616": {
    "parts": {
+    "size": 0.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 smart money buying (Hardik Desai Family Trust raised stake to 7.15%)"
+    ],
+    "negatives": [
+     "-0.5 fresh share issue / dilution planned",
+     "-0.5 borrowings ~₹90 cr, net debt/equity 0.7x",
+     "-0.5 PAT margin falling (14% vs 16%)"
+    ],
     "priced": [
      "1: not priced in yet (6m +53.1%, PEG 0.51)"
     ]
    },
    "priced": {
     "ret_6m": 53.1,
+    "ret_since": -2.3,
+    "since": "2026-10-05",
+    "since_what": "Preferential issue ₹58 cr at ₹336.60 (12.22 lakh shares + 5.",
     "peg": 0.51
    },
    "sales_annual": 156.46,
-   "total": null,
+   "total": 4.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "543787": {
    "parts": {
+    "size": 0.0,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 re-rating trigger: SME → Main Board migration under board consideration (Dec 2026)"
+    ],
+    "negatives": [
+     "-0.5 inventory days ~120 vs 60–65 earlier, funded by debt",
+     "-0.5 margin pressure from corporate mix and competition"
+    ],
     "priced": [
      "1: not priced in yet (6m +12.3%, PEG 0.86)"
     ]
    },
    "priced": {
     "ret_6m": 12.3,
+    "ret_since": 2.7,
+    "since": "2026-12-14",
+    "since_what": "Board to consider BSE SME → Main Board migration (meeting 21",
     "peg": 0.86
    },
    "sales_annual": 361.07,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "543916": {
    "parts": {
-    "priced": 1.0
+    "size": 0.0,
+    "timing": 0.0,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
+    "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "0: no dated catalyst in the next 12 months"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "+0.5 smart money buying (DIIs raised stake from 10.7% to 19.9% (Mar→May 2026))"
+    ],
+    "negatives": [
+     "-0.5 order book falling",
+     "-0.5 depends on one-off government orders",
+     "-0.5 thin ~10% operating margin"
+    ],
     "priced": [
-     "1: not priced in yet (6m +21%, PEG 0.66)"
+     "-0.5 up 56.5% since '₹264.33 cr Central Medical Service Society (Health Ministry)' (2026-02-19)"
     ]
    },
    "priced": {
     "ret_6m": 21.0,
+    "ret_since": 56.5,
+    "since": "2026-02-19",
+    "since_what": "₹264.33 cr Central Medical Service Society (Health Ministry)",
     "peg": 0.66
    },
    "sales_annual": 443.0,
-   "total": null,
+   "total": 2.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "543920": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "+0.5 re-rating trigger: Moved from BSE SME to Main Board (2026)"
+    ],
+    "negatives": [
+     "-0.5 order book falling",
+     "-0.5 very lumpy quarters (Q1 FY27 loss) – milestone/acceptance driven",
+     "-0.5 promoter group gifted 13.26% to Gautam Makker (2 Dec 2026, intra-promoter)"
+    ],
     "priced": [
      "1: not priced in yet (6m +55.3%, PEG 1.05)"
     ]
    },
    "priced": {
     "ret_6m": 55.3,
+    "ret_since": 26.6,
+    "since": "2026-11-06",
+    "since_what": "51:49 JV with TKMS Atlas Elektronik for sonar/anti-submarine",
     "peg": 1.05
    },
    "sales_annual": null,
-   "total": null,
+   "total": 3.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "543963": {
    "parts": {
-    "priced": 1.0
+    "size": 3.0,
+    "timing": 0.5,
+    "guidance": 0.0,
+    "money": 0.0,
+    "negatives": 0.0,
+    "priced": 0.5
    },
    "why": {
+    "size": [
+     "3: catalysts worth ₹100 cr = 118% of yearly sales (₹85 cr)"
+    ],
+    "timing": [
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "-1 guidance cut (2026-11: FY27 EBITDA margin)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 raw material price spike",
+     "-0.5 negative operating cash flow; ~234-day working-capital cycle",
+     "-0.5 fuel/freight costs cut margin 2.4 pts"
+    ],
     "priced": [
-     "1: not priced in yet (6m +52%, PEG 0.51)"
+     "-0.5 up 52.6% since 'Second plant near Ahmedabad/Himmatnagar: ₹12–15 cr, land bou' (2026-06-28)"
     ]
    },
    "priced": {
     "ret_6m": 52.0,
+    "ret_since": 52.6,
+    "since": "2026-06-28",
+    "since_what": "Second plant near Ahmedabad/Himmatnagar: ₹12–15 cr, land bou",
     "peg": 0.51
    },
    "sales_annual": 84.97,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544037": {
    "parts": {
+    "size": 0.5,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 smart money buying (Mukul Agarwal, Motilal Oswal in ₹217 cr fund raise)"
+    ],
+    "negatives": [
+     "-0.5 fresh share issue / dilution planned",
+     "-0.5 negative operating cash flow, high debtors",
+     "-0.5 employee costs +142%"
+    ],
     "priced": [
      "1: not priced in yet (6m +28.2%, PEG 1.67)"
     ]
    },
    "priced": {
     "ret_6m": 28.2,
+    "ret_since": 4.9,
+    "since": "2026-11-12",
+    "since_what": "Phase 1 commercial production: forging 18,000→40,000 MTPA, m",
     "peg": 1.67
    },
    "sales_annual": 173.0,
-   "total": null,
+   "total": 5.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544091": {
    "parts": {
+    "size": 0.0,
+    "timing": 2.0,
+    "guidance": 0.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1.5 3 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "-1 guidance cut (2026-11: PAT margin (15–17% → 12–13%, mid))"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 fresh share issue / dilution planned",
+     "-0.5 operating margin fell to 22% from 26% on salary hikes",
+     "-0.5 EMI/EMC lab delayed"
+    ],
     "priced": [
      "1: not priced in yet (6m +27%, PEG 1.42)"
     ]
    },
    "priced": {
     "ret_6m": 27.0,
+    "ret_since": 2.4,
+    "since": "2026-11-24",
+    "since_what": "Bengaluru USFDA lab (acquired from Vipro, Apr 2026) starts c",
     "peg": 1.42
    },
    "sales_annual": 84.0,
-   "total": null,
+   "total": 3.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544141": {
    "parts": {
+    "size": 0.0,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 smart money buying (Navratri Share Trading & PACs bought 1.81% in open market (2)"
+    ],
+    "negatives": [
+     "-0.5 fresh share issue / dilution planned",
+     "-0.5 policy / duty change risk",
+     "-0.5 rising borrowings / leverage to fund margin book",
+     "-0.5 16 lakh warrants pending conversion"
+    ],
     "priced": [
      "1: not priced in yet (6m +12.4%, PEG 0.77)"
     ]
    },
    "priced": {
     "ret_6m": 12.4,
+    "ret_since": -2.5,
+    "since": "2026-11-23",
+    "since_what": "Margin-trading book above ₹100 cr – growing interest income",
     "peg": 0.77
    },
    "sales_annual": 61.0,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544310": {
    "parts": {
+    "size": 3.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 1.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "3: catalysts worth ₹550 cr = 166% of yearly sales (₹331 cr)"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 smart money buying (FII +1.64)",
+     "+0.5 re-rating trigger: Avendus Spark and Share India investor conferences (Nov–Dec 2026) – wider institutional reach"
+    ],
+    "negatives": [
+     "-0.5 first US utility approvals still pending",
+     "-0.5 new plant ramp-up execution"
+    ],
     "priced": [
      "1: not priced in yet (6m +53.8%, PEG 1.25)"
     ]
    },
    "priced": {
     "ret_6m": 53.8,
+    "ret_since": 4.9,
+    "since": "2026-11-27",
+    "since_what": "Order book ₹760 cr (from ₹400 cr in Mar 2026), executable in",
     "peg": 1.25
    },
    "sales_annual": 331.0,
-   "total": null,
+   "total": 8.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544335": {
    "parts": {
+    "size": 3.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "3: catalysts worth ₹568 cr = 56% of yearly sales (₹1,014 cr)"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 toll contracts are lower-margin; H1 FY27 EBITDA margin fell",
+     "-0.5 postal ballot to raise two promoter-directors' pay to ₹10 lakh/month each from Jan 2027"
+    ],
     "priced": [
      "-0.5 already up 67.7% in 6 months"
     ]
    },
    "priced": {
     "ret_6m": 67.7,
+    "ret_since": 0.0,
+    "since": "2026-12-18",
+    "since_what": "NHAI toll contract Semri & Ait plazas (UP) ₹289.61 cr, 1 yea",
     "peg": 0.24
    },
    "sales_annual": 1014.0,
-   "total": null,
+   "total": 6.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544391": {
    "parts": {
+    "size": 0.5,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 high receivables",
+     "-0.5 very thin shareholder base (~193 holders)"
+    ],
     "priced": [
      "1: not priced in yet (6m +13.8%, PEG 0.28)"
     ]
    },
    "priced": {
     "ret_6m": 13.8,
+    "ret_since": 19.0,
+    "since": "2026-11-05",
+    "since_what": "H1 FY27 revenue +43%, PAT +96%",
     "peg": 0.28
    },
    "sales_annual": 97.28,
-   "total": null,
+   "total": 3.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544464": {
    "parts": {
+    "size": 0.0,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 operating cash outflow ~₹21 cr in H1 FY27",
+     "-0.5 very thin retail margins (~1.4% PAT)"
+    ],
     "priced": [
      "-0.5 already up 61.4% in 6 months"
     ]
    },
    "priced": {
     "ret_6m": 61.4,
+    "ret_since": -2.5,
+    "since": "2026-11-22",
+    "since_what": "Opened 17 new retail stores (22 Nov 2026) in MH, GJ, MP",
     "peg": 0.03
    },
    "sales_annual": null,
-   "total": null,
+   "total": 3.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544468": {
    "parts": {
+    "size": 1.5,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "1: catalysts worth ₹10 cr = 9% of yearly sales (₹114 cr)",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "+0.5 smart money buying (MF +3.0)"
+    ],
+    "negatives": [
+     "-0.5 H1 FY27 margins compressed (PAT flat on +27% sales)",
+     "-0.5 dependence on a few anchor OEM customers"
+    ],
     "priced": [
      "1: not priced in yet (6m +16.1%, PEG 0.22)"
     ]
@@ -621,117 +1476,267 @@
     "peg": 0.22
    },
    "sales_annual": 114.0,
-   "total": null,
+   "total": 4.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544501": {
    "parts": {
+    "size": 3.0,
+    "timing": 1.0,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "3: catalysts worth ₹148 cr = 38% of yearly sales (₹391 cr)"
+    ],
+    "timing": [
+     "+0.5 2 catalyst(s) due in 6-12 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 smart money buying (Promoter Santosh Kumar Shah bought shares (Dec 2026))"
+    ],
+    "negatives": [
+     "-0.5 debt rising to ~₹240 cr",
+     "-0.5 cash burn while growing"
+    ],
     "priced": [
      "-0.5 already up 65.3% in 6 months"
     ]
    },
    "priced": {
     "ret_6m": 65.3,
+    "ret_since": -1.9,
+    "since": "2026-12-15",
+    "since_what": "NBPDCL extra 11 MW rooftop solar ₹80.93 cr (PM Surya Ghar), ",
     "peg": 0.1
    },
    "sales_annual": 391.0,
-   "total": null,
+   "total": 6.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544504": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "+0.5 smart money buying (Promoter Vijay Kumar Goel bought 2,400 shares (Nov 2026))"
+    ],
+    "negatives": [
+     "-0.5 FII holding fell to 0.22% from 2.28%",
+     "-0.5 order book concentrated in cement (77%)"
+    ],
     "priced": [
      "-0.5 already up 62.5% in 6 months"
     ]
    },
    "priced": {
     "ret_6m": 62.5,
+    "ret_since": 48.5,
+    "since": "2026-11-04",
+    "since_what": "Order book ₹2,375 cr (Sep 2026) vs ₹1,291 cr (Mar 2026); cem",
     "peg": 0.37
    },
    "sales_annual": 768.0,
-   "total": null,
+   "total": 2.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544516": {
    "parts": {
+    "size": 0.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: catalysts worth ₹13 cr = 3% of yearly sales (₹449 cr)"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 high receivables (~₹263 cr)",
+     "-0.5 H1 order inflow only ~₹49 cr"
+    ],
     "priced": [
      "1: not priced in yet (6m +39.8%, PEG 0.1)"
     ]
    },
    "priced": {
     "ret_6m": 39.8,
+    "ret_since": 0.0,
+    "since": "2026-12-18",
+    "since_what": "RCF Kapurthala order ₹13.33 cr – AC ducts for Amrit Bharat 3",
     "peg": 0.1
    },
    "sales_annual": 449.0,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544518": {
    "parts": {
+    "size": 2.0,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "2: catalysts worth ₹30 cr = 22% of yearly sales (₹135 cr)"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 integration risk of acquisitions",
+     "-0.5 promoter stake slipped to 55.57% (Dec 2026) from 56.78%"
+    ],
     "priced": [
      "1: not priced in yet (6m +31.8%, PEG 0.21)"
     ]
    },
    "priced": {
     "ret_6m": 31.8,
+    "ret_since": -7.7,
+    "since": "2026-11-15",
+    "since_what": "DYPC (Korea) acquisition completed – ~₹30 cr FY27 revenue ex",
     "peg": 0.21
    },
    "sales_annual": 135.0,
-   "total": null,
+   "total": 5.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544529": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 equity dilution from Nov 2026 preferential issue (done)",
+     "-0.5 very high P/E; no guidance given"
+    ],
     "priced": [
      "-0.5 already up 104.9% in 6 months"
     ]
    },
    "priced": {
     "ret_6m": 104.9,
+    "ret_since": -5.6,
+    "since": "2026-11-12",
+    "since_what": "Preferential issue 15.97 lakh shares at ₹280 (~₹44.7 cr) all",
     "peg": 0.52
    },
    "sales_annual": 81.12,
-   "total": null,
+   "total": 3.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544538": {
    "parts": {
+    "size": 3.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "3: catalysts worth ₹68 cr = 40% of yearly sales (₹168 cr)"
+    ],
+    "timing": [
+     "+1.5 3 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 DII holding fell to 4.21% from 12.05% (Mar→Sep 2026)",
+     "-0.5 lumpy government orders; order book not confirmed"
+    ],
     "priced": [
      "-0.5 already up 152% in 6 months"
     ]
    },
    "priced": {
     "ret_6m": 152.0,
+    "ret_since": -16.0,
+    "since": "2026-11-04",
+    "since_what": "New defence vertical – ₹50–70 cr revenue targeted this year",
     "peg": 0.16
    },
    "sales_annual": 168.0,
-   "total": null,
+   "total": 6.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "544563": {
    "parts": {
@@ -978,7 +1983,7 @@
    },
    "priced": {
     "ret_6m": 151.4,
-    "peg": 1.83
+    "peg": 1.78
    },
    "sales_annual": 379.0,
    "total": null,
@@ -1008,11 +2013,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +34.2%, PEG 0.47)"
+     "1: not priced in yet (6m +32.1%, PEG 0.47)"
     ]
    },
    "priced": {
-    "ret_6m": 34.2,
+    "ret_6m": 32.1,
     "peg": 0.47
    },
    "sales_annual": 385.0,
@@ -1062,11 +2067,11 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 115.5% in 6 months"
+     "-0.5 already up 118.8% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 115.5,
+    "ret_6m": 118.8,
     "peg": 0.27
    },
    "sales_annual": 2624.0,
@@ -1084,7 +2089,7 @@
     ]
    },
    "priced": {
-    "ret_6m": 21.2,
+    "ret_6m": 22.5,
     "peg": 9.73
    },
    "sales_annual": 2363.0,
@@ -1098,11 +2103,11 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 60.9% in 6 months"
+     "-0.5 already up 61.3% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 60.9
+    "ret_6m": 61.3
    },
    "sales_annual": 281.0,
    "total": null,
@@ -1115,11 +2120,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +49.3%)"
+     "1: not priced in yet (6m +46.4%)"
     ]
    },
    "priced": {
-    "ret_6m": 49.3
+    "ret_6m": 46.4
    },
    "sales_annual": 404.0,
    "total": null,
@@ -1132,11 +2137,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -0.4%, PEG 0.57)"
+     "1: not priced in yet (6m -1.9%, PEG 0.57)"
     ]
    },
    "priced": {
-    "ret_6m": -0.4,
+    "ret_6m": -1.9,
     "peg": 0.57
    },
    "sales_annual": 1247.0,
@@ -1225,7 +2230,7 @@
     ]
    },
    "priced": {
-    "ret_6m": 25.6,
+    "ret_6m": 27.6,
     "peg": 10.6
    },
    "sales_annual": 881.66,
@@ -1239,11 +2244,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +57.9%, PEG 0.4)"
+     "1: not priced in yet (6m +54.2%, PEG 0.4)"
     ]
    },
    "priced": {
-    "ret_6m": 57.9,
+    "ret_6m": 54.2,
     "peg": 0.4
    },
    "sales_annual": 822.0,
@@ -1275,11 +2280,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +20%, PEG 0.27)"
+     "1: not priced in yet (6m +17.9%, PEG 0.27)"
     ]
    },
    "priced": {
-    "ret_6m": 20.0,
+    "ret_6m": 17.9,
     "peg": 0.27
    },
    "sales_annual": 271.0,
@@ -1293,11 +2298,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -8.6%, PEG 0.4)"
+     "1: not priced in yet (6m -8.8%, PEG 0.4)"
     ]
    },
    "priced": {
-    "ret_6m": -8.6,
+    "ret_6m": -8.8,
     "peg": 0.4
    },
    "sales_annual": 1368.0,
@@ -1329,11 +2334,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +54.2%)"
+     "1: not priced in yet (6m +56.8%)"
     ]
    },
    "priced": {
-    "ret_6m": 54.2
+    "ret_6m": 56.8
    },
    "sales_annual": 878.0,
    "total": null,
@@ -1363,11 +2368,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +37.8%, PEG 0.24)"
+     "1: not priced in yet (6m +39.3%, PEG 0.24)"
     ]
    },
    "priced": {
-    "ret_6m": 37.8,
+    "ret_6m": 39.3,
     "peg": 0.24
    },
    "sales_annual": 1246.0,
@@ -1413,15 +2418,15 @@
   },
   "BLSE": {
    "parts": {
-    "priced": 1.0
+    "priced": 0.5
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +56.2%, PEG 1.45)"
+     "-0.5 already up 67.8% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 56.2,
+    "ret_6m": 67.8,
     "peg": 1.45
    },
    "sales_annual": 1332.0,
@@ -1435,11 +2440,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +44.8%)"
+     "1: not priced in yet (6m +43.6%)"
     ]
    },
    "priced": {
-    "ret_6m": 44.8
+    "ret_6m": 43.6
    },
    "sales_annual": 2912.0,
    "total": null,
@@ -1452,11 +2457,11 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 102.8% in 6 months"
+     "-0.5 already up 98.3% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 102.8
+    "ret_6m": 98.3
    },
    "sales_annual": 395.0,
    "total": null,
@@ -1469,11 +2474,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +5.8%, PEG 0.58)"
+     "1: not priced in yet (6m +5.1%, PEG 0.58)"
     ]
    },
    "priced": {
-    "ret_6m": 5.8,
+    "ret_6m": 5.1,
     "peg": 0.58
    },
    "sales_annual": 2418.0,
@@ -1487,11 +2492,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +2.4%, PEG 0.83)"
+     "1: not priced in yet (6m +3%, PEG 0.83)"
     ]
    },
    "priced": {
-    "ret_6m": 2.4,
+    "ret_6m": 3.0,
     "peg": 0.83
    },
    "sales_annual": 4370.0,
@@ -1505,11 +2510,11 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 73.3% in 6 months"
+     "-0.5 already up 78.2% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 73.3,
+    "ret_6m": 78.2,
     "peg": 0.69
    },
    "sales_annual": 2883.0,
@@ -1523,11 +2528,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +46.7%, PEG 0.72)"
+     "1: not priced in yet (6m +47.3%, PEG 0.72)"
     ]
    },
    "priced": {
-    "ret_6m": 46.7,
+    "ret_6m": 47.3,
     "peg": 0.72
    },
    "sales_annual": 429.8,
@@ -1541,11 +2546,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +26.7%, PEG 0.28)"
+     "1: not priced in yet (6m +25%, PEG 0.28)"
     ]
    },
    "priced": {
-    "ret_6m": 26.7,
+    "ret_6m": 25.0,
     "peg": 0.28
    },
    "sales_annual": 1102.1599999999999,
@@ -1577,11 +2582,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +23.5%, PEG 0.53)"
+     "1: not priced in yet (6m +19.2%, PEG 0.53)"
     ]
    },
    "priced": {
-    "ret_6m": 23.5,
+    "ret_6m": 19.2,
     "peg": 0.53
    },
    "sales_annual": 814.88,
@@ -1595,11 +2600,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -16.3%, PEG 0.55)"
+     "1: not priced in yet (6m -17.7%, PEG 0.55)"
     ]
    },
    "priced": {
-    "ret_6m": -16.3,
+    "ret_6m": -17.7,
     "peg": 0.55
    },
    "sales_annual": 1236.0,
@@ -1613,11 +2618,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -12.2%)"
+     "1: not priced in yet (6m -11.4%)"
     ]
    },
    "priced": {
-    "ret_6m": -12.2
+    "ret_6m": -11.4
    },
    "sales_annual": 12431.0,
    "total": null,
@@ -1630,11 +2635,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +27.2%, PEG 1.02)"
+     "1: not priced in yet (6m +27.5%, PEG 1.02)"
     ]
    },
    "priced": {
-    "ret_6m": 27.2,
+    "ret_6m": 27.5,
     "peg": 1.02
    },
    "sales_annual": 479.0,
@@ -1648,11 +2653,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +40.4%, PEG 0.26)"
+     "1: not priced in yet (6m +44.7%, PEG 0.26)"
     ]
    },
    "priced": {
-    "ret_6m": 40.4,
+    "ret_6m": 44.7,
     "peg": 0.26
    },
    "sales_annual": 162.0,
@@ -1684,11 +2689,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +31%, PEG 0.12)"
+     "1: not priced in yet (6m +30.7%, PEG 0.12)"
     ]
    },
    "priced": {
-    "ret_6m": 31.0,
+    "ret_6m": 30.7,
     "peg": 0.12
    },
    "sales_annual": 241.21,
@@ -1702,11 +2707,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +57.3%, PEG 0.83)"
+     "1: not priced in yet (6m +54.5%, PEG 0.83)"
     ]
    },
    "priced": {
-    "ret_6m": 57.3,
+    "ret_6m": 54.5,
     "peg": 0.83
    },
    "sales_annual": 227.0,
@@ -1738,12 +2743,12 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 160.1% in 6 months"
+     "-0.5 already up 149.5% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 160.1,
-    "peg": 0.54
+    "ret_6m": 149.5,
+    "peg": 0.56
    },
    "sales_annual": null,
    "total": null,
@@ -1756,11 +2761,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +13.1%)"
+     "1: not priced in yet (6m +16%)"
     ]
    },
    "priced": {
-    "ret_6m": 13.1
+    "ret_6m": 16.0
    },
    "sales_annual": 998.0,
    "total": null,
@@ -1809,11 +2814,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +17.8%, PEG 1.31)"
+     "1: not priced in yet (6m +15.5%, PEG 1.31)"
     ]
    },
    "priced": {
-    "ret_6m": 17.8,
+    "ret_6m": 15.5,
     "peg": 1.31
    },
    "sales_annual": 349.0,
@@ -1827,11 +2832,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +10.6%)"
+     "1: not priced in yet (6m +12.5%)"
     ]
    },
    "priced": {
-    "ret_6m": 10.6
+    "ret_6m": 12.5
    },
    "sales_annual": 6236.0,
    "total": null,
@@ -1857,15 +2862,16 @@
   },
   "GLOBAL": {
    "parts": {
-    "priced": 0.5
+    "priced": 0.0
    },
    "why": {
     "priced": [
+     "-0.5 already up 60.2% in 6 months",
      "-0.5 expensive for its growth (PEG 7.87)"
     ]
    },
    "priced": {
-    "ret_6m": 58.5,
+    "ret_6m": 60.2,
     "peg": 7.87
    },
    "sales_annual": 90.0,
@@ -1897,11 +2903,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +13.7%)"
+     "1: not priced in yet (6m +15.2%)"
     ]
    },
    "priced": {
-    "ret_6m": 13.7
+    "ret_6m": 15.2
    },
    "sales_annual": 1032.0,
    "total": null,
@@ -1931,11 +2937,11 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 73.3% in 6 months"
+     "-0.5 already up 75.3% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 73.3,
+    "ret_6m": 75.3,
     "peg": 0.77
    },
    "sales_annual": 8527.0,
@@ -1949,11 +2955,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +22.6%)"
+     "1: not priced in yet (6m +17.5%)"
     ]
    },
    "priced": {
-    "ret_6m": 22.6
+    "ret_6m": 17.5
    },
    "sales_annual": 71.2,
    "total": null,
@@ -1966,11 +2972,11 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 81% in 6 months"
+     "-0.5 already up 81.9% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 81.0
+    "ret_6m": 81.9
    },
    "sales_annual": 5001.0,
    "total": null,
@@ -1987,7 +2993,7 @@
     ]
    },
    "priced": {
-    "ret_6m": 40.0,
+    "ret_6m": 40.6,
     "peg": 3.37
    },
    "sales_annual": 236.0,
@@ -1997,16 +3003,16 @@
   },
   "INTEGRIS": {
    "parts": {
-    "priced": 1.0
+    "priced": 0.5
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +0%, PEG 1.99)"
+     "-0.5 expensive for its growth (PEG 2.03)"
     ]
    },
    "priced": {
     "ret_6m": 0.0,
-    "peg": 1.99
+    "peg": 2.03
    },
    "sales_annual": null,
    "total": null,
@@ -2041,7 +3047,7 @@
     ]
    },
    "priced": {
-    "ret_6m": 39.1,
+    "ret_6m": 40.1,
     "peg": 2.69
    },
    "sales_annual": 2491.0,
@@ -2077,7 +3083,7 @@
     ]
    },
    "priced": {
-    "ret_6m": 47.2,
+    "ret_6m": 52.1,
     "peg": 3.64
    },
    "sales_annual": 344.0,
@@ -2091,11 +3097,11 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 70.7% in 6 months"
+     "-0.5 already up 76.4% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 70.7,
+    "ret_6m": 76.4,
     "peg": 0.48
    },
    "sales_annual": 1100.0,
@@ -2109,11 +3115,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +23%, PEG 1.03)"
+     "1: not priced in yet (6m +24%, PEG 1.03)"
     ]
    },
    "priced": {
-    "ret_6m": 23.0,
+    "ret_6m": 24.0,
     "peg": 1.03
    },
    "sales_annual": 1725.0,
@@ -2145,11 +3151,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +29.4%, PEG 1.14)"
+     "1: not priced in yet (6m +29.1%, PEG 1.14)"
     ]
    },
    "priced": {
-    "ret_6m": 29.4,
+    "ret_6m": 29.1,
     "peg": 1.14
    },
    "sales_annual": 821.0,
@@ -2181,11 +3187,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +58.3%, PEG 0.31)"
+     "1: not priced in yet (6m +56.5%, PEG 0.31)"
     ]
    },
    "priced": {
-    "ret_6m": 58.3,
+    "ret_6m": 56.5,
     "peg": 0.31
    },
    "sales_annual": 933.0,
@@ -2217,11 +3223,11 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 134.2% in 6 months"
+     "-0.5 already up 145.9% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 134.2,
+    "ret_6m": 145.9,
     "peg": 0.33
    },
    "sales_annual": 1305.0,
@@ -2271,11 +3277,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +33.9%)"
+     "1: not priced in yet (6m +33.5%)"
     ]
    },
    "priced": {
-    "ret_6m": 33.9
+    "ret_6m": 33.5
    },
    "sales_annual": 496.0,
    "total": null,
@@ -2292,7 +3298,7 @@
     ]
    },
    "priced": {
-    "ret_6m": 12.2,
+    "ret_6m": 10.6,
     "peg": 14.2
    },
    "sales_annual": 274.0,
@@ -2347,7 +3353,7 @@
     ]
    },
    "priced": {
-    "ret_6m": 15.1,
+    "ret_6m": 16.8,
     "peg": 5.16
    },
    "sales_annual": 1778.0,
@@ -2361,11 +3367,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -0.4%, PEG 0.07)"
+     "1: not priced in yet (6m +0.5%, PEG 0.07)"
     ]
    },
    "priced": {
-    "ret_6m": -0.4,
+    "ret_6m": 0.5,
     "peg": 0.07
    },
    "sales_annual": null,
@@ -2379,11 +3385,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +41.6%, PEG 1.01)"
+     "1: not priced in yet (6m +49.5%, PEG 1.01)"
     ]
    },
    "priced": {
-    "ret_6m": 41.6,
+    "ret_6m": 49.5,
     "peg": 1.01
    },
    "sales_annual": 939.0,
@@ -2397,11 +3403,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +24%, PEG 0.33)"
+     "1: not priced in yet (6m +27.4%, PEG 0.33)"
     ]
    },
    "priced": {
-    "ret_6m": 24.0,
+    "ret_6m": 27.4,
     "peg": 0.33
    },
    "sales_annual": 232.0,
@@ -2467,11 +3473,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -5%, PEG 0.77)"
+     "1: not priced in yet (6m -6.4%, PEG 0.77)"
     ]
    },
    "priced": {
-    "ret_6m": -5.0,
+    "ret_6m": -6.4,
     "peg": 0.77
    },
    "sales_annual": 575.0,
@@ -2485,11 +3491,11 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 88.7% in 6 months"
+     "-0.5 already up 87.9% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 88.7
+    "ret_6m": 87.9
    },
    "sales_annual": 183.0,
    "total": null,
@@ -2520,11 +3526,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +41.7%)"
+     "1: not priced in yet (6m +38.9%)"
     ]
    },
    "priced": {
-    "ret_6m": 41.7
+    "ret_6m": 38.9
    },
    "sales_annual": 2484.0,
    "total": null,
@@ -2537,12 +3543,12 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 143.5% in 6 months",
+     "-0.5 already up 151.5% in 6 months",
      "-0.5 expensive for its growth (PEG 13.56)"
     ]
    },
    "priced": {
-    "ret_6m": 143.5,
+    "ret_6m": 151.5,
     "peg": 13.56
    },
    "sales_annual": 307.11,
@@ -2574,11 +3580,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -9.7%, PEG 0.17)"
+     "1: not priced in yet (6m -12%, PEG 0.17)"
     ]
    },
    "priced": {
-    "ret_6m": -9.7,
+    "ret_6m": -12.0,
     "peg": 0.17
    },
    "sales_annual": 583.0,
@@ -2592,13 +3598,31 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +44.5%)"
+     "1: not priced in yet (6m +45.8%)"
     ]
    },
    "priced": {
-    "ret_6m": 44.5
+    "ret_6m": 45.8
    },
    "sales_annual": 664.6,
+   "total": null,
+   "forecast": null,
+   "stale": "no catalyst checklist"
+  },
+  "OMNI": {
+   "parts": {
+    "priced": 1.0
+   },
+   "why": {
+    "priced": [
+     "1: not priced in yet (6m +20.7%, PEG 1.9)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 20.7,
+    "peg": 1.9
+   },
+   "sales_annual": 626.0,
    "total": null,
    "forecast": null,
    "stale": "no catalyst checklist"
@@ -2627,12 +3651,12 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 66.6% in 6 months",
+     "-0.5 already up 64.1% in 6 months",
      "-0.5 expensive for its growth (PEG 5.32)"
     ]
    },
    "priced": {
-    "ret_6m": 66.6,
+    "ret_6m": 64.1,
     "peg": 5.32
    },
    "sales_annual": 2781.0,
@@ -2646,11 +3670,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +33.6%)"
+     "1: not priced in yet (6m +30.7%)"
     ]
    },
    "priced": {
-    "ret_6m": 33.6
+    "ret_6m": 30.7
    },
    "sales_annual": 265.0,
    "total": null,
@@ -2681,11 +3705,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -8%)"
+     "1: not priced in yet (6m -10.6%)"
     ]
    },
    "priced": {
-    "ret_6m": -8.0
+    "ret_6m": -10.6
    },
    "sales_annual": 5055.0,
    "total": null,
@@ -2752,11 +3776,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +55.9%, PEG 0.21)"
+     "1: not priced in yet (6m +55.4%, PEG 0.21)"
     ]
    },
    "priced": {
-    "ret_6m": 55.9,
+    "ret_6m": 55.4,
     "peg": 0.21
    },
    "sales_annual": 660.0,
@@ -2770,11 +3794,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +33.3%)"
+     "1: not priced in yet (6m +31.6%)"
     ]
    },
    "priced": {
-    "ret_6m": 33.3
+    "ret_6m": 31.6
    },
    "sales_annual": 14567.0,
    "total": null,
@@ -2810,7 +3834,7 @@
    },
    "priced": {
     "ret_6m": 70.5,
-    "peg": 0.15
+    "peg": 0.16
    },
    "sales_annual": 212.0,
    "total": null,
@@ -2823,11 +3847,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +36.7%, PEG 0.67)"
+     "1: not priced in yet (6m +39%, PEG 0.67)"
     ]
    },
    "priced": {
-    "ret_6m": 36.7,
+    "ret_6m": 39.0,
     "peg": 0.67
    },
    "sales_annual": 1168.0,
@@ -2841,12 +3865,12 @@
    },
    "why": {
     "priced": [
-     "-0.5 expensive for its growth (PEG 4.88)"
+     "-0.5 expensive for its growth (PEG 5.05)"
     ]
    },
    "priced": {
-    "ret_6m": 42.2,
-    "peg": 4.88
+    "ret_6m": 48.3,
+    "peg": 5.05
    },
    "sales_annual": 797.0,
    "total": null,
@@ -2859,12 +3883,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +4%, PEG 0.17)"
+     "1: not priced in yet (6m +4%, PEG 0.16)"
     ]
    },
    "priced": {
     "ret_6m": 4.0,
-    "peg": 0.17
+    "peg": 0.16
    },
    "sales_annual": 561.0,
    "total": null,
@@ -2877,12 +3901,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +33.4%, PEG 1.16)"
+     "1: not priced in yet (6m +33.4%, PEG 1.14)"
     ]
    },
    "priced": {
     "ret_6m": 33.4,
-    "peg": 1.16
+    "peg": 1.14
    },
    "sales_annual": 1071.0,
    "total": null,
@@ -2895,12 +3919,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +10.7%, PEG 0.27)"
+     "1: not priced in yet (6m +10.7%, PEG 0.26)"
     ]
    },
    "priced": {
     "ret_6m": 10.7,
-    "peg": 0.27
+    "peg": 0.26
    },
    "sales_annual": 247.0,
    "total": null,
@@ -2935,7 +3959,7 @@
    },
    "priced": {
     "ret_6m": 87.4,
-    "peg": 1.46
+    "peg": 1.25
    },
    "sales_annual": 2421.0,
    "total": null,
@@ -2995,17 +4019,16 @@
   },
   "RPEL": {
    "parts": {
-    "priced": 0.0
+    "priced": 0.5
    },
    "why": {
     "priced": [
-     "-0.5 already up 61.6% in 6 months",
-     "-0.5 expensive for its growth (PEG 4.89)"
+     "-0.5 expensive for its growth (PEG 4.5)"
     ]
    },
    "priced": {
-    "ret_6m": 61.6,
-    "peg": 4.89
+    "ret_6m": 58.7,
+    "peg": 4.5
    },
    "sales_annual": 315.0,
    "total": null,
@@ -3018,11 +4041,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +23.3%)"
+     "1: not priced in yet (6m +31.8%)"
     ]
    },
    "priced": {
-    "ret_6m": 23.3
+    "ret_6m": 31.8
    },
    "sales_annual": 117.0,
    "total": null,
@@ -3035,12 +4058,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +5.7%, PEG 0.11)"
+     "1: not priced in yet (6m +5.7%, PEG 0.1)"
     ]
    },
    "priced": {
     "ret_6m": 5.7,
-    "peg": 0.11
+    "peg": 0.1
    },
    "sales_annual": 428.0,
    "total": null,
@@ -3053,12 +4076,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -6.8%, PEG 0.28)"
+     "1: not priced in yet (6m -6.8%, PEG 0.31)"
     ]
    },
    "priced": {
     "ret_6m": -6.8,
-    "peg": 0.28
+    "peg": 0.31
    },
    "sales_annual": 54.67,
    "total": null,
@@ -3076,7 +4099,7 @@
    },
    "priced": {
     "ret_6m": 63.0,
-    "peg": 0.8
+    "peg": 0.85
    },
    "sales_annual": 2842.0,
    "total": null,
@@ -3085,15 +4108,15 @@
   },
   "SCPL": {
    "parts": {
-    "priced": 1.0
+    "priced": 0.5
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +52.9%)"
+     "-0.5 already up 60.7% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 52.9
+    "ret_6m": 60.7
    },
    "sales_annual": 395.14,
    "total": null,
@@ -3124,12 +4147,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +37.4%, PEG 1.05)"
+     "1: not priced in yet (6m +37.4%, PEG 1.15)"
     ]
    },
    "priced": {
     "ret_6m": 37.4,
-    "peg": 1.05
+    "peg": 1.15
    },
    "sales_annual": 1045.0,
    "total": null,
@@ -3147,7 +4170,7 @@
    },
    "priced": {
     "ret_6m": 90.5,
-    "peg": 0.18
+    "peg": 0.23
    },
    "sales_annual": 895.0,
    "total": null,
@@ -3160,12 +4183,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +18.6%, PEG 0.77)"
+     "1: not priced in yet (6m +19.6%, PEG 0.73)"
     ]
    },
    "priced": {
-    "ret_6m": 18.6,
-    "peg": 0.77
+    "ret_6m": 19.6,
+    "peg": 0.73
    },
    "sales_annual": 1150.0,
    "total": null,
@@ -3195,12 +4218,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +29.8%, PEG 0.26)"
+     "1: not priced in yet (6m +29.8%, PEG 0.27)"
     ]
    },
    "priced": {
     "ret_6m": 29.8,
-    "peg": 0.26
+    "peg": 0.27
    },
    "sales_annual": 2752.0,
    "total": null,
@@ -3265,12 +4288,12 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 96.8% in 6 months"
+     "-0.5 already up 103.7% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 96.8,
-    "peg": 1.53
+    "ret_6m": 103.7,
+    "peg": 1.38
    },
    "sales_annual": 651.0,
    "total": null,
@@ -3283,11 +4306,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +38.7%)"
+     "1: not priced in yet (6m +36.3%)"
     ]
    },
    "priced": {
-    "ret_6m": 38.7
+    "ret_6m": 36.3
    },
    "sales_annual": 2768.0,
    "total": null,
@@ -3300,12 +4323,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +29.6%, PEG 0.15)"
+     "1: not priced in yet (6m +27%, PEG 0.16)"
     ]
    },
    "priced": {
-    "ret_6m": 29.6,
-    "peg": 0.15
+    "ret_6m": 27.0,
+    "peg": 0.16
    },
    "sales_annual": 220.0,
    "total": null,
@@ -3318,13 +4341,13 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 111.9% in 6 months",
-     "-0.5 expensive for its growth (PEG 24.2)"
+     "-0.5 already up 106.7% in 6 months",
+     "-0.5 expensive for its growth (PEG 25.6)"
     ]
    },
    "priced": {
-    "ret_6m": 111.9,
-    "peg": 24.2
+    "ret_6m": 106.7,
+    "peg": 25.6
    },
    "sales_annual": 6236.0,
    "total": null,
@@ -3333,16 +4356,17 @@
   },
   "SUDEEPPHRM": {
    "parts": {
-    "priced": 0.5
+    "priced": 0.0
    },
    "why": {
     "priced": [
-     "-0.5 already up 87.1% in 6 months"
+     "-0.5 already up 87.1% in 6 months",
+     "-0.5 expensive for its growth (PEG 2.36)"
     ]
    },
    "priced": {
     "ret_6m": 87.1,
-    "peg": 1.94
+    "peg": 2.36
    },
    "sales_annual": 709.0,
    "total": null,
@@ -3355,11 +4379,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -4.8%, PEG 1.03)"
+     "1: not priced in yet (6m -3.7%, PEG 1.03)"
     ]
    },
    "priced": {
-    "ret_6m": -4.8,
+    "ret_6m": -3.7,
     "peg": 1.03
    },
    "sales_annual": 241.0,
@@ -3373,11 +4397,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +10.5%, PEG 0.66)"
+     "1: not priced in yet (6m +11.5%, PEG 0.66)"
     ]
    },
    "priced": {
-    "ret_6m": 10.5,
+    "ret_6m": 11.5,
     "peg": 0.66
    },
    "sales_annual": 346.0,
@@ -3391,11 +4415,11 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 70.1% in 6 months"
+     "-0.5 already up 70.3% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 70.1,
+    "ret_6m": 70.3,
     "peg": 0.15
    },
    "sales_annual": 775.0,
@@ -3427,11 +4451,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +28.4%)"
+     "1: not priced in yet (6m +24.5%)"
     ]
    },
    "priced": {
-    "ret_6m": 28.4
+    "ret_6m": 24.5
    },
    "sales_annual": 86.49000000000001,
    "total": null,
@@ -3444,12 +4468,12 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 24127.7% in 6 months",
+     "-0.5 already up 24086.2% in 6 months",
      "-0.5 expensive for its growth (PEG 14.12)"
     ]
    },
    "priced": {
-    "ret_6m": 24127.7,
+    "ret_6m": 24086.2,
     "peg": 14.12
    },
    "sales_annual": 783.0,
@@ -3521,7 +4545,7 @@
    },
    "priced": {
     "ret_6m": 138.6,
-    "peg": 0.52
+    "peg": 0.53
    },
    "sales_annual": null,
    "total": null,
@@ -3539,7 +4563,7 @@
    },
    "priced": {
     "ret_6m": 87.9,
-    "peg": 0.82
+    "peg": 0.81
    },
    "sales_annual": 393.0,
    "total": null,
@@ -3552,11 +4576,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +8.7%, PEG 0.23)"
+     "1: not priced in yet (6m +12.9%, PEG 0.23)"
     ]
    },
    "priced": {
-    "ret_6m": 8.7,
+    "ret_6m": 12.9,
     "peg": 0.23
    },
    "sales_annual": 288.8,
@@ -3588,11 +4612,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +17.4%, PEG 1.08)"
+     "1: not priced in yet (6m +15.3%, PEG 1.08)"
     ]
    },
    "priced": {
-    "ret_6m": 17.4,
+    "ret_6m": 15.3,
     "peg": 1.08
    },
    "sales_annual": 425.0,
@@ -3624,11 +4648,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +33.7%)"
+     "1: not priced in yet (6m +33.1%)"
     ]
    },
    "priced": {
-    "ret_6m": 33.7
+    "ret_6m": 33.1
    },
    "sales_annual": 651.0,
    "total": null,
@@ -3660,11 +4684,11 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 76.3% in 6 months"
+     "-0.5 already up 74.3% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 76.3,
+    "ret_6m": 74.3,
     "peg": 0.62
    },
    "sales_annual": 710.0,
@@ -3678,11 +4702,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +41.1%, PEG 0.25)"
+     "1: not priced in yet (6m +37.4%, PEG 0.25)"
     ]
    },
    "priced": {
-    "ret_6m": 41.1,
+    "ret_6m": 37.4,
     "peg": 0.25
    },
    "sales_annual": 419.0,
@@ -3732,11 +4756,11 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 96.9% in 6 months"
+     "-0.5 already up 98.1% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 96.9,
+    "ret_6m": 98.1,
     "peg": 0.08
    },
    "sales_annual": 252.0,
@@ -3750,14 +4774,32 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +15.7%, PEG 1.37)"
+     "1: not priced in yet (6m +15.9%, PEG 1.37)"
     ]
    },
    "priced": {
-    "ret_6m": 15.7,
+    "ret_6m": 15.9,
     "peg": 1.37
    },
    "sales_annual": 1798.0,
+   "total": null,
+   "forecast": null,
+   "stale": "no catalyst checklist"
+  },
+  "VENUSREM": {
+   "parts": {
+    "priced": 1.0
+   },
+   "why": {
+    "priced": [
+     "1: not priced in yet (6m -16.7%, PEG 0.3)"
+    ]
+   },
+   "priced": {
+    "ret_6m": -16.7,
+    "peg": 0.3
+   },
+   "sales_annual": 837.0,
    "total": null,
    "forecast": null,
    "stale": "no catalyst checklist"
@@ -3768,11 +4810,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +30.9%)"
+     "1: not priced in yet (6m +29.7%)"
     ]
    },
    "priced": {
-    "ret_6m": 30.9
+    "ret_6m": 29.7
    },
    "sales_annual": 3521.0,
    "total": null,
@@ -3789,7 +4831,7 @@
     ]
    },
    "priced": {
-    "ret_6m": 48.0,
+    "ret_6m": 44.3,
     "peg": 3.95
    },
    "sales_annual": 1975.0,
@@ -3821,11 +4863,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +29.2%)"
+     "1: not priced in yet (6m +27.9%)"
     ]
    },
    "priced": {
-    "ret_6m": 29.2
+    "ret_6m": 27.9
    },
    "sales_annual": 4609.0,
    "total": null,
@@ -3855,11 +4897,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +19.9%)"
+     "1: not priced in yet (6m +20%)"
     ]
    },
    "priced": {
-    "ret_6m": 19.9
+    "ret_6m": 20.0
    },
    "sales_annual": 1093.0,
    "total": null,
@@ -3880,42 +4922,6 @@
     "peg": 1.48
    },
    "sales_annual": 1486.0,
-   "total": null,
-   "forecast": null,
-   "stale": "no catalyst checklist"
-  },
-  "OMNI": {
-   "parts": {
-    "priced": 1.0
-   },
-   "why": {
-    "priced": [
-     "1: not priced in yet (6m +15%, PEG 1.9)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 15.0,
-    "peg": 1.9
-   },
-   "sales_annual": 626.0,
-   "total": null,
-   "forecast": null,
-   "stale": "no catalyst checklist"
-  },
-  "VENUSREM": {
-   "parts": {
-    "priced": 1.0
-   },
-   "why": {
-    "priced": [
-     "1: not priced in yet (6m -20.7%, PEG 0.3)"
-    ]
-   },
-   "priced": {
-    "ret_6m": -20.7,
-    "peg": 0.3
-   },
-   "sales_annual": 837.0,
    "total": null,
    "forecast": null,
    "stale": "no catalyst checklist"
@@ -4407,11 +5413,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -27%, PEG 0.38)"
+     "1: not priced in yet (6m -28.8%, PEG 0.38)"
     ]
    },
    "priced": {
-    "ret_6m": -27.0,
+    "ret_6m": -28.8,
     "peg": 0.38
    },
    "sales_annual": 839.0,
@@ -4442,11 +5448,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -28.3%)"
+     "1: not priced in yet (6m -26.2%)"
     ]
    },
    "priced": {
-    "ret_6m": -28.3
+    "ret_6m": -26.2
    },
    "sales_annual": 1555.0,
    "total": null,
@@ -4494,11 +5500,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -22.5%, PEG 0.74)"
+     "1: not priced in yet (6m -20.8%, PEG 0.74)"
     ]
    },
    "priced": {
-    "ret_6m": -22.5,
+    "ret_6m": -20.8,
     "peg": 0.74
    },
    "sales_annual": 107.0,
@@ -4530,11 +5536,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -11.6%)"
+     "1: not priced in yet (6m -11.4%)"
     ]
    },
    "priced": {
-    "ret_6m": -11.6
+    "ret_6m": -11.4
    },
    "sales_annual": 1199.27,
    "total": null,
@@ -4547,11 +5553,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -6.4%)"
+     "1: not priced in yet (6m -8.7%)"
     ]
    },
    "priced": {
-    "ret_6m": -6.4
+    "ret_6m": -8.7
    },
    "sales_annual": 773.0,
    "total": null,
@@ -4582,11 +5588,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -19.9%, PEG 0.41)"
+     "1: not priced in yet (6m -22.7%, PEG 0.41)"
     ]
    },
    "priced": {
-    "ret_6m": -19.9,
+    "ret_6m": -22.7,
     "peg": 0.41
    },
    "sales_annual": 1111.0,
@@ -4604,7 +5610,7 @@
     ]
    },
    "priced": {
-    "ret_6m": -20.2,
+    "ret_6m": -16.1,
     "peg": 3.35
    },
    "sales_annual": 444.0,
@@ -4654,11 +5660,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -13.3%, PEG 0.32)"
+     "1: not priced in yet (6m -14%, PEG 0.32)"
     ]
    },
    "priced": {
-    "ret_6m": -13.3,
+    "ret_6m": -14.0,
     "peg": 0.32
    },
    "sales_annual": 281.49,
@@ -4690,11 +5696,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -13.3%, PEG 0.25)"
+     "1: not priced in yet (6m -14.2%, PEG 0.25)"
     ]
    },
    "priced": {
-    "ret_6m": -13.3,
+    "ret_6m": -14.2,
     "peg": 0.25
    },
    "sales_annual": 854.29,
@@ -4744,12 +5750,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +11.8%, PEG 0.87)"
+     "1: not priced in yet (6m +11.8%, PEG 0.9)"
     ]
    },
    "priced": {
     "ret_6m": 11.8,
-    "peg": 0.87
+    "peg": 0.9
    },
    "sales_annual": 534.0,
    "total": null,
@@ -4780,11 +5786,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +29.2%, PEG 0.21)"
+     "1: not priced in yet (6m +24.4%, PEG 0.21)"
     ]
    },
    "priced": {
-    "ret_6m": 29.2,
+    "ret_6m": 24.4,
     "peg": 0.21
    },
    "sales_annual": 750.0,
@@ -4798,11 +5804,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +10.3%, PEG 0.27)"
+     "1: not priced in yet (6m +9.7%, PEG 0.27)"
     ]
    },
    "priced": {
-    "ret_6m": 10.3,
+    "ret_6m": 9.7,
     "peg": 0.27
    },
    "sales_annual": 342.0,
@@ -4816,11 +5822,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -0.5%, PEG 0.06)"
+     "1: not priced in yet (6m +0.6%, PEG 0.06)"
     ]
    },
    "priced": {
-    "ret_6m": -0.5,
+    "ret_6m": 0.6,
     "peg": 0.06
    },
    "sales_annual": 126.21000000000001,
@@ -4868,11 +5874,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -15.3%, PEG 0.64)"
+     "1: not priced in yet (6m -15.6%, PEG 0.64)"
     ]
    },
    "priced": {
-    "ret_6m": -15.3,
+    "ret_6m": -15.6,
     "peg": 0.64
    },
    "sales_annual": 1155.0,
@@ -4903,11 +5909,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +15%, PEG 0.37)"
+     "1: not priced in yet (6m +13.6%, PEG 0.37)"
     ]
    },
    "priced": {
-    "ret_6m": 15.0,
+    "ret_6m": 13.6,
     "peg": 0.37
    },
    "sales_annual": 2755.0,
@@ -4921,11 +5927,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -31.8%, PEG 0.43)"
+     "1: not priced in yet (6m -32.9%, PEG 0.43)"
     ]
    },
    "priced": {
-    "ret_6m": -31.8,
+    "ret_6m": -32.9,
     "peg": 0.43
    },
    "sales_annual": 3394.0,
@@ -4939,11 +5945,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -5.6%, PEG 0.49)"
+     "1: not priced in yet (6m -6.2%, PEG 0.49)"
     ]
    },
    "priced": {
-    "ret_6m": -5.6,
+    "ret_6m": -6.2,
     "peg": 0.49
    },
    "sales_annual": 592.0,
@@ -4975,11 +5981,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +27.3%, PEG 0.12)"
+     "1: not priced in yet (6m +23.7%, PEG 0.12)"
     ]
    },
    "priced": {
-    "ret_6m": 27.3,
+    "ret_6m": 23.7,
     "peg": 0.12
    },
    "sales_annual": null,
@@ -5005,17 +6011,35 @@
    "forecast": null,
    "stale": "no catalyst checklist"
   },
+  "KANPRPLA": {
+   "parts": {
+    "priced": 1.0
+   },
+   "why": {
+    "priced": [
+     "1: not priced in yet (6m +17.7%, PEG 0.13)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 17.7,
+    "peg": 0.13
+   },
+   "sales_annual": 809.0,
+   "total": null,
+   "forecast": null,
+   "stale": "no catalyst checklist"
+  },
   "KHAZANCHI": {
    "parts": {
     "priced": 1.0
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -3.1%, PEG 0.13)"
+     "1: not priced in yet (6m -3.6%, PEG 0.13)"
     ]
    },
    "priced": {
-    "ret_6m": -3.1,
+    "ret_6m": -3.6,
     "peg": 0.13
    },
    "sales_annual": 2289.0,
@@ -5033,10 +6057,28 @@
     ]
    },
    "priced": {
-    "ret_6m": 27.1,
+    "ret_6m": 27.2,
     "peg": 2.52
    },
    "sales_annual": 349.0,
+   "total": null,
+   "forecast": null,
+   "stale": "no catalyst checklist"
+  },
+  "KPL": {
+   "parts": {
+    "priced": 1.0
+   },
+   "why": {
+    "priced": [
+     "1: not priced in yet (6m +15.4%, PEG 1.51)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 15.4,
+    "peg": 1.51
+   },
+   "sales_annual": 623.0,
    "total": null,
    "forecast": null,
    "stale": "no catalyst checklist"
@@ -5064,11 +6106,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -4.5%, PEG 0.65)"
+     "1: not priced in yet (6m -3.4%, PEG 0.65)"
     ]
    },
    "priced": {
-    "ret_6m": -4.5,
+    "ret_6m": -3.4,
     "peg": 0.65
    },
    "sales_annual": 1446.0,
@@ -5172,11 +6214,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -16.9%, PEG 0.58)"
+     "1: not priced in yet (6m -16.5%, PEG 0.58)"
     ]
    },
    "priced": {
-    "ret_6m": -16.9,
+    "ret_6m": -16.5,
     "peg": 0.58
    },
    "sales_annual": 1062.0,
@@ -5243,11 +6285,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -0.6%, PEG 0.01)"
+     "1: not priced in yet (6m +8.6%, PEG 0.01)"
     ]
    },
    "priced": {
-    "ret_6m": -0.6,
+    "ret_6m": 8.6,
     "peg": 0.01
    },
    "sales_annual": 740.0,
@@ -5261,11 +6303,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +7.3%, PEG 0.12)"
+     "1: not priced in yet (6m +4.7%, PEG 0.12)"
     ]
    },
    "priced": {
-    "ret_6m": 7.3,
+    "ret_6m": 4.7,
     "peg": 0.12
    },
    "sales_annual": 632.0,
@@ -5279,11 +6321,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -7.2%, PEG 0.22)"
+     "1: not priced in yet (6m -8.9%, PEG 0.22)"
     ]
    },
    "priced": {
-    "ret_6m": -7.2,
+    "ret_6m": -8.9,
     "peg": 0.22
    },
    "sales_annual": 1027.0,
@@ -5314,11 +6356,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -23.5%)"
+     "1: not priced in yet (6m -24.1%)"
     ]
    },
    "priced": {
-    "ret_6m": -23.5
+    "ret_6m": -24.1
    },
    "sales_annual": 904.0,
    "total": null,
@@ -5331,14 +6373,32 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +5.4%, PEG 1.98)"
+     "1: not priced in yet (6m +4.3%, PEG 1.96)"
     ]
    },
    "priced": {
-    "ret_6m": 5.4,
-    "peg": 1.98
+    "ret_6m": 4.3,
+    "peg": 1.96
    },
    "sales_annual": 1480.0,
+   "total": null,
+   "forecast": null,
+   "stale": "no catalyst checklist"
+  },
+  "PRECOT": {
+   "parts": {
+    "priced": 1.0
+   },
+   "why": {
+    "priced": [
+     "1: not priced in yet (6m -15.2%, PEG 0.22)"
+    ]
+   },
+   "priced": {
+    "ret_6m": -15.2,
+    "peg": 0.22
+   },
+   "sales_annual": 995.0,
    "total": null,
    "forecast": null,
    "stale": "no catalyst checklist"
@@ -5349,11 +6409,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +12.8%, PEG 0.54)"
+     "1: not priced in yet (6m +15.1%, PEG 0.54)"
     ]
    },
    "priced": {
-    "ret_6m": 12.8,
+    "ret_6m": 15.1,
     "peg": 0.54
    },
    "sales_annual": 350.72,
@@ -5367,11 +6427,11 @@
    },
    "why": {
     "priced": [
-     "-0.5 already up 63.6% in 6 months"
+     "-0.5 already up 66.6% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 63.6,
+    "ret_6m": 66.6,
     "peg": 0.74
    },
    "sales_annual": 187.0,
@@ -5385,11 +6445,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -20.7%)"
+     "1: not priced in yet (6m -23.1%)"
     ]
    },
    "priced": {
-    "ret_6m": -20.7
+    "ret_6m": -23.1
    },
    "sales_annual": 7216.0,
    "total": null,
@@ -5402,11 +6462,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +4.2%, PEG 0.18)"
+     "1: not priced in yet (6m +4.9%, PEG 0.18)"
     ]
    },
    "priced": {
-    "ret_6m": 4.2,
+    "ret_6m": 4.9,
     "peg": 0.18
    },
    "sales_annual": 129.0,
@@ -5420,11 +6480,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +21%, PEG 0.69)"
+     "1: not priced in yet (6m +22.9%, PEG 0.69)"
     ]
    },
    "priced": {
-    "ret_6m": 21.0,
+    "ret_6m": 22.9,
     "peg": 0.69
    },
    "sales_annual": 1173.0,
@@ -5455,14 +6515,32 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +0.6%, PEG 0.12)"
+     "1: not priced in yet (6m +1.3%, PEG 0.12)"
     ]
    },
    "priced": {
-    "ret_6m": 0.6,
+    "ret_6m": 1.3,
     "peg": 0.12
    },
    "sales_annual": 1139.0,
+   "total": null,
+   "forecast": null,
+   "stale": "no catalyst checklist"
+  },
+  "SONA": {
+   "parts": {
+    "priced": 1.0
+   },
+   "why": {
+    "priced": [
+     "1: not priced in yet (6m +24.8%, PEG 0.14)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 24.8,
+    "peg": 0.14
+   },
+   "sales_annual": 567.0,
    "total": null,
    "forecast": null,
    "stale": "no catalyst checklist"
@@ -5473,11 +6551,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -4.7%)"
+     "1: not priced in yet (6m -6.3%)"
     ]
    },
    "priced": {
-    "ret_6m": -4.7
+    "ret_6m": -6.3
    },
    "sales_annual": 5487.0,
    "total": null,
@@ -5490,11 +6568,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -15.6%, PEG 0.22)"
+     "1: not priced in yet (6m -14.4%, PEG 0.22)"
     ]
    },
    "priced": {
-    "ret_6m": -15.6,
+    "ret_6m": -14.4,
     "peg": 0.22
    },
    "sales_annual": 5213.0,
@@ -5512,7 +6590,7 @@
     ]
    },
    "priced": {
-    "ret_6m": -7.2,
+    "ret_6m": -5.5,
     "peg": 8.8
    },
    "sales_annual": 1854.0,
@@ -5544,11 +6622,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -23.3%, PEG 0.26)"
+     "1: not priced in yet (6m -24.2%, PEG 0.26)"
     ]
    },
    "priced": {
-    "ret_6m": -23.3,
+    "ret_6m": -24.2,
     "peg": 0.26
    },
    "sales_annual": 2471.0,
@@ -5580,14 +6658,32 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -10.8%, PEG 0.2)"
+     "1: not priced in yet (6m -11.5%, PEG 0.2)"
     ]
    },
    "priced": {
-    "ret_6m": -10.8,
+    "ret_6m": -11.5,
     "peg": 0.2
    },
    "sales_annual": 332.0,
+   "total": null,
+   "forecast": null,
+   "stale": "no catalyst checklist"
+  },
+  "TIMEX": {
+   "parts": {
+    "priced": 0.5
+   },
+   "why": {
+    "priced": [
+     "-0.5 expensive for its growth (PEG 3.88)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 46.7,
+    "peg": 3.88
+   },
+   "sales_annual": 963.0,
    "total": null,
    "forecast": null,
    "stale": "no catalyst checklist"
@@ -5616,11 +6712,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +38.5%, PEG 0.31)"
+     "1: not priced in yet (6m +36.8%, PEG 0.31)"
     ]
    },
    "priced": {
-    "ret_6m": 38.5,
+    "ret_6m": 36.8,
     "peg": 0.31
    },
    "sales_annual": 782.0,
@@ -5652,11 +6748,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -11.1%, PEG 1.2)"
+     "1: not priced in yet (6m -12.3%, PEG 1.2)"
     ]
    },
    "priced": {
-    "ret_6m": -11.1,
+    "ret_6m": -12.3,
     "peg": 1.2
    },
    "sales_annual": 440.59000000000003,
@@ -5674,7 +6770,7 @@
     ]
    },
    "priced": {
-    "ret_6m": -2.6,
+    "ret_6m": -3.9,
     "peg": 2.71
    },
    "sales_annual": 500.0,
@@ -5706,11 +6802,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -23.7%, PEG 0.07)"
+     "1: not priced in yet (6m -19.1%, PEG 0.07)"
     ]
    },
    "priced": {
-    "ret_6m": -23.7,
+    "ret_6m": -19.1,
     "peg": 0.07
    },
    "sales_annual": 622.0,
@@ -5724,11 +6820,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -16.7%, PEG 0.25)"
+     "1: not priced in yet (6m -17.3%, PEG 0.25)"
     ]
    },
    "priced": {
-    "ret_6m": -16.7,
+    "ret_6m": -17.3,
     "peg": 0.25
    },
    "sales_annual": 2360.0,
@@ -5742,11 +6838,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -15%)"
+     "1: not priced in yet (6m -14.6%)"
     ]
    },
    "priced": {
-    "ret_6m": -15.0
+    "ret_6m": -14.6
    },
    "sales_annual": 271.36,
    "total": null,
@@ -5767,96 +6863,6 @@
     "peg": 0.26
    },
    "sales_annual": 388.0,
-   "total": null,
-   "forecast": null,
-   "stale": "no catalyst checklist"
-  },
-  "KANPRPLA": {
-   "parts": {
-    "priced": 1.0
-   },
-   "why": {
-    "priced": [
-     "1: not priced in yet (6m +19.9%, PEG 0.13)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 19.9,
-    "peg": 0.13
-   },
-   "sales_annual": 809.0,
-   "total": null,
-   "forecast": null,
-   "stale": "no catalyst checklist"
-  },
-  "KPL": {
-   "parts": {
-    "priced": 1.0
-   },
-   "why": {
-    "priced": [
-     "1: not priced in yet (6m +16.8%, PEG 1.51)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 16.8,
-    "peg": 1.51
-   },
-   "sales_annual": 623.0,
-   "total": null,
-   "forecast": null,
-   "stale": "no catalyst checklist"
-  },
-  "PRECOT": {
-   "parts": {
-    "priced": 1.0
-   },
-   "why": {
-    "priced": [
-     "1: not priced in yet (6m -13.3%, PEG 0.22)"
-    ]
-   },
-   "priced": {
-    "ret_6m": -13.3,
-    "peg": 0.22
-   },
-   "sales_annual": 995.0,
-   "total": null,
-   "forecast": null,
-   "stale": "no catalyst checklist"
-  },
-  "SONA": {
-   "parts": {
-    "priced": 1.0
-   },
-   "why": {
-    "priced": [
-     "1: not priced in yet (6m +28.4%, PEG 0.15)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 28.4,
-    "peg": 0.15
-   },
-   "sales_annual": 567.0,
-   "total": null,
-   "forecast": null,
-   "stale": "no catalyst checklist"
-  },
-  "TIMEX": {
-   "parts": {
-    "priced": 0.5
-   },
-   "why": {
-    "priced": [
-     "-0.5 expensive for its growth (PEG 3.88)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 52.1,
-    "peg": 3.88
-   },
-   "sales_annual": 963.0,
    "total": null,
    "forecast": null,
    "stale": "no catalyst checklist"
@@ -6207,11 +7213,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -25.7%)"
+     "1: not priced in yet (6m -26.5%)"
     ]
    },
    "priced": {
-    "ret_6m": -25.7
+    "ret_6m": -26.5
    },
    "sales_annual": null,
    "total": null,
@@ -6275,11 +7281,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -34.7%)"
+     "1: not priced in yet (6m -34.4%)"
     ]
    },
    "priced": {
-    "ret_6m": -34.7
+    "ret_6m": -34.4
    },
    "sales_annual": null,
    "total": null,
@@ -6292,11 +7298,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -9.8%)"
+     "1: not priced in yet (6m -10.1%)"
     ]
    },
    "priced": {
-    "ret_6m": -9.8
+    "ret_6m": -10.1
    },
    "sales_annual": null,
    "total": null,
@@ -6309,11 +7315,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +8.5%)"
+     "1: not priced in yet (6m +7.7%)"
     ]
    },
    "priced": {
-    "ret_6m": 8.5
+    "ret_6m": 7.7
    },
    "sales_annual": null,
    "total": null,
@@ -6343,11 +7349,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -40.3%)"
+     "1: not priced in yet (6m -41.5%)"
     ]
    },
    "priced": {
-    "ret_6m": -40.3
+    "ret_6m": -41.5
    },
    "sales_annual": null,
    "total": null,
@@ -6360,11 +7366,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -4.4%)"
+     "1: not priced in yet (6m -5.9%)"
     ]
    },
    "priced": {
-    "ret_6m": -4.4
+    "ret_6m": -5.9
    },
    "sales_annual": null,
    "total": null,
@@ -6394,11 +7400,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -24.2%)"
+     "1: not priced in yet (6m -22.7%)"
     ]
    },
    "priced": {
-    "ret_6m": -24.2
+    "ret_6m": -22.7
    },
    "sales_annual": null,
    "total": null,
@@ -6445,11 +7451,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -15%)"
+     "1: not priced in yet (6m -15.6%)"
     ]
    },
    "priced": {
-    "ret_6m": -15.0
+    "ret_6m": -15.6
    },
    "sales_annual": null,
    "total": null,
@@ -6479,11 +7485,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -25.1%)"
+     "1: not priced in yet (6m -24.6%)"
     ]
    },
    "priced": {
-    "ret_6m": -25.1
+    "ret_6m": -24.6
    },
    "sales_annual": null,
    "total": null,
@@ -6496,11 +7502,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +12.2%)"
+     "1: not priced in yet (6m +13.3%)"
     ]
    },
    "priced": {
-    "ret_6m": 12.2
+    "ret_6m": 13.3
    },
    "sales_annual": null,
    "total": null,
@@ -6513,11 +7519,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -5.5%)"
+     "1: not priced in yet (6m -6.8%)"
     ]
    },
    "priced": {
-    "ret_6m": -5.5
+    "ret_6m": -6.8
    },
    "sales_annual": null,
    "total": null,
@@ -6547,11 +7553,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +12.7%)"
+     "1: not priced in yet (6m +10.5%)"
     ]
    },
    "priced": {
-    "ret_6m": 12.7
+    "ret_6m": 10.5
    },
    "sales_annual": null,
    "total": null,
@@ -6564,11 +7570,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +0.9%)"
+     "1: not priced in yet (6m +1.8%)"
     ]
    },
    "priced": {
-    "ret_6m": 0.9
+    "ret_6m": 1.8
    },
    "sales_annual": null,
    "total": null,
@@ -6598,11 +7604,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +34.1%)"
+     "1: not priced in yet (6m +34%)"
     ]
    },
    "priced": {
-    "ret_6m": 34.1
+    "ret_6m": 34.0
    },
    "sales_annual": null,
    "total": null,
@@ -6649,11 +7655,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -29.9%)"
+     "1: not priced in yet (6m -30.3%)"
     ]
    },
    "priced": {
-    "ret_6m": -29.9
+    "ret_6m": -30.3
    },
    "sales_annual": null,
    "total": null,
@@ -6683,11 +7689,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +9.7%)"
+     "1: not priced in yet (6m +20.6%)"
     ]
    },
    "priced": {
-    "ret_6m": 9.7
+    "ret_6m": 20.6
    },
    "sales_annual": null,
    "total": null,
@@ -6700,11 +7706,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +14.8%)"
+     "1: not priced in yet (6m +11.4%)"
     ]
    },
    "priced": {
-    "ret_6m": 14.8
+    "ret_6m": 11.4
    },
    "sales_annual": null,
    "total": null,
@@ -6717,11 +7723,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -10.8%)"
+     "1: not priced in yet (6m -11.7%)"
     ]
    },
    "priced": {
-    "ret_6m": -10.8
+    "ret_6m": -11.7
    },
    "sales_annual": null,
    "total": null,
@@ -6734,11 +7740,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +1.7%)"
+     "1: not priced in yet (6m +5.6%)"
     ]
    },
    "priced": {
-    "ret_6m": 1.7
+    "ret_6m": 5.6
    },
    "sales_annual": null,
    "total": null,
@@ -6768,11 +7774,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -6.9%)"
+     "1: not priced in yet (6m -7.4%)"
     ]
    },
    "priced": {
-    "ret_6m": -6.9
+    "ret_6m": -7.4
    },
    "sales_annual": null,
    "total": null,
@@ -6785,11 +7791,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +37.9%)"
+     "1: not priced in yet (6m +38.1%)"
     ]
    },
    "priced": {
-    "ret_6m": 37.9
+    "ret_6m": 38.1
    },
    "sales_annual": null,
    "total": null,
@@ -6802,11 +7808,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -15.6%)"
+     "1: not priced in yet (6m -15.7%)"
     ]
    },
    "priced": {
-    "ret_6m": -15.6
+    "ret_6m": -15.7
    },
    "sales_annual": null,
    "total": null,
@@ -6853,11 +7859,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +7.8%)"
+     "1: not priced in yet (6m +7.9%)"
     ]
    },
    "priced": {
-    "ret_6m": 7.8
+    "ret_6m": 7.9
    },
    "sales_annual": null,
    "total": null,
@@ -6870,11 +7876,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -25.7%)"
+     "1: not priced in yet (6m -26.3%)"
     ]
    },
    "priced": {
-    "ret_6m": -25.7
+    "ret_6m": -26.3
    },
    "sales_annual": null,
    "total": null,
@@ -6887,11 +7893,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -25.4%)"
+     "1: not priced in yet (6m -24.2%)"
     ]
    },
    "priced": {
-    "ret_6m": -25.4
+    "ret_6m": -24.2
    },
    "sales_annual": null,
    "total": null,
@@ -6921,11 +7927,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -3.3%)"
+     "1: not priced in yet (6m -3.2%)"
     ]
    },
    "priced": {
-    "ret_6m": -3.3
+    "ret_6m": -3.2
    },
    "sales_annual": null,
    "total": null,
