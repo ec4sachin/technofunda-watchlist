@@ -361,7 +361,8 @@
   "Industrial process machinery": "Capital goods & factory automation",
   "Music & entertainment": "Business services, testing & entertainment",
   "Watches (retail & brands)": "Premium consumption & organised retail",
-  "Wind energy equipment": "Power & energy transition"
+  "Wind energy equipment": "Power & energy transition",
+  "Pharma contract manufacturing (CDMO)": "Healthcare – hospitals, devices, CDMO & diagnostics"
  },
  "sector_default": {
   "Agri": "Agri inputs & fertilisers",
@@ -566,6 +567,14 @@
   "LRRPL": [
    "Recycling, water & circular economy",
    "Makes reclaimed rubber from scrap tyres (recycling)"
+  ],
+  "MARINE": [
+   "Data centres, cloud & AI",
+   "Most orders are power-distribution switchgear for data centres"
+  ],
+  "VENUSREM": [
+   "Pharma – generics, APIs & nutrition",
+   "Makes generic injections, mostly for export"
   ]
  }
 }
