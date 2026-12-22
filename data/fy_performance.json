@@ -59,7 +59,7 @@
    ],
    [
     "2026-12-22",
-    1104801.59
+    1109561.19
    ]
   ],
   "positional": [
@@ -121,7 +121,7 @@
    ],
    [
     "2026-12-22",
-    1075455.01
+    1073475.21
    ]
   ],
   "switch": [
@@ -183,7 +183,7 @@
    ],
    [
     "2026-12-22",
-    1075455.01
+    1073475.21
    ]
   ],
   "growth_switch": [
@@ -245,7 +245,7 @@
    ],
    [
     "2026-12-22",
-    1040491.72
+    1039679.33
    ]
   ],
   "weekly": [
@@ -307,7 +307,7 @@
    ],
    [
     "2026-12-22",
-    1024954.93
+    1020350.98
    ]
   ]
  },
@@ -320,21 +320,21 @@
      "to": "2026-12-22",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1040492,
-     "return_pct": 4.05,
-     "booked_pnl": -26143,
-     "closed": 9,
+     "end_equity": 1039679,
+     "return_pct": 3.97,
+     "booked_pnl": -28543,
+     "closed": 10,
      "wins": 0,
      "win_rate": 0.0,
      "avg_win_pct": null,
-     "avg_loss_pct": -5.78,
+     "avg_loss_pct": -5.51,
      "profit_factor": 0.0,
-     "best_pct": -3.37,
+     "best_pct": -3.08,
      "worst_pct": -6.39,
      "max_drawdown_pct": 1.5,
      "open_at_end": 14,
-     "index_pct": 4.6,
-     "beat_index": false
+     "index_pct": 3.6,
+     "beat_index": true
     }
    },
    "name": "Smart Switch · Growth list",
@@ -349,8 +349,8 @@
      "to": "2026-12-22",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1075455,
-     "return_pct": 7.55,
+     "end_equity": 1073475,
+     "return_pct": 7.35,
      "booked_pnl": 675,
      "closed": 8,
      "wins": 0,
@@ -362,7 +362,7 @@
      "worst_pct": -8.67,
      "max_drawdown_pct": 1.9,
      "open_at_end": 10,
-     "index_pct": 4.6,
+     "index_pct": 3.6,
      "beat_index": true
     }
    },
@@ -378,8 +378,8 @@
      "to": "2026-12-22",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1104802,
-     "return_pct": 10.48,
+     "end_equity": 1109561,
+     "return_pct": 10.96,
      "booked_pnl": 67997,
      "closed": 14,
      "wins": 6,
@@ -391,7 +391,7 @@
      "worst_pct": -8.67,
      "max_drawdown_pct": 0.9,
      "open_at_end": 9,
-     "index_pct": 4.6,
+     "index_pct": 3.6,
      "beat_index": true
     }
    },
@@ -407,8 +407,8 @@
      "to": "2026-12-22",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1075455,
-     "return_pct": 7.55,
+     "end_equity": 1073475,
+     "return_pct": 7.35,
      "booked_pnl": 675,
      "closed": 8,
      "wins": 0,
@@ -420,7 +420,7 @@
      "worst_pct": -8.67,
      "max_drawdown_pct": 1.9,
      "open_at_end": 10,
-     "index_pct": 4.6,
+     "index_pct": 3.6,
      "beat_index": true
     }
    },
@@ -436,8 +436,8 @@
      "to": "2026-12-22",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1024955,
-     "return_pct": 2.5,
+     "end_equity": 1020351,
+     "return_pct": 2.04,
      "booked_pnl": 0,
      "closed": 0,
      "wins": 0,
@@ -449,7 +449,7 @@
      "worst_pct": null,
      "max_drawdown_pct": 0.9,
      "open_at_end": 6,
-     "index_pct": 0.4,
+     "index_pct": -0.5,
      "beat_index": true
     }
    },

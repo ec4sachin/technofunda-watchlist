@@ -3,6 +3,13 @@
  "count": 316,
  "queue": [
   {
+   "symbol": "544812",
+   "name": "Atharva Poly-Plast",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": false
+  },
+  {
    "symbol": "TAURIAN",
    "name": "Taurian MPS",
    "list": "SP",
@@ -313,13 +320,6 @@
   {
    "symbol": "544810",
    "name": "Sampark India",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "544812",
-   "name": "Atharva Poly-Plast",
    "list": "DT",
    "why": "no note",
    "consolidated": false
@@ -1326,6 +1326,13 @@
    "consolidated": false
   },
   {
+   "symbol": "544442",
+   "name": "Chemkart India",
+   "list": "SP",
+   "why": "old format (v1)",
+   "consolidated": true
+  },
+  {
    "symbol": "544468",
    "name": "B. D. Industries",
    "list": "SP",
@@ -2133,13 +2140,6 @@
   {
    "symbol": "543619",
    "name": "Concord Control",
-   "list": "DT",
-   "why": "old format (v1)",
-   "consolidated": true
-  },
-  {
-   "symbol": "544442",
-   "name": "Chemkart India",
    "list": "DT",
    "why": "old format (v1)",
    "consolidated": true

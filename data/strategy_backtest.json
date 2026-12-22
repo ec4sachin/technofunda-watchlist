@@ -2,32 +2,32 @@
  "swing": {
   "entry_test": {
    "old": {
-    "return_pct": 40.7,
-    "trades": 195,
-    "win_rate": 43.1,
+    "return_pct": 40.1,
+    "trades": 196,
+    "win_rate": 42.3,
     "max_drawdown_pct": 13.0,
     "skipped": 83
    },
    "new": {
-    "return_pct": 36.1,
-    "trades": 197,
-    "win_rate": 42.6,
+    "return_pct": 35.5,
+    "trades": 198,
+    "win_rate": 41.9,
     "max_drawdown_pct": 13.9,
     "skipped": 82
    },
    "gap3": {
-    "return_pct": 29.7,
-    "trades": 196,
-    "win_rate": 42.9,
+    "return_pct": 29.1,
+    "trades": 197,
+    "win_rate": 42.1,
     "max_drawdown_pct": 13.9,
     "skipped": 78
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 34.1,
-    "trades": 177,
-    "win_rate": 43.5,
+    "return_pct": 33.7,
+    "trades": 178,
+    "win_rate": 42.7,
     "max_drawdown_pct": 12.7,
     "skipped": 73,
     "addons": 0,
@@ -36,9 +36,9 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 36.1,
-    "trades": 197,
-    "win_rate": 42.6,
+    "return_pct": 35.5,
+    "trades": 198,
+    "win_rate": 41.9,
     "max_drawdown_pct": 13.9,
     "skipped": 82,
     "addons": 44,
@@ -49,40 +49,40 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 36.1,
-    "trades": 197,
-    "win_rate": 42.6,
+    "return_pct": 35.5,
+    "trades": 198,
+    "win_rate": 41.9,
     "max_drawdown_pct": 13.9,
     "skipped": 82
    },
    "old_high_abc": {
-    "return_pct": 34.5,
-    "trades": 214,
-    "win_rate": 45.8,
+    "return_pct": 33.9,
+    "trades": 215,
+    "win_rate": 45.1,
     "max_drawdown_pct": 16.7,
     "skipped": 76
    },
    "below_old_high": 267
   },
   "report": {
-   "trades": 274,
+   "trades": 275,
    "open": 20,
-   "wins": 114,
+   "wins": 115,
    "losses": 160,
-   "win_rate": 41.6,
-   "total_pnl": 480144.05,
-   "open_pnl": 100499.65,
-   "avg_win": 10829.81,
+   "win_rate": 41.8,
+   "total_pnl": 482073.19,
+   "open_pnl": 97464.13,
+   "avg_win": 10752.41,
    "avg_loss": -4715.34,
    "profit_factor": 1.64,
-   "expectancy": 1752.35,
+   "expectancy": 1752.99,
    "avg_return_pct": 1.86,
    "best": 42721.71,
    "worst": -10974.46,
    "max_drawdown": 143610.35,
    "avg_hold_days": 17.1,
    "first": "2025-01-03",
-   "last": "2026-12-16",
+   "last": "2026-12-21",
    "curve": [
     [
      "2025-01-10",
@@ -1179,6 +1179,10 @@
     [
      "2026-12-16",
      480144.05
+    ],
+    [
+     "2026-12-21",
+     482073.19
     ]
    ],
    "months": {
@@ -1205,12 +1209,28 @@
     "2026-09": 210511.86,
     "2026-10": 144161.7,
     "2026-11": -12895.47,
-    "2026-12": -320.78
+    "2026-12": 1608.36
    },
-   "without_best": 437422.34,
+   "without_best": 439351.48,
    "best_trade": "Gandhar Oil Ref. 2026-06-15"
   },
   "trades": [
+   {
+    "symbol": "ONEPOINT",
+    "name": "One Point One Solutions",
+    "entry_date": "2026-12-21",
+    "entry": 97.45,
+    "qty": 1026,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": -3922.32,
+    "type": "swing",
+    "regime": ""
+   },
    {
     "symbol": "AEROENTER",
     "name": "Aeroflex Enter.",
@@ -1239,7 +1259,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -760.6,
+    "open_pnl": -937.13,
     "type": "swing",
     "regime": ""
    },
@@ -1255,7 +1275,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1735.75,
+    "open_pnl": -159.41,
     "type": "swing",
     "regime": ""
    },
@@ -1271,7 +1291,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 47.11,
+    "open_pnl": -1384.42,
     "type": "swing",
     "regime": ""
    },
@@ -1328,7 +1348,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 1061.01,
+    "open_pnl": 2807.51,
     "type": "swing",
     "regime": ""
    },
@@ -1427,13 +1447,22 @@
     "entry_date": "2026-12-07",
     "entry": 183.8,
     "qty": 544,
-    "status": "open",
-    "pnl": 0.0,
-    "pnl_pct": null,
-    "hold_days": null,
-    "closed_on": null,
-    "exits": [],
-    "open_pnl": -340.23,
+    "status": "closed",
+    "pnl": 1929.14,
+    "pnl_pct": 1.93,
+    "hold_days": 14,
+    "closed_on": "2026-12-21",
+    "exits": [
+     {
+      "date": "2026-12-21",
+      "qty": 544,
+      "price": 188.09,
+      "reason": "Time stop (10 days, under +3%)",
+      "pnl": 1929.14,
+      "charges": 404.62
+     }
+    ],
+    "open_pnl": null,
     "type": "swing",
     "regime": ""
    },
@@ -1506,7 +1535,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 8237.74,
+    "open_pnl": 8158.8,
     "type": "swing",
     "regime": ""
    },
@@ -1556,7 +1585,7 @@
       "charges": 217.81
      }
     ],
-    "open_pnl": 8432.54,
+    "open_pnl": 7343.27,
     "type": "swing",
     "regime": ""
    },
@@ -8890,21 +8919,21 @@
     "regime": ""
    }
   ],
-  "as_of": "2026-12-21",
-  "stocks": 219,
+  "as_of": "2026-12-22",
+  "stocks": 216,
   "last2y": {
-   "start": "2024-12-21",
+   "start": "2024-12-22",
    "capital": 1000000.0,
    "pct": 13.0,
-   "final": 1360699.92,
-   "profit": 360699.92,
-   "open_trades": 13,
-   "return_pct": 36.1,
-   "trades": 197,
+   "final": 1355038.33,
+   "profit": 355038.33,
+   "open_trades": 14,
+   "return_pct": 35.5,
+   "trades": 198,
    "skipped": 82,
-   "wins": 84,
+   "wins": 83,
    "pauses": 0,
-   "win_rate": 42.6,
+   "win_rate": 41.9,
    "max_drawdown_pct": 13.9,
    "months": {
     "2025-01": -18937.3,
@@ -8930,7 +8959,7 @@
     "2026-09": 35266.82,
     "2026-10": 44507.06,
     "2026-11": 29557.42,
-    "2026-12": 151859.18
+    "2026-12": 146197.59
    },
    "curve": [
     [
@@ -9027,30 +9056,70 @@
     ],
     [
      "2026-12",
-     1360699.9
+     1355038.31
     ]
    ],
    "first_trade": "2025-01-02",
    "trades_list": [
     {
+     "name": "One Point One Solutions",
+     "symbol": "ONEPOINT",
+     "entry_date": "2026-12-21",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 177058,
+     "pnl": -6945.91,
+     "pnl_pct": -3.92
+    },
+    {
      "name": "MTAR Technologies",
      "symbol": "MTARTECH",
      "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
+     "closed_on": "2026-12-21",
      "open": true,
-     "money": 177314,
-     "pnl": -3251.09,
-     "pnl_pct": -1.83
+     "money": 175516,
+     "pnl": -295.55,
+     "pnl_pct": -0.17
     },
     {
      "name": "Arfin India",
      "symbol": "ARFIN",
      "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
+     "closed_on": "2026-12-21",
      "open": true,
-     "money": 177489,
-     "pnl": -1351.59,
-     "pnl_pct": -0.76
+     "money": 175516,
+     "pnl": -1646.77,
+     "pnl_pct": -0.94
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-12-18",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 175171,
+     "pnl": -2447.1,
+     "pnl_pct": -1.4
+    },
+    {
+     "name": "Dr. Agarwal's Health Care",
+     "symbol": "AGARWALEYE",
+     "entry_date": "2026-12-15",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 165863,
+     "pnl": 4667.54,
+     "pnl_pct": 2.81
+    },
+    {
+     "name": "Indo Count Industries Ltd",
+     "symbol": "ICIL",
+     "entry_date": "2026-11-30",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 157149,
+     "pnl": 26861.97,
+     "pnl_pct": 17.09
     },
     {
      "name": "Aeroflex Enter.",
@@ -9058,19 +9127,9 @@
      "entry_date": "2026-12-18",
      "closed_on": "2026-12-18",
      "open": true,
-     "money": 177141,
-     "pnl": 2680.4,
+     "money": 175171,
+     "pnl": 2650.6,
      "pnl_pct": 1.51
-    },
-    {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 177130,
-     "pnl": 84.2,
-     "pnl_pct": 0.05
     },
     {
      "name": "Sheetal Cool",
@@ -9081,16 +9140,6 @@
      "money": 164485,
      "pnl": 4568.17,
      "pnl_pct": 2.78
-    },
-    {
-     "name": "Dr. Agarwal's Health Care",
-     "symbol": "AGARWALEYE",
-     "entry_date": "2026-12-15",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 165863,
-     "pnl": 1763.95,
-     "pnl_pct": 1.06
     },
     {
      "name": "Ratnaveer Precision Engineering",
@@ -9111,16 +9160,6 @@
      "money": 158819,
      "pnl": 6127.09,
      "pnl_pct": 3.86
-    },
-    {
-     "name": "Indo Count Industries Ltd",
-     "symbol": "ICIL",
-     "entry_date": "2026-11-30",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 157149,
-     "pnl": 28580.5,
-     "pnl_pct": 18.19
     },
     {
      "name": "Mega Flex Plast.",
@@ -11005,7 +11044,7 @@
    ]
   },
   "year2": {
-   "start": "2024-12-21",
+   "start": "2024-12-22",
    "capital": 1000000.0,
    "pct": 13.0,
    "final": 877071.22,
@@ -11942,18 +11981,18 @@
    ]
   },
   "year1": {
-   "start": "2025-12-21",
+   "start": "2025-12-22",
    "capital": 1000000.0,
    "pct": 13.0,
-   "final": 1560321.22,
-   "profit": 560321.22,
-   "open_trades": 13,
-   "return_pct": 56.0,
-   "trades": 111,
+   "final": 1553829.04,
+   "profit": 553829.04,
+   "open_trades": 14,
+   "return_pct": 55.4,
+   "trades": 112,
    "skipped": 79,
-   "wins": 56,
+   "wins": 55,
    "pauses": 0,
-   "win_rate": 50.5,
+   "win_rate": 49.1,
    "max_drawdown_pct": 1.4,
    "months": {
     "2026-01": 1849.81,
@@ -11967,7 +12006,7 @@
     "2026-09": 40440.62,
     "2026-10": 51036.49,
     "2026-11": 33893.63,
-    "2026-12": 174137.68
+    "2026-12": 167645.49
    },
    "curve": [
     [
@@ -12016,30 +12055,70 @@
     ],
     [
      "2026-12",
-     1560321.24
+     1553829.05
     ]
    ],
    "first_trade": "2025-12-23",
    "trades_list": [
     {
+     "name": "One Point One Solutions",
+     "symbol": "ONEPOINT",
+     "entry_date": "2026-12-21",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 203033,
+     "pnl": -7964.91,
+     "pnl_pct": -3.92
+    },
+    {
      "name": "MTAR Technologies",
      "symbol": "MTARTECH",
      "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
+     "closed_on": "2026-12-21",
      "open": true,
-     "money": 203326,
-     "pnl": -3728.04,
-     "pnl_pct": -1.83
+     "money": 201265,
+     "pnl": -338.91,
+     "pnl_pct": -0.17
     },
     {
      "name": "Arfin India",
      "symbol": "ARFIN",
      "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
+     "closed_on": "2026-12-21",
      "open": true,
-     "money": 203528,
-     "pnl": -1549.88,
-     "pnl_pct": -0.76
+     "money": 201265,
+     "pnl": -1888.36,
+     "pnl_pct": -0.94
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-12-18",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 200870,
+     "pnl": -2806.1,
+     "pnl_pct": -1.4
+    },
+    {
+     "name": "Dr. Agarwal's Health Care",
+     "symbol": "AGARWALEYE",
+     "entry_date": "2026-12-15",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 190195,
+     "pnl": 5352.29,
+     "pnl_pct": 2.81
+    },
+    {
+     "name": "Indo Count Industries Ltd",
+     "symbol": "ICIL",
+     "entry_date": "2026-11-30",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 180204,
+     "pnl": 30802.75,
+     "pnl_pct": 17.09
     },
     {
      "name": "Aeroflex Enter.",
@@ -12047,19 +12126,9 @@
      "entry_date": "2026-12-18",
      "closed_on": "2026-12-18",
      "open": true,
-     "money": 203128,
-     "pnl": 3073.63,
+     "money": 200870,
+     "pnl": 3039.45,
      "pnl_pct": 1.51
-    },
-    {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 203116,
-     "pnl": 96.56,
-     "pnl_pct": 0.05
     },
     {
      "name": "Sheetal Cool",
@@ -12070,16 +12139,6 @@
      "money": 188616,
      "pnl": 5238.34,
      "pnl_pct": 2.78
-    },
-    {
-     "name": "Dr. Agarwal's Health Care",
-     "symbol": "AGARWALEYE",
-     "entry_date": "2026-12-15",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 190195,
-     "pnl": 2022.73,
-     "pnl_pct": 1.06
     },
     {
      "name": "Ratnaveer Precision Engineering",
@@ -12100,16 +12159,6 @@
      "money": 182119,
      "pnl": 7025.96,
      "pnl_pct": 3.86
-    },
-    {
-     "name": "Indo Count Industries Ltd",
-     "symbol": "ICIL",
-     "entry_date": "2026-11-30",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 180204,
-     "pnl": 32773.4,
-     "pnl_pct": 18.19
     },
     {
      "name": "Mega Flex Plast.",
@@ -13208,11 +13257,11 @@
     "max_drawdown_pct": 13.0
    },
    "2026": {
-    "final": 1557440.26,
-    "open_trades": 13,
-    "return_pct": 55.7,
-    "trades": 109,
-    "win_rate": 50.5,
+    "final": 1550960.07,
+    "open_trades": 14,
+    "return_pct": 55.1,
+    "trades": 110,
+    "win_rate": 49.1,
     "max_drawdown_pct": 1.4
    }
   },
@@ -13232,32 +13281,32 @@
  "positional": {
   "entry_test": {
    "old": {
-    "return_pct": 64.3,
-    "trades": 132,
-    "win_rate": 37.1,
+    "return_pct": 63.7,
+    "trades": 133,
+    "win_rate": 36.1,
     "max_drawdown_pct": 7.4,
     "skipped": 89
    },
    "new": {
-    "return_pct": 60.2,
-    "trades": 132,
-    "win_rate": 36.4,
+    "return_pct": 59.7,
+    "trades": 133,
+    "win_rate": 35.3,
     "max_drawdown_pct": 7.4,
     "skipped": 88
    },
    "gap3": {
-    "return_pct": 57.9,
-    "trades": 133,
-    "win_rate": 36.8,
+    "return_pct": 57.7,
+    "trades": 134,
+    "win_rate": 35.8,
     "max_drawdown_pct": 7.4,
     "skipped": 85
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 59.9,
-    "trades": 114,
-    "win_rate": 38.6,
+    "return_pct": 59.5,
+    "trades": 115,
+    "win_rate": 38.3,
     "max_drawdown_pct": 7.3,
     "skipped": 77,
     "addons": 0,
@@ -13266,9 +13315,9 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 60.2,
-    "trades": 132,
-    "win_rate": 36.4,
+    "return_pct": 59.7,
+    "trades": 133,
+    "win_rate": 35.3,
     "max_drawdown_pct": 7.4,
     "skipped": 88,
     "addons": 56,
@@ -13279,16 +13328,16 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 60.2,
-    "trades": 132,
-    "win_rate": 36.4,
+    "return_pct": 59.7,
+    "trades": 133,
+    "win_rate": 35.3,
     "max_drawdown_pct": 7.4,
     "skipped": 88
    },
    "old_high_abc": {
-    "return_pct": 75.3,
-    "trades": 143,
-    "win_rate": 39.9,
+    "return_pct": 74.0,
+    "trades": 144,
+    "win_rate": 38.9,
     "max_drawdown_pct": 9.1,
     "skipped": 82
    },
@@ -13296,12 +13345,12 @@
   },
   "report": {
    "trades": 214,
-   "open": 31,
+   "open": 32,
    "wins": 71,
    "losses": 143,
    "win_rate": 33.2,
    "total_pnl": 891599.35,
-   "open_pnl": 366681.32,
+   "open_pnl": 361690.22,
    "avg_win": 23648.02,
    "avg_loss": -5506.36,
    "profit_factor": 2.13,
@@ -14201,6 +14250,22 @@
   },
   "trades": [
    {
+    "symbol": "ONEPOINT",
+    "name": "One Point One Solutions",
+    "entry_date": "2026-12-21",
+    "entry": 97.45,
+    "qty": 1026,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": -3922.32,
+    "type": "positional",
+    "regime": ""
+   },
+   {
     "symbol": "AEROENTER",
     "name": "Aeroflex Enter.",
     "entry_date": "2026-12-18",
@@ -14228,7 +14293,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -760.6,
+    "open_pnl": -937.13,
     "type": "positional",
     "regime": ""
    },
@@ -14244,7 +14309,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1735.75,
+    "open_pnl": -159.41,
     "type": "positional",
     "regime": ""
    },
@@ -14260,7 +14325,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 23.55,
+    "open_pnl": -692.21,
     "type": "positional",
     "regime": ""
    },
@@ -14422,7 +14487,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -170.11,
+    "open_pnl": 964.57,
     "type": "positional",
     "regime": ""
    },
@@ -14495,7 +14560,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 8237.74,
+    "open_pnl": 8158.8,
     "type": "positional",
     "regime": ""
    },
@@ -14511,7 +14576,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 5255.54,
+    "open_pnl": 7078.89,
     "type": "positional",
     "regime": ""
    },
@@ -14527,7 +14592,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 16763.48,
+    "open_pnl": 14598.07,
     "type": "positional",
     "regime": ""
    },
@@ -14616,7 +14681,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 2137.26,
+    "open_pnl": 3903.72,
     "type": "positional",
     "regime": ""
    },
@@ -14657,7 +14722,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 4239.01,
+    "open_pnl": 2742.41,
     "type": "positional",
     "regime": ""
    },
@@ -15588,7 +15653,7 @@
       "charges": 114.82
      }
     ],
-    "open_pnl": 18503.83,
+    "open_pnl": 17133.78,
     "type": "positional",
     "regime": ""
    },
@@ -16185,7 +16250,7 @@
       "charges": 229.96
      }
     ],
-    "open_pnl": 48029.15,
+    "open_pnl": 44939.94,
     "type": "positional",
     "regime": ""
    },
@@ -16335,7 +16400,7 @@
       "charges": 229.51
      }
     ],
-    "open_pnl": 25688.59,
+    "open_pnl": 27411.48,
     "type": "positional",
     "regime": ""
    },
@@ -20520,21 +20585,21 @@
     "regime": ""
    }
   ],
-  "as_of": "2026-12-21",
-  "stocks": 219,
+  "as_of": "2026-12-22",
+  "stocks": 216,
   "last2y": {
-   "start": "2024-12-21",
+   "start": "2024-12-22",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1602441.66,
-   "profit": 602441.66,
-   "open_trades": 11,
-   "return_pct": 60.2,
-   "trades": 132,
+   "final": 1596892.61,
+   "profit": 596892.61,
+   "open_trades": 12,
+   "return_pct": 59.7,
+   "trades": 133,
    "skipped": 88,
-   "wins": 48,
+   "wins": 47,
    "pauses": 0,
-   "win_rate": 36.4,
+   "win_rate": 35.3,
    "max_drawdown_pct": 7.4,
    "months": {
     "2025-01": -34512.61,
@@ -20558,7 +20623,7 @@
     "2026-09": 95337.11,
     "2026-10": 114090.3,
     "2026-11": 86057.82,
-    "2026-12": 33829.66
+    "2026-12": 28280.62
    },
    "curve": [
     [
@@ -20647,30 +20712,70 @@
     ],
     [
      "2026-12",
-     1602441.66
+     1596892.62
     ]
    ],
    "first_trade": "2025-01-02",
    "trades_list": [
     {
+     "name": "One Point One Solutions",
+     "symbol": "ONEPOINT",
+     "entry_date": "2026-12-21",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 192533,
+     "pnl": -7553.01,
+     "pnl_pct": -3.92
+    },
+    {
      "name": "MTAR Technologies",
      "symbol": "MTARTECH",
      "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
+     "closed_on": "2026-12-21",
      "open": true,
-     "money": 192717,
-     "pnl": -3533.52,
-     "pnl_pct": -1.83
+     "money": 191447,
+     "pnl": -322.38,
+     "pnl_pct": -0.17
     },
     {
      "name": "Arfin India",
      "symbol": "ARFIN",
      "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
+     "closed_on": "2026-12-21",
      "open": true,
-     "money": 192893,
-     "pnl": -1468.9,
-     "pnl_pct": -0.76
+     "money": 191447,
+     "pnl": -1796.24,
+     "pnl_pct": -0.94
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-12-18",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 93607,
+     "pnl": -1307.66,
+     "pnl_pct": -1.4
+    },
+    {
+     "name": "Dr. Agarwal's Health Care",
+     "symbol": "AGARWALEYE",
+     "entry_date": "2026-11-23",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 187213,
+     "pnl": 7319.7,
+     "pnl_pct": 3.91
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-11-13",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 187213,
+     "pnl": 5163.87,
+     "pnl_pct": 2.76
     },
     {
      "name": "Aeroflex Enter.",
@@ -20678,19 +20783,9 @@
      "entry_date": "2026-12-18",
      "closed_on": "2026-12-18",
      "open": true,
-     "money": 192544,
-     "pnl": 2913.47,
+     "money": 191100,
+     "pnl": 2891.62,
      "pnl_pct": 1.51
-    },
-    {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 93607,
-     "pnl": 44.49,
-     "pnl_pct": 0.05
     },
     {
      "name": "Sheetal Cool",
@@ -20731,26 +20826,6 @@
      "money": 189969,
      "pnl": 15098.59,
      "pnl_pct": 7.95
-    },
-    {
-     "name": "Dr. Agarwal's Health Care",
-     "symbol": "AGARWALEYE",
-     "entry_date": "2026-11-23",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 187213,
-     "pnl": 4007.48,
-     "pnl_pct": 2.14
-    },
-    {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-11-13",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 187213,
-     "pnl": 7981.92,
-     "pnl_pct": 4.26
     },
     {
      "name": "Proventus Agro.",
@@ -21975,7 +22050,7 @@
    ]
   },
   "year2": {
-   "start": "2024-12-21",
+   "start": "2024-12-22",
    "capital": 1000000.0,
    "pct": 12.0,
    "final": 1111985.08,
@@ -22652,18 +22727,18 @@
    ]
   },
   "year1": {
-   "start": "2025-12-21",
+   "start": "2025-12-22",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1514564.77,
-   "profit": 514564.77,
-   "open_trades": 11,
-   "return_pct": 51.5,
-   "trades": 72,
+   "final": 1509319.88,
+   "profit": 509319.88,
+   "open_trades": 12,
+   "return_pct": 50.9,
+   "trades": 73,
    "skipped": 74,
-   "wins": 34,
+   "wins": 33,
    "pauses": 0,
-   "win_rate": 47.2,
+   "win_rate": 45.2,
    "max_drawdown_pct": 0.7,
    "months": {
     "2026-01": -6693.7,
@@ -22676,7 +22751,7 @@
     "2026-09": 104687.07,
     "2026-10": 99060.59,
     "2026-11": 87711.82,
-    "2026-12": 32003.05
+    "2026-12": 26758.13
    },
    "curve": [
     [
@@ -22721,30 +22796,70 @@
     ],
     [
      "2026-12",
-     1514564.82
+     1509319.9
     ]
    ],
    "first_trade": "2025-12-23",
    "trades_list": [
     {
+     "name": "One Point One Solutions",
+     "symbol": "ONEPOINT",
+     "entry_date": "2026-12-21",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 181975,
+     "pnl": -7138.81,
+     "pnl_pct": -3.92
+    },
+    {
      "name": "MTAR Technologies",
      "symbol": "MTARTECH",
      "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
+     "closed_on": "2026-12-21",
      "open": true,
-     "money": 182149,
-     "pnl": -3339.74,
-     "pnl_pct": -1.83
+     "money": 180948,
+     "pnl": -304.7,
+     "pnl_pct": -0.17
     },
     {
      "name": "Arfin India",
      "symbol": "ARFIN",
      "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
+     "closed_on": "2026-12-21",
      "open": true,
-     "money": 182315,
-     "pnl": -1388.34,
-     "pnl_pct": -0.76
+     "money": 180948,
+     "pnl": -1697.74,
+     "pnl_pct": -0.94
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-12-18",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 88489,
+     "pnl": -1236.17,
+     "pnl_pct": -1.4
+    },
+    {
+     "name": "Dr. Agarwal's Health Care",
+     "symbol": "AGARWALEYE",
+     "entry_date": "2026-11-23",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 176978,
+     "pnl": 6919.54,
+     "pnl_pct": 3.91
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-11-13",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 176978,
+     "pnl": 4881.57,
+     "pnl_pct": 2.76
     },
     {
      "name": "Aeroflex Enter.",
@@ -22752,19 +22867,9 @@
      "entry_date": "2026-12-18",
      "closed_on": "2026-12-18",
      "open": true,
-     "money": 181985,
-     "pnl": 2753.7,
+     "money": 180620,
+     "pnl": 2733.04,
      "pnl_pct": 1.51
-    },
-    {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 88489,
-     "pnl": 42.06,
-     "pnl_pct": 0.05
     },
     {
      "name": "Sheetal Cool",
@@ -22805,26 +22910,6 @@
      "money": 179549,
      "pnl": 14270.43,
      "pnl_pct": 7.95
-    },
-    {
-     "name": "Dr. Agarwal's Health Care",
-     "symbol": "AGARWALEYE",
-     "entry_date": "2026-11-23",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 176978,
-     "pnl": 3788.4,
-     "pnl_pct": 2.14
-    },
-    {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-11-13",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 176978,
-     "pnl": 7545.57,
-     "pnl_pct": 4.26
     },
     {
      "name": "Proventus Agro.",
@@ -23523,11 +23608,11 @@
     "max_drawdown_pct": 7.4
    },
    "2026": {
-    "final": 1516561.35,
-    "open_trades": 11,
-    "return_pct": 51.7,
-    "trades": 70,
-    "win_rate": 47.1,
+    "final": 1511309.54,
+    "open_trades": 12,
+    "return_pct": 51.1,
+    "trades": 71,
+    "win_rate": 45.1,
     "max_drawdown_pct": 0.0
    }
   },
@@ -23547,32 +23632,32 @@
  "switch": {
   "entry_test": {
    "old": {
-    "return_pct": 58.4,
-    "trades": 149,
-    "win_rate": 38.9,
+    "return_pct": 57.2,
+    "trades": 150,
+    "win_rate": 38.0,
     "max_drawdown_pct": 5.9,
     "skipped": 92
    },
    "new": {
-    "return_pct": 52.9,
-    "trades": 151,
-    "win_rate": 37.7,
+    "return_pct": 51.7,
+    "trades": 152,
+    "win_rate": 36.8,
     "max_drawdown_pct": 5.9,
     "skipped": 91
    },
    "gap3": {
-    "return_pct": 56.8,
-    "trades": 149,
-    "win_rate": 38.9,
+    "return_pct": 55.6,
+    "trades": 150,
+    "win_rate": 38.0,
     "max_drawdown_pct": 5.9,
     "skipped": 90
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 48.2,
-    "trades": 131,
-    "win_rate": 38.2,
+    "return_pct": 47.2,
+    "trades": 132,
+    "win_rate": 37.9,
     "max_drawdown_pct": 5.7,
     "skipped": 81,
     "addons": 0,
@@ -23581,12 +23666,12 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 52.9,
-    "trades": 151,
-    "win_rate": 37.7,
+    "return_pct": 51.7,
+    "trades": 152,
+    "win_rate": 36.8,
     "max_drawdown_pct": 5.9,
     "skipped": 91,
-    "addons": 51,
+    "addons": 52,
     "addon_closed": 48,
     "addon_win_rate": 35.4,
     "addon_avg_return_pct": 4.01
@@ -23594,16 +23679,16 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 52.9,
-    "trades": 151,
-    "win_rate": 37.7,
+    "return_pct": 51.7,
+    "trades": 152,
+    "win_rate": 36.8,
     "max_drawdown_pct": 5.9,
     "skipped": 91
    },
    "old_high_abc": {
-    "return_pct": 45.1,
-    "trades": 166,
-    "win_rate": 41.6,
+    "return_pct": 44.2,
+    "trades": 167,
+    "win_rate": 40.7,
     "max_drawdown_pct": 8.6,
     "skipped": 86
    },
@@ -23611,12 +23696,12 @@
   },
   "report": {
    "trades": 236,
-   "open": 26,
+   "open": 28,
    "wins": 84,
    "losses": 152,
    "win_rate": 35.6,
    "total_pnl": 919243.17,
-   "open_pnl": 169888.04,
+   "open_pnl": 165866.13,
    "avg_win": 20385.58,
    "avg_loss": -5218.06,
    "profit_factor": 2.16,
@@ -24604,6 +24689,38 @@
   },
   "trades": [
    {
+    "symbol": "ONEPOINT",
+    "name": "One Point One Solutions",
+    "entry_date": "2026-12-21",
+    "entry": 97.45,
+    "qty": 1026,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": -3922.32,
+    "type": "positional",
+    "regime": "Smallcap 100 20,004 above EMA 50 19,508 → Positional exits"
+   },
+   {
+    "symbol": "SAMBHV",
+    "name": "Sambhv Steel",
+    "entry_date": "2026-12-21",
+    "entry": 190.64,
+    "qty": 262,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": -866.55,
+    "type": "positional",
+    "regime": "Smallcap 100 20,004 above EMA 50 19,508 → Positional exits"
+   },
+   {
     "symbol": "AEROENTER",
     "name": "Aeroflex Enter.",
     "entry_date": "2026-12-18",
@@ -24631,7 +24748,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -760.6,
+    "open_pnl": -937.13,
     "type": "positional",
     "regime": "Smallcap 100 19,839 above EMA 50 19,488 → Positional exits"
    },
@@ -24647,7 +24764,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1735.75,
+    "open_pnl": -159.41,
     "type": "positional",
     "regime": "Smallcap 100 19,839 above EMA 50 19,488 → Positional exits"
    },
@@ -24663,7 +24780,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 23.55,
+    "open_pnl": -692.21,
     "type": "positional",
     "regime": "Smallcap 100 19,839 above EMA 50 19,488 → Positional exits"
    },
@@ -24809,7 +24926,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -340.23,
+    "open_pnl": 1929.14,
     "type": "positional",
     "regime": "Smallcap 100 19,719 above EMA 50 19,323 → Positional exits"
    },
@@ -24882,7 +24999,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 8237.74,
+    "open_pnl": 8158.8,
     "type": "positional",
     "regime": "Smallcap 100 19,661 above EMA 50 19,248 → Positional exits"
    },
@@ -24898,7 +25015,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 5255.54,
+    "open_pnl": 7078.89,
     "type": "positional",
     "regime": "Smallcap 100 19,481 above EMA 50 19,232 → Positional exits"
    },
@@ -24914,7 +25031,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 16763.48,
+    "open_pnl": 14598.07,
     "type": "positional",
     "regime": "Smallcap 100 19,481 above EMA 50 19,232 → Positional exits"
    },
@@ -25028,7 +25145,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 2137.26,
+    "open_pnl": 3903.72,
     "type": "positional",
     "regime": "Smallcap 100 19,444 above EMA 50 19,210 → Positional exits"
    },
@@ -25119,7 +25236,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 4239.01,
+    "open_pnl": 2742.41,
     "type": "positional",
     "regime": "Smallcap 100 19,707 above EMA 50 19,145 → Positional exits"
    },
@@ -25294,7 +25411,7 @@
       "charges": 229.7
      }
     ],
-    "open_pnl": 14611.85,
+    "open_pnl": 12576.53,
     "type": "positional",
     "regime": "Smallcap 100 18,464 below EMA 50 19,152 → Swing exits"
    },
@@ -31436,21 +31553,21 @@
     "regime": "Smallcap 100 18,960 above EMA 50 18,815 → Positional exits"
    }
   ],
-  "as_of": "2026-12-21",
-  "stocks": 219,
+  "as_of": "2026-12-22",
+  "stocks": 216,
   "last2y": {
-   "start": "2024-12-21",
+   "start": "2024-12-22",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1528987.37,
-   "profit": 528987.37,
-   "open_trades": 13,
-   "return_pct": 52.9,
-   "trades": 151,
+   "final": 1517293.28,
+   "profit": 517293.28,
+   "open_trades": 14,
+   "return_pct": 51.7,
+   "trades": 152,
    "skipped": 91,
-   "wins": 57,
+   "wins": 56,
    "pauses": 0,
-   "win_rate": 37.7,
+   "win_rate": 36.8,
    "max_drawdown_pct": 5.9,
    "months": {
     "2025-01": -15638.05,
@@ -31475,7 +31592,7 @@
     "2026-09": 186621.91,
     "2026-10": 32563.34,
     "2026-11": -37937.9,
-    "2026-12": 128930.42
+    "2026-12": 117236.33
    },
    "curve": [
     [
@@ -31568,30 +31685,70 @@
     ],
     [
      "2026-12",
-     1528987.3
+     1517293.21
     ]
    ],
    "first_trade": "2025-01-02",
    "trades_list": [
     {
+     "name": "One Point One Solutions",
+     "symbol": "ONEPOINT",
+     "entry_date": "2026-12-21",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 182936,
+     "pnl": -7176.52,
+     "pnl_pct": -3.92
+    },
+    {
      "name": "MTAR Technologies",
      "symbol": "MTARTECH",
      "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
+     "closed_on": "2026-12-21",
      "open": true,
-     "money": 183883,
-     "pnl": -3371.54,
-     "pnl_pct": -1.83
+     "money": 180168,
+     "pnl": -303.38,
+     "pnl_pct": -0.17
     },
     {
      "name": "Arfin India",
      "symbol": "ARFIN",
      "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
+     "closed_on": "2026-12-21",
      "open": true,
-     "money": 184051,
-     "pnl": -1401.56,
-     "pnl_pct": -0.76
+     "money": 180168,
+     "pnl": -1690.42,
+     "pnl_pct": -0.94
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-12-18",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 84003,
+     "pnl": -1173.51,
+     "pnl_pct": -1.4
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-11-13",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 168007,
+     "pnl": 4634.11,
+     "pnl_pct": 2.76
+    },
+    {
+     "name": "Nupur Recyclers",
+     "symbol": "NRL",
+     "entry_date": "2026-11-02",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 171534,
+     "pnl": 46936.81,
+     "pnl_pct": 27.36
     },
     {
      "name": "Aeroflex Enter.",
@@ -31599,19 +31756,9 @@
      "entry_date": "2026-12-18",
      "closed_on": "2026-12-18",
      "open": true,
-     "money": 183718,
-     "pnl": 2779.92,
+     "money": 179842,
+     "pnl": 2721.27,
      "pnl_pct": 1.51
-    },
-    {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 84003,
-     "pnl": 39.92,
-     "pnl_pct": 0.05
     },
     {
      "name": "Sheetal Cool",
@@ -31654,16 +31801,6 @@
      "pnl_pct": 0.94
     },
     {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-11-13",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 168007,
-     "pnl": 7163.06,
-     "pnl_pct": 4.26
-    },
-    {
      "name": "Panache Digilife",
      "symbol": "PANACHE",
      "entry_date": "2026-11-05",
@@ -31672,16 +31809,6 @@
      "money": 171534,
      "pnl": 50816.09,
      "pnl_pct": 29.62
-    },
-    {
-     "name": "Nupur Recyclers",
-     "symbol": "NRL",
-     "entry_date": "2026-11-02",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 171534,
-     "pnl": 50432.65,
-     "pnl_pct": 29.4
     },
     {
      "name": "Proventus Agro.",
@@ -33086,7 +33213,7 @@
    ]
   },
   "year2": {
-   "start": "2024-12-21",
+   "start": "2024-12-22",
    "capital": 1000000.0,
    "pct": 12.0,
    "final": 989393.46,
@@ -33903,18 +34030,18 @@
    ]
   },
   "year1": {
-   "start": "2025-12-21",
+   "start": "2025-12-22",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1551570.63,
-   "profit": 551570.63,
-   "open_trades": 13,
-   "return_pct": 55.2,
-   "trades": 77,
+   "final": 1539703.82,
+   "profit": 539703.82,
+   "open_trades": 14,
+   "return_pct": 54.0,
+   "trades": 78,
    "skipped": 80,
-   "wins": 35,
+   "wins": 34,
    "pauses": 0,
-   "win_rate": 45.5,
+   "win_rate": 43.6,
    "max_drawdown_pct": 2.6,
    "months": {
     "2026-01": -134.95,
@@ -33927,7 +34054,7 @@
     "2026-09": 189378.36,
     "2026-10": 33044.32,
     "2026-11": -38498.25,
-    "2026-12": 130834.76
+    "2026-12": 118967.93
    },
    "curve": [
     [
@@ -33972,30 +34099,70 @@
     ],
     [
      "2026-12",
-     1551570.66
+     1539703.83
     ]
    ],
    "first_trade": "2025-12-23",
    "trades_list": [
     {
+     "name": "One Point One Solutions",
+     "symbol": "ONEPOINT",
+     "entry_date": "2026-12-21",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 185638,
+     "pnl": -7282.52,
+     "pnl_pct": -3.92
+    },
+    {
      "name": "MTAR Technologies",
      "symbol": "MTARTECH",
      "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
+     "closed_on": "2026-12-21",
      "open": true,
-     "money": 186599,
-     "pnl": -3421.34,
-     "pnl_pct": -1.83
+     "money": 182829,
+     "pnl": -307.87,
+     "pnl_pct": -0.17
     },
     {
      "name": "Arfin India",
      "symbol": "ARFIN",
      "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
+     "closed_on": "2026-12-21",
      "open": true,
-     "money": 186770,
-     "pnl": -1422.26,
-     "pnl_pct": -0.76
+     "money": 182829,
+     "pnl": -1715.39,
+     "pnl_pct": -0.94
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-12-18",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 85244,
+     "pnl": -1190.84,
+     "pnl_pct": -1.4
+    },
+    {
+     "name": "Yatharth Hospital & Trauma Care Services Ltd",
+     "symbol": "YATHARTH",
+     "entry_date": "2026-11-13",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 170488,
+     "pnl": 4702.56,
+     "pnl_pct": 2.76
+    },
+    {
+     "name": "Nupur Recyclers",
+     "symbol": "NRL",
+     "entry_date": "2026-11-02",
+     "closed_on": "2026-12-21",
+     "open": true,
+     "money": 174067,
+     "pnl": 47630.07,
+     "pnl_pct": 27.36
     },
     {
      "name": "Aeroflex Enter.",
@@ -34003,19 +34170,9 @@
      "entry_date": "2026-12-18",
      "closed_on": "2026-12-18",
      "open": true,
-     "money": 186431,
-     "pnl": 2820.98,
+     "money": 182498,
+     "pnl": 2761.46,
      "pnl_pct": 1.51
-    },
-    {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-12-18",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 85244,
-     "pnl": 40.51,
-     "pnl_pct": 0.05
     },
     {
      "name": "Sheetal Cool",
@@ -34058,16 +34215,6 @@
      "pnl_pct": 0.94
     },
     {
-     "name": "Yatharth Hospital & Trauma Care Services Ltd",
-     "symbol": "YATHARTH",
-     "entry_date": "2026-11-13",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 170488,
-     "pnl": 7268.86,
-     "pnl_pct": 4.26
-    },
-    {
      "name": "Panache Digilife",
      "symbol": "PANACHE",
      "entry_date": "2026-11-05",
@@ -34076,16 +34223,6 @@
      "money": 174067,
      "pnl": 51566.65,
      "pnl_pct": 29.62
-    },
-    {
-     "name": "Nupur Recyclers",
-     "symbol": "NRL",
-     "entry_date": "2026-11-02",
-     "closed_on": "2026-12-18",
-     "open": true,
-     "money": 174067,
-     "pnl": 51177.55,
-     "pnl_pct": 29.4
     },
     {
      "name": "Proventus Agro.",
@@ -34824,11 +34961,11 @@
     "max_drawdown_pct": 5.9
    },
    "2026": {
-    "final": 1551780.04,
-    "open_trades": 13,
-    "return_pct": 55.2,
-    "trades": 75,
-    "win_rate": 45.3,
+    "final": 1539911.63,
+    "open_trades": 14,
+    "return_pct": 54.0,
+    "trades": 76,
+    "win_rate": 43.4,
     "max_drawdown_pct": 2.6
    }
   },
@@ -39468,10 +39605,10 @@
     "regime": ""
    }
   ],
-  "as_of": "2026-12-21",
-  "stocks": 219,
+  "as_of": "2026-12-22",
+  "stocks": 216,
   "last2y": {
-   "start": "2024-12-21",
+   "start": "2024-12-22",
    "capital": 1000000.0,
    "pct": 10.0,
    "final": 1230916.03,
@@ -40513,7 +40650,7 @@
    ]
   },
   "year2": {
-   "start": "2024-12-21",
+   "start": "2024-12-22",
    "capital": 1000000.0,
    "pct": 10.0,
    "final": 838875.66,
@@ -41005,7 +41142,7 @@
    ]
   },
   "year1": {
-   "start": "2025-12-21",
+   "start": "2025-12-22",
    "capital": 1000000.0,
    "pct": 10.0,
    "final": 1563903.07,
@@ -41682,7 +41819,7 @@
     "partial": false
    },
    "2026": {
-    "change": 12.9,
+    "change": 11.9,
     "above_ema50_days_pct": 64,
     "phase": "sideways",
     "partial": true

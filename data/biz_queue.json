@@ -3,6 +3,28 @@
  "count": 316,
  "queue": [
   {
+   "symbol": "544442",
+   "name": "Chemkart India",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Pharma & Healthcare",
+   "sub_sector": "Nutraceutical ingredients & nutrition",
+   "sunrise_name": "Pharma – generics, APIs & nutrition",
+   "sunrise_score": 5.9,
+   "consolidated": true
+  },
+  {
+   "symbol": "544812",
+   "name": "Atharva Poly-Plast",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Plastics & Rubber",
+   "sub_sector": "Precision plastic components",
+   "sunrise_name": "Packaging & plastics",
+   "sunrise_score": 2.4,
+   "consolidated": false
+  },
+  {
    "symbol": "BHAGERIA",
    "name": "Bhageria Indust.",
    "list": "SP",
@@ -1279,17 +1301,6 @@
    "consolidated": true
   },
   {
-   "symbol": "SWASTIKAIN",
-   "name": "Swastika Infra",
-   "list": "SP",
-   "why": "no note",
-   "sector": "Infrastructure",
-   "sub_sector": "Civil & building construction",
-   "sunrise_name": "Power & energy transition",
-   "sunrise_score": 10.0,
-   "consolidated": false
-  },
-  {
    "symbol": "TAMBOLIIN",
    "name": "Tamboli Industri",
    "list": "SP",
@@ -1906,17 +1917,6 @@
    "consolidated": true
   },
   {
-   "symbol": "544442",
-   "name": "Chemkart India",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Pharma & Healthcare",
-   "sub_sector": "Nutraceutical ingredients & nutrition",
-   "sunrise_name": "Pharma – generics, APIs & nutrition",
-   "sunrise_score": 5.9,
-   "consolidated": true
-  },
-  {
    "symbol": "544458",
    "name": "Shree Refrigerations Ltd",
    "list": "MR",
@@ -2035,17 +2035,6 @@
    "sub_sector": "Trucking & fleet services",
    "sunrise_name": "Railways, metro & modern logistics",
    "sunrise_score": 7.9,
-   "consolidated": false
-  },
-  {
-   "symbol": "544812",
-   "name": "Atharva Poly-Plast",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Plastics & Rubber",
-   "sub_sector": "Precision plastic components",
-   "sunrise_name": "Packaging & plastics",
-   "sunrise_score": 2.4,
    "consolidated": false
   },
   {
@@ -3267,6 +3256,17 @@
    "sub_sector": "Banks",
    "sunrise_name": "Banking & lending",
    "sunrise_score": 5.2,
+   "consolidated": false
+  },
+  {
+   "symbol": "SWASTIKAIN",
+   "name": "Swastika Infra",
+   "list": "DT",
+   "why": "no note",
+   "sector": "Infrastructure",
+   "sub_sector": "Civil & building construction",
+   "sunrise_name": "Power & energy transition",
+   "sunrise_score": 10.0,
    "consolidated": false
   },
   {
