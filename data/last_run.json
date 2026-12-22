@@ -1,56 +1,8 @@
 {
  "added": [],
- "rejected": [
-  [
-   "544001",
-   "Sunita Tools Ltd",
-   "11.1/13 · 3-month RS 54 (need above 70)"
-  ],
-  [
-   "INFLUX",
-   "Influx Health.",
-   "8.5/13 · 3-month RS 62 (need above 70)"
-  ]
- ],
- "to_dt": [
-  [
-   "513472",
-   "Simplex Castings",
-   "close 111.05 < 200 EMA 113.92"
-  ],
-  [
-   "543542",
-   "Kesar India",
-   "close 1136.9 < 200 EMA 1190.02"
-  ],
-  [
-   "544623",
-   "Mother Nutri",
-   "close 161 < 20 EMA 164.59"
-  ],
-  [
-   "544971",
-   "Vans Electroengineerings",
-   "close 614.55 < 20 EMA 621.89"
-  ],
-  [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 187.47 < 20 EMA 190.6"
-  ]
- ],
- "to_sp": [
-  [
-   "544442",
-   "Chemkart India",
-   "close 198 > 200 EMA 190.03"
-  ],
-  [
-   "544812",
-   "Atharva Poly-Plast",
-   "close 141 > 20 EMA 139.39"
-  ]
- ],
+ "rejected": [],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -58,11 +10,6 @@
  "warnings": [],
  "first_marked": [],
  "new_listing": [
-  [
-   "544623",
-   "Mother Nutri",
-   "close 161 vs 20 EMA 164.59 → DT"
-  ],
   [
    "544694",
    "Accretion Nutraveda",
@@ -84,14 +31,14 @@
    "close 360 vs 20 EMA 345.41 → SP"
   ],
   [
+   "544812",
+   "Atharva Poly-Plast",
+   "close 141 vs 20 EMA 139.39 → SP"
+  ],
+  [
    "544844",
    "Poojaa Precision Engg. Ltd",
    "close 1220.8 vs 20 EMA 1112.27 → SP"
-  ],
-  [
-   "544971",
-   "Vans Electroengineerings",
-   "close 614.55 vs 20 EMA 621.89 → DT"
   ],
   [
    "AEROPLANE",
@@ -159,11 +106,6 @@
    "close 576.8 vs 20 EMA 526.72 → SP"
   ],
   [
-   "SWASTIKAIN",
-   "Swastika Infra",
-   "close 187.47 vs 20 EMA 190.6 → DT"
-  ],
-  [
    "TAMBOLIIN",
    "Tamboli Industri",
    "close 322.9 vs 20 EMA 321.55 → SP"
@@ -194,6 +136,11 @@
    "close 141.75 vs 20 EMA 145.74"
   ],
   [
+   "544623",
+   "Mother Nutri",
+   "close 161 vs 20 EMA 164.59"
+  ],
+  [
    "544746",
    "Safety Controls & Devices Ltd",
    "close 64.5 vs 20 EMA 67.96"
@@ -219,9 +166,9 @@
    "close 114 vs 20 EMA 124.02"
   ],
   [
-   "544812",
-   "Atharva Poly-Plast",
-   "close 141 vs 20 EMA 139.39"
+   "544971",
+   "Vans Electroengineerings",
+   "close 614.55 vs 20 EMA 621.89"
   ],
   [
    "544980",
@@ -339,6 +286,11 @@
    "close 127.88 vs 20 EMA 134.36"
   ],
   [
+   "SWASTIKAIN",
+   "Swastika Infra",
+   "close 187.47 vs 20 EMA 190.6"
+  ],
+  [
    "TAALTECH",
    "TAAL Tech Ltd",
    "close 855.25 vs 20 EMA 873.93"
@@ -360,19 +312,19 @@
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 5,
-  "52W High": 9,
-  "Daily Volume Scan": 4,
-  "Weekly Volume Scan": 7,
+  "TTM Profit > 30%": 0,
+  "52W High": 0,
+  "Daily Volume Scan": 0,
+  "Weekly Volume Scan": 0,
   "Ready after 6 Months": 0,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 14,
- "already_listed": 12,
+ "email_total": 0,
+ "already_listed": 0,
  "price_date": "21 Dec 2026",
  "monthly_pass": 0,
  "mode": "auto",
  "monthly_done": false,
- "run_at": "22 Dec 2026, 10:24 AM IST"
+ "run_at": "22 Dec 2026, 01:11 PM IST"
 }
