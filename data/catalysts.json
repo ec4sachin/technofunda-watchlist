@@ -1248,6 +1248,10 @@
    [
     "Tatva Chintan FY27 outlook (Whalesbook)",
     "https://www.whalesbook.com/corporate-news/English/chemicals/Tatva-Chintan-FY27-Outlook-25percent-Growth-22percent-EBITDA-Aim-Amid-New-Expansions/6a0bf20ecfe07c0307ecbbac"
+   ],
+   [
+    "Trendlyne – Tatva Chintan news (broker reports Oct 2026)",
+    "https://trendlyne.com/latest-news/only-news/596196/TATVA/tatva-chintan-pharma-chem-ltd"
    ]
   ],
   "guide": {
@@ -1275,6 +1279,100 @@
    "opm": 20.5,
    "note": "May-26 guide (==FY27 +25%, EBITDA 20–22%==) already beaten (H1 rev +60%); mgmt expects ==solvent (+60–100%) and freight (+100%) costs to normalise in Q3== → sales ~₹210 cr (near Q2 record ₹217 cr), OPM ~20.5% → PAT ~₹23 cr",
    "date": "2026-12-03"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "₹200 cr greenfield plant at Dahej-III (344 KL) for pharma, semiconductor chemicals, flow chemistry",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-07-01",
+     "expected": null,
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "Jolva project – ₹400–500 cr revenue potential, production early 2028",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": 450,
+     "since": "2026-11-12",
+     "expected": "2028-01",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Electrolyte salts moving to commercial scale; 5 semiconductor chemicals in qualification",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-12",
+     "expected": null,
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Pharma segment adding ₹70–75 cr in FY27",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": 72,
+     "since": "2026-05-01",
+     "expected": "2026-04",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Solvent (+60–100%) and freight (+100%) cost spike in Q2, seen normalising in Q3",
+     "kind": "price",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-10-27",
+     "expected": "2026-12",
+     "status": "running",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-05",
+     "what": "FY27 revenue growth %",
+     "from": 25,
+     "to": 25,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-05",
+     "what": "FY27 EBITDA margin %",
+     "from": 21,
+     "to": 21,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": true,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": []
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": null,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [
+    "Broker coverage: ICICI Securities Buy (TP ₹2,385) and Deven Choksey Accumulate (Oct 2026)"
+   ],
+   "ob_quality": {},
+   "stage": "middle",
+   "stage_quarters": 4,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "PRIZOR": {
@@ -2237,6 +2335,82 @@
    "opm": 14.5,
    "note": "H2 FY27 ~₹145 cr (Q2 run-rate ~₹65 cr/qtr rising); management ==confident of sustaining growth in H2== on ==fleet >300== and ==₹230 cr FY27 orders== incl. ₹53 cr renewable logistics; OPM held near H1's 14.7%",
    "date": "2026-12-03"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "₹230 cr FY27 orders across five sectors, incl. ₹53 cr renewable-energy logistics",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-08-31",
+     "expected": "2026-04",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "₹12.35 cr capex: 17 40-ft, 8 ODC trucks and reefers; fleet above 300",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-08-31",
+     "expected": "2026-10",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "H1 FY27 revenue +58%, PAT +82%",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11",
+     "expected": "2026-09",
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "Orders only up to 1-year tenure; renewal and customer concentration risk",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": null,
+     "expected": "2027-04",
+     "status": "upcoming",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "diesel costs",
+     "customer concentration",
+     "order renewals"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": null,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": null,
+    "exec_years": 1,
+    "top_order_pct": null
+   },
+   "stage": "early",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "SHREEPUSHK": {
@@ -2266,6 +2440,14 @@
    [
     "Multibagg – Shree Pushkar warrants (share count)",
     "https://www.multibagg.ai/market-pulse/articles/shree-pushkar-unit-5-warrants-announcement-cmw3mybze00fvjk2rklmo3f6c"
+   ],
+   [
+    "Screener – Shree Pushkar (shareholding, announcements)",
+    "https://www.screener.in/company/SHREEPUSHK/"
+   ],
+   [
+    "NSE – Solar plant commissioning (Aug 2026)",
+    "https://nsearchives.nseindia.com/corporate/SHREEPUSHK_17082026164249_SPCFLSolarCommissioning17082026.pdf"
    ]
   ],
   "guide": {
@@ -2289,6 +2471,104 @@
    "opm": 11.5,
    "note": "FY27 revenue ==₹1,250–1,300 cr without Unit 6== (H1 ₹683 cr → H2 ~₹592 cr, +27% vs H2 FY26); Q3 fertiliser ==subdued (poor rains)==, chemicals volume ==better than Q2==; ==PAT margin 8.5–9%== target; up to 15.9 lakh warrants may dilute ≤5%",
    "date": "2026-12-03"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Unit 6 Ratnagiri fertiliser plant (1.5 lakh MTPA)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-03",
+     "expected": "2027-01",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Unit 8 Meghnagar MP fertiliser plant (3 lakh MTPA, ₹350 cr)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-03",
+     "expected": "2028-03",
+     "status": "upcoming",
+     "source": "presentation"
+    },
+    {
+     "what": "₹70 cr Ratnagiri chemical plant approved",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-05",
+     "expected": "2028-03",
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "Acid complex + 10 MW solar plant started (captive, cost cut)",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-08-17",
+     "expected": "2026-08",
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "8.54 lakh promoter warrants at ₹526.90 (~₹45 cr) approved at EGM",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-12-02",
+     "expected": "2027-06",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "Q3 fertiliser demand subdued due to poor rains",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11-03",
+     "expected": "2026-10",
+     "status": "running",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "FY27 revenue ₹ cr (₹1,250–1,300 cr, mid)",
+     "from": 1275,
+     "to": 1275,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": true,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Receivables jumped to ₹332 cr; H1 FY27 operating cash flow negative",
+     "Warrants may dilute up to ~5%"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": 0.08,
+    "shareholders_change_pct": -6.8,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "middle",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "THEJO": {
@@ -3728,6 +4008,14 @@
    [
     "Equity Bulls – Shaily Engineering Plastics establishes manufacturing operations in Abu Dhabi (17 Dec 2026)",
     "https://www.equitybulls.com/news/380814/shaily-engineering-plastics-establishes-manufacturing"
+   ],
+   [
+    "Trendlyne – Shaily shareholding",
+    "https://trendlyne.com/equity/share-holding/2105/SHAILY/latest/shaily-engineering-plastics-ltd"
+   ],
+   [
+    "Arthneeti – Shaily Abu Dhabi press release 17 Dec 2026",
+    "https://www.arthneeti.com/news/shaily-engineering-plastics-to-open-medical-device-manufacturing-facility-in-abu-dhabi-17-dec-2026"
    ]
   ],
   "guide": {},
@@ -3741,6 +4029,97 @@
    "opm": 32.0,
    "note": "No revenue guide; ==FY27 pens to exceed 36 mn== (Q2 ==10.4 mn==), ==new 25 mn-pen line could sell from Dec== but ramp-up pressure through Q3 and ==10–15% pen price pressure== → sales ~₹320 cr (≈Q2 level), OPM ~32% (mgmt: margins to hold) → PAT ~₹65 cr",
    "date": "2026-12-03"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Abu Dhabi (KEZAD) plant, 150 mn injection devices/yr, agreement with ADIO",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-12-17",
+     "expected": "2028-03",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "Pen capacity doubling 40→80 mn units",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-08",
+     "expected": null,
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "New 25 mn-pen line, sales possibly from Dec 2026",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11",
+     "expected": "2026-12",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "10–15% pen price pressure",
+     "kind": "price",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11",
+     "expected": null,
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Oral GLP-1 tablets could cut pen demand",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "running",
+     "source": "news"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "FY27 pen volume (mn units, minimum)",
+     "from": 36,
+     "to": 36,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Weak consumer business (Europe/US)",
+     "Client approval delays",
+     "Oral GLP-1 risk"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 1.44,
+    "fii_change_qtr": 1.2,
+    "shareholders_change_pct": null,
+    "marquee_buy": [
+     "MF schemes rose 14→17 (Sep 2026)"
+    ]
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "middle",
+   "stage_quarters": 5,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "TAMBOLIIN": {
@@ -4049,6 +4428,10 @@
    [
     "Stockanalysis – Teamtech income statement",
     "https://stockanalysis.com/quote/nse/TEAMTECH/financials/income-statement/"
+   ],
+   [
+    "Teamtech Formwork Solutions IPO details",
+    "https://www.chittorgarh.com/ipo/teamtech-formwork-solutions-ipo/2964/"
    ]
   ],
   "guide": {
@@ -4083,6 +4466,78 @@
    "opm": 28.2,
    "note": "Half-yearly reporter. Company projects ==FY27 revenue ₹94.6 cr, PAT ₹20 cr, EBITDA ~29%==; H1 was ₹48.9 cr / ₹10 cr, so H2 ~₹45.7 cr. Year-ago H2 FY26 (~₹38 cr, PAT ~₹8.6 cr) is derived as FY26 minus H1; EPS falls on ==IPO share dilution==.",
    "date": "2026-12-14"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "New IPO-funded plant to lift capacity ~3× (current plants ~90% used)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-05-26",
+     "expected": null,
+     "status": "upcoming",
+     "source": "presentation"
+    },
+    {
+     "what": "₹9.44 cr formwork order from Lloyds",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": 9.44,
+     "since": "2026-10-01",
+     "expected": "2026-11",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Abu Dhabi subsidiary set up for Gulf business",
+     "kind": "export",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-15",
+     "expected": null,
+     "status": "upcoming",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-07",
+     "what": "FY27 revenue ₹ cr",
+     "from": 94.6,
+     "to": 94.6,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "lumpy orders; year-ago base unclear"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": null,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": null,
+    "exec_years": null,
+    "top_order_pct": null
+   },
+   "stage": "early",
+   "stage_quarters": 1,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "543619": {
@@ -6492,6 +6947,14 @@
    [
     "Multibagg – PTC Industries wins HAL titanium order",
     "https://www.multibagg.ai/market-pulse/articles/ptc-industries-hal-titanium-order-announcement"
+   ],
+   [
+    "Trendlyne – PTC shareholding",
+    "https://trendlyne.com/equity/share-holding/4156/PTCIL/latest/ptc-industries-ltd/"
+   ],
+   [
+    "Multibagg – PTC QIP Oct 2026",
+    "https://www.multibagg.ai/market-pulse/articles/ptc-industries-qip-october-2026-cmv49j70p000j2lplq6101g1q"
    ]
   ],
   "guide": {},
@@ -6510,6 +6973,103 @@
    "opm": 25.0,
    "note": "Management cites ==strong multi-year revenue visibility== and ==operating leverage coming through==, with Aerolloy the key driver (==Q2 EBITDA margin 47.1%==); assumes ~₹250 cr sales at 25% OPM; EPS diluted for ==₹1,800 cr QIP at ₹21,060== (~5.8% more shares); QIP interest income not modelled.",
    "date": "2026-12-17"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "₹1,800 cr QIP at ₹21,060 (Oct 2026) – for Aerolloy, debt repayment, acquisitions",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-10-09",
+     "expected": "2026-10",
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "Airbus titanium castings agreement (A320neo/A330neo/A350)",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": "2027-06",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "Safran LEAP development order",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-10-01",
+     "expected": "2027-06",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "400-tonne titanium defence order, 12-month execution",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-01",
+     "expected": "2026-12",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "IAF 1,000 kg aerial-bomb prototype (Make-II, 24 months) and HAL titanium bars/billets order",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-12-21",
+     "expected": "2027-12",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "5,000 TPA titanium recycling furnace (EBCHR) installed",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-12-10",
+     "expected": "2027-03",
+     "status": "upcoming",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "~5.8% equity dilution from QIP (done)",
+     "long aerospace qualification cycles"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 0.14,
+    "fii_change_qtr": 0.2,
+    "shareholders_change_pct": null,
+    "marquee_buy": [
+     "QIP Oct 2026: reports name Capital Group, Fidelity, HDFC MF; FII rose to 8.4% (Oct 9 snapshot) from 4.2%"
+    ]
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": null,
+    "exec_years": null,
+    "top_order_pct": null
+   },
+   "stage": "middle",
+   "stage_quarters": 6,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "GOLDIAM": {
@@ -6926,6 +7486,10 @@
    [
     "Rolex Rings concall summary (Sovrenn)",
     "https://www.sovrenn.com/concall-summary/rolex-rings"
+   ],
+   [
+    "Trendlyne – Rolex Rings shareholding (Sep 2026)",
+    "https://trendlyne.com/equity/share-holding/612873/ROLEXRINGS/latest/rolex-rings-ltd"
    ]
   ],
   "guide": {
@@ -6948,6 +7512,104 @@
    "opm": 21.5,
    "note": "Based on Q2 concall: ==order book ₹120–125 cr a month==, ==first new customer plant starts supply in Q3==, ==margin back to 21–22%== as freight eases (Q2 had a one-time ₹18 cr duty refund).",
    "date": "2026-12-08"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Two new customer plants start supply",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": "2026-12",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Auto-component exports ₹425–450 cr in FY27 vs ~₹350 cr FY26",
+     "kind": "export",
+     "sign": "+",
+     "impact_cr": 87,
+     "since": "2026-11-13",
+     "expected": "2026-04",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "US tariff disruption over; US sales doubled (one-time duty refund in Q2)",
+     "kind": "export",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": "2026-07",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Defence approvals, revenue possible in ~12 months",
+     "kind": "approval",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": "2027-11",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Large windmill rings in trial (better margins)",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": null,
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Weak Europe bearing demand",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": null,
+     "status": "running",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "FY27 EBITDA margin %",
+     "from": 21.5,
+     "to": 21.5,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Weak Europe bearing demand",
+     "Fuel-gas cost"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": -2.38,
+    "fii_change_qtr": 1.0,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "middle",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "LTFOODS": {
@@ -6992,6 +7654,22 @@
    [
     "Sovrenn – Tanfac concall summary",
     "https://www.sovrenn.com/concall-summary/tanfac-industries"
+   ],
+   [
+    "Tanfac signs ₹2,362 cr contract with Japanese customer",
+    "https://tradebrains.in/chemical-stock-jumps-4-after-signing-2362-cr-contract-with-japanese-customer/"
+   ],
+   [
+    "Tanfac targets ₹250 cr AHF/DHF expansion",
+    "https://www.multibagg.ai/market-pulse/articles/tanfac-ahf-dhf-expansion-plan-concall-cmwavdvjt005c2qo6kyl5ytym"
+   ],
+   [
+    "Tanfac lists shares on NSE",
+    "https://www.indianchemicalnews.com/general/tanfac-industries-lists-shares-on-nse-to-expand-investor-reach-33046"
+   ],
+   [
+    "Trendlyne – Tanfac shareholding",
+    "https://trendlyne.com/equity/share-holding/1349/TANFACIND/latest/tanfac-industries-ltd/"
    ]
   ],
   "guide": {
@@ -7015,6 +7693,83 @@
    "opm": 15.5,
    "note": "==FY27 growth guide 35–40%== on FY26 ₹711 cr needs H2 ₹543–578 cr (+48–58%), most of it in Q4 once HFC-32 sells; Q3 ~₹240 cr on Q2 run-rate. Mgmt: margins back to ==15–16% from current quarter==, ==H2 EBITDA ~18%==, sulphur easing.",
    "date": "2026-12-16"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "₹495 cr HFC-32 refrigerant plant (20,000 t/yr), ~2/3 pre-contracted",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": "2027-01",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "7-year ₹2,362 cr fluorochemicals supply contract with Japanese customer (7,500 t/yr) from Jan 2027",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": 337.5,
+     "since": "2026-01-12",
+     "expected": "2027-01",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "AHF 30k→45k t and solar DHF 25k→50k t expansions (~₹250 cr)",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": null,
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Sulphur cost spike cut margin to ~12–13%",
+     "kind": "price",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": "2026-09",
+     "status": "running",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "FY27 revenue growth %",
+     "from": 30,
+     "to": 37.5,
+     "dir": "raised"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": true,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": []
+   },
+   "smart_money": {
+    "mf_change_qtr": -0.32,
+    "fii_change_qtr": -0.13,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [
+    "Shares now also listed on NSE (wider investor reach)"
+   ],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 1,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "SUPREMEPWR": {
@@ -7056,6 +7811,14 @@
    [
     "Outlook Business – Supreme Power Equipment strengthens order book with Rs 11.40 Cr power transformer order (16 Dec 2026)",
     "https://www.outlookbusiness.com/spotlight/news-wire/supreme-power-equipment-limited-strengthens-order-book-with-rs-1140-cr-power-transformer-order"
+   ],
+   [
+    "Trendlyne – Supreme Power shareholding",
+    "https://trendlyne.com/equity/share-holding/1845602/SUPREMEPWR/latest/supreme-power-equipment-ltd"
+   ],
+   [
+    "Tradebrains – ₹74.60 cr order",
+    "https://tradebrains.in/supreme-power-equipment-secures-record-74-60-cr-order-for-dual-transformers/"
    ]
   ],
   "guide": {
@@ -7102,6 +7865,98 @@
    "opm": 17.0,
    "note": "==FY27 revenue guide ₹275–300 cr==, H1 ₹135.6 cr → H2 needs ₹140–165 cr (mid ~₹150 cr); ==order book ₹566 cr==, Kannur plant ramping; ==PAT margin guide 9–12%== (H1 10.1%) → H2 PAT ~₹15 cr",
    "date": "2026-12-03"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Kannur plant ramp-up: 2,500 → 9,000 MVA, up to 200 MVA/220 kV",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-02-01",
+     "expected": "2026-02",
+     "status": "running",
+     "source": "news"
+    },
+    {
+     "what": "11 orders worth ₹209 cr in H1 FY27 (incl. 160 MVA/220 kV, 112.5 MVA/330 kV)",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": "2026-10",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "₹74.60 cr Hyderabad order (two tranches), execution by ~May 2027",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": 68.9,
+     "since": "2026-04-22",
+     "expected": "2026-05",
+     "status": "running",
+     "source": "news"
+    },
+    {
+     "what": "Small orders after Sep 2026 (₹6.89 cr, ₹6.25 cr, ₹11.40 cr)",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-12-16",
+     "expected": "2027-01",
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "Raw-material inflation hurting margins (70–75% orders have price-variation clauses)",
+     "kind": "price",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": null,
+     "status": "running",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "FY27 revenue ₹ cr (₹275–300 cr, mid)",
+     "from": 287,
+     "to": 287,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": true,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "35% of promoter shares still locked in"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 0.0,
+    "fii_change_qtr": 0.2,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": 104,
+    "book_to_bill": 3.1,
+    "exec_years": 2.0,
+    "top_order_pct": null
+   },
+   "stage": "middle",
+   "stage_quarters": 3,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "YATHARTH": {
@@ -7281,6 +8136,18 @@
    [
     "SMT advances Hydra TAVI with skirted valve, AVDC 1.5",
     "https://www.multibagg.ai/market-pulse/articles/smt-hydra-tavi-upgrade-ppt-cmw3mf93j00eejk2re6wmuwv9"
+   ],
+   [
+    "Screener – SMT consolidated (shareholding, announcements)",
+    "https://www.screener.in/company/SMT/consolidated/"
+   ],
+   [
+    "5paisa – SMT IPO listing",
+    "https://www.5paisa.com/blog/sahajanand-medical-technologies-ipo-listing"
+   ],
+   [
+    "ThePrint – EU MDR certification for Supraflex Cruz",
+    "https://theprint.in/ani-press-releases/sahajanand-medical-technologies-receives-eu-mdr-certification-for-supraflex-cruz-and-product-family-reinforcing-global-compliance-and-patient-safety/3052359/"
    ]
   ],
   "guide": {
@@ -7292,7 +8159,107 @@
     "text": "+150–200 bps every year to ~20% by FY29"
    }
   },
-  "structural": "SMT is shifting mix toward ==structural heart (TAVI, occluders)==, which grows faster than stents. The upgraded ==Hydra TAVI with AVDC delivery system launches in Q3–Q4 FY27== in Europe; ==Sironity drug-coated balloon== launched; ==PTCA catheters planned for FY28==. ==TAVI sterilisation capacity 9,000 vs 3,000 commercialised==, so capex stays ==≤₹70 cr/year==. ==EU MDR certification== received for Supraflex Cruz. Benefit: high-value TAVI growth on existing capacity can keep lifting margins."
+  "structural": "SMT is shifting mix toward ==structural heart (TAVI, occluders)==, which grows faster than stents. The upgraded ==Hydra TAVI with AVDC delivery system launches in Q3–Q4 FY27== in Europe; ==Sironity drug-coated balloon== launched; ==PTCA catheters planned for FY28==. ==TAVI sterilisation capacity 9,000 vs 3,000 commercialised==, so capex stays ==≤₹70 cr/year==. ==EU MDR certification== received for Supraflex Cruz. Benefit: high-value TAVI growth on existing capacity can keep lifting margins.",
+  "cx": {
+   "items": [
+    {
+     "what": "Hydra TAVI with AVDC delivery system launch in Europe",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": "2027-01",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Sironity drug-coated balloon launch in India",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": "2027-01",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "PTCA catheters planned",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": "2027-06",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "EU MDR certification for Supraflex Cruz family",
+     "kind": "approval",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-01",
+     "expected": "2026-11",
+     "status": "done",
+     "source": "news"
+    },
+    {
+     "what": "IPO listed 23 Oct 2026 – pure OFS ₹475 cr at ₹344 (no fresh money)",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-10-23",
+     "expected": null,
+     "status": "done",
+     "source": "news"
+    },
+    {
+     "what": "₹6.98 cr GST demand (merged VCL) set aside on appeal",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-12-15",
+     "expected": null,
+     "status": "done",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "EBITDA margin % by FY29 (+150–200 bps a year)",
+     "from": 20,
+     "to": 20,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": "2027-01",
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Anchor 90-day lock-in ends ~Jan 2027 (listed 23 Oct 2026); pre-IPO holder lock-in ~Apr 2027",
+     "~9% of growth from currency; weak cash flow"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": null,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [
+    "Newly listed (Oct 2026); many institutional meetings in Dec 2026 (Bandhan AMC, Habrok, IKIGAI, InCred PMS)"
+   ],
+   "ob_quality": {},
+   "stage": "middle",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
+  }
  },
  "SOTL": {
   "text": "Specialty oils maker – transformer oils, lubricants, white oils and esters. ==Q2 standalone PAT ₹216 cr vs ₹44 cr a year ago (~5×)==; ==petroleum products revenue +60% to ₹1,696 cr==. Q1 was a ==record quarter (PAT ₹292 cr)== on higher volumes and pricing. Demand helped by ==transformer oil for India's grid build-out== and its ester-based products. Watch: profit fell from Q1; jump may include inventory gains from base-oil price moves – may not repeat.",
@@ -7538,14 +8505,102 @@
    [
     "Sahi – Sudeep Pharma unit signs ₹1,200-crore Gujarat MoU for battery materials facility",
     "https://www.sahi.com/news/sudeep-pharma-unit-signs-1-200-crore-gujarat-mou-for-battery-materials-facility"
+   ],
+   [
+    "Trendlyne – Sudeep Pharma shareholding",
+    "https://trendlyne.com/equity/share-holding/3335696/SUDEEPPHRM/latest/sudeep-pharma-ltd"
+   ],
+   [
+    "Business Standard – Sudeep Pharma IPO to list on Nov 28",
+    "https://www.business-standard.com/markets/ipo/sudeep-pharma-ipo-to-list-on-november-28-here-s-what-latest-gmp-hints-at-125112700561_1.html"
    ]
   ],
   "guide": {},
-  "structural": "Two big capex legs. ==Dahej battery-grade iron phosphate plant (~₹300 cr)==: Phase 1 ==25,000 MT by March 2027==, scaling to ==105,000 MT by FY29–30== for EV/storage LFP batteries. ==Nandesari greenfield of 51,200 MT (~₹150 cr)== for glycinates, gluconates, citrates and phosphates, under customer validation. Total capacity goes from ~1.49 lakh MT (FY27) to ==2.29 lakh MT==. Benefit: a new EV-materials business and higher-value nutrition salts can drive multi-year revenue growth."
+  "structural": "Two big capex legs. ==Dahej battery-grade iron phosphate plant (~₹300 cr)==: Phase 1 ==25,000 MT by March 2027==, scaling to ==105,000 MT by FY29–30== for EV/storage LFP batteries. ==Nandesari greenfield of 51,200 MT (~₹150 cr)== for glycinates, gluconates, citrates and phosphates, under customer validation. Total capacity goes from ~1.49 lakh MT (FY27) to ==2.29 lakh MT==. Benefit: a new EV-materials business and higher-value nutrition salts can drive multi-year revenue growth.",
+  "cx": {
+   "items": [
+    {
+     "what": "Dahej battery-grade iron phosphate plant Phase 1 (25,000 t, ~₹300 cr)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-08-04",
+     "expected": "2027-04",
+     "status": "upcoming",
+     "source": "presentation"
+    },
+    {
+     "what": "₹1,200 cr Gujarat MoU for Dahej battery-materials project (plan, not firm)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-12-16",
+     "expected": "2027-04",
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "Nandesari greenfield 51,200 MT (~₹150 cr) – glycinates, gluconates, citrates",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-08-04",
+     "expected": null,
+     "status": "upcoming",
+     "source": "presentation"
+    },
+    {
+     "what": "Pharma-food-nutrition segment +57% in Q2",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-01",
+     "expected": null,
+     "status": "done",
+     "source": "news"
+    },
+    {
+     "what": "Fortified-rice government programme paused",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11-01",
+     "expected": null,
+     "status": "running",
+     "source": "news"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": "2027-05",
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": true,
+    "other": [
+     "Promoter shares 100% locked; 18-month IPO lock-in (listed 28 Nov 2025) ends ~May 2027",
+     "PAT grew only 11% in Q2"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 1.96,
+    "fii_change_qtr": 1.12,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
+  }
  },
  "SAMBHV": {
-  "text": "Steel pipes and tubes maker (ERW, GI, hollow sections) with its own backward-integrated steel. ==Q2 revenue +44% to ₹836 cr, PAT doubled (+99%) to ₹61 cr==; ==value-added product sales 1.13 lakh t== (record volumes). H1 profit +82%. New growth leg: ==₹148 cr stainless steel seamless pipe plant in Chhattisgarh (14,400 t/yr) by March 2028==; more capacity commissioning in Q4 FY27. Watch: steel price swings, ~₹100 cr new debt, project timing.",
-  "date": "2026-11-13",
+  "text": "Steel pipes and tubes maker (ERW, GI, hollow sections) with its own backward-integrated steel. ==Q2 revenue +44% to ₹836 cr, PAT doubled (+99%) to ₹61 cr==; ==value-added product sales 1.13 lakh t== (record volumes). H1 profit +82%. New growth leg: ==₹148 cr stainless steel seamless pipe plant in Chhattisgarh (14,400 t/yr) by March 2028==; more capacity commissioning in Q4 FY27. New: ==Board meets 23 Dec 2026 to consider a fresh fundraise (equity, warrants, preferential or QIP)==, after ₹100 cr warrants at ₹115 in Sep 2026; Company Secretary resigned 19 Dec 2026. Watch: steel price swings, ~₹100 cr new debt, project timing.",
+  "date": "2026-12-23",
   "sources": [
    [
     "Free Press Journal – Sambhv Q2 FY27",
@@ -7570,6 +8625,14 @@
    [
     "Sambhv Steel Tubes Q2 EBITDA per tonne normalises to Rs 8,200",
     "https://www.multibagg.ai/market-pulse/articles/sambhv-steel-tubes-q2-ebitda-concall-cmw331gcx000l2gtawgpp1ixk"
+   ],
+   [
+    "Screener – Sambhv Steel Tubes",
+    "https://www.screener.in/company/SAMBHV/consolidated/"
+   ],
+   [
+    "Kotak Neo – Sambhv ₹100 cr warrant fundraise",
+    "https://www.kotakneo.com/news/stocks/sambhv-steel-tubes-share-price-fundraise-expansion-plans/"
    ]
   ],
   "guide": {},
@@ -7583,6 +8646,95 @@
    "opm": 12.0,
    "note": "Q2 concall: ==Q3 pipe volumes to stay near Q1 level== after Q2 destocking, but ==Q3 prices higher (MS pipe ₹63-64k/t vs ₹60-61k, GP ₹78-79k vs ₹72-73k)==; ==FY27 EBITDA/t guided ₹8,000-8,500==; low Dec 2025 base (PAT ₹24 cr); Kesda plant only by March 2027.",
    "date": "2026-12-12"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Stainless CR / pre-galvanised coil capacity doubled to 1.16 lakh t/yr (₹50 cr)",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2025-12-09",
+     "expected": "2026-03",
+     "status": "running",
+     "source": "news"
+    },
+    {
+     "what": "₹148 cr stainless seamless pipe plant, 14,400 t/yr, Chhattisgarh",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2025-12-09",
+     "expected": "2028-03",
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "Higher Q3 pipe prices (MS ₹63–64k/t vs ₹60–61k)",
+     "kind": "price",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-03",
+     "expected": "2026-10",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "₹100 cr preferential warrants at ₹115 (86.95 lakh)",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-09-21",
+     "expected": null,
+     "status": "running",
+     "source": "news"
+    },
+    {
+     "what": "Board meeting 23 Dec 2026 to consider new fundraise (equity/warrants/QIP)",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-12-18",
+     "expected": null,
+     "status": "upcoming",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "FY27 EBITDA per tonne (₹)",
+     "from": 8250,
+     "to": 8250,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": true,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Steel price swings",
+     "~₹100 cr new debt",
+     "Company Secretary resigned (19 Dec 2026)"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": 0.72,
+    "shareholders_change_pct": 2.9,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "PDSL": {
@@ -8102,6 +9254,22 @@
    [
     "Ratnaveer Q2 FY27 PAT rises 56%",
     "https://www.multibagg.ai/market-pulse/articles/ratnaveer-q2-pat-revenue-growth-ppt-cmvw8uvge00252mln00oirkdq"
+   ],
+   [
+    "Arthneeti – Ratnaveer CCL update 21 Nov 2026",
+    "https://www.arthneeti.com/announcements/ratnaveer-precis-announcement-under-regulation-30-lodr-press-release-media-release-21-nov-2026"
+   ],
+   [
+    "Multibagg – Ratnaveer FII stake Sep 2026",
+    "https://www.multibagg.ai/market-pulse/articles/ratnaveer-fii-stake-revenue-growth-cmx5nqt3x00142sqvwd6q340n"
+   ],
+   [
+    "UNI – Shanti Gold invests in Ratnaveer",
+    "https://www.uniindia.com/business-wire-india/shanti-gold-international-invests-inr-883-crore-in-ratnaveer-precision-engineering-corporate-investm/195206"
+   ],
+   [
+    "UNI – Ratnaveer rights issue subscribed 1.11x",
+    "https://www.uniindia.com/business-wire-india/ratnaveer-precision-engineerings-inr-32999-crore-rights-issue-subscribed-111x-allotment-on-september-101642/174587"
    ]
   ],
   "guide": {
@@ -8124,6 +9292,103 @@
   "ob": {
    "none": true,
    "checked": "2026-12-12"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Copper clad laminate (CCL) plant, ₹338 cr – trials Dec 2026–Jan 2027, commercial output Jan–Feb 2027",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": 750,
+     "since": "2026-11-21",
+     "expected": "2027-02",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "Long-term CCL supply deals cover ~50% of planned 79.2 lakh sheets capacity",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-21",
+     "expected": "2027-02",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "₹330 cr rights issue (1.11x subscribed, Sep 2026) to fund growth",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-09-10",
+     "expected": "2026-09",
+     "status": "done",
+     "source": "news"
+    },
+    {
+     "what": "Q2 FY27 revenue +35%, PAT +56%",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11",
+     "expected": "2026-09",
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "CCL machinery delayed by shipping; nickel price swings",
+     "kind": "plant",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11",
+     "expected": null,
+     "status": "running",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "FY27 revenue growth",
+     "from": 30,
+     "to": 30,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-11",
+     "what": "FY27 EBITDA margin %",
+     "from": 13,
+     "to": 13,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": true,
+    "policy_risk": false,
+    "other": [
+     "promoter stake fell to 38.71% from 45.49% in Sep 2026 qtr after rights issue",
+     "rights issue dilution (done)"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": -0.28,
+    "shareholders_change_pct": 11.7,
+    "marquee_buy": [
+     "Shanti Gold International – 2.65 lakh shares (~0.37%) at ₹333 (Sep 2026)"
+    ]
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 3,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "INFOBEAN": {
@@ -8844,6 +10109,14 @@
    [
     "Perivis – Krystal Integrated Services order receipt (17 Dec 2026)",
     "https://blog.perivis.com/2026/12/17/krystal-integrated-services-order-receipt/"
+   ],
+   [
+    "Trendlyne – Krystal shareholding",
+    "https://trendlyne.com/equity/share-holding/2123980/KRYSTAL/latest/krystal-integrated-services-ltd/"
+   ],
+   [
+    "JM Financial – Krystal ₹34.19 cr LoA",
+    "https://www.jmfinancialservices.in/market-news-and-insights/1754912"
    ]
   ],
   "guide": {
@@ -8869,6 +10142,100 @@
      "text": "East Central Railway Danapur Division / train housekeeping & linen, 2 yrs (incl. GST)"
     }
    ]
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "₹296 cr sewage-treatment orders (Pune/Nagpur, 40% share)",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Citelum India (city lighting) acquisition – target ₹300–350 cr yearly revenue in 3–4 years",
+     "kind": "acquisition",
+     "sign": "+",
+     "impact_cr": 325,
+     "since": null,
+     "expected": "2027-04",
+     "status": "upcoming",
+     "source": "presentation"
+    },
+    {
+     "what": "₹144.7 cr Maharashtra health manpower contract, 3 yrs (Dec 2026–Dec 2029)",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": 48.2,
+     "since": "2026-11-23",
+     "expected": "2026-12",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "₹34.19 cr East Central Railway housekeeping/linen, 2 yrs",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": 17.1,
+     "since": "2026-12-16",
+     "expected": "2027-01",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "Solid-waste processing scaling from ~400 TPD toward 800–1,000 TPD",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Thin ~6% EBITDA margin and government payment delays",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "running",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "working capital / government receivables"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 0.0,
+    "fii_change_qtr": -0.3,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": 7.5,
+    "exec_years": 3.25,
+    "top_order_pct": null
+   },
+   "stage": "early",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "PCCL": {
@@ -10267,8 +11634,8 @@
   "structural": "Order book has grown into a multi-year pipeline: company now reports ==unexecuted orders above ₹2,000 cr== (Nov 2026) after being L1 for a ==₹463.6 cr PGVCL 'Wire Free City' project==, plus ₹128 cr of 11 kV covered-conductor orders from PGVCL. Earlier it set targets of ₹550 cr revenue in FY26 and ==₹850 cr in FY27==. Work is shifting toward large underground-cable/distribution upgrades for Gujarat discoms. Benefit: an order book several times annual sales gives 2–3 years of revenue visibility."
  },
  "SURAKSHA": {
-  "text": "Diagnostic chain (pathology and radiology) in Eastern India, led by Kolkata. ==Q2 revenue +26% to ₹99 cr, PAT +69% to ₹15 cr==; net margin up to ~15% from ~11% as ==revenue grew faster than costs==. Adding new centres, hubs and collection points across the region (PPE up ~₹47 cr since March). Watch: depreciation and interest rising with expansion; competition from national chains; no guidance given.",
-  "date": "2026-11-15",
+  "text": "Diagnostic chain (pathology and radiology) in Eastern India, led by Kolkata. ==Q2 revenue +26% to ₹99 cr, PAT +69% to ₹15 cr==; net margin up to ~15% from ~11% as ==revenue grew faster than costs==. Adding new centres, hubs and collection points across the region (PPE up ~₹47 cr since March). New (3 Dec 2026): ==OrbiMed sold its entire 12.88% stake (₹192 cr block deal at ~₹286)==; Aditya Birla SL ELSS was among buyers. Watch: depreciation and interest rising with expansion; competition from national chains; no guidance given.",
+  "date": "2026-12-23",
   "sources": [
    [
     "Multibagg – Suraksha Q2 FY27",
@@ -10289,6 +11656,18 @@
    [
     "Suraksha Diagnostic Q2/H1 FY27 (Equitybulls)",
     "https://www.equitybulls.com/news/378814/suraksha-diagnostic-records-strong-growth-in-q2-and-h1-fy27"
+   ],
+   [
+    "Bulk and block deals Dec 3 2026 – OrbiMed exits",
+    "https://aliceblueonline.com/news/adia-buys-iks-stake,-orbimed-exits---bulk-and-block-deals-december-3-2026"
+   ],
+   [
+    "Suraksha share price tumbles on block deal",
+    "https://univest.in/blogs/suraksha-diagnostic-share-price-tumbles-12-percent-block-deal-3-december-2026"
+   ],
+   [
+    "Trendlyne – Suraksha shareholding",
+    "https://trendlyne.com/equity/share-holding/2815514/SURAKSHA/latest/suraksha-diagnostic-ltd/"
    ]
   ],
   "guide": {},
@@ -10302,6 +11681,78 @@
    "opm": 34.0,
    "note": "Mgmt: ==Q3 revenue to dip below ₹100 cr level== (festive seasonality), Q4 better; ==steady-state EBITDA 34–35%==; Tripura start in H2 → sales ~₹95 cr, OPM 34% → PAT ~₹13 cr (year-ago PAT ~₹7.5 cr implied by EPS)",
    "date": "2026-12-03"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "20-centre expansion: 9 opened in FY27, 11 more incl. Jharkhand/Tripura/Bihar hubs",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-12",
+     "expected": "2026-10",
+     "status": "running",
+     "source": "presentation"
+    },
+    {
+     "what": "Tripura hub start in H2 FY27",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-12",
+     "expected": "2027-01",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "OrbiMed sold its entire 12.88% stake in a ₹192 cr block deal at ~₹286 (stock fell ~9%)",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-12-03",
+     "expected": null,
+     "status": "done",
+     "source": "news"
+    },
+    {
+     "what": "Q3 revenue seen dipping below ₹100 cr (festive seasonality)",
+     "kind": "results",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11-12",
+     "expected": "2026-12",
+     "status": "upcoming",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "PE investor OrbiMed fully exited via block deal (3 Dec 2026) – overhang now gone",
+     "new centres have low (~12%) EBITDA margin; depreciation and interest rising"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 0.11,
+    "fii_change_qtr": 0.5,
+    "shareholders_change_pct": null,
+    "marquee_buy": [
+     "Aditya Birla Sun Life ELSS Tax Saver Fund bought 8 lakh shares at ₹285 in the OrbiMed block (Dec 2026)"
+    ]
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "middle",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "MONARCH": {
@@ -10835,10 +12286,64 @@
    [
     "Sheetal Cool Products Q1 FY27 earnings",
     "https://www.arthneeti.com/insights/sheetal-cool-products-ltd-q1-fy27-earnings"
+   ],
+   [
+    "Trendlyne – Sheetal Cool shareholding",
+    "https://trendlyne.com/equity/share-holding/71335/SCPL/latest/sheetal-cool-products-ltd"
    ]
   ],
   "guide": {},
-  "structural": "Adding a new category: ==started a dedicated ready-to-eat / ready-to-cook frozen food facility in 2026 (10+ varieties)== alongside large ice-cream capacity (==17 lakh+ candies per day==). Balance sheet strengthened, with ==debt-to-equity down from 0.6x to 0.3x in FY26==. Capex and capacity of the new unit are not disclosed. Benefit: frozen foods can reduce dependence on seasonal ice-cream and support steadier sales, but the size of the gain is still unclear."
+  "structural": "Adding a new category: ==started a dedicated ready-to-eat / ready-to-cook frozen food facility in 2026 (10+ varieties)== alongside large ice-cream capacity (==17 lakh+ candies per day==). Balance sheet strengthened, with ==debt-to-equity down from 0.6x to 0.3x in FY26==. Capex and capacity of the new unit are not disclosed. Benefit: frozen foods can reduce dependence on seasonal ice-cream and support steadier sales, but the size of the gain is still unclear.",
+  "cx": {
+   "items": [
+    {
+     "what": "New RTE/RTC frozen food facility (10+ varieties)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-01",
+     "expected": null,
+     "status": "running",
+     "source": "presentation"
+    },
+    {
+     "what": "Q2 FY27 revenue +17%, PAT +104%",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11",
+     "expected": "2026-07",
+     "status": "done",
+     "source": "news"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Milk and packaging costs",
+     "Seasonal ice-cream demand"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 0.0,
+    "fii_change_qtr": 0.0,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 1,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
+  }
  },
  "HOACFOODS": {
   "text": "Packaged atta, spices, pulses and mustard oil brand (Hariom) in Delhi NCR, plus exports. ==H1 FY27 revenue doubled (+99%) to ₹43 cr, PAT +125% to ₹4.4 cr==, EBITDA margin ~15%. ==Export shipments +86%==. New ==Vidisha (MP) plant started commercial production 5 Nov 2026== (flour milling + oil crushing); first Bhopal store; bought the ==EVERGROW B2B brand (₹1 cr+ monthly sales)==. Watch: very small company; no guidance.",
@@ -14492,6 +15997,18 @@
    [
     "Dhabriya Polywood Q2 FY27 Concall: Rs 240 Cr Order Book & Outlook",
     "https://www.sovrenn.com/concall-summary/dhabriya-polywood/dhabriya-polywood-q2-fy27-concall-rs-240-cr-order-book-outlook"
+   ],
+   [
+    "Trendlyne – Dhabriya shareholding",
+    "https://trendlyne.com/equity/share-holding/4091/DHABRIYA/latest/dhabriya-polywood-ltd"
+   ],
+   [
+    "Angel One – ₹18.59 cr aluminium order",
+    "https://www.angelone.in/news/stocks/dhabriya-polywood-share-price-in-focus-after-company-bags-18-59-crore-order-for-aluminum-doors-and-windows"
+   ],
+   [
+    "HDFC Sky – ₹4.78 cr Godrej order",
+    "https://hdfcsky.com/news/dhabriya-polywood-receives-rs-4-78-crore-godrej-properties-order"
    ]
   ],
   "guide": {
@@ -14511,7 +16028,99 @@
    "text": "Order book of over ₹240 cr stated at Q2 FY27 concall (13 Nov 2026): UPVC, aluminium windows/façade (₹100 cr+) and modular furniture; likely already includes Oct Emaar/Godrej ₹24.72 cr orders",
    "checked": "2026-12-10"
   },
-  "structural": "New aluminium windows & façade business scaling up: ==aluminium order book ₹140 cr (~58% of ₹240 cr order book)==, up from ~₹56 cr, with orders from M3M, Emaar and Godrej. ==Two Jaipur aluminium lines commissioned==, full set-up by FY27 end; ==equipment for 8,000 MT extrusion capacity ordered==. Revenue from Q4 FY27 (~₹20 cr), with ==60–70% of backlog converting next year==; initial margins 2–3 pts below group. Benefit: a new large segment can add significant revenue from FY28."
+  "structural": "New aluminium windows & façade business scaling up: ==aluminium order book ₹140 cr (~58% of ₹240 cr order book)==, up from ~₹56 cr, with orders from M3M, Emaar and Godrej. ==Two Jaipur aluminium lines commissioned==, full set-up by FY27 end; ==equipment for 8,000 MT extrusion capacity ordered==. Revenue from Q4 FY27 (~₹20 cr), with ==60–70% of backlog converting next year==; initial margins 2–3 pts below group. Benefit: a new large segment can add significant revenue from FY28.",
+  "cx": {
+   "items": [
+    {
+     "what": "Aluminium windows & façade business – ₹140 cr order book, revenue from Q4 FY27",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-07-20",
+     "expected": "2027-01",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Aluminium/façade orders: ₹18.59 cr (Jul), ₹4.78 cr Godrej (Aug), ₹17.40 cr M3M, ₹24.72 cr Emaar/Godrej (Oct)",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-07-20",
+     "expected": "2026-10",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Two Jaipur aluminium lines commissioned; 8,000 MT extrusion equipment ordered",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": "2027-03",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "FY27 target ~30% revenue growth vs H1 growth of only 13%",
+     "kind": "results",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-05-01",
+     "expected": "2027-03",
+     "status": "running",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-05",
+     "what": "FY27 revenue growth",
+     "from": 30,
+     "to": 30,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-11",
+     "what": "FY27 revenue growth",
+     "from": 30,
+     "to": 30,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "H1 growth well below 30% target",
+     "investment outflow above operating cash"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 0.0,
+    "fii_change_qtr": 0.0,
+    "shareholders_change_pct": null,
+    "marquee_buy": [
+     "Abakkus Venture Opportunities Fund – 5.56% (DII up to 6% from 0.5%, Sep 2026)"
+    ]
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": null,
+    "exec_years": null,
+    "top_order_pct": null
+   },
+   "stage": "early",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
+  }
  },
  "GRCL": {
   "text": "Rubber products for Indian Railways coaches (63 of 75 coach rubber parts) from Faridabad. ==H1 FY27 revenue +59% to ₹27.5 cr, PAT +54% to ₹4.1 cr==, EBITDA margin 23.5%. Plant 2 (rubber flooring, vestibules) is only 35% used and targets ==30% of a ₹70–80 cr yearly tender pool==. Guidance: ==FY27 revenue ₹55 cr (+32%) and PAT ₹9 cr (+61%)==. New (16 Dec 2026): ==entered marine shipbuilding & defence== with a first, small ==₹0.26 cr rubber-fender order from Hindustan Shipyard== (3 months); the company sees a ~₹600 cr fender market. Watch: depends on winning railway tenders; H2 must be much bigger than H1.",
@@ -14726,10 +16335,68 @@
    [
     "Shri Ahimsa Naturals H1 FY27 Revenue Rises 31.2% to ₹80.1 Crore",
     "https://www.multibagg.ai/market-pulse/articles/shri-ahimsa-h1-fy27-results-cmw5k3tyn003q2bnxmpd6v29e"
+   ],
+   [
+    "Trendlyne – Shri Ahimsa shareholding",
+    "https://trendlyne.com/equity/share-holding/3036052/SHRIAHIMSA/latest/shri-ahimsa-naturals-ltd"
+   ],
+   [
+    "Screener – Shri Ahimsa",
+    "https://www.screener.in/company/id/1285426/"
    ]
   ],
   "guide": {},
-  "structural": "Shri Ahimsa is building a ==new greenfield plant that can give up to 3x manufacturing capacity== for natural caffeine and green coffee extract. A subsidiary took a ==₹13 cr long-term loan== to help fund it, and ==installation is expected by March 2027==. Benefit: if demand holds, the extra capacity can roughly multiply sales from FY28 on the same high-margin products."
+  "structural": "Shri Ahimsa is building a ==new greenfield plant that can give up to 3x manufacturing capacity== for natural caffeine and green coffee extract. A subsidiary took a ==₹13 cr long-term loan== to help fund it, and ==installation is expected by March 2027==. Benefit: if demand holds, the extra capacity can roughly multiply sales from FY28 on the same high-margin products.",
+  "cx": {
+   "items": [
+    {
+     "what": "New Sawarda (Jaipur) plant – up to 3× capacity, installation by Mar 2027",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-15",
+     "expected": "2027-04",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "H1 FY27 revenue +32% to ₹80 cr, PAT +16%",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-15",
+     "expected": null,
+     "status": "done",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Promoter locked shares fell from 99.99% to 81.39% (part of IPO lock-in already released)",
+     "Single-product business; profit growing slower than sales"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 0.0,
+    "fii_change_qtr": -0.1,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 0,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
+  }
  },
  "MEGAFLEX": {
   "text": "Leno bag maker (PP packaging for potatoes, onions and produce) in Eastern India. ==H1 FY27 revenue +58% to ₹46 cr==, ==net profit doubled (+99%) to ₹3.3 cr==, operating margin up from 3% to 7.5%. FY26 profit had risen 112%. Watch: small company; seasonal farm-linked demand; no guidance.",
@@ -14836,6 +16503,14 @@
    [
     "SIMCA NSE Q1 FY27 business update",
     "https://nsearchives.nseindia.com/corporate/SIMCA_14072026155928_NSE_Intimation_Q1_Business_Update.pdf"
+   ],
+   [
+    "Arthneeti – Simca shareholding",
+    "https://www.arthneeti.com/stocks/simca-advertis/shareholding"
+   ],
+   [
+    "Medianews4u – ₹10 cr BFSI order",
+    "https://www.medianews4u.com/simca-advertising-expands-premium-media-portfolio-strengthens-dooh-network-with-%e2%82%b910-crore-bfsi-order/"
    ]
   ],
   "guide": {},
@@ -14843,6 +16518,81 @@
   "ob": {
    "none": true,
    "checked": "2026-12-22"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "₹41.30 cr 5-year Central Railway (Mumbai CST) advertising contract",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": 8.3,
+     "since": "2026-11-20",
+     "expected": "2027-08",
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "₹10 cr BFSI work order; BFSI mandates ~₹35 cr this year",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-10-16",
+     "expected": "2026-10",
+     "status": "running",
+     "source": "news"
+    },
+    {
+     "what": "Shirdi Airport advertising rights – entry into airport media",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-10-15",
+     "expected": "2026-11",
+     "status": "running",
+     "source": "news"
+    },
+    {
+     "what": "H1 FY27 revenue +124% to ₹109 cr, PAT +60%",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-10-24",
+     "expected": null,
+     "status": "done",
+     "source": "news"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Margins falling – profit growing much slower than revenue",
+     "Small SME with ~774 shareholders"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": null,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": null,
+    "exec_years": null,
+    "top_order_pct": null
+   },
+   "stage": "early",
+   "stage_quarters": 1,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "TAURIAN": {
@@ -14872,6 +16622,14 @@
    [
     "Taurian MPS H1 revenue rises 73% as PAT more than doubles",
     "https://www.multibagg.ai/market-pulse/articles/taurian-mps-h1-earnings-growth-ppt-cmw3irpr900132bo29twa2j18"
+   ],
+   [
+    "Taurian MPS approves ₹60.47 cr preferential issue",
+    "https://www.tijorialerts.com/company-updates/taurian-mps-approves-6047-crore-preferential-share-and-warrant-issue-152254/"
+   ],
+   [
+    "Taurian MPS IPO details",
+    "https://www.chittorgarh.com/ipo_faqs/taurian-mps-ipo/2100/"
    ]
   ],
   "guide": {
@@ -14885,6 +16643,89 @@
    "asof": "Sep 2026",
    "text": "Advance-backed order book per H1 FY27 investor presentation (5 Nov 2026; exact as-of date not stated): domestic ₹71.91 cr (76%), export ₹22.32 cr (24%); to be executed over next 4–5 months. Up from ₹83.85 cr in Jul 2026.",
    "checked": "2026-12-13"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "₹60.5 cr preferential shares + warrants at ₹419 (shares allotted Oct 2026; promoters take 5 lakh warrants)",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-08-21",
+     "expected": "2026-10",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Roorkee plant expansion (₹10.22 cr capex; 155 plants/yr, 65% used) + in-house key parts",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-08-21",
+     "expected": null,
+     "status": "upcoming",
+     "source": "presentation"
+    },
+    {
+     "what": "Export push (Kenya, Ghana, Thailand, Nepal dealers), target 35% export share",
+     "kind": "export",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-07-01",
+     "expected": null,
+     "status": "running",
+     "source": "presentation"
+    },
+    {
+     "what": "Order book up to ₹94 cr (Sep) from ₹84 cr (Jul), executes in 4–5 months",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-05",
+     "expected": "2026-10",
+     "status": "running",
+     "source": "presentation"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "Revenue CAGR % (coming years)",
+     "from": 47.5,
+     "to": 47.5,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": true,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "warrant conversion will add shares",
+     "working-capital heavy"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": null,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": 0.84,
+    "exec_years": 0.4,
+    "top_order_pct": null
+   },
+   "stage": "early",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "UYFINCORP": {
@@ -15035,6 +16876,10 @@
    [
     "Proventus Agrocom H1 Profit Rises 76% to ₹11.8 Crore (Multibagg)",
     "https://www.multibagg.ai/market-pulse/articles/proventus-agrocom-h1-profit-growth-cmwfjh46n004a2rl9qm6z2hut"
+   ],
+   [
+    "Multibagg – ProV H1 FY27 volume growth",
+    "https://www.multibagg.ai/market-pulse/articles/prov-volume-led-h1-growth-ppt-cmwfjhy82004g2rl99xwp1xwd"
    ]
   ],
   "guide": {
@@ -15050,6 +16895,94 @@
    "opm": 2.5,
    "note": "H2 is ==seasonally the strongest half (festive demand)==; ==FY28 brand revenue target ₹1,100 cr+== implies ~30% yearly growth; PAT margin assumed near H1 FY27 level (~1.8–1.9%).",
    "date": "2026-12-08"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Surat hub to exceed 5 lakh pouches/day by June 2027",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": "2027-06",
+     "status": "upcoming",
+     "source": "presentation"
+    },
+    {
+     "what": "FY28 brand revenue target raised to ₹1,100 cr+ (FY26 ₹659 cr)",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-05-15",
+     "expected": "2027-04",
+     "status": "running",
+     "source": "presentation"
+    },
+    {
+     "what": "H1 FY27 volume growth ~55%; monthly brand revenue crossed ₹100 cr",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-01",
+     "expected": "2026-09",
+     "status": "running",
+     "source": "presentation"
+    },
+    {
+     "what": "Bihar makhana plant running for sourcing",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "running",
+     "source": "presentation"
+    },
+    {
+     "what": "Very thin margins (~2–3% EBITDA) and dry-fruit price swings",
+     "kind": "price",
+     "sign": "-",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "running",
+     "source": "presentation"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-05",
+     "what": "FY28 brand revenue (₹ cr)",
+     "from": null,
+     "to": 1100,
+     "dir": "raised"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "thin margins",
+     "commodity price risk"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": null,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "KANOHAR": {
@@ -18564,6 +20497,10 @@
    [
     "Business India – Roto Pumps targets double-digit growth",
     "https://businessindia.co/amp/story/magazine/manufacturing/roto-pumps-targets-double-digit-growth-with-new-p-range-launch"
+   ],
+   [
+    "Trendlyne – Roto Pumps shareholding",
+    "https://trendlyne.com/equity/share-holding/2779/ROTO/latest/roto-pumps-ltd/"
    ]
   ],
   "guide": {},
@@ -18582,6 +20519,81 @@
    "opm": 25.0,
    "note": "Only long-term mgmt target ==US$100 mn revenue by 2028== (needs ~40% CAGR) + ==H1 FY27 sales +35%==; no qtr guidance/concall → Dec qtr ~₹95 cr at OPM ~25% (between Q1 20% and Q2 30%)",
    "date": "2026-12-22"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "P-Range compact pumps; target US$100 mn revenue by 2028",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "running",
+     "source": "news"
+    },
+    {
+     "what": "Roto Rudra 400+ solar pump unit orders (India, Australia, S. Africa)",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "running",
+     "source": "news"
+    },
+    {
+     "what": "Merger of subsidiary Roto Energy Systems",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-09-17",
+     "expected": null,
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "Q2 FY27 revenue +55%, PAT +245%",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11",
+     "expected": "2026-07",
+     "status": "done",
+     "source": "news"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Cash flow fell",
+     "One strong quarter after weak FY26"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 0.0,
+    "fii_change_qtr": -0.07,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": null,
+    "exec_years": null,
+    "top_order_pct": null
+   },
+   "stage": "early",
+   "stage_quarters": 1,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "ZOTA": {
@@ -19220,8 +21232,8 @@
   }
  },
  "PUSHPA": {
-  "text": "Kolkata maker of lightweight gold jewellery, selling B2B to jewellers. ==H1 FY27 total income +83% to ₹314 cr, PAT +83% to ₹20.2 cr==; ==volume +25%== (208 kg vs 167 kg), rest from higher gold prices. New Mumbai B2B fulfilment centre opened in August. Watch: EBITDA margin fell to 8.5% from 9.7%; gold-price swings; exports small and falling.",
-  "date": "2026-11-25",
+  "text": "Kolkata maker of lightweight gold jewellery, selling B2B to jewellers. ==H1 FY27 total income +83% to ₹314 cr, PAT +83% to ₹20.2 cr==; ==volume +25%== (208 kg vs 167 kg), rest from higher gold prices. New Mumbai B2B fulfilment centre opened in August. New: 19 Dec 2026: bought ==15,652 sq ft showroom and office at Trinity Tower, Kolkata for ₹26.6 cr== to support scaling. Watch: EBITDA margin fell to 8.5% from 9.7%; gold-price swings; exports small and falling.",
+  "date": "2026-12-23",
   "sources": [
    [
     "Multibagg – Pushpa Jewellers H1 FY27",
@@ -19238,10 +21250,88 @@
    [
     "Pushpa Jewellers FY26 revenue per kg doubles as volume falls",
     "https://www.multibagg.ai/market-pulse/articles/pushpa-jewellers-fy26-sales-mix-ppt-cmwfjivxf004m2rl92f1j6eon"
+   ],
+   [
+    "Arthneeti – Pushpa Kolkata premises ₹26.6 cr",
+    "https://www.arthneeti.com/announcements/pushpa-jewellers-ltd-press-release-19-dec-2026"
+   ],
+   [
+    "NSE – Pushpa warrant issue cancelled",
+    "https://nsearchives.nseindia.com/corporate/PUSHPAJEWELLERSIPO_12052026183405_NSE_INTIMATION_FOR_SHARE_WARRANT_SIGNED.pdf"
    ]
   ],
   "guide": {},
-  "structural": "No strong structural change found – business mix is stable."
+  "structural": "No strong structural change found – business mix is stable.",
+  "cx": {
+   "items": [
+    {
+     "what": "H1 FY27 volume +25% (208 kg vs 167 kg); income +83% helped by gold price",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-01",
+     "expected": "2026-09",
+     "status": "running",
+     "source": "presentation"
+    },
+    {
+     "what": "New Mumbai B2B fulfilment centre opened",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-08-01",
+     "expected": "2026-08",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Bought 15,652 sq ft showroom + office at Trinity Tower, Kolkata for ₹26.6 cr",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-12-19",
+     "expected": "2027-03",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "EBITDA margin fell to 8.5% from 9.7%; exports small and falling",
+     "kind": "results",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11-01",
+     "expected": null,
+     "status": "running",
+     "source": "presentation"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "gold price swings",
+     "20 lakh warrant issue rejected by shareholders at May 2026 EGM"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": null,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": null,
+   "stage_quarters": null,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
+  }
  },
  "SAAKSHI": {
   "text": "⚠ Weak results. Pune maker of electrical control panels, medical X-ray systems, fabrication and wire harnesses (plus EV parts). ==H1 FY27 revenue only +2% to ₹59.5 cr, net profit −6% to ₹6.2 cr==; operating margin fell to 13.9% from 15%. Watch: growth has stalled after a strong FY25–26; needs new orders to restart growth.",
@@ -19266,6 +21356,14 @@
    [
     "Angel One – Saakshi bags ₹250 cr order from M&M",
     "https://www.angelone.in/news/share-market/saakshi-medtech-and-panels-bags-250-crore-order-from-mahindra-and-mahindra"
+   ],
+   [
+    "NSE – Saakshi in-principle approval for preferential issue (share swap)",
+    "https://nsearchives.nseindia.com/corporate/SAAKSHI_07082026115143_Saakshi_NSE_Inprincipal_Approval.pdf"
+   ],
+   [
+    "Screener – Saakshi Medtech",
+    "https://www.screener.in/company/SAAKSHI/consolidated/"
    ]
   ],
   "guide": {},
@@ -19274,11 +21372,97 @@
    "none": true,
    "checked": "2026-12-11",
    "text": "No unexecuted order book disclosed; old Q2 FY26 call mentioned ~₹50 cr of orders for that quarter"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "M&M 5-year ₹250 cr EV panel order (~₹230 cr pending)",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": 50,
+     "since": "2024-12-11",
+     "expected": "2025-01",
+     "status": "running",
+     "source": "news"
+    },
+    {
+     "what": "Acquisition of Laxmi Engineering Industries (Bhopal) via share swap: 20.23 lakh shares at ₹207 (~₹42 cr)",
+     "kind": "acquisition",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-08-07",
+     "expected": null,
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Aerospace business ramp-up (target up to 20% of revenue)",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Radiators planned from FY27",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": "2026-04",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "H1 FY27 revenue only +2%, PAT −6%",
+     "kind": "results",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11-12",
+     "expected": "2026-04",
+     "status": "done",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Growth stalled in H1 FY27",
+     "Promoter holding fell 74.82%→67.17% (Mar→Sep 2026)",
+     "Exchange query on H1 results (Reg 33), Dec 2026"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": -0.01,
+    "shareholders_change_pct": -23.3,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": null,
+    "exec_years": null,
+    "top_order_pct": null
+   },
+   "stage": "early",
+   "stage_quarters": 1,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "SAHANA": {
-  "text": "Ahmedabad deep-tech / IT services company (smart-city, EV-charging, government projects; defence via Sahana Defence – drone detection and jamming). ==H1 FY27 revenue +85% to ₹211 cr, PAT +52% to ₹42 cr==; borrowings fell. Order book gives ~1–1.5 years of visibility. Watch: revenue slightly below H2 FY26; margins falling as service costs more than doubled; deferred tax not yet booked.",
-  "date": "2026-11-25",
+  "text": "Ahmedabad deep-tech / IT services company (smart-city, EV-charging, government projects; defence via Sahana Defence – drone detection and jamming). ==H1 FY27 revenue +85% to ₹211 cr, PAT +52% to ₹42 cr==; borrowings fell. Order book gives ~1–1.5 years of visibility. New: ==21 Dec 2026: Sahana Defence bought 56.49% of Siddhanta Machining for ₹26 cr== (precision machining, FY26 turnover only ₹1.3 cr); balance stake to follow under a Sep 2026 SPA. Watch: revenue slightly below H2 FY26; margins falling as service costs more than doubled; deferred tax not yet booked.",
+  "date": "2026-12-23",
   "sources": [
    [
     "Multibagg – Sahana H1 FY27",
@@ -19303,6 +21487,18 @@
    [
     "Sahana deeptech expansion",
     "https://www.multibagg.ai/market-pulse/articles/sahana-deeptech-expansion-89759"
+   ],
+   [
+    "Multibagg – Sahana Defence buys Siddhanta Machining stake",
+    "https://www.multibagg.ai/market-pulse/articles/sahana-defence-siddhanta-machining-acquisition"
+   ],
+   [
+    "NSE – Sahana RailTel press release",
+    "https://nsearchives.nseindia.com/corporate/SAHANA_11072026142245_SSL-PressRelease-Railtel.pdf"
+   ],
+   [
+    "Screener – Sahana System",
+    "https://www.screener.in/company/SAHANA/consolidated/"
    ]
   ],
   "guide": {},
@@ -19310,11 +21506,95 @@
   "ob": {
    "none": true,
    "checked": "2026-12-11"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "RailTel project ₹69.51 cr",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-07-11",
+     "expected": null,
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Sahana Defence CEL ₹24.69 cr drone detection/jamming order + 5-yr maintenance",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "running",
+     "source": "news"
+    },
+    {
+     "what": "Sahana Defence buys 56.49% of Siddhanta Machining for ₹26 cr (FY26 turnover ₹1.3 cr)",
+     "kind": "acquisition",
+     "sign": "+",
+     "impact_cr": 1,
+     "since": "2026-12-21",
+     "expected": "2026-12",
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "EV charging with own station software",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "upcoming",
+     "source": "news"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": null,
+     "what": "Revenue FY27 ₹350 cr / FY28 ₹500 cr (₹ cr)",
+     "from": 350,
+     "to": 350,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Margins falling as service costs more than doubled",
+     "Deferred tax not yet booked",
+     "FY27 ₹350 cr guide implies H2 below H1 (₹211 cr)"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": -0.2,
+    "shareholders_change_pct": 6.4,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": null,
+    "exec_years": null,
+    "top_order_pct": null
+   },
+   "stage": "early",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "SHETHJI": {
-  "text": "Rajkot spices, grains, pulses and flour maker (Shreeji Global FMCG). ==H1 FY27 income +44% to ₹424 cr, PAT +51% to ₹16.8 cr== – already ==84% of FY26 full-year profit==; EBITDA +59%, margin up to 6%. Operating cash flow positive (₹12.6 cr) and borrowings cut by about a third. Entering cleaning products (Klariss brand). Watch: thin margins in agri trading.",
-  "date": "2026-11-25",
+  "text": "Rajkot spices, grains, pulses and flour maker (Shreeji Global FMCG). ==H1 FY27 income +44% to ₹424 cr, PAT +51% to ₹16.8 cr== – already ==84% of FY26 full-year profit==; EBITDA +59%, margin up to 6%. Operating cash flow positive (₹12.6 cr) and borrowings cut by about a third. Entering cleaning products (Klariss brand). New: ==1:1 bonus issue approved; record date 14 Dec 2026== (paid-up capital to ₹45.5 cr). Watch: thin margins in agri trading.",
+  "date": "2026-12-23",
   "sources": [
    [
     "Multibagg – Shreeji Global FMCG H1 FY27",
@@ -19335,14 +21615,98 @@
    [
     "Shreeji Global FMCG profile",
     "https://www.fiinews.com/?p=71083"
+   ],
+   [
+    "Screener – Shreeji Global FMCG",
+    "https://www.screener.in/company/SHETHJI/"
+   ],
+   [
+    "NSE – Shreeji credit rating intimation",
+    "https://nsearchives.nseindia.com/corporate/SHREEJIGLOBAL_07092026134107_Intimation_of_Credit_Rating_final.pdf"
+   ],
+   [
+    "Chittorgarh – Shreeji Global FMCG IPO",
+    "https://www.chittorgarh.com/ipo/shreeji-global-fmcg-ipo/2513/"
    ]
   ],
   "guide": {},
-  "structural": "Listed via an ==~₹85 cr NSE Emerge IPO (Nov 2025)== whose money goes to ==new factory premises, advanced machinery, modern cold storage and a 1,000 kWp rooftop solar plant==, adding to its two plants at Rajkot and Morbi. Sells under its own SHETHJI brand and ==exports to 25+ countries==. Capacity figures and timelines are not disclosed. Benefit: more capacity and cold storage can support volume growth and better branded mix, though margins stay thin."
+  "structural": "Listed via an ==~₹85 cr NSE Emerge IPO (Nov 2025)== whose money goes to ==new factory premises, advanced machinery, modern cold storage and a 1,000 kWp rooftop solar plant==, adding to its two plants at Rajkot and Morbi. Sells under its own SHETHJI brand and ==exports to 25+ countries==. Capacity figures and timelines are not disclosed. Benefit: more capacity and cold storage can support volume growth and better branded mix, though margins stay thin.",
+  "cx": {
+   "items": [
+    {
+     "what": "IPO-funded new factory, machinery, cold storage, 1,000 kWp solar",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2025-11-12",
+     "expected": null,
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Entry into cleaning products (Klariss brand)",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "1:1 bonus issue (record date 14 Dec 2026)",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-12-08",
+     "expected": "2026-12",
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "H1 FY27 PAT +51% = 84% of FY26 profit",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11",
+     "expected": "2026-04",
+     "status": "done",
+     "source": "news"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Thin agri-trading margins",
+     "Exchange query on H1 results (Reg 33), Dec 2026"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": -0.28,
+    "shareholders_change_pct": -20.4,
+    "marquee_buy": []
+   },
+   "rerating": [
+    "First credit rating: CARE BBB Stable / A3+ (Sep 2026)"
+   ],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 1,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
+  }
  },
  "SWARAJ": {
-  "text": "Bhilwara integrated textile maker – denim and cotton fabrics and cotton yarn. ==Q2 FY27 revenue +72% to ₹220 cr, PAT +94% to ₹17.3 cr==; ==H1 revenue +97%, PAT +97%==; healthy operating cash flow ₹41 cr. EBITDA margin within its ==18–20% guidance==. Plans ==+30 million metres a year of fabric capacity by Q4 FY28==; moved to the main board. Watch: textile demand and cotton prices.",
-  "date": "2026-11-25",
+  "text": "Bhilwara integrated textile maker – denim and cotton fabrics and cotton yarn. ==Q2 FY27 revenue +72% to ₹220 cr, PAT +94% to ₹17.3 cr==; ==H1 revenue +97%, PAT +97%==; healthy operating cash flow ₹41 cr. EBITDA margin within its ==18–20% guidance==. Plans ==+30 million metres a year of fabric capacity by Q4 FY28==; moved to the main board. New (3 Dec 2026): ==raised ₹117 cr by preferential shares at ₹335== to Clarus Capital, Kritagyata Trust and others, plus warrants (₹14 cr received); ==₹421 cr Neemuch spinning plant== announced (Oct). Watch: textile demand and cotton prices.",
+  "date": "2026-12-23",
   "sources": [
    [
     "Equitybulls – Swaraj Suiting Q2 FY27",
@@ -19363,6 +21727,22 @@
    [
     "Arthneeti – Swaraj Suiting Q2 FY27 earnings",
     "https://www.arthneeti.com/insights/swaraj-suiting-q2-fy27-earnings"
+   ],
+   [
+    "Swaraj Suiting allots 35 lakh shares worth ₹117.25 cr",
+    "https://www.multibagg.ai/market-pulse/articles/swaraj-suiting-preferential-allotment-announcement-cmx743aqr003328mlm8egzcep"
+   ],
+   [
+    "Swaraj Suiting receives ₹14.15 cr in warrant allotment",
+    "https://www.multibagg.ai/market-pulse/articles/swaraj-suiting-warrant-allotment-funds-announcement-cmxj6bh0900202rpet9lfqro8"
+   ],
+   [
+    "Swaraj Suiting announces ₹421 cr expansion at Neemuch",
+    "https://apparelresources.com/business-news/manufacturing/swaraj-suiting-announces-rs-421-cr-expansion-neemuch/"
+   ],
+   [
+    "Trendlyne – Swaraj shareholding",
+    "https://trendlyne.com/equity/share-holding/847706/SWARAJ/latest/swaraj-suiting-ltd"
    ]
   ],
   "guide": {
@@ -19385,6 +21765,89 @@
    "opm": 19.0,
    "note": "Sep-qtr sales ==₹220 cr (+72%)== carried into Dec; margin kept inside ==18–20% EBITDA guidance==; new fabric capacity only by ==Q4 FY28==, so growth comes from current plants.",
    "date": "2026-12-18"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "₹117 cr preferential allotment of 35 lakh shares at ₹335 to Clarus Capital I, Kritagyata Trust, Emerge Capital",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-12-03",
+     "expected": "2026-12",
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "₹421 cr spinning project at Neemuch (~25,500 t/yr yarn)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-10-01",
+     "expected": "2027-04",
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "+30 million metres/yr fabric capacity (to ~73 mn m)",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-25",
+     "expected": "2028-01",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Captive solar/wind for up to 50% of power by FY28",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-25",
+     "expected": "2027-10",
+     "status": "upcoming",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "FY27 EBITDA margin %",
+     "from": 19,
+     "to": 19,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": true,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "warrants allotted (₹14.15 cr received) – more shares on conversion",
+     "capex raising debt; cotton price risk"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 0.0,
+    "fii_change_qtr": -0.7,
+    "shareholders_change_pct": null,
+    "marquee_buy": [
+     "Clarus Capital I (22.5 lakh shares, Dec 2026 preferential)",
+     "Kritagyata Trust (11.25 lakh shares)"
+    ]
+   },
+   "rerating": [
+    "Moved from SME to NSE main board (2026)"
+   ],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "UNITEDPOLY": {
@@ -20649,10 +23112,94 @@
    [
     "Srivari concall transcript Nov 2025 (NSE)",
     "https://nsearchives.nseindia.com/corporate/SRIVARI_28112025142535_Trancript_NSE_24112025.pdf"
+   ],
+   [
+    "Screener – Srivari Spices",
+    "https://www.screener.in/company/SSFL/"
    ]
   ],
   "guide": {},
-  "structural": "Srivari ==sold its supply-chain subsidiary on 30 Sep 2025==, so revenue now covers only its own spices and food brand. It added ==edible oil (₹30–40 cr expected at ~30% use in H2 FY26)==. A ==soya-chunks plant (repacking → own manufacturing)== and pooja products are planned for FY27, with more atta and spice capacity within two years. It is also entering Gujarat, Karnataka and Odisha. Benefit: own-brand manufacturing and new categories can lift margins, though the changes are still small."
+  "structural": "Srivari ==sold its supply-chain subsidiary on 30 Sep 2025==, so revenue now covers only its own spices and food brand. It added ==edible oil (₹30–40 cr expected at ~30% use in H2 FY26)==. A ==soya-chunks plant (repacking → own manufacturing)== and pooja products are planned for FY27, with more atta and spice capacity within two years. It is also entering Gujarat, Karnataka and Odisha. Benefit: own-brand manufacturing and new categories can lift margins, though the changes are still small.",
+  "cx": {
+   "items": [
+    {
+     "what": "Sold supply-chain subsidiary (30 Sep 2025) – reported revenue down",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2025-09-30",
+     "expected": "2025-10",
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "Edible oil line (₹30–40 cr expected at ~30% use)",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": 35,
+     "since": "2025-11-24",
+     "expected": "2026-01",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Soya-chunks own manufacturing and pooja products",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2025-11-24",
+     "expected": "2027-03",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Entry into Gujarat, Karnataka, Odisha",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2025-11-24",
+     "expected": "2026-10",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "H1 FY27 profit +66% to ₹11.8 cr; revenue −38%",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-13",
+     "expected": null,
+     "status": "done",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Like-for-like sales growth unclear after subsidiary sale",
+     "DII holding fell from 1.35% (Mar 2026) to 0%"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": 0.0,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 1,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
+  }
  },
  "AONESTEELS": {
   "text": "⚠ Slow growth. Steel products maker (A-One Steels India), listed 2026. Q2 FY27 consolidated ==revenue ₹1,056 cr (+6% YoY vs ₹996 cr)== and ==PAT ₹53.7 cr vs about ₹8 cr a year ago== (very low base, per company filings), helped by better margins and lower debt after the IPO. Profit rose ~12% vs Q1 (₹47.9 cr) but operating profit fell 15% QoQ to ₹86 cr. No guidance given. Watch: revenue growth only single digit; litigation over IPO disclosures; steel price cycle.",
@@ -21537,10 +24084,77 @@
    [
     "Thomas Scott India board approves about Rs 100 cr issue (EquityBulls)",
     "https://www.equitybulls.com/news/380204/thomas-scott-india-ltd-board-approves-about-rs"
+   ],
+   [
+    "Thomas Scott seeks ₹99.89 cr preferential funding approval",
+    "https://www.multibagg.ai/market-pulse/articles/thomas-scott-preferential-fundraise-plan-announcement-cmxeo2xmp000b28ntkjrll9b1"
+   ],
+   [
+    "Thomas Scott promoter stake may fall to 46.40%",
+    "https://www.multibagg.ai/market-pulse/articles/thomas-scott-promoter-dilution-announcement-cmxeo3bnq000d28ntuilhtxy7"
    ]
   ],
   "guide": {},
-  "structural": "Thomas Scott is moving from contract manufacturing to running global brands. It signed a ==long-term exclusive Dockers licence for India==, covering design, manufacturing, retail and e-commerce, plus ==Global Designated Supplier status== to make Dockers goods for overseas partners. A ==Forever 21 licence and global supplier deal (Oct 2026)== followed. Dockers launches digital-first in ==Autumn/Winter 2026==, with stores to follow. Benefit: branded retail and export supply can add a new revenue stream and higher margins from FY28."
+  "structural": "Thomas Scott is moving from contract manufacturing to running global brands. It signed a ==long-term exclusive Dockers licence for India==, covering design, manufacturing, retail and e-commerce, plus ==Global Designated Supplier status== to make Dockers goods for overseas partners. A ==Forever 21 licence and global supplier deal (Oct 2026)== followed. Dockers launches digital-first in ==Autumn/Winter 2026==, with stores to follow. Benefit: branded retail and export supply can add a new revenue stream and higher margins from FY28.",
+  "cx": {
+   "items": [
+    {
+     "what": "Exclusive Dockers licence for India + global designated supplier; digital launch AW 2026",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-09-01",
+     "expected": "2027-04",
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "Forever 21 licence (India, Nepal, Bangladesh) + global supplier deal",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-10-01",
+     "expected": "2027-04",
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "₹99.9 cr preferential shares + warrants at ₹312 (EGM 30 Dec) – ₹50 cr working capital, ₹11 cr new stores",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-12-05",
+     "expected": "2027-01",
+     "status": "upcoming",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": true,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "up to 32 lakh new shares; promoter stake may fall to ~46%"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": null,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 1,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
+  }
  },
  "UNIDT": {
   "text": "⚠ Weak results. Oil-drilling tools and equipment maker (United Drilling Tools). Q2 FY27 ==revenue −68% to ₹17.5 cr, net profit −70% to ₹1.7 cr==; revenue also fell ~49% vs Q1. Business is lumpy and depends on ONGC/oil-company orders. Watch: order inflow; next quarter recovery.",
@@ -22218,10 +24832,73 @@
    [
     "Board of Gujarat Containers approves expansion project (Business Standard)",
     "https://www.business-standard.com/article/news-cm/board-of-gujarat-containers-approves-expansion-project-122021200529_1.html"
+   ],
+   [
+    "Trendlyne – Gujarat Containers shareholding",
+    "https://trendlyne.com/equity/share-holding/2637/GUJCONT/latest/gujarat-containers-ltd"
    ]
   ],
   "guide": {},
-  "structural": "Capacity step-up rather than a new business: a ==new Dahej plant (Unit III, Dahej-II GIDC)== was built for about ==₹11.6 cr (FY23) plus ~₹15 cr capitalised in FY24==, with commercial production from ==July 2023== and output now stabilising. Product mix is still steel barrels/drums with ==no exports== reported. Benefit: extra Dahej capacity near chemical clusters supports volume growth and better fixed-cost absorption over 2–3 years."
+  "structural": "Capacity step-up rather than a new business: a ==new Dahej plant (Unit III, Dahej-II GIDC)== was built for about ==₹11.6 cr (FY23) plus ~₹15 cr capitalised in FY24==, with commercial production from ==July 2023== and output now stabilising. Product mix is still steel barrels/drums with ==no exports== reported. Benefit: extra Dahej capacity near chemical clusters supports volume growth and better fixed-cost absorption over 2–3 years.",
+  "cx": {
+   "items": [
+    {
+     "what": "Dahej Unit III volumes ramping; Q1-Q2 FY27 sales up ~25% YoY",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2023-07-01",
+     "expected": "2026-04",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Margin jump: OPM 13.6% in Sep 2026 vs 7.1% a year ago",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-01",
+     "expected": "2026-07",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Steel input-cost swings can squeeze drum margins",
+     "kind": "price",
+     "sign": "-",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "running",
+     "source": "news"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "very small company, no institutional holders"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 0.0,
+    "fii_change_qtr": 0.0,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "middle",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
+  }
  },
  "530741": {
   "text": "Bengaluru egg-powder and egg-products maker for food processors (Ovobel Foods). ==H1 FY27 profit more than doubled to ₹19.9 cr==; Q1 FY27 profit was +460% on sales +32%. But the September quarter was below both last year and June. Watch: egg-price cycle; Q2 slowdown.",
@@ -23074,6 +25751,10 @@
    [
     "Samay FY26 audited results (NSE)",
     "https://nsearchives.nseindia.com/corporate/SAMAY_01062026132112_Samay_attachment.pdf"
+   ],
+   [
+    "Screener – Samay Project Services",
+    "https://www.screener.in/company/SAMAY/consolidated/"
    ]
   ],
   "guide": {},
@@ -23081,6 +25762,61 @@
   "ob": {
    "none": true,
    "checked": "2026-12-11"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "BioCNG project at Chittoor via new subsidiary (₹8.49 cr invested)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-11",
+     "expected": null,
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "H1 FY27 revenue +22% but PAT only +1%",
+     "kind": "results",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11-11",
+     "expected": "2026-04",
+     "status": "done",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Costs rising faster than sales",
+     "No order book or guidance disclosed"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": -0.29,
+    "shareholders_change_pct": -1.5,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": null,
+    "exec_years": null,
+    "top_order_pct": null
+   },
+   "stage": "early",
+   "stage_quarters": 1,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "ROCKINGDCE": {
@@ -23684,6 +26420,18 @@
    [
     "Business Today – Raymond unit wins fighter aircraft wing tender",
     "https://www.businesstoday.in/markets/trending-stocks/story/raymond-shares-jump-as-unit-wins-fighter-aircraft-wing-tender-stock-up-162-in-2026-557256-2026-09-23"
+   ],
+   [
+    "Trendlyne – Raymond shareholding",
+    "https://trendlyne.com/equity/share-holding/1115/RAYMOND/latest/raymond-ltd/"
+   ],
+   [
+    "Construction World – Raymond aircraft structures",
+    "https://www.constructionworld.in/transport-infrastructure/aviation-and-airport-infra/raymond-expands-into-aircraft-structure-assembly/99339"
+   ],
+   [
+    "Machine Maker – Raymond ₹33 cr annual aerospace orders",
+    "https://themachinemaker.com/news/raymond-aerospace-subsidiary-secures-multi-programme-orders-worth-%e2%82%b933-crore-annually/"
    ]
   ],
   "guide": {},
@@ -23692,6 +26440,85 @@
    "none": true,
    "checked": "2026-12-11",
    "text": "Q1 FY27 call gave a ₹5,960 cr order book on a 10-year horizon (₹2,765 cr within 5 years) – long-term programme value, not a near-term unexecuted book; Q2 FY27 gave no update"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Aerospace & defence revenue ₹139 cr in Q2 FY27 (+128%)",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11",
+     "expected": "2026-09",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Multi-programme aerospace orders ~₹33 cr a year (300+ part numbers)",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": 33,
+     "since": "2026-09",
+     "expected": "2026-10",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Won tender for indigenous fighter aircraft wing/centre-fuselage assembly",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-09-23",
+     "expected": "2027-06",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "₹510 cr greenfield aerospace plant, Anantapur AP (plus ₹430 cr auto-components unit)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": "2028-04",
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "Auto components growing slower (+15%)",
+     "kind": "results",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11",
+     "expected": null,
+     "status": "running",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "no guidance; auto-component growth lagging aerospace"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 1.91,
+    "fii_change_qtr": -0.7,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 3,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "EPWINDIA": {
@@ -24609,8 +27436,8 @@
   }
  },
  "SPECTRUM": {
-  "text": "Spectrum Electrical makes injection-moulded and pressed electrical components and surface treatment for automobile, electrical and irrigation customers. Q2 FY27 (Jul–Sep 2026): revenue ==₹198.4 cr, up 69% YoY==, profit ==₹18.1 cr, up 131%==. H1 FY27 revenue ₹353 cr (+74%), profit ₹31.1 cr (+132%). No management guidance found. Borrowings rose to ₹273 cr as it spent ₹110 cr on fixed assets in H1.\nWatch: return on the heavy capex and debt, and the ₹110 cr Maharashtra expansion.",
-  "date": "2026-12-02",
+  "text": "Spectrum Electrical makes injection-moulded and pressed electrical components and surface treatment for automobile, electrical and irrigation customers. Q2 FY27 (Jul–Sep 2026): revenue ==₹198.4 cr, up 69% YoY==, profit ==₹18.1 cr, up 131%==. H1 FY27 revenue ₹353 cr (+74%), profit ₹31.1 cr (+132%). No management guidance found. Borrowings rose to ₹273 cr as it spent ₹110 cr on fixed assets in H1. New: Sep 2026: ==₹325 cr preferential issue at ₹2,002== (₹275 cr shares to HDFC MF, Valuequest, Minosha; ₹50 cr promoter warrants); ₹250 cr to repay debt.\nWatch: return on the heavy capex and debt, and the ₹110 cr Maharashtra expansion.",
+  "date": "2026-12-23",
   "sources": [
    [
     "Multibagg – Spectrum Electrical profit more than doubles",
@@ -24627,6 +27454,18 @@
    [
     "Spectrum Electrical Industries - Screener",
     "https://www.screener.in/company/id/1274564/"
+   ],
+   [
+    "Screener – Spectrum Electrical",
+    "https://www.screener.in/company/SPECTRUM/"
+   ],
+   [
+    "Multibagg – ₹325 cr preferential issue approved",
+    "https://www.multibagg.ai/market-pulse/articles/spectrum-electrical-preferential-allotment-approved-cmtwsx8c500022mp8vncwfn6h"
+   ],
+   [
+    "NSE – Allotment of securities (11 Sep 2026)",
+    "https://nsearchives.nseindia.com/corporate/SPECTRUM_11092026150030_SPECTRUM_Intimation_Allotment_of_Securities.pdf"
    ]
   ],
   "guide": {},
@@ -24634,6 +27473,89 @@
   "ob": {
    "none": true,
    "checked": "2026-12-12"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "₹325 cr preferential issue at ₹2,002 (₹275 cr shares to HDFC MF, Valuequest, Minosha; ₹50 cr promoter warrants); ₹250 cr to repay debt",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-07-24",
+     "expected": "2026-09",
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "₹110 cr Talegaon (Maharashtra) capacity MoU",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-05-01",
+     "expected": null,
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "Acquired 100% of Alric Electric",
+     "kind": "acquisition",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-03-01",
+     "expected": "2026-04",
+     "status": "running",
+     "source": "news"
+    },
+    {
+     "what": "CRISIL A-/Stable reaffirmed on ₹320 cr bank lines",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-09",
+     "expected": null,
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "H1 FY27 revenue +74%, profit +132%",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-07",
+     "expected": null,
+     "status": "done",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": true,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "2.5 lakh promoter warrants convert within 18 months",
+     "Borrowings ₹273 cr after heavy capex (to fall with issue money)"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": -0.12,
+    "shareholders_change_pct": 31.9,
+    "marquee_buy": [
+     "HDFC Mutual Fund schemes (preferential, Sep 2026; DII 0.36%→7.99%)",
+     "Valuequest India Inflexion Fund"
+    ]
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "middle",
+   "stage_quarters": 4,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "SPORTKING": {
@@ -24655,6 +27577,14 @@
    [
     "Free Press Journal – Sportking Q2 results",
     "https://www.freepressjournal.in/business/sportking-india-reports-5491-surge-in-q2-net-profit-revenue-up-2438-year-on-year"
+   ],
+   [
+    "Multibagg – Sportking targets Odisha production within 40 days (concall)",
+    "https://www.multibagg.ai/market-pulse/articles/sportking-odisha-plant-production-target-concall-cmw3jg85t002rs02rhtu0odwk"
+   ],
+   [
+    "Trendlyne – Sportking shareholding",
+    "https://trendlyne.com/equity/share-holding/4220/SPORTKING/latest/sportking-india-ltd"
    ]
   ],
   "guide": {
@@ -24678,6 +27608,92 @@
    "opm": 19.5,
    "note": "Based on CFO guidance of ==H2 margins similar to H1 ±2%== and plants at full use (Odisha adds little before Q4): sales ~₹780 cr, PAT ~₹90 cr after higher depreciation.",
    "date": "2026-12-02"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Odisha greenfield 1.5 lakh spindles (~₹1,000 cr); ₹150–200 cr in rest of FY27, ₹1,200–1,300 cr next year",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": 1250,
+     "since": "2026-10-30",
+     "expected": "2026-12",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Odisha capital subsidy ~₹200–220 cr over 5 years; power ₹4/unit vs ~₹6 in Punjab",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-10-30",
+     "expected": "2027-04",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Strong yarn spreads – EBITDA margin 19.8% vs 10.4%",
+     "kind": "price",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-10-30",
+     "expected": "2026-07",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Debt rising to ₹700–750 cr long-term (total <₹1,000 cr) by Mar 2027",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-10-30",
+     "expected": "2027-03",
+     "status": "upcoming",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-10",
+     "what": "H2 FY27 EBITDA margin % (similar to H1 ±2%)",
+     "from": 19,
+     "to": 19,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-10",
+     "what": "FY28 Odisha plant revenue ₹ cr (₹1,200–1,300 cr, mid)",
+     "from": 1250,
+     "to": 1250,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Debt rises sharply with Odisha capex",
+     "~₹8 cr one-off profit boost from depreciation change",
+     "Cotton price / yarn spread swings"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 0.0,
+    "fii_change_qtr": 0.52,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 1,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "TIPSMUSIC": {
@@ -25462,6 +28478,10 @@
    [
     "Time Technoplast welcomes Government policy to promote composite LPG cylinders (Equity Bulls, 15 Dec 2026)",
     "https://www.equitybulls.com/news/380652/time-technoplast-welcomes-government-policy-promote"
+   ],
+   [
+    "Time Technoplast ₹38 cr HPCL composite LPG cylinder contract (Jul 2026)",
+    "https://www.sahi.com/news/time-technoplast-secures-38-crore-hpcl-contract-for-composite-lpg-cylinders-3661-PE1_COR"
    ]
   ],
   "ob": {
@@ -25478,6 +28498,105 @@
     }
    ],
    "checked": "2026-12-12"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Govt: new LPG connections only with 10 kg composite cylinders (~5 lakh applications pending)",
+     "kind": "approval",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-12-15",
+     "expected": "2027-03",
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "₹87.53 cr PSU order for Type-IV CNG cascades (1 year)",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": 87.53,
+     "since": "2026-11-07",
+     "expected": "2026-12",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "₹375 cr packaging-products supply tender",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-05",
+     "expected": null,
+     "status": "running",
+     "source": "presentation"
+    },
+    {
+     "what": "Type-4 hydrogen cylinders launched; NTPC order; sales mid-late 2027",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-05",
+     "expected": "2027-07",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "EBITDA margin slipped to ~13.3% vs 15% a year ago",
+     "kind": "results",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11-05",
+     "expected": "2026-09",
+     "status": "running",
+     "source": "presentation"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "FY27 volume growth %",
+     "from": 15,
+     "to": 15,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-11",
+     "what": "FY28 EBITDA margin %",
+     "from": 15.5,
+     "to": 15.5,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "margins falling while sales rise"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": null,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": null,
+    "exec_years": 1,
+    "top_order_pct": null
+   },
+   "stage": "middle",
+   "stage_quarters": 4,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "GALAXYSURF": {
@@ -26933,6 +30052,14 @@
    [
     "Raghav Q2 FY27 results (ScanX)",
     "https://scanx.trade/stock-market-news/companies/raghav-productivity-enhancers-q2-net-profit-up-56-216m/53689597"
+   ],
+   [
+    "Trendlyne – RPEL shareholding",
+    "https://trendlyne.com/equity/share-holding/4365/RPEL/latest/raghav-productivity-enhancers-ltd"
+   ],
+   [
+    "Tradebrains – RPEL JV with TRL Krosaki",
+    "https://tradebrains.in/indian-markets/raghav-productivity-forms-8020-jv-with-trl-krosaki-for-350000-mtpa-plant-in-odisha-12583471"
    ]
   ],
   "guide": {
@@ -26956,6 +30083,76 @@
    "opm": 30.0,
    "note": "Plants at ==95% utilisation== and ==new 1.2 lakh MTPA capacity starting in Q3 FY27== (on schedule per management); margin kept at ~30% as in recent quarters.",
    "date": "2026-12-10"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Brownfield capacity 4.14→5.34 lakh MTPA (+29%) in Q3 FY27",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": 100,
+     "since": "2026-04",
+     "expected": "2027-01",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "JV with TRL Krosaki: 3.5 lakh MTPA plant in Odisha (~₹100 cr, 80:20)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-09-08",
+     "expected": null,
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "Entry into foundry and semiconductor-grade silica",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "upcoming",
+     "source": "news"
+    },
+    {
+     "what": "Q2 FY27 revenue +46%, PAT +56%",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11",
+     "expected": "2026-07",
+     "status": "done",
+     "source": "news"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Old FY27 target ₹500–550 cr looks hard (H1 ₹180 cr)",
+     "Plants at 95% utilisation until new capacity starts"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": 0.0,
+    "fii_change_qtr": -0.26,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "AHCL": {
@@ -27428,7 +30625,76 @@
    ]
   ],
   "guide": {},
-  "structural": "Two shifts: ==exports to Mars group affiliates are surging (MARS affiliates +124% in H1 FY27 to ₹69.5 cr)==, making the parent's global network a bigger growth engine; and the company is building ==its own consumer brand Cheffin== (Amazon, Zepto, Blinkit, Instamart; new noodles range) plus ==food service, growing 12 quarters in a row==. No new capacity or capex disclosed. Benefit: affiliate exports add steady volume, while Cheffin could lift margins once it scales past the launch-spend phase."
+  "structural": "Two shifts: ==exports to Mars group affiliates are surging (MARS affiliates +124% in H1 FY27 to ₹69.5 cr)==, making the parent's global network a bigger growth engine; and the company is building ==its own consumer brand Cheffin== (Amazon, Zepto, Blinkit, Instamart; new noodles range) plus ==food service, growing 12 quarters in a row==. No new capacity or capex disclosed. Benefit: affiliate exports add steady volume, while Cheffin could lift margins once it scales past the launch-spend phase.",
+  "cx": {
+   "items": [
+    {
+     "what": "Exports to Mars affiliates surging (+124% in H1 FY27 to ₹69.5 cr)",
+     "kind": "export",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-10",
+     "expected": "2026-04",
+     "status": "running",
+     "source": "presentation"
+    },
+    {
+     "what": "Own brand Cheffin on quick-commerce, new noodles range – launch spend hurts margin",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-10",
+     "expected": null,
+     "status": "running",
+     "source": "presentation"
+    },
+    {
+     "what": "Food service growing 12 quarters in a row",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-10",
+     "expected": null,
+     "status": "running",
+     "source": "presentation"
+    },
+    {
+     "what": "Input costs and brand spending pressuring margins (Q2 OPM ~7.5%)",
+     "kind": "price",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11-10",
+     "expected": "2026-09",
+     "status": "running",
+     "source": "presentation"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": true,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "brand-building spend may hit near-term profit"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": null,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
+  }
  },
  "GLOBAL": {
   "text": "⚠ Slow growth. ⚠ Profit boosted by one-off gain. Global Education (Nagpur) runs education training & development and business support services for colleges. Q2 FY27 (Sep 2026): revenue from operations ==₹28.4 cr, only +9% YoY==, but net profit ==₹20.6 cr, +179%==, mainly because of a ==non-cash fair value gain on its 3.56 lakh NSE shares== (₹16.6 cr 'other operating income'). Education segment revenue grew ==31% to ₹10.1 cr==; business support was flat. No guidance.\nWatch: core profit without the NSE share gain, and whether education revenue keeps growing 20%+.",
@@ -28534,6 +31800,10 @@
    [
     "Autocar Pro – Steel Strips Wheels Q2 net profit jumps",
     "https://www.autocarpro.in/news/steel-strips-wheels-q2-net-profit-jumps-to-rs-11695-crore-135420"
+   ],
+   [
+    "Trendlyne – SSWL shareholding",
+    "https://trendlyne.com/equity/share-holding/1290/SSWL/latest/steel-strips-wheels-ltd"
    ]
   ],
   "guide": {
@@ -28556,6 +31826,108 @@
    "opm": 12.0,
    "note": "Management said Q2's ==₹404 EBITDA/wheel is sustainable== with a strong October (record CV sales, tractors +15%); assumes sales about flat QoQ at ~₹1,900 cr, ~12% OPM, profit ~₹115 cr; vs Dec 2025: ₹1,321 cr sales, ₹49 cr profit, EPS 3.13.",
    "date": "2026-12-17"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Bhuj: +12 lakh alloy wheels and 11 lakh/yr aluminium knuckle plant (₹420 cr)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-01",
+     "expected": "2027-03",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Dappar tractor-wheel capex ₹120 cr",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-01",
+     "expected": "2027-06",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "₹1,400 cr Sambhajinagar greenfield (over 60 months)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-01",
+     "expected": null,
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Export push: ₹600 cr FY27 → ₹1,500–2,000 cr in 3 years",
+     "kind": "export",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-01",
+     "expected": "2026-10",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Q2 FY27 revenue +61%, EBITDA ₹404/wheel called sustainable",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-01",
+     "expected": null,
+     "status": "done",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "FY27 revenue growth % (above)",
+     "from": 20,
+     "to": 20,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-11",
+     "what": "FY27 EBITDA per wheel ₹ (above)",
+     "from": 310,
+     "to": 310,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-11",
+     "what": "FY28 EBITDA per wheel ₹ (above)",
+     "from": 400,
+     "to": 400,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Mutual fund holding fell from 1.21% to 0.01% in Sep 2026 quarter",
+     "Big capex >₹600 cr in FY27"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": -1.2,
+    "fii_change_qtr": -0.23,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": "middle",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
   }
  },
  "INTEGRIS": {
@@ -29881,6 +33253,10 @@
    [
     "Quality Power completes ₹570 crore QIP at ₹1,458 per share (Kotak Neo)",
     "https://www.kotakneo.com/news/stocks/quality-power-share-price-in-focus-raises-570-crore-through-qip"
+   ],
+   [
+    "Trendlyne – Quality Power shareholding",
+    "https://trendlyne.com/equity/share-holding/2978666/QPOWER/latest/quality-power-electrical-equipments-ltd"
    ]
   ],
   "guide": {
@@ -29921,6 +33297,269 @@
    "text": "Consolidated, excl. Winwin; Endoks ~₹800 cr, Mehru ~₹610 cr, standalone ~₹600 cr; 95%+ to execute over 15–18 months",
    "new": [],
    "checked": "2026-12-21"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Sangli coil factory started 20 Oct 2026 (peak potential above ₹1,500 cr)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-10-20",
+     "expected": "2027-04",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Winwin Speciality Insulators acquisition up to ₹272 cr (≥₹200 cr revenue in FY28), closing by Mar 2027",
+     "kind": "acquisition",
+     "sign": "+",
+     "impact_cr": 200,
+     "since": "2026-10-31",
+     "expected": "2027-04",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "₹570 cr QIP raised (Nov 2026)",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11",
+     "expected": "2026-11",
+     "status": "done",
+     "source": "news"
+    },
+    {
+     "what": "Turkey (Endoks) ~4 GW PCS plant for battery storage",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": null,
+     "expected": null,
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Q3 FY27 called a 'tough quarter' – low-margin projects, Sangli ramp-up",
+     "kind": "results",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11",
+     "expected": "2027-02",
+     "status": "upcoming",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "FY27 revenue growth",
+     "from": 20,
+     "to": 20,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-11",
+     "what": "FY28 revenue growth",
+     "from": 50,
+     "to": 50,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Q3 margin dip guided",
+     "QIP dilution (done)"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": -0.17,
+    "fii_change_qtr": -0.43,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": 2.0,
+    "exec_years": 1.4,
+    "top_order_pct": null
+   },
+   "stage": "early",
+   "stage_quarters": 1,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
+  }
+ },
+ "TECHD": {
+  "text": "Cybersecurity services and products firm (Ahmedabad; SOC, managed security, VAPT, AI security tools) for banks, NBFCs and global clients. ==H1 FY27 revenue +114% to ₹38.9 cr, PAT +51% to ₹9.6 cr==, but ==EBITDA margin fell to 34% from 49%== on OEM costs. ==Order book ₹70 cr (Sep), above ₹80 cr by 18 Nov==. Management targets ==FY28 standalone revenue of at least ₹125 cr== plus ₹50–60 cr from a planned ==A$5 mn, 60% Australian acquisition==; H2 EBITDA margin seen at 37–38%.\nWatch: margin recovery, funding/closing of the Australian deal, and the ~₹13 cr December collection.",
+  "date": "2026-12-23",
+  "sources": [
+   [
+    "TechD H1 FY27 press release – revenue +114%, PAT +51%",
+    "https://viestories.com/press-release/techd-cybersecurity-reports-114-percent-revenue-growth-51-percent-pat-rise-in-h1-fy27-order-book-crosses-rs-75-crore-advances-cyber-valley-project-12800897"
+   ],
+   [
+    "TechD Q2 FY27 concall: ₹80 cr order book & outlook",
+    "https://www.sovrenn.com/concall-summary/techd-cybersecurity/techd-cybersecurity-q2-fy27-concall-rs-80-cr-order-book-outlook"
+   ],
+   [
+    "TechD H1 revenue jumps 115% (concall)",
+    "https://www.multibagg.ai/market-pulse/articles/techd-cybersecurity-h1-growth-concall-cmwt8twm4001q2mqfwfpdvah0"
+   ],
+   [
+    "TechD plans A$5 mn Australian acquisition",
+    "https://www.multibagg.ai/market-pulse/articles/techd-australian-services-acquisition-concall-cmwt8tuxz001p2mqfhxl6e2tk"
+   ],
+   [
+    "TechD ₹70 cr order book, 98% renewal",
+    "https://www.multibagg.ai/market-pulse/articles/techd-renewal-order-book-growth-ppt-cmwmoxi2u003o2ymur82p1k68"
+   ],
+   [
+    "TechD wins record ₹13.08 cr order",
+    "https://www.uniindia.com/business-wire-india/techd-cybersecurity-wins-record-rs-1308-crore-order-order-book-stands-at-rs-70-crore-102058/203212"
+   ],
+   [
+    "Screener – TechD consolidated",
+    "https://www.screener.in/company/TECHD/consolidated/"
+   ],
+   [
+    "TechD IPO details",
+    "https://www.chittorgarh.com/ipo/techdefence-labs-solutions-ipo/2280/"
+   ]
+  ],
+  "guide": {
+   "rev": {
+    "fy": "FY28",
+    "cr": [
+     125
+    ],
+    "text": "standalone revenue at least ₹125 cr; Australian acquisition could add ₹50–60 cr more"
+   },
+   "margin": {
+    "fy": "FY27",
+    "kind": "EBITDA",
+    "pct": [
+     37,
+     38
+    ]
+   },
+   "note": "Margin figure is for H2 FY27 (concall summary). Products 10–15% of FY27 revenue, ~20% next year. Fiscal-year mapping of 'next year' = FY28 is inferred from the H1 FY27 call."
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Record ₹13.08 cr (incl. GST) 3-year BFSI order",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": 3.7,
+     "since": "2026-10-04",
+     "expected": "2026-10",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Planned A$5 mn, 60% acquisition of Australian managed-security firm (₹35 cr revenue)",
+     "kind": "acquisition",
+     "sign": "+",
+     "impact_cr": 55,
+     "since": "2026-11-18",
+     "expected": "2027-04",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Cyber Valley campus Ahmedabad (global SOC, labs) operational H2 FY27",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-11",
+     "expected": "2027-03",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "New AI products (Provenance AI 2.0 launched Dec 2026, Privacy Ops AI)",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-12-06",
+     "expected": null,
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "EBITDA margin cut to 34% from 49% (OEM cost normalisation)",
+     "kind": "results",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-11-11",
+     "expected": "2026-09",
+     "status": "running",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-11",
+     "what": "FY28 standalone revenue ₹ cr (min)",
+     "from": 125,
+     "to": 125,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": true,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "acquisition funding via NCDs/preferential shares under consideration",
+     "top customer ~44% of last year's revenue"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": 0.0,
+    "shareholders_change_pct": 46.4,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {
+    "inflow_qtr_cr": null,
+    "book_to_bill": 0.9,
+    "exec_years": null,
+    "top_order_pct": null
+   },
+   "stage": "early",
+   "stage_quarters": 2,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-23"
+  },
+  "structural": "Three shifts: (1) moving from services to ==own AI security products== (Provenance AI 2.0, Privacy Ops AI), targeted at ==10–15% of FY27 revenue, ~20% next year==; (2) going global – aims for a ==50:50 domestic/international mix== and plans a ==60% stake in an Australian security firm (₹35 cr revenue, 22% PAT margin) for A$5 mn==; (3) building a ==60,000 sq ft 'Cyber Valley' campus in Ahmedabad== (global SOC, labs, academy) due H2 FY27. Benefit: higher-margin products and overseas revenue can sustain fast growth.",
+  "ob": {
+   "cr": 70,
+   "asof": "Sep 2026",
+   "text": "Company-stated order book ₹70 cr at 30 Sep 2026 (vs ₹43 cr Mar 2026), mostly multi-year managed-security contracts; concall summary says ~₹38 cr of it already recorded, so truly unexecuted part may be lower. Crossed ₹80 cr by 18 Nov 2026.",
+   "new": [
+    {
+     "date": "2026-12-18",
+     "cr": 6.18,
+     "text": "Orders received 1–17 Dec 2026 incl. GST (incl. $468k international order)"
+    }
+   ],
+   "checked": "2026-12-23"
   }
  }
 }
