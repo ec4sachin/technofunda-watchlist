@@ -1,140 +1,20 @@
 {
- "added": [
-  [
-   "TECHD",
-   "TechD Cybersec.",
-   "marks 6.5/13 · 3-month RS 92 (vs 3782 BSE stocks) · TTM Profit > 30%, Weekly Volume Scan, Ready after 6 Months, 52W High"
-  ]
- ],
- "rejected": [
-  [
-   "RAMCOSYS",
-   "Ramco Systems",
-   "3.9/13"
-  ],
-  [
-   "TALBROAUTO",
-   "Talbros Auto.",
-   "13/13 · 3-month RS 57 (need above 70)"
-  ],
-  [
-   "HARSHA",
-   "Harsha Engg Intl",
-   "11.7/13 · 3-month RS 62 (need above 70)"
-  ]
- ],
- "to_dt": [
-  [
-   "519097",
-   "Ritesh Intl.",
-   "close 71.03 < 200 EMA 73.6"
-  ],
-  [
-   "544812",
-   "Atharva Poly-Plast",
-   "close 133.95 < 20 EMA 138.88"
-  ],
-  [
-   "AONESTEELS",
-   "A-One Steels",
-   "close 524.05 < 20 EMA 530.32"
-  ],
-  [
-   "ASHIANA",
-   "Ashiana Housing",
-   "close 351.8 < 200 EMA 352.94"
-  ],
-  [
-   "AYMSYNTEX",
-   "AYM Syntex Ltd",
-   "close 233.7 < 200 EMA 244.15"
-  ],
-  [
-   "MARSONS",
-   "Marsons",
-   "close 164.36 < 20 EMA 178.14"
-  ],
-  [
-   "RAYMONDREL",
-   "Raymond Realty",
-   "close 566.35 < 200 EMA 591.16"
-  ],
-  [
-   "SGFIN",
-   "SG Finserve Ltd",
-   "close 602.1 < 200 EMA 612.43"
-  ],
-  [
-   "SHRINGARMS",
-   "Shringar House",
-   "close 214.25 < 200 EMA 241.36"
-  ],
-  [
-   "SHUKRAMED",
-   "Shukra Medtech",
-   "close 99.64 < 20 EMA 99.86"
-  ],
-  [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 321.5 < 20 EMA 321.55"
-  ],
-  [
-   "TECHNOCRAF",
-   "Technocraft Ven.",
-   "close 519.25 < 20 EMA 547.22"
-  ],
-  [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1304.2 < 20 EMA 1308.73"
-  ],
-  [
-   "VENUSREM",
-   "Venus Remedies",
-   "close 1355.8 < 200 EMA 1359.47"
-  ]
- ],
- "to_sp": [
-  [
-   "513472",
-   "Simplex Castings",
-   "close 117.35 > 200 EMA 113.97"
-  ],
-  [
-   "513507",
-   "Guj. Containers",
-   "close 170 > 200 EMA 165.26"
-  ],
-  [
-   "544623",
-   "Mother Nutri",
-   "close 168 > 20 EMA 164.91"
-  ],
-  [
-   "DHABRIYA",
-   "Dhabriya Poly.",
-   "close 497.2 > 20 EMA 487.49"
-  ],
-  [
-   "KRYSTAL",
-   "Krystal Integrat",
-   "close 605.2 > 200 EMA 602.43"
-  ]
- ],
+ "added": [],
+ "rejected": [],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
- "investor_moves": [
-  [
-   "YATHARTH",
-   "Yatharth Hospital & Trauma Care Services Ltd",
-   "SP · Mukul Mahavir Agrawal: cut stake 1.14% → 1.01%"
-  ]
- ],
+ "investor_moves": [],
  "no_price": [],
  "warnings": [],
  "first_marked": [],
  "new_listing": [
+  [
+   "544623",
+   "Mother Nutri",
+   "close 168 vs 20 EMA 164.91 → SP"
+  ],
   [
    "544694",
    "Accretion Nutraveda",
@@ -156,11 +36,6 @@
    "close 350.75 vs 20 EMA 345.92 → SP"
   ],
   [
-   "544812",
-   "Atharva Poly-Plast",
-   "close 133.95 vs 20 EMA 138.88 → DT"
-  ],
-  [
    "544844",
    "Poojaa Precision Engg. Ltd",
    "close 1239.3 vs 20 EMA 1124.37 → SP"
@@ -171,11 +46,6 @@
    "close 264.81 vs 20 EMA 264.17 → SP"
   ],
   [
-   "AONESTEELS",
-   "A-One Steels",
-   "close 524.05 vs 20 EMA 530.32 → DT"
-  ],
-  [
    "APSISAERO",
    "Apsis Aerocom Ltd",
    "close 606.25 vs 20 EMA 540.26 → SP"
@@ -184,6 +54,11 @@
    "BPLPHARMA",
    "Bharat Parenterals Ltd",
    "close 2492.1 vs 20 EMA 2392.89 → SP"
+  ],
+  [
+   "DHABRIYA",
+   "Dhabriya Poly.",
+   "close 497.2 vs 20 EMA 487.49 → SP"
   ],
   [
    "HALDYNGL",
@@ -201,11 +76,6 @@
    "close 1541.7 vs 20 EMA 1472.02 → SP"
   ],
   [
-   "MARSONS",
-   "Marsons",
-   "close 164.36 vs 20 EMA 178.14 → DT"
-  ],
-  [
    "MKJEWELS",
    "M. K. Sons Fine",
    "close 166.66 vs 20 EMA 159.44 → SP"
@@ -214,11 +84,6 @@
    "OMNI",
    "Omnitech Engg.",
    "close 632.65 vs 20 EMA 586.21 → SP"
-  ],
-  [
-   "SHUKRAMED",
-   "Shukra Medtech",
-   "close 99.64 vs 20 EMA 99.86 → DT"
   ],
   [
    "SIMCA",
@@ -231,11 +96,6 @@
    "close 641.95 vs 20 EMA 537.67 → SP"
   ],
   [
-   "TAMBOLIIN",
-   "Tamboli Industri",
-   "close 321.5 vs 20 EMA 321.55 → DT"
-  ],
-  [
    "TANFACIND",
    "Tanfac Industries Ltd",
    "close 3483.2 (too new for any EMA)"
@@ -246,24 +106,9 @@
    "close 181.1 vs 20 EMA 177.34 → SP"
   ],
   [
-   "TECHNOCRAF",
-   "Technocraft Ven.",
-   "close 519.25 vs 20 EMA 547.22 → DT"
-  ],
-  [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1304.2 vs 20 EMA 1308.73 → DT"
-  ],
-  [
    "544551",
    "Bhavik Enterpris",
    "close 141.75 vs 20 EMA 145.74"
-  ],
-  [
-   "544623",
-   "Mother Nutri",
-   "close 168 vs 20 EMA 164.91"
   ],
   [
    "544746",
@@ -291,6 +136,11 @@
    "close 108.35 vs 20 EMA 122.53"
   ],
   [
+   "544812",
+   "Atharva Poly-Plast",
+   "close 133.95 vs 20 EMA 138.88"
+  ],
+  [
    "544971",
    "Vans Electroengineerings",
    "close 602.3 vs 20 EMA 620.01"
@@ -316,9 +166,9 @@
    "close 375.3 vs 20 EMA 381.14"
   ],
   [
-   "DHABRIYA",
-   "Dhabriya Poly.",
-   "close 497.2 vs 20 EMA 487.49"
+   "AONESTEELS",
+   "A-One Steels",
+   "close 524.05 vs 20 EMA 530.32"
   ],
   [
    "ESDS",
@@ -371,6 +221,11 @@
    "close 4001.7 vs 20 EMA 4088.6"
   ],
   [
+   "MARSONS",
+   "Marsons",
+   "close 164.36 vs 20 EMA 178.14"
+  ],
+  [
    "MARUSHIKA",
    "Marushika Tech.",
    "close 101.25 vs 20 EMA 115.79"
@@ -406,6 +261,11 @@
    "close 160.19 vs 20 EMA 161.51"
   ],
   [
+   "SHUKRAMED",
+   "Shukra Medtech",
+   "close 99.64 vs 20 EMA 99.86"
+  ],
+  [
    "SONA",
    "Sonaselection India",
    "close 127.88 vs 20 EMA 134.36"
@@ -421,9 +281,24 @@
    "close 831.7 vs 20 EMA 867.45"
   ],
   [
+   "TAMBOLIIN",
+   "Tamboli Industri",
+   "close 321.5 vs 20 EMA 321.55"
+  ],
+  [
+   "TECHNOCRAF",
+   "Technocraft Ven.",
+   "close 519.25 vs 20 EMA 547.22"
+  ],
+  [
    "TIMEX",
    "Timex Group",
    "close 720.2 vs 20 EMA 742.52"
+  ],
+  [
+   "TRANSPEK",
+   "Transpek Industry Ltd",
+   "close 1304.2 vs 20 EMA 1308.73"
   ],
   [
    "UDAYJEW",
@@ -437,19 +312,19 @@
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 4,
-  "52W High": 3,
-  "Daily Volume Scan": 5,
-  "Weekly Volume Scan": 7,
-  "Ready after 6 Months": 2,
-  "Mukul Mahavir Agrawal": 1,
+  "TTM Profit > 30%": 0,
+  "52W High": 0,
+  "Daily Volume Scan": 0,
+  "Weekly Volume Scan": 0,
+  "Ready after 6 Months": 0,
+  "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 13,
- "already_listed": 9,
+ "email_total": 0,
+ "already_listed": 0,
  "price_date": "22 Dec 2026",
  "monthly_pass": 0,
  "mode": "auto",
  "monthly_done": false,
- "run_at": "23 Dec 2026, 10:24 AM IST"
+ "run_at": "23 Dec 2026, 12:59 PM IST"
 }

@@ -2,19 +2,19 @@
  "last": "2026-12-23",
  "status": {
   "bse": {
-   "days": 2,
+   "days": 1,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 2,
-   "rows": 552,
+   "days": 1,
+   "rows": 126,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 80,
    "nse_only_codes": 249,
-   "new": 1
+   "new": 4
   }
  },
  "items": {
@@ -1014,6 +1014,14 @@
   ],
   "STAR": [
    {
+    "d": "2026-12-23",
+    "t": "Strides Pharma Science Limited has informed the Exchange about Completion of Acquisition and In-Licensing of Sandoz s Branded Generics Portfolio in Sub-Saharan Africa",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/STRIDES_532531_23122026103701_StridesSEIntimation.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-23"
+   },
+   {
     "d": "2026-12-09",
     "t": "Strides Pharma Science Limited has informed the Exchange regarding a press release dated December 09, 2026, titled \"Strides receives USFDA Establishment Inspection Report (EIR) on continued cGMP status for its Formulations Facility at Alathur, Chennai\".",
     "k": "Product / approval",
@@ -1077,6 +1085,14 @@
    }
   ],
   "KMEW": [
+   {
+    "d": "2026-12-23",
+    "t": "Knowledge Marine & Engineering Works Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/KMEW_23122026114831_Intimation_LOA_PPA_Maintenance_Dredging.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-23"
+   },
    {
     "d": "2026-12-03",
     "t": "Knowledge Marine & Engineering Works Limited has informed the Exchange about Receipt of First Motion Order in the Scheme of Amalgamation",
@@ -1360,6 +1376,14 @@
   ],
   "SMT": [
    {
+    "d": "2026-12-23",
+    "t": "Sahajanand Medical Technologies Limited has informed the Exchange about receipt of Demand order in Form GST DRC-07 dated December 22, 2026, issued under Section 73 of the Uttar Pradesh Goods and Services Tax Act, 2017/ Central Goods and Services Tax Act, 2017 by the Office of th…",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/SAHAJANAND_23122026125145_31_GST_Demand_order.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-23"
+   },
+   {
     "d": "2026-12-15",
     "t": "Sahajanand Medical Technologies Limited has informed the Exchange about receipt of an order for Vascular Concepts Limited ( VCL , merged with the Company) from the Office of the Commissioner of Central Tax, Appeals-II Commissionerate, Bengaluru annulling the Order-in-Original of…",
     "k": "Order",
@@ -1520,6 +1544,16 @@
     "t": "Wendt (India) Limited has informed the Exchange about receipt of an assessment order under Tamil Nadu Goods and Services Tax Act, 2017.",
     "k": "Order",
     "url": "https://nsearchives.nseindia.in/corporate/WENDT_22122026202938_reg_30_sd.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-23"
+   }
+  ],
+  "AEROFLEX": [
+   {
+    "d": "2026-12-23",
+    "t": "Aeroflex Industries Limited has informed the Exchange about Capacity addition",
+    "k": "Capacity",
+    "url": "https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_23122026125908_outcomeofbm23122026signed.pdf",
     "ex": "NSE",
     "seen": "2026-12-23"
    }
