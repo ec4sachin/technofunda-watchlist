@@ -140,3 +140,11 @@ date,strategy,mode,action,symbol,name,qty,price,value,reason,pnl,pnl_pct,hold_da
 2026-12-18,Weekly Investment,paper,BUY,544037,Amic Forging,42,2349.0,98658.0,"Breakout above ₹2314.85 + 1% (stop ₹2114.1, target ₹3053.7)",,,,weekly-544037-2026-12-18
 2026-12-21,Smart Switch · Growth list,paper,SELL,540718,Aayush Art,57,1329.08,75757.56,Stop loss (1% below 5-candle base),-2399.69,-2.69,26,growth_switch-540718-2026-11-25
 2026-12-21,Smart Switch · Growth list,paper,BUY,KMEW,Knowledge Marine & Engineering Works Ltd,107,725.51,77629.57,"Breakout above ₹721.9 + 0.5% (stop ₹681.98, target ₹943.16) · Smallcap 100 20,004 above EMA 50 19,508 → Positional exits",,,,growth_switch-KMEW-2026-12-21
+2026-12-21,Swing Strategy,paper,SELL,PATELRMART,Patel Retail,535,250.47,134001.45,"Time stop (10 days, under +3%)",3264.73,2.91,14,swing-PATELRMART-2026-12-07
+2026-12-21,Swing Strategy,paper,BUY,METROPOLIS,Metropolis Healt,217,641.35,139172.95,"Breakout above ₹635 + 1% (stop ₹602.87, target ₹769.62)",,,,swing-METROPOLIS-2026-12-21
+2026-12-22,Swing Strategy,paper,SELL,RATNAVEER,Ratnaveer Precision Engineering,275,467.06,128441.5,Stop loss (6% max risk),-8727.91,-6.0,8,swing-RATNAVEER-2026-12-14
+2026-12-22,Swing Strategy,paper,BUY,KOVAI,Kovai Medical,18,7466.93,134404.74,"Breakout above ₹7393 + 1% (stop ₹7018.91, target ₹8960.32)",,,,swing-KOVAI-2026-12-22
+2026-12-22,Positional Trading,paper,SELL,RATNAVEER,Ratnaveer Precision Engineering,241,467.06,112561.46,Stop loss (6% max risk),-7648.82,-6.0,8,positional-RATNAVEER-2026-12-14
+2026-12-22,Positional Trading,paper,BUY,KOVAI,Kovai Medical,15,7466.93,112003.95,"Breakout above ₹7393 + 1% (stop ₹7018.91, target ₹9707.01)",,,,positional-KOVAI-2026-12-22
+2026-12-22,Smart Switch,paper,SELL,RATNAVEER,Ratnaveer Precision Engineering,241,467.06,112561.46,Stop loss (6% max risk),-7648.82,-6.0,8,switch-RATNAVEER-2026-12-14
+2026-12-22,Smart Switch,paper,BUY,KOVAI,Kovai Medical,15,7466.93,112003.95,"Breakout above ₹7393 + 1% (stop ₹7018.91, target ₹9707.01) · Smallcap 100 19,822 above EMA 50 19,521 → Positional exits",,,,switch-KOVAI-2026-12-22

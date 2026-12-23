@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "scores": {
   "504240": {
    "parts": {
@@ -188,37 +188,6 @@
    "provisional": true,
    "robot": true,
    "stale": "old format (v1)"
-  },
-  "519097": {
-   "parts": {
-    "capability": 1.0,
-    "capital": 0.5,
-    "walk": 0.5,
-    "integrity": 2.5,
-    "accounts": 1.0
-   },
-   "why": {
-    "capability": [
-     "+0.5 profit growth 15%/yr (5y)",
-     "+0.5 ROCE 17.9%"
-    ],
-    "capital": [
-     "+0.5 return on new capital 16.7% (3y)"
-    ],
-    "walk": [
-     "0.5: only one checkable promise (missed)"
-    ],
-    "integrity": [
-     "-0.5 no concalls / presentations (low transparency)"
-    ],
-    "accounts": [
-     "1: clean (cash conversion and other checks fine)"
-    ]
-   },
-   "total": 5.5,
-   "provisional": false,
-   "robot": true,
-   "stale": null
   },
   "523289": {
    "parts": {
@@ -1654,42 +1623,6 @@
    "robot": true,
    "stale": "old format (v1)"
   },
-  "544812": {
-   "parts": {
-    "capability": 1.5,
-    "capital": 1.5,
-    "walk": 1,
-    "integrity": 1.0,
-    "accounts": 1.0
-   },
-   "why": {
-    "capability": [
-     "+0.5 profit growth 109%/yr (3y)",
-     "+1 ROCE 38.2%"
-    ],
-    "capital": [
-     "+1 return on new capital 22.7% (3y)",
-     "+0.5 growth paid from own cash (no new shares in 3 years)"
-    ],
-    "walk": [
-     "1: no number guidance to check"
-    ],
-    "integrity": [
-     "-1 promoter's past companies failed: Prasad Meditek Pvt Ltd - struck off (Sadhana Darade promoter-director)",
-     "-0.5 one-man show, no successor",
-     "-0.5 board not independent enough",
-     "-0.5 no segment break-up (low transparency)",
-     "+0.5 promoter stake 73.29% and steady"
-    ],
-    "accounts": [
-     "1: clean (cash conversion and other checks fine)"
-    ]
-   },
-   "total": 6.0,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
   "544844": {
    "parts": {
     "capability": 2.0,
@@ -2048,38 +1981,6 @@
    "robot": true,
    "stale": null
   },
-  "AONESTEELS": {
-   "parts": {
-    "capability": 0.0,
-    "capital": 0.0,
-    "walk": 1.5,
-    "integrity": 1.0,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "0 profit growth -8%/yr (3y)",
-     "0 ROCE 11.5%"
-    ],
-    "capital": [
-     "0 return on new capital 7.9% (3y)"
-    ],
-    "walk": [
-     "1.5: from the older note (walk 2/3) - provisional"
-    ],
-    "integrity": [
-     "1: from the older note (integrity 1/4) - provisional"
-    ],
-    "accounts": [
-     "-0.5 weak cash conversion (CFO/profit 0.33, 5y)",
-     "-0.5 other income 71.5% of profit before tax"
-    ]
-   },
-   "total": 2.5,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
-  },
   "APSISAERO": {
    "parts": {
     "capability": 2.0,
@@ -2240,40 +2141,6 @@
    "robot": true,
    "stale": "old format (v1)"
   },
-  "ASHIANA": {
-   "parts": {
-    "capability": 1.5,
-    "capital": 2.0,
-    "walk": 2.0,
-    "integrity": 3.0,
-    "accounts": 0.5
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 84%/yr (5y)",
-     "+0.5 ROCE 14%"
-    ],
-    "capital": [
-     "+1 return on new capital 38.8% (3y)",
-     "+0.5 dividend payout 38% (3y avg)",
-     "+0.5 growth paid from own cash (no new shares in 3 years)"
-    ],
-    "walk": [
-     "2: kept 2, partly 1, missed 0 of 3 promises (83%)"
-    ],
-    "integrity": [
-     "-0.5 promoter / director pay 14.6% of profit",
-     "+0.5 promoter stake 61.11% and steady"
-    ],
-    "accounts": [
-     "-0.5 other income 27.7% of profit before tax"
-    ]
-   },
-   "total": 9.0,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
   "ASTRAMICRO": {
    "parts": {
     "capability": 2.0,
@@ -2335,37 +2202,6 @@
     "accounts": [
      "-0.5 weak cash conversion (CFO/profit 0.65, 5y)",
      "-0.5 debtor days up 76→123"
-    ]
-   },
-   "total": 4.0,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
-  },
-  "AYMSYNTEX": {
-   "parts": {
-    "capability": 0.0,
-    "capital": 0.0,
-    "walk": 0.5,
-    "integrity": 3.0,
-    "accounts": 0.5
-   },
-   "why": {
-    "capability": [
-     "0 profit growth -16%/yr (5y)",
-     "0 ROCE 5.37%"
-    ],
-    "capital": [
-     "0 return on new capital -6.8% (3y)"
-    ],
-    "walk": [
-     "0.5: from the older note (walk 1/3) - provisional"
-    ],
-    "integrity": [
-     "3: from the older note (integrity 4/4) - provisional"
-    ],
-    "accounts": [
-     "-0.5 other income 100% of profit before tax"
     ]
    },
    "total": 4.0,
@@ -3996,37 +3832,6 @@
    "robot": true,
    "stale": "old format (v1)"
   },
-  "MARSONS": {
-   "parts": {
-    "capability": 2.0,
-    "capital": 0.5,
-    "walk": 0.5,
-    "integrity": 1.5,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 85%/yr (5y)",
-     "+1 ROCE 24.3%"
-    ],
-    "capital": [
-     "+0.5 return on new capital 17.4% (3y)"
-    ],
-    "walk": [
-     "0.5: from the older note (walk 1/3) - provisional"
-    ],
-    "integrity": [
-     "1.5: from the older note (integrity 2/4) - provisional"
-    ],
-    "accounts": [
-     "-1 operating cash flow negative (CFO/profit -0.51, 5y)"
-    ]
-   },
-   "total": 4.5,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
-  },
   "MATRIMONY": {
    "parts": {
     "capability": 0.5,
@@ -5313,38 +5118,6 @@
    "robot": true,
    "stale": "old format (v1)"
   },
-  "RAYMONDREL": {
-   "parts": {
-    "capability": 1.0,
-    "capital": 0.5,
-    "walk": 1.5,
-    "integrity": 2.0,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 ROCE 29.6%"
-    ],
-    "capital": [
-     "+0.5 return on new capital 18.1% (3y)"
-    ],
-    "walk": [
-     "1.5: kept 1, partly 1, missed 0 of 2 promises (75%)"
-    ],
-    "integrity": [
-     "-1 promoter pledge 7.34%",
-     "-0.5 no segment break-up (low transparency)",
-     "+0.5 promoter stake 50.93% and steady"
-    ],
-    "accounts": [
-     "-1 operating cash flow negative (CFO/profit -5, 5y)"
-    ]
-   },
-   "total": 5.0,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
   "ROLEXRINGS": {
    "parts": {
     "capability": 1.0,
@@ -5606,37 +5379,6 @@
    "robot": true,
    "stale": null
   },
-  "SGFIN": {
-   "parts": {
-    "capability": 1.0,
-    "capital": 1.0,
-    "walk": 1.5,
-    "integrity": 2.0,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 141%/yr (5y)",
-     "0 ROCE 9.32%"
-    ],
-    "capital": [
-     "+1 return on new capital 34.5% (3y)"
-    ],
-    "walk": [
-     "1.5: from the older note (walk 2/3) - provisional"
-    ],
-    "integrity": [
-     "2: from the older note (integrity 3/4) - provisional"
-    ],
-    "accounts": [
-     "-1 operating cash flow negative (CFO/profit -11.83, 5y)"
-    ]
-   },
-   "total": 5.5,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
-  },
   "SHAILY": {
    "parts": {
     "capability": 2.0,
@@ -5770,70 +5512,6 @@
    "provisional": false,
    "robot": true,
    "stale": null
-  },
-  "SHRINGARMS": {
-   "parts": {
-    "capability": 2.0,
-    "capital": 1.0,
-    "walk": 2.0,
-    "integrity": 3.0,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 54%/yr (5y)",
-     "+1 ROCE 26.9%"
-    ],
-    "capital": [
-     "+0.5 return on new capital 16.6% (3y)",
-     "+0.5 growth paid from own cash (no new shares in 3 years)"
-    ],
-    "walk": [
-     "2: kept 2, partly 0, missed 0 of 2 promises (100%)"
-    ],
-    "integrity": [
-     "-0.5 no segment break-up (low transparency)",
-     "+0.5 promoter stake 74.8% and steady"
-    ],
-    "accounts": [
-     "-1 operating cash flow negative (CFO/profit -1.28, 5y)"
-    ]
-   },
-   "total": 8.0,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
-  "SHUKRAMED": {
-   "parts": {
-    "capability": 1.0,
-    "capital": 1.0,
-    "walk": 0.5,
-    "integrity": 1.0,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 ROCE 37%"
-    ],
-    "capital": [
-     "+1 return on new capital 32.9% (3y)"
-    ],
-    "walk": [
-     "0.5: from the older note (walk 1/3) - provisional"
-    ],
-    "integrity": [
-     "1: from the older note (integrity 1/4) - provisional"
-    ],
-    "accounts": [
-     "-0.5 weak cash conversion (CFO/profit 0.3, 5y)",
-     "-0.5 inventory days up 25→320"
-    ]
-   },
-   "total": 3.5,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
   },
   "SIMCA": {
    "parts": {
@@ -6166,40 +5844,6 @@
    "robot": true,
    "stale": null
   },
-  "TAMBOLIIN": {
-   "parts": {
-    "capability": 0.5,
-    "capital": 0.5,
-    "walk": 1,
-    "integrity": 2.5,
-    "accounts": 0.5
-   },
-   "why": {
-    "capability": [
-     "0 profit growth 2%/yr (5y)",
-     "+0.5 ROCE 12%"
-    ],
-    "capital": [
-     "0 return on new capital -14.3% (3y)",
-     "+0.5 dividend payout 12.7% (3y avg)"
-    ],
-    "walk": [
-     "1: no number guidance to check"
-    ],
-    "integrity": [
-     "-0.5 one-man show, no successor",
-     "-0.5 no segment break-up (low transparency)",
-     "+0.5 promoter stake 52.83% and steady"
-    ],
-    "accounts": [
-     "-0.5 debtor days up 46→101"
-    ]
-   },
-   "total": 5.0,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
   "TANFACIND": {
    "parts": {
     "capability": 1.5,
@@ -6373,40 +6017,6 @@
    "robot": true,
    "stale": null
   },
-  "TECHNOCRAF": {
-   "parts": {
-    "capability": 2.0,
-    "capital": 1.0,
-    "walk": 1,
-    "integrity": 2.0,
-    "accounts": 0.5
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 61%/yr (5y)",
-     "+1 ROCE 30.8%"
-    ],
-    "capital": [
-     "+0.5 return on new capital 18.5% (3y)",
-     "+0.5 growth paid from own cash (no new shares in 3 years)"
-    ],
-    "walk": [
-     "1: no number guidance to check"
-    ],
-    "integrity": [
-     "-1 promoters sold 5.9% in a year",
-     "-0.5 no segment break-up (low transparency)",
-     "+0.5 promoter stake 70.01% and steady"
-    ],
-    "accounts": [
-     "-0.5 weak cash conversion (CFO/profit 0.6, 5y)"
-    ]
-   },
-   "total": 6.5,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
   "THOMASCOTT": {
    "parts": {
     "capability": 2.0,
@@ -6538,39 +6148,6 @@
     ]
    },
    "total": 8.0,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
-  },
-  "TRANSPEK": {
-   "parts": {
-    "capability": 0.0,
-    "capital": 0.5,
-    "walk": 0.5,
-    "integrity": 2.0,
-    "accounts": 0.5
-   },
-   "why": {
-    "capability": [
-     "+0.5 profit growth 16%/yr (5y)",
-     "0 ROCE 8.37%",
-     "-0.5 ROCE falling (20% 3 years ago)"
-    ],
-    "capital": [
-     "0 return on new capital -70.8% (3y)",
-     "+0.5 dividend payout 22.3% (3y avg)"
-    ],
-    "walk": [
-     "0.5: from the older note (walk 1/3) - provisional"
-    ],
-    "integrity": [
-     "2: from the older note (integrity 3/4) - provisional"
-    ],
-    "accounts": [
-     "-0.5 other income 37.7% of profit before tax"
-    ]
-   },
-   "total": 3.5,
    "provisional": true,
    "robot": true,
    "stale": "old format (v1)"
@@ -6801,39 +6378,6 @@
    "robot": true,
    "stale": "old format (v1)"
   },
-  "VENUSREM": {
-   "parts": {
-    "capability": 1.5,
-    "capital": 1.5,
-    "walk": 1.5,
-    "integrity": 1.5,
-    "accounts": 1.0
-   },
-   "why": {
-    "capability": [
-     "+0.5 profit growth 21%/yr (5y)",
-     "+1 ROCE 20.7%"
-    ],
-    "capital": [
-     "+1 return on new capital 51.1% (3y)",
-     "+0.5 growth paid from own cash (no new shares in 3 years)"
-    ],
-    "walk": [
-     "1.5: kept 2, partly 0, missed 1 of 3 promises (67%)"
-    ],
-    "integrity": [
-     "-1 promoter's past companies failed: Venus Remedies itself: failed CDR (FY15), bank NPAs settled by OTS in 2020",
-     "-0.5 no concalls / presentations (low transparency)"
-    ],
-    "accounts": [
-     "1: clean (cash conversion and other checks fine)"
-    ]
-   },
-   "total": 7.0,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
   "VRLLOG": {
    "parts": {
     "capability": 1.5,
@@ -7059,6 +6603,35 @@
    "robot": true,
    "stale": "old format (v1)"
   },
+  "TECHD": {
+   "parts": {
+    "capability": 1.5,
+    "capital": 1.0,
+    "walk": null,
+    "integrity": null,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 146%/yr (3y)",
+     "+1 ROCE 40.9%",
+     "-0.5 ROCE falling (68% 3 years ago)"
+    ],
+    "capital": [
+     "+1 return on new capital 24.3% (3y)"
+    ],
+    "walk": [],
+    "integrity": [],
+    "accounts": [
+     "-0.5 weak cash conversion (CFO/profit 0.38, 5y)",
+     "-0.5 debtor days up 35→136"
+    ]
+   },
+   "total": null,
+   "provisional": false,
+   "robot": true,
+   "stale": "no note"
+  },
   "513472": {
    "parts": {
     "capability": 2.0,
@@ -7095,6 +6668,133 @@
    "robot": true,
    "stale": null
   },
+  "513507": {
+   "parts": {
+    "capability": 0.5,
+    "capital": 1.0,
+    "walk": 1.5,
+    "integrity": 3.0,
+    "accounts": 1.0
+   },
+   "why": {
+    "capability": [
+     "+0.5 profit growth 21%/yr (5y)",
+     "+0.5 ROCE 16.3%",
+     "-0.5 ROCE falling (31% 3 years ago)"
+    ],
+    "capital": [
+     "+0.5 grew without much new capital",
+     "+0.5 dividend payout 10.3% (3y avg)"
+    ],
+    "walk": [
+     "1.5: from the older note (walk 2/3) - provisional"
+    ],
+    "integrity": [
+     "3: from the older note (integrity 4/4) - provisional"
+    ],
+    "accounts": [
+     "1: clean (cash conversion and other checks fine)"
+    ]
+   },
+   "total": 7.0,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
+  },
+  "544623": {
+   "parts": {
+    "capability": 2.0,
+    "capital": 1.0,
+    "walk": 1,
+    "integrity": 1.0,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 113%/yr (3y)",
+     "+1 ROCE 21.5%"
+    ],
+    "capital": [
+     "+0.5 return on new capital 18.8% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
+    ],
+    "walk": [
+     "1: only one checkable promise (partly)"
+    ],
+    "integrity": [
+     "-0.5 loans / advances to promoter group firms",
+     "-1 promoter's past companies failed: Predecessor partnership M/s Mother Nutri Foods rated BWR D, issuer not cooperating (Oct 2020)",
+     "-0.5 board not independent enough",
+     "-0.5 no concalls / presentations (low transparency)",
+     "+0.5 promoter stake 65.93% and steady"
+    ],
+    "accounts": [
+     "-1 operating cash flow negative (CFO/profit -1.88, 5y)",
+     "-0.5 debtor days up 52→108"
+    ]
+   },
+   "total": 5.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
+  "DHABRIYA": {
+   "parts": {
+    "capability": 2.0,
+    "capital": 1.0,
+    "walk": null,
+    "integrity": null,
+    "accounts": 1.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 46%/yr (5y)",
+     "+1 ROCE 25.5%"
+    ],
+    "capital": [
+     "+1 return on new capital 27.2% (3y)"
+    ],
+    "walk": [],
+    "integrity": [],
+    "accounts": [
+     "1: clean (cash conversion and other checks fine)"
+    ]
+   },
+   "total": null,
+   "provisional": false,
+   "robot": true,
+   "stale": "no note"
+  },
+  "KRYSTAL": {
+   "parts": {
+    "capability": 1.0,
+    "capital": 0.5,
+    "walk": null,
+    "integrity": null,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 30%/yr (5y)",
+     "+0.5 ROCE 16.2%",
+     "-0.5 ROCE falling (27% 3 years ago)"
+    ],
+    "capital": [
+     "+0.5 return on new capital 13.6% (3y)"
+    ],
+    "walk": [],
+    "integrity": [],
+    "accounts": [
+     "-0.5 weak cash conversion (CFO/profit 0.37, 5y)",
+     "-0.5 other income 25.3% of profit before tax",
+     "-0.5 debtor days up 78→118"
+    ]
+   },
+   "total": null,
+   "provisional": false,
+   "robot": true,
+   "stale": "no note"
+  },
   "513502": {
    "parts": {
     "capability": 2.0,
@@ -7128,39 +6828,6 @@
    "provisional": false,
    "robot": true,
    "stale": null
-  },
-  "513507": {
-   "parts": {
-    "capability": 0.5,
-    "capital": 1.0,
-    "walk": 1.5,
-    "integrity": 3.0,
-    "accounts": 1.0
-   },
-   "why": {
-    "capability": [
-     "+0.5 profit growth 21%/yr (5y)",
-     "+0.5 ROCE 16.3%",
-     "-0.5 ROCE falling (31% 3 years ago)"
-    ],
-    "capital": [
-     "+0.5 grew without much new capital",
-     "+0.5 dividend payout 10.3% (3y avg)"
-    ],
-    "walk": [
-     "1.5: from the older note (walk 2/3) - provisional"
-    ],
-    "integrity": [
-     "3: from the older note (integrity 4/4) - provisional"
-    ],
-    "accounts": [
-     "1: clean (cash conversion and other checks fine)"
-    ]
-   },
-   "total": 7.0,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
   },
   "522294": {
    "parts": {
@@ -7407,9 +7074,9 @@
   "543991": {
    "parts": {
     "capability": 2.0,
-    "capital": 0.5,
-    "walk": null,
-    "integrity": null,
+    "capital": 1.0,
+    "walk": 1.5,
+    "integrity": 3.0,
     "accounts": 0.0
    },
    "why": {
@@ -7419,25 +7086,30 @@
     ],
     "capital": [
      "+1 return on new capital 34.3% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)",
      "-0.5 capital work in progress 36.4% for 3 years (project not finishing)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "1.5: kept 1, partly 1, missed 0 of 2 promises (75%)"
+    ],
+    "integrity": [
+     "+0.5 promoter stake 65.58% and steady"
+    ],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.12, 5y)"
     ]
    },
-   "total": null,
+   "total": 7.5,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "544330": {
    "parts": {
     "capability": 2.0,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
+    "capital": 1.5,
+    "walk": 1.5,
+    "integrity": 2.5,
     "accounts": 0.5
    },
    "why": {
@@ -7446,25 +7118,34 @@
      "+1 ROCE 43.4%"
     ],
     "capital": [
-     "+1 return on new capital 37.3% (3y)"
+     "+1 return on new capital 37.3% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "1.5: only one checkable promise (kept)"
+    ],
+    "integrity": [
+     "-0.5 board not independent enough",
+     "-0.5 no concalls / presentations (low transparency)",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoters bought shares from the market",
+     "+0.5 promoter stake 72.03% and steady"
+    ],
     "accounts": [
      "-0.5 weak cash conversion (CFO/profit 0.35, 5y)"
     ]
    },
-   "total": null,
+   "total": 8.0,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "544406": {
    "parts": {
     "capability": 2.0,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
+    "capital": 1.5,
+    "walk": 0.5,
+    "integrity": 1.0,
     "accounts": 0.5
    },
    "why": {
@@ -7473,25 +7154,34 @@
      "+1 ROCE 34.1%"
     ],
     "capital": [
-     "+1 return on new capital 43.5% (3y)"
+     "+1 return on new capital 43.5% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "0.5: no number guidance to check and no concalls"
+    ],
+    "integrity": [
+     "-1 promoters sold 5% in a year",
+     "-0.5 board not independent enough",
+     "-0.5 no concalls / presentations (low transparency)",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 55.42% and steady"
+    ],
     "accounts": [
      "-0.5 other income 25.9% of profit before tax"
     ]
    },
-   "total": null,
+   "total": 5.5,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "544434": {
    "parts": {
     "capability": 2.0,
     "capital": 1.0,
-    "walk": null,
-    "integrity": null,
+    "walk": 1.5,
+    "integrity": 3.0,
     "accounts": 0.0
    },
    "why": {
@@ -7502,24 +7192,29 @@
     "capital": [
      "+1 return on new capital 26.1% (3y)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "1.5: kept 1, partly 2, missed 0 of 3 promises (67%)"
+    ],
+    "integrity": [
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 70.03% and steady"
+    ],
     "accounts": [
      "-0.5 weak cash conversion (CFO/profit 0.43, 5y)",
      "-0.5 debtor days up 73→118"
     ]
    },
-   "total": null,
+   "total": 7.5,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "544435": {
    "parts": {
     "capability": 0.5,
-    "capital": 0.5,
-    "walk": null,
-    "integrity": null,
+    "capital": 1.0,
+    "walk": 1.5,
+    "integrity": 2.0,
     "accounts": 0.0
    },
    "why": {
@@ -7528,26 +7223,34 @@
      "-0.5 ROCE falling (126% 3 years ago)"
     ],
     "capital": [
-     "+0.5 return on new capital 16.8% (3y)"
+     "+0.5 return on new capital 16.8% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "1.5: only one checkable promise (kept)"
+    ],
+    "integrity": [
+     "-0.5 board not independent enough",
+     "-0.5 no concalls / presentations (low transparency)",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 65.54% and steady"
+    ],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.12, 5y)",
      "-0.5 debtor days up 93→193"
     ]
    },
-   "total": null,
+   "total": 5.0,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "544463": {
    "parts": {
     "capability": 2.0,
-    "capital": 0.5,
-    "walk": null,
-    "integrity": null,
+    "capital": 1.0,
+    "walk": 1.5,
+    "integrity": 2.0,
     "accounts": 0.0
    },
    "why": {
@@ -7556,25 +7259,33 @@
      "+1 ROCE 27.5%"
     ],
     "capital": [
-     "+0.5 return on new capital 18.3% (3y)"
+     "+0.5 return on new capital 18.3% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "1.5: kept 1, partly 1, missed 0 of 2 promises (75%)"
+    ],
+    "integrity": [
+     "-0.5 board not independent enough",
+     "-0.5 no concalls / presentations (low transparency)",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 72.47% and steady"
+    ],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -1.15, 5y)"
     ]
    },
-   "total": null,
+   "total": 6.5,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "544531": {
    "parts": {
     "capability": 1.5,
-    "capital": 0.5,
-    "walk": null,
-    "integrity": null,
+    "capital": 1.0,
+    "walk": 2.0,
+    "integrity": 3.0,
     "accounts": 0.0
    },
    "why": {
@@ -7584,26 +7295,32 @@
      "-0.5 ROCE falling (43% 3 years ago)"
     ],
     "capital": [
-     "+0.5 return on new capital 19.8% (3y)"
+     "+0.5 return on new capital 19.8% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "2: kept 3, partly 1, missed 0 of 4 promises (88%)"
+    ],
+    "integrity": [
+     "-0.5 loans / advances to promoter group firms",
+     "+0.5 promoter stake 68.89% and steady"
+    ],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.55, 5y)",
      "-0.5 debtor days up 60→135"
     ]
    },
-   "total": null,
+   "total": 7.5,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "544551": {
    "parts": {
     "capability": 0.0,
     "capital": 0.0,
-    "walk": null,
-    "integrity": null,
+    "walk": 1.5,
+    "integrity": 2.5,
     "accounts": 0.0
    },
    "why": {
@@ -7615,50 +7332,19 @@
     "capital": [
      "0 return on new capital -2.8% (3y)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "1.5: only one checkable promise (kept)"
+    ],
+    "integrity": [
+     "-0.5 no concalls / presentations (low transparency)",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 72.98% and steady"
+    ],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.12, 5y)"
     ]
    },
-   "total": null,
-   "provisional": false,
-   "robot": true,
-   "stale": "no note"
-  },
-  "544623": {
-   "parts": {
-    "capability": 2.0,
-    "capital": 1.0,
-    "walk": 1,
-    "integrity": 1.0,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 113%/yr (3y)",
-     "+1 ROCE 21.5%"
-    ],
-    "capital": [
-     "+0.5 return on new capital 18.8% (3y)",
-     "+0.5 growth paid from own cash (no new shares in 3 years)"
-    ],
-    "walk": [
-     "1: only one checkable promise (partly)"
-    ],
-    "integrity": [
-     "-0.5 loans / advances to promoter group firms",
-     "-1 promoter's past companies failed: Predecessor partnership M/s Mother Nutri Foods rated BWR D, issuer not cooperating (Oct 2020)",
-     "-0.5 board not independent enough",
-     "-0.5 no concalls / presentations (low transparency)",
-     "+0.5 promoter stake 65.93% and steady"
-    ],
-    "accounts": [
-     "-1 operating cash flow negative (CFO/profit -1.88, 5y)",
-     "-0.5 debtor days up 52→108"
-    ]
-   },
-   "total": 5.0,
+   "total": 4.0,
    "provisional": false,
    "robot": true,
    "stale": null
@@ -7666,9 +7352,9 @@
   "544695": {
    "parts": {
     "capability": 2.0,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
+    "capital": 1.5,
+    "walk": 2.0,
+    "integrity": 1.5,
     "accounts": 0.5
    },
    "why": {
@@ -7677,25 +7363,34 @@
      "+1 ROCE 37.2%"
     ],
     "capital": [
-     "+1 return on new capital 22.9% (3y)"
+     "+1 return on new capital 22.9% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "2: kept 2, partly 0, missed 0 of 2 promises (100%)"
+    ],
+    "integrity": [
+     "-0.5 promoters sold 4.9% in a year",
+     "-0.5 promoter / director pay 12.4% of profit",
+     "-0.5 board not independent enough",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 73.23% and steady"
+    ],
     "accounts": [
      "-0.5 inventory days up 51→379"
     ]
    },
-   "total": null,
+   "total": 7.5,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "544746": {
    "parts": {
     "capability": 2.0,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
+    "capital": 1.5,
+    "walk": 1,
+    "integrity": 1.5,
     "accounts": 0.0
    },
    "why": {
@@ -7704,28 +7399,35 @@
      "+1 ROCE 29.7%"
     ],
     "capital": [
-     "+1 return on new capital 23.4% (3y)"
+     "+1 return on new capital 23.4% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "1: no number guidance to check"
+    ],
+    "integrity": [
+     "-0.5 2 CFO / CS / auditor / independent director exits in 2 years",
+     "-0.5 board not independent enough",
+     "-0.5 no segment break-up (low transparency)"
+    ],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -1.72, 5y)",
      "-0.5 debtor days up 304→379",
      "-0.5 inventory days up 46→123"
     ]
    },
-   "total": null,
+   "total": 6.0,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "544755": {
    "parts": {
     "capability": 2.0,
     "capital": 1.0,
-    "walk": null,
-    "integrity": null,
-    "accounts": 0.5
+    "walk": 1,
+    "integrity": 1.5,
+    "accounts": 0.0
    },
    "why": {
     "capability": [
@@ -7735,23 +7437,32 @@
     "capital": [
      "+1 return on new capital 31.3% (3y)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "1: no number guidance to check"
+    ],
+    "integrity": [
+     "-0.5 promoters sold 3% in a year",
+     "-0.5 2 CFO / CS / auditor / independent director exits in 2 years",
+     "-0.5 board not independent enough",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 65.18% and steady"
+    ],
     "accounts": [
-     "-0.5 weak cash conversion (CFO/profit 0, 5y)"
+     "-0.5 weak cash conversion (CFO/profit 0, 5y)",
+     "-1 auditor qualification / auditor resigned"
     ]
    },
-   "total": null,
+   "total": 5.5,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "544773": {
    "parts": {
     "capability": 2.0,
     "capital": 0.5,
-    "walk": null,
-    "integrity": null,
+    "walk": 1,
+    "integrity": 3.0,
     "accounts": 0.0
    },
    "why": {
@@ -7762,24 +7473,29 @@
     "capital": [
      "+0.5 return on new capital 18.7% (3y)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "1: only one checkable promise (partly)"
+    ],
+    "integrity": [
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 62.28% and steady"
+    ],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.93, 5y)",
      "-0.5 inventory days up 76→213"
     ]
    },
-   "total": null,
+   "total": 6.5,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "544774": {
    "parts": {
     "capability": 2.0,
     "capital": 1.0,
-    "walk": null,
-    "integrity": null,
+    "walk": 0.5,
+    "integrity": 1.0,
     "accounts": 0.0
    },
    "why": {
@@ -7790,23 +7506,31 @@
     "capital": [
      "+1 return on new capital 27.4% (3y)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "0.5: no number guidance to check and no concalls"
+    ],
+    "integrity": [
+     "-1 promoters sold 5.3% in a year",
+     "-0.5 one-man show, no successor",
+     "-0.5 no concalls / presentations (low transparency)",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 65.74% and steady"
+    ],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.44, 5y)"
     ]
    },
-   "total": null,
+   "total": 4.5,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "544810": {
    "parts": {
     "capability": 1.5,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
+    "capital": 1.5,
+    "walk": 1.5,
+    "integrity": 1.5,
     "accounts": 0.0
    },
    "why": {
@@ -7815,19 +7539,28 @@
      "+1 ROCE 23.1%"
     ],
     "capital": [
-     "+1 return on new capital 29.5% (3y)"
+     "+1 return on new capital 29.5% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "1.5: only one checkable promise (kept)"
+    ],
+    "integrity": [
+     "-0.5 3 CFO / CS / auditor / independent director exits in 2 years",
+     "-0.5 one-man show, no successor",
+     "-0.5 no concalls / presentations (low transparency)",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 71.94% and steady"
+    ],
     "accounts": [
      "-0.5 weak cash conversion (CFO/profit 0.14, 5y)",
      "-0.5 debtor days up 102→173"
     ]
    },
-   "total": null,
+   "total": 6.0,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "544971": {
    "parts": {
@@ -7863,9 +7596,9 @@
   "544980": {
    "parts": {
     "capability": 1.5,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
+    "capital": 1.5,
+    "walk": 0.5,
+    "integrity": 2.0,
     "accounts": 0.0
    },
    "why": {
@@ -7875,18 +7608,26 @@
      "-0.5 ROCE falling (55.33% 3 years ago)"
     ],
     "capital": [
-     "+1 return on new capital 29.7% (3y)"
+     "+1 return on new capital 29.7% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "0.5: no number guidance to check and no concalls"
+    ],
+    "integrity": [
+     "-0.5 one-man show, no successor",
+     "-0.5 no concalls / presentations (low transparency)",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 58% and steady"
+    ],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.58, 5y)"
     ]
    },
-   "total": null,
+   "total": 5.5,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "ACETEC": {
    "parts": {
@@ -7922,9 +7663,9 @@
   "ADISOFT": {
    "parts": {
     "capability": 2.0,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
+    "capital": 1.5,
+    "walk": 1.5,
+    "integrity": 3.0,
     "accounts": 0.0
    },
    "why": {
@@ -7933,26 +7674,32 @@
      "+1 ROCE 38.2%"
     ],
     "capital": [
-     "+1 return on new capital 24% (3y)"
+     "+1 return on new capital 24% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "1.5: kept 1, partly 1, missed 0 of 2 promises (75%)"
+    ],
+    "integrity": [
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 73.6% and steady"
+    ],
     "accounts": [
      "-0.5 weak cash conversion (CFO/profit 0.23, 5y)",
      "-0.5 debtor days up 66→181"
     ]
    },
-   "total": null,
+   "total": 8.0,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "ADVAIT": {
    "parts": {
     "capability": 2.0,
     "capital": 0.5,
-    "walk": null,
-    "integrity": null,
+    "walk": 1.5,
+    "integrity": 3.0,
     "accounts": 0.5
    },
    "why": {
@@ -7963,23 +7710,28 @@
     "capital": [
      "+0.5 return on new capital 18.1% (3y)"
     ],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "1.5: kept 1, partly 1, missed 0 of 2 promises (75%)"
+    ],
+    "integrity": [
+     "-0.5 2 equity issues in 3 years",
+     "+0.5 promoter stake 66.72% and steady"
+    ],
     "accounts": [
      "-0.5 weak cash conversion (CFO/profit 0.43, 5y)"
     ]
    },
-   "total": null,
+   "total": 7.5,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "ADVENTHTL": {
    "parts": {
     "capability": 0.0,
     "capital": 0.0,
-    "walk": null,
-    "integrity": null,
+    "walk": 0.5,
+    "integrity": 0.5,
     "accounts": 0.5
    },
    "why": {
@@ -7987,16 +7739,23 @@
      "0 ROCE 6.84%"
     ],
     "capital": [],
-    "walk": [],
-    "integrity": [],
+    "walk": [
+     "0.5: only one checkable promise (missed)"
+    ],
+    "integrity": [
+     "-0.5 2 CFO / CS / auditor / independent director exits in 2 years",
+     "-1 regulatory / legal action: 2G spectrum case: Goenka and Balwa promoters acquitted 2017; CBI appeal admitted by Delhi HC 2024, pending",
+     "-0.5 board not independent enough",
+     "-0.5 no segment break-up (low transparency)"
+    ],
     "accounts": [
      "-0.5 other income 41.2% of profit before tax"
     ]
    },
-   "total": null,
+   "total": 1.5,
    "provisional": false,
    "robot": true,
-   "stale": "no note"
+   "stale": null
   },
   "AGARIND": {
    "parts": {
@@ -8325,33 +8084,6 @@
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.96, 5y)",
      "-0.5 inventory days up 97→160"
-    ]
-   },
-   "total": null,
-   "provisional": false,
-   "robot": true,
-   "stale": "no note"
-  },
-  "DHABRIYA": {
-   "parts": {
-    "capability": 2.0,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
-    "accounts": 1.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 46%/yr (5y)",
-     "+1 ROCE 25.5%"
-    ],
-    "capital": [
-     "+1 return on new capital 27.2% (3y)"
-    ],
-    "walk": [],
-    "integrity": [],
-    "accounts": [
-     "1: clean (cash conversion and other checks fine)"
     ]
    },
    "total": null,
@@ -9037,36 +8769,6 @@
      "-1 operating cash flow negative (CFO/profit -0.32, 5y)",
      "-0.5 debtor days up 57→106",
      "-0.5 inventory days up 114→242"
-    ]
-   },
-   "total": null,
-   "provisional": false,
-   "robot": true,
-   "stale": "no note"
-  },
-  "KRYSTAL": {
-   "parts": {
-    "capability": 1.0,
-    "capital": 0.5,
-    "walk": null,
-    "integrity": null,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 30%/yr (5y)",
-     "+0.5 ROCE 16.2%",
-     "-0.5 ROCE falling (27% 3 years ago)"
-    ],
-    "capital": [
-     "+0.5 return on new capital 13.6% (3y)"
-    ],
-    "walk": [],
-    "integrity": [],
-    "accounts": [
-     "-0.5 weak cash conversion (CFO/profit 0.37, 5y)",
-     "-0.5 other income 25.3% of profit before tax",
-     "-0.5 debtor days up 78→118"
     ]
    },
    "total": null,
@@ -10278,21 +9980,24 @@
    "robot": true,
    "stale": "no note"
   },
-  "500220": {
+  "519097": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
+    "capability": 1.0,
+    "capital": 0.5,
     "walk": 0.5,
     "integrity": 2.5,
     "accounts": 1.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+0.5 profit growth 15%/yr (5y)",
+     "+0.5 ROCE 17.9%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 16.7% (3y)"
     ],
     "walk": [
-     "0.5: no number guidance to check and no concalls"
+     "0.5: only one checkable promise (missed)"
     ],
     "integrity": [
      "-0.5 no concalls / presentations (low transparency)"
@@ -10301,23 +10006,484 @@
      "1: clean (cash conversion and other checks fine)"
     ]
    },
-   "total": 5.0,
+   "total": 5.5,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   },
-  "500346": {
+  "544812": {
+   "parts": {
+    "capability": 1.5,
+    "capital": 1.5,
+    "walk": 1,
+    "integrity": 1.0,
+    "accounts": 1.0
+   },
+   "why": {
+    "capability": [
+     "+0.5 profit growth 109%/yr (3y)",
+     "+1 ROCE 38.2%"
+    ],
+    "capital": [
+     "+1 return on new capital 22.7% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
+    ],
+    "walk": [
+     "1: no number guidance to check"
+    ],
+    "integrity": [
+     "-1 promoter's past companies failed: Prasad Meditek Pvt Ltd - struck off (Sadhana Darade promoter-director)",
+     "-0.5 one-man show, no successor",
+     "-0.5 board not independent enough",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 73.29% and steady"
+    ],
+    "accounts": [
+     "1: clean (cash conversion and other checks fine)"
+    ]
+   },
+   "total": 6.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
+  "AONESTEELS": {
    "parts": {
     "capability": 0.0,
+    "capital": 0.0,
+    "walk": 1.5,
+    "integrity": 1.0,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "0 profit growth -8%/yr (3y)",
+     "0 ROCE 11.5%"
+    ],
+    "capital": [
+     "0 return on new capital 7.9% (3y)"
+    ],
+    "walk": [
+     "1.5: from the older note (walk 2/3) - provisional"
+    ],
+    "integrity": [
+     "1: from the older note (integrity 1/4) - provisional"
+    ],
+    "accounts": [
+     "-0.5 weak cash conversion (CFO/profit 0.33, 5y)",
+     "-0.5 other income 71.5% of profit before tax"
+    ]
+   },
+   "total": 2.5,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
+  },
+  "ASHIANA": {
+   "parts": {
+    "capability": 1.5,
+    "capital": 2.0,
+    "walk": 2.0,
+    "integrity": 3.0,
+    "accounts": 0.5
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 84%/yr (5y)",
+     "+0.5 ROCE 14%"
+    ],
+    "capital": [
+     "+1 return on new capital 38.8% (3y)",
+     "+0.5 dividend payout 38% (3y avg)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
+    ],
+    "walk": [
+     "2: kept 2, partly 1, missed 0 of 3 promises (83%)"
+    ],
+    "integrity": [
+     "-0.5 promoter / director pay 14.6% of profit",
+     "+0.5 promoter stake 61.11% and steady"
+    ],
+    "accounts": [
+     "-0.5 other income 27.7% of profit before tax"
+    ]
+   },
+   "total": 9.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
+  "AYMSYNTEX": {
+   "parts": {
+    "capability": 0.0,
+    "capital": 0.0,
+    "walk": 0.5,
+    "integrity": 3.0,
+    "accounts": 0.5
+   },
+   "why": {
+    "capability": [
+     "0 profit growth -16%/yr (5y)",
+     "0 ROCE 5.37%"
+    ],
+    "capital": [
+     "0 return on new capital -6.8% (3y)"
+    ],
+    "walk": [
+     "0.5: from the older note (walk 1/3) - provisional"
+    ],
+    "integrity": [
+     "3: from the older note (integrity 4/4) - provisional"
+    ],
+    "accounts": [
+     "-0.5 other income 100% of profit before tax"
+    ]
+   },
+   "total": 4.0,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
+  },
+  "MARSONS": {
+   "parts": {
+    "capability": 2.0,
+    "capital": 0.5,
+    "walk": 0.5,
+    "integrity": 1.5,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 85%/yr (5y)",
+     "+1 ROCE 24.3%"
+    ],
+    "capital": [
+     "+0.5 return on new capital 17.4% (3y)"
+    ],
+    "walk": [
+     "0.5: from the older note (walk 1/3) - provisional"
+    ],
+    "integrity": [
+     "1.5: from the older note (integrity 2/4) - provisional"
+    ],
+    "accounts": [
+     "-1 operating cash flow negative (CFO/profit -0.51, 5y)"
+    ]
+   },
+   "total": 4.5,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
+  },
+  "RAYMONDREL": {
+   "parts": {
+    "capability": 1.0,
+    "capital": 0.5,
+    "walk": 1.5,
+    "integrity": 2.0,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 ROCE 29.6%"
+    ],
+    "capital": [
+     "+0.5 return on new capital 18.1% (3y)"
+    ],
+    "walk": [
+     "1.5: kept 1, partly 1, missed 0 of 2 promises (75%)"
+    ],
+    "integrity": [
+     "-1 promoter pledge 7.34%",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 50.93% and steady"
+    ],
+    "accounts": [
+     "-1 operating cash flow negative (CFO/profit -5, 5y)"
+    ]
+   },
+   "total": 5.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
+  "SGFIN": {
+   "parts": {
+    "capability": 1.0,
+    "capital": 1.0,
+    "walk": 1.5,
+    "integrity": 2.0,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 141%/yr (5y)",
+     "0 ROCE 9.32%"
+    ],
+    "capital": [
+     "+1 return on new capital 34.5% (3y)"
+    ],
+    "walk": [
+     "1.5: from the older note (walk 2/3) - provisional"
+    ],
+    "integrity": [
+     "2: from the older note (integrity 3/4) - provisional"
+    ],
+    "accounts": [
+     "-1 operating cash flow negative (CFO/profit -11.83, 5y)"
+    ]
+   },
+   "total": 5.5,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
+  },
+  "SHRINGARMS": {
+   "parts": {
+    "capability": 2.0,
+    "capital": 1.0,
+    "walk": 2.0,
+    "integrity": 3.0,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 54%/yr (5y)",
+     "+1 ROCE 26.9%"
+    ],
+    "capital": [
+     "+0.5 return on new capital 16.6% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
+    ],
+    "walk": [
+     "2: kept 2, partly 0, missed 0 of 2 promises (100%)"
+    ],
+    "integrity": [
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 74.8% and steady"
+    ],
+    "accounts": [
+     "-1 operating cash flow negative (CFO/profit -1.28, 5y)"
+    ]
+   },
+   "total": 8.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
+  "SHUKRAMED": {
+   "parts": {
+    "capability": 1.0,
     "capital": 1.0,
     "walk": 0.5,
     "integrity": 1.0,
     "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 ROCE 37%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 32.9% (3y)"
+    ],
+    "walk": [
+     "0.5: from the older note (walk 1/3) - provisional"
+    ],
+    "integrity": [
+     "1: from the older note (integrity 1/4) - provisional"
+    ],
+    "accounts": [
+     "-0.5 weak cash conversion (CFO/profit 0.3, 5y)",
+     "-0.5 inventory days up 25→320"
+    ]
+   },
+   "total": 3.5,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
+  },
+  "TAMBOLIIN": {
+   "parts": {
+    "capability": 0.5,
+    "capital": 0.5,
+    "walk": 1,
+    "integrity": 2.5,
+    "accounts": 0.5
+   },
+   "why": {
+    "capability": [
+     "0 profit growth 2%/yr (5y)",
+     "+0.5 ROCE 12%"
+    ],
+    "capital": [
+     "0 return on new capital -14.3% (3y)",
+     "+0.5 dividend payout 12.7% (3y avg)"
+    ],
+    "walk": [
+     "1: no number guidance to check"
+    ],
+    "integrity": [
+     "-0.5 one-man show, no successor",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 52.83% and steady"
+    ],
+    "accounts": [
+     "-0.5 debtor days up 46→101"
+    ]
+   },
+   "total": 5.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
+  "TECHNOCRAF": {
+   "parts": {
+    "capability": 2.0,
+    "capital": 1.0,
+    "walk": 1,
+    "integrity": 2.0,
+    "accounts": 0.5
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 61%/yr (5y)",
+     "+1 ROCE 30.8%"
+    ],
+    "capital": [
+     "+0.5 return on new capital 18.5% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
+    ],
+    "walk": [
+     "1: no number guidance to check"
+    ],
+    "integrity": [
+     "-1 promoters sold 5.9% in a year",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 70.01% and steady"
+    ],
+    "accounts": [
+     "-0.5 weak cash conversion (CFO/profit 0.6, 5y)"
+    ]
+   },
+   "total": 6.5,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
+  "TRANSPEK": {
+   "parts": {
+    "capability": 0.0,
+    "capital": 0.5,
+    "walk": 0.5,
+    "integrity": 2.0,
+    "accounts": 0.5
+   },
+   "why": {
+    "capability": [
+     "+0.5 profit growth 16%/yr (5y)",
+     "0 ROCE 8.37%",
+     "-0.5 ROCE falling (20% 3 years ago)"
+    ],
+    "capital": [
+     "0 return on new capital -70.8% (3y)",
+     "+0.5 dividend payout 22.3% (3y avg)"
+    ],
+    "walk": [
+     "0.5: from the older note (walk 1/3) - provisional"
+    ],
+    "integrity": [
+     "2: from the older note (integrity 3/4) - provisional"
+    ],
+    "accounts": [
+     "-0.5 other income 37.7% of profit before tax"
+    ]
+   },
+   "total": 3.5,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
+  },
+  "VENUSREM": {
+   "parts": {
+    "capability": 1.5,
+    "capital": 1.5,
+    "walk": 1.5,
+    "integrity": 1.5,
+    "accounts": 1.0
+   },
+   "why": {
+    "capability": [
+     "+0.5 profit growth 21%/yr (5y)",
+     "+1 ROCE 20.7%"
+    ],
+    "capital": [
+     "+1 return on new capital 51.1% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
+    ],
+    "walk": [
+     "1.5: kept 2, partly 0, missed 1 of 3 promises (67%)"
+    ],
+    "integrity": [
+     "-1 promoter's past companies failed: Venus Remedies itself: failed CDR (FY15), bank NPAs settled by OTS in 2020",
+     "-0.5 no concalls / presentations (low transparency)"
+    ],
+    "accounts": [
+     "1: clean (cash conversion and other checks fine)"
+    ]
+   },
+   "total": 7.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
+  "500220": {
+   "parts": {
+    "capability": 0.5,
+    "capital": 0.0,
+    "walk": 0.5,
+    "integrity": 3.0,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "0 profit growth 3%/yr (5y)",
+     "+0.5 ROCE 19.2%"
+    ],
+    "capital": [
+     "0 return on new capital -3.3% (3y)"
+    ],
+    "walk": [
+     "0.5: no number guidance to check and no concalls"
+    ],
+    "integrity": [
+     "-0.5 no concalls / presentations (low transparency)",
+     "+0.5 promoter stake 57.64% and steady"
+    ],
+    "accounts": [
+     "-1 operating cash flow negative (CFO/profit -0.07, 5y)"
+    ]
+   },
+   "total": 4.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
+  "500346": {
+   "parts": {
+    "capability": 0.5,
+    "capital": 1.5,
+    "walk": 0.5,
+    "integrity": 1.5,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+0.5 profit growth 18%/yr (5y)",
+     "0 ROCE 10.2%"
+    ],
+    "capital": [
+     "+1 return on new capital 915.8% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
     ],
     "walk": [
      "0.5: no number guidance to check and no concalls"
@@ -10326,31 +10492,35 @@
      "-0.5 2 CFO / CS / auditor / independent director exits in 2 years",
      "-0.5 board not independent enough",
      "-0.5 no concalls / presentations (low transparency)",
-     "-0.5 no segment break-up (low transparency)"
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 71.28% and steady"
     ],
     "accounts": [
+     "-0.5 other income 350.7% of profit before tax",
      "-1 auditor qualification / auditor resigned"
     ]
    },
-   "total": 2.5,
+   "total": 4.0,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   },
   "526071": {
    "parts": {
-    "capability": 0.0,
-    "capital": 0.0,
+    "capability": 2.0,
+    "capital": 0.5,
     "walk": 0.5,
     "integrity": 1.5,
-    "accounts": 1.0
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 199%/yr (5y)",
+     "+1 ROCE 71.7%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional",
-     "-0.5 money put into unrelated business",
-     "-0.5 2 share issues in 3 years with low return on new capital"
+     "+1 return on new capital 29.3% (3y)",
+     "-0.5 money put into unrelated business"
     ],
     "walk": [
      "0.5: no number guidance to check and no concalls"
@@ -10361,26 +10531,29 @@
      "-0.5 no concalls / presentations (low transparency)"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-1 operating cash flow negative (CFO/profit -0.79, 5y)"
     ]
    },
-   "total": 3.0,
+   "total": 4.5,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   },
   "526638": {
    "parts": {
-    "capability": 0.0,
+    "capability": 0.5,
     "capital": 0.5,
     "walk": 0.5,
     "integrity": 1.5,
-    "accounts": 1.0
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+0.5 profit growth 15%/yr (5y)",
+     "0 ROCE 9.85%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional",
+     "+1 return on new capital 31.7% (3y)",
      "-0.5 acquisitions destroyed value"
     ],
     "walk": [
@@ -10392,26 +10565,31 @@
      "-0.5 no segment break-up (low transparency)"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 other income 66.7% of profit before tax",
+     "-0.5 inventory days up 92→177"
     ]
    },
-   "total": 3.5,
+   "total": 3.0,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   },
   "530427": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
+    "capability": 1.5,
+    "capital": 1.5,
     "walk": 0.5,
-    "integrity": 1.0,
-    "accounts": 1.0
+    "integrity": 1.5,
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 23%/yr (5y)",
+     "+0.5 ROCE 18.5%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 95% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
     ],
     "walk": [
      "0.5: no number guidance to check and no concalls"
@@ -10419,29 +10597,35 @@
     "integrity": [
      "-1 regulatory / legal action: Customs duty (SAD) and penalty demand Rs 15.7 Cr plus Rs 0.75 Cr penalties on executives/directors (FY12-14), under CESTAT appeal",
      "-0.5 no concalls / presentations (low transparency)",
-     "-0.5 no segment break-up (low transparency)"
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 71.15% and steady"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-1 operating cash flow negative (CFO/profit -0.28, 5y)",
+     "-0.5 contingent liabilities ₹16.5 cr = 37% of net worth"
     ]
    },
-   "total": 3.5,
+   "total": 5.0,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   },
   "530615": {
    "parts": {
-    "capability": 0.0,
-    "capital": 0.5,
+    "capability": 1.0,
+    "capital": 0.0,
     "walk": 1,
-    "integrity": 0.5,
-    "accounts": 1.0
+    "integrity": 1.0,
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 53%/yr (5y)",
+     "+0.5 ROCE 12.8%",
+     "-0.5 ROCE falling (24% 3 years ago)"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional",
+     "0 return on new capital 6.8% (3y)",
      "-0.5 2 share issues in 3 years with low return on new capital"
     ],
     "walk": [
@@ -10452,29 +10636,34 @@
      "-0.5 2 equity issues in 3 years",
      "-0.5 board not independent enough",
      "-0.5 no concalls / presentations (low transparency)",
-     "-0.5 no segment break-up (low transparency)"
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 56.91% and steady"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-1 operating cash flow negative (CFO/profit -0.36, 5y)"
     ]
    },
    "total": 3.0,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   },
   "530741": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
+    "capability": 1.5,
+    "capital": 0.0,
     "walk": 0.5,
-    "integrity": 1.0,
-    "accounts": 1.0
+    "integrity": 1.5,
+    "accounts": 0.5
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 73%/yr (5y)",
+     "+1 ROCE 28.3%",
+     "-0.5 ROCE falling (81% 3 years ago)"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "0 return on new capital -29% (3y)"
     ],
     "walk": [
      "0.5: no number guidance to check and no concalls"
@@ -10484,29 +10673,34 @@
      "-0.5 board not independent enough",
      "-0.5 no concalls / presentations (low transparency)",
      "-0.5 no segment break-up (low transparency)",
-     "+0.5 promoters bought shares from the market"
+     "+0.5 promoters bought shares from the market",
+     "+0.5 promoter stake 69.65% and steady"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 other income 38.2% of profit before tax"
     ]
    },
-   "total": 3.5,
+   "total": 4.0,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   },
   "538565": {
    "parts": {
-    "capability": 0.0,
+    "capability": 1.5,
     "capital": 1.0,
     "walk": 1.5,
-    "integrity": 0.5,
-    "accounts": 1.0
+    "integrity": 1.0,
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 33%/yr (5y)",
+     "+1 ROCE 25.6%",
+     "-0.5 ROCE falling (37% 3 years ago)"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 21.4% (3y)"
     ],
     "walk": [
      "1.5: only one checkable promise (kept)"
@@ -10515,29 +10709,33 @@
      "-1 promoter's past companies failed: Hiravati Finance and Investments Pvt Ltd (promoter directorship) struck off",
      "-0.5 one-man show, no successor",
      "-0.5 no concalls / presentations (low transparency)",
-     "-0.5 no segment break-up (low transparency)"
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 65.65% and steady"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-1 operating cash flow negative (CFO/profit -0.11, 5y)"
     ]
    },
-   "total": 4.0,
+   "total": 5.0,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   },
   "538862": {
    "parts": {
-    "capability": 0.0,
+    "capability": 1.5,
     "capital": 1.0,
     "walk": 0.5,
-    "integrity": 1.0,
-    "accounts": 1.0
+    "integrity": 1.5,
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 143%/yr (5y)",
+     "+0.5 ROCE 14.6%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 32.7% (3y)"
     ],
     "walk": [
      "0.5: no number guidance to check and no concalls"
@@ -10546,58 +10744,67 @@
      "-0.5 one-man show, no successor",
      "-0.5 board not independent enough",
      "-0.5 no concalls / presentations (low transparency)",
-     "-0.5 no segment break-up (low transparency)"
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 63.82% and steady"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-1 operating cash flow negative (CFO/profit -0.1, 5y)",
+     "-0.5 debtor days up 137.33→413.15"
     ]
    },
-   "total": 3.5,
+   "total": 4.5,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   },
   "540652": {
    "parts": {
-    "capability": 0.0,
+    "capability": 2.0,
     "capital": 1.0,
     "walk": 0.5,
-    "integrity": 2.0,
+    "integrity": 2.5,
     "accounts": 1.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 38%/yr (5y)",
+     "+1 ROCE 29.9%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 31% (3y)"
     ],
     "walk": [
      "0.5: no number guidance to check and no concalls"
     ],
     "integrity": [
      "-0.5 no concalls / presentations (low transparency)",
-     "-0.5 no segment break-up (low transparency)"
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 64.69% and steady"
     ],
     "accounts": [
      "1: clean (cash conversion and other checks fine)"
     ]
    },
-   "total": 4.5,
+   "total": 7.0,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   },
   "541083": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
+    "capability": 1.5,
+    "capital": 0.5,
     "walk": 1.5,
     "integrity": 1.5,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 30%/yr (5y)",
+     "+0.5 ROCE 12.3%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 16.7% (3y)"
     ],
     "walk": [
      "1.5: only one checkable promise (kept)"
@@ -10608,242 +10815,334 @@
      "-0.5 no segment break-up (low transparency)"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 inventory days up 107→216"
     ]
    },
-   "total": 5.0,
+   "total": 5.5,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   },
   "543351": {
    "parts": {
-    "capability": 0.0,
+    "capability": 2.0,
     "capital": 1.0,
-    "walk": null,
-    "integrity": null,
-    "accounts": 1.0
+    "walk": 1.0,
+    "integrity": 1.0,
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
-    "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+    "capability": [
+     "+1 profit growth 77%/yr (5y)",
+     "+1 ROCE 27.1%"
     ],
-    "walk": [],
-    "integrity": [],
+    "capital": [
+     "+1 return on new capital 29.4% (3y)"
+    ],
+    "walk": [
+     "1: kept 1, partly 0, missed 1 of 2 promises (50%)"
+    ],
+    "integrity": [
+     "-0.5 promoters sold 2.7% in a year",
+     "-0.5 loans / advances to promoter group firms",
+     "-0.5 4 CFO / CS / auditor / independent director exits in 2 years",
+     "-0.5 no concalls / presentations (low transparency)",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 51.06% and steady"
+    ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 weak cash conversion (CFO/profit 0.43, 5y)",
+     "-0.5 debtor days up 61.65→217.54",
+     "-1 auditor qualification / auditor resigned"
     ]
    },
-   "total": null,
+   "total": 5.0,
    "provisional": false,
-   "robot": false,
-   "stale": "no note"
+   "robot": true,
+   "stale": null
   },
   "543895": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
-    "accounts": 1.0
+    "capability": 1.5,
+    "capital": 0.5,
+    "walk": 1.5,
+    "integrity": 1.5,
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
-    "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+    "capability": [
+     "+1 profit growth 199%/yr (5y)",
+     "+1 ROCE 29.6%",
+     "-0.5 ROCE falling (101% 3 years ago)"
     ],
-    "walk": [],
-    "integrity": [],
+    "capital": [
+     "+1 return on new capital 25% (3y)",
+     "-0.5 money put into unrelated business"
+    ],
+    "walk": [
+     "1.5: kept 1, partly 1, missed 0 of 2 promises (75%)"
+    ],
+    "integrity": [
+     "-0.5 2 equity issues in 3 years",
+     "-0.5 no concalls / presentations (low transparency)",
+     "-0.5 no segment break-up (low transparency)"
+    ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 weak cash conversion (CFO/profit 0.25, 5y)",
+     "-0.5 debtor days up 108→157",
+     "-1 auditor qualification / auditor resigned"
     ]
    },
-   "total": null,
+   "total": 5.0,
    "provisional": false,
-   "robot": false,
-   "stale": "no note"
+   "robot": true,
+   "stale": null
   },
   "544047": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
-    "accounts": 1.0
+    "capability": 0.5,
+    "capital": 0.0,
+    "walk": 0.5,
+    "integrity": 0.0,
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
-    "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+    "capability": [
+     "+1 profit growth 22%/yr (5y)",
+     "0 ROCE 7.34%",
+     "-0.5 ROCE falling (16% 3 years ago)"
     ],
-    "walk": [],
-    "integrity": [],
+    "capital": [
+     "0 return on new capital 2.4% (3y)"
+    ],
+    "walk": [
+     "0.5: no number guidance to check and no concalls"
+    ],
+    "integrity": [
+     "-1 promoter pledge 23.35%",
+     "-0.5 pledge rising",
+     "-1 promoters sold 6.7% in a year",
+     "-0.5 no concalls / presentations (low transparency)",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 52.1% and steady"
+    ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-1 operating cash flow negative (CFO/profit -2.68, 5y)",
+     "-0.5 inventory days up 63→226"
     ]
    },
-   "total": null,
+   "total": 1.0,
    "provisional": false,
-   "robot": false,
-   "stale": "no note"
+   "robot": true,
+   "stale": null
   },
   "544354": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
-    "accounts": 1.0
+    "capability": 1.5,
+    "capital": 0.5,
+    "walk": 1.5,
+    "integrity": 2.0,
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
-    "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+    "capability": [
+     "+1 profit growth 119%/yr (3y)",
+     "+0.5 ROCE 13%"
     ],
-    "walk": [],
-    "integrity": [],
+    "capital": [
+     "+0.5 return on new capital 11% (3y)"
+    ],
+    "walk": [
+     "1.5: only one checkable promise (kept)"
+    ],
+    "integrity": [
+     "-0.5 board not independent enough",
+     "-0.5 no concalls / presentations (low transparency)",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 58.58% and steady"
+    ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-1 operating cash flow negative (CFO/profit -0.71, 5y)",
+     "-0.5 other income 29.6% of profit before tax",
+     "-0.5 debtor days up 27→151",
+     "-0.5 inventory days up 58→139"
     ]
    },
-   "total": null,
+   "total": 5.5,
    "provisional": false,
-   "robot": false,
-   "stale": "no note"
+   "robot": true,
+   "stale": null
   },
   "544383": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
-    "accounts": 1.0
+    "capability": 2.0,
+    "capital": 0.5,
+    "walk": 1.5,
+    "integrity": 2.5,
+    "accounts": 0.5
    },
    "why": {
-    "capability": [],
-    "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+    "capability": [
+     "+1 profit growth 67%/yr (3y)",
+     "+1 ROCE 22.2%"
     ],
-    "walk": [],
-    "integrity": [],
+    "capital": [
+     "+0.5 return on new capital 16.4% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)",
+     "-0.5 money put into unrelated business"
+    ],
+    "walk": [
+     "1.5: kept 2, partly 0, missed 1 of 3 promises (67%)"
+    ],
+    "integrity": [
+     "-0.5 2 CFO / CS / auditor / independent director exits in 2 years",
+     "-0.5 board not independent enough",
+     "+0.5 promoter stake 65.96% and steady"
+    ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 weak cash conversion (CFO/profit 0.51, 5y)"
     ]
    },
-   "total": null,
+   "total": 7.0,
    "provisional": false,
-   "robot": false,
-   "stale": "no note"
+   "robot": true,
+   "stale": null
   },
   "544458": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
-    "accounts": 1.0
+    "capability": 1.5,
+    "capital": 0.5,
+    "walk": 2.0,
+    "integrity": 2.5,
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
-    "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+    "capability": [
+     "+1 profit growth 136%/yr (5y)",
+     "+0.5 ROCE 13.8%"
     ],
-    "walk": [],
-    "integrity": [],
+    "capital": [
+     "+0.5 return on new capital 11.8% (3y)"
+    ],
+    "walk": [
+     "2: kept 2, partly 1, missed 0 of 3 promises (83%)"
+    ],
+    "integrity": [
+     "-0.5 no segment break-up (low transparency)"
+    ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-1 operating cash flow negative (CFO/profit -0.58, 5y)"
     ]
    },
-   "total": null,
+   "total": 6.5,
    "provisional": false,
-   "robot": false,
-   "stale": "no note"
+   "robot": true,
+   "stale": null
   },
   "544809": {
    "parts": {
-    "capability": 0.0,
+    "capability": 2.0,
     "capital": 1.0,
-    "walk": null,
-    "integrity": null,
-    "accounts": 1.0
+    "walk": 0.5,
+    "integrity": 2.0,
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
-    "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+    "capability": [
+     "+1 profit growth 463%/yr (3y)",
+     "+1 ROCE 84%"
     ],
-    "walk": [],
-    "integrity": [],
+    "capital": [
+     "+1 return on new capital 25% (3y)"
+    ],
+    "walk": [
+     "0.5: no number guidance to check and no concalls"
+    ],
+    "integrity": [
+     "-0.5 one-man show, no successor",
+     "-0.5 no concalls / presentations (low transparency)",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 65.44% and steady"
+    ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-1 operating cash flow negative (CFO/profit -0.12, 5y)"
     ]
    },
-   "total": null,
+   "total": 5.5,
    "provisional": false,
-   "robot": false,
-   "stale": "no note"
+   "robot": true,
+   "stale": null
   },
   "APEXECO": {
    "parts": {
-    "capability": 0.0,
+    "capability": 1.5,
     "capital": 1.0,
     "walk": null,
     "integrity": null,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 65%/yr (5y)",
+     "+1 ROCE 41.4%",
+     "-0.5 ROCE falling (69% 3 years ago)"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 34.5% (3y)"
     ],
     "walk": [],
     "integrity": [],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 weak cash conversion (CFO/profit 0.33, 5y)"
     ]
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "BALUFORGE": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
+    "capability": 2.0,
+    "capital": 0.5,
     "walk": null,
     "integrity": null,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 102%/yr (5y)",
+     "+1 ROCE 22.7%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 19.2% (3y)"
     ],
     "walk": [],
     "integrity": [],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 weak cash conversion (CFO/profit 0.19, 5y)"
     ]
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "BELLACASA": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
+    "capability": 1.5,
+    "capital": 0.5,
     "walk": null,
     "integrity": null,
     "accounts": 1.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 30%/yr (5y)",
+     "+0.5 ROCE 15.2%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 13.4% (3y)"
     ],
     "walk": [],
     "integrity": [],
@@ -10853,189 +11152,217 @@
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "CANARYS": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
+    "capability": 1.5,
+    "capital": 0.5,
     "walk": null,
     "integrity": null,
-    "accounts": 1.0
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 46%/yr (5y)",
+     "+1 ROCE 22.6%",
+     "-0.5 ROCE falling (42% 3 years ago)"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 17.9% (3y)"
     ],
     "walk": [],
     "integrity": [],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-1 operating cash flow negative (CFO/profit -0.24, 5y)"
     ]
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "CAPACITE": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
+    "capability": 1.5,
+    "capital": 0.5,
     "walk": null,
     "integrity": null,
-    "accounts": 1.0
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 162%/yr (5y)",
+     "+0.5 ROCE 15.5%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 return on new capital 18.5% (3y)"
     ],
     "walk": [],
     "integrity": [],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 weak cash conversion (CFO/profit 0.56, 5y)",
+     "-0.5 debtor days up 71→151"
     ]
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "CARYSIL": {
    "parts": {
-    "capability": 0.0,
+    "capability": 1.5,
     "capital": 1.0,
     "walk": null,
     "integrity": null,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 20%/yr (5y)",
+     "+0.5 ROCE 18%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 27.5% (3y)"
     ],
     "walk": [],
     "integrity": [],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 inventory days up 184→319"
     ]
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "DBREALTY": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
+    "capability": 0.5,
+    "capital": 0.0,
     "walk": null,
     "integrity": null,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
-    "capability": [],
-    "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+    "capability": [
+     "+0.5 profit growth 13%/yr (5y)",
+     "0 ROCE 1.55%"
     ],
+    "capital": [],
     "walk": [],
     "integrity": [],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 other income 250.9% of profit before tax"
     ]
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "DEEPA": {
    "parts": {
-    "capability": 0.0,
+    "capability": 2.0,
     "capital": 1.0,
     "walk": null,
     "integrity": null,
-    "accounts": 1.0
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 68%/yr (3y)",
+     "+1 ROCE 51.6%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 26.4% (3y)"
     ],
     "walk": [],
     "integrity": [],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-1 operating cash flow negative (CFO/profit -0.09, 5y)"
     ]
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "DENTALKART": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
+    "capability": 0.5,
+    "capital": 0.0,
     "walk": null,
     "integrity": null,
-    "accounts": 1.0
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 93%/yr (5y)",
+     "0 ROCE 7.54%",
+     "-0.5 ROCE falling (80% 3 years ago)"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "0 return on new capital 3.3% (3y)"
     ],
     "walk": [],
     "integrity": [],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-1 operating cash flow negative (CFO/profit -0.73, 5y)",
+     "-0.5 other income 35.7% of profit before tax",
+     "-0.5 inventory days up 70→150"
     ]
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "EPWINDIA": {
    "parts": {
-    "capability": 0.0,
+    "capability": 2.0,
     "capital": 1.0,
     "walk": null,
     "integrity": null,
-    "accounts": 1.0
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 456%/yr (3y)",
+     "+1 ROCE 45.9%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 24% (3y)"
     ],
     "walk": [],
     "integrity": [],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-1 operating cash flow negative (CFO/profit -1.67, 5y)",
+     "-0.5 debtor days up 9→126"
     ]
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "HIRECT": {
    "parts": {
-    "capability": 0.0,
-    "capital": 1.0,
+    "capability": 0.5,
+    "capital": 1.5,
     "walk": null,
     "integrity": null,
     "accounts": 1.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+0.5 ROCE 18.8%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 26.8% (3y)",
+     "+0.5 dividend payout 12% (3y avg)"
     ],
     "walk": [],
     "integrity": [],
@@ -11045,21 +11372,24 @@
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "IFBIND": {
    "parts": {
-    "capability": 0.0,
+    "capability": 1.0,
     "capital": 1.0,
     "walk": null,
     "integrity": null,
     "accounts": 1.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+0.5 profit growth 17%/yr (5y)",
+     "+0.5 ROCE 18.2%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 39.9% (3y)"
     ],
     "walk": [],
     "integrity": [],
@@ -11069,7 +11399,7 @@
    },
    "total": null,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": "no note"
   },
   "INDIAGLYCO": {
