@@ -537,6 +537,8 @@ def cash_tax_ratio(direct_taxes, tax_exp, years=3):
     if not common:
         return None, None
     last = common[-years:]
+    if all(abs(direct_taxes[h]) < 0.005 for h in last):
+        return None, None     # no tax line in the cash flow (often not shown separately by small companies) = not known
     paid = sum(-direct_taxes[h] for h in last)
     exp = sum(tax_exp[h] for h in last)
     r3 = round(paid / exp, 2) if exp > 0 else None

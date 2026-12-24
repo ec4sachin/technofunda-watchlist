@@ -44,6 +44,7 @@ def test():
     # cash tax ratio (24 Dec 2026)
     import fundamentals as fx
     assert fx.cash_tax_ratio({"Mar 2024": -8, "Mar 2025": -9, "Mar 2026": -6}, {"Mar 2024": 10, "Mar 2025": 10, "Mar 2026": 12}) == (0.72, 0.5)
+    assert fx.cash_tax_ratio({"Mar 2025": 0, "Mar 2026": 0}, {"Mar 2025": 5, "Mar 2026": 6}) == (None, None)
     assert M.accounts({"cash_tax_3y": 0.45, "cfo_to_profit_5y": 1.0}, {})[0] == 0.5
     assert M.accounts({"cash_tax_3y": 0.95, "cfo_to_profit_5y": 1.0}, {})[0] == 1
     print("Management score v2 OK")
