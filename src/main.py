@@ -474,7 +474,7 @@ def mgmt_backfill(lists, snaps, today, limit=MGMT_BACKFILL_PER_RUN):
             snap = snaps.get(sym)
             if snap is None:            # MR stocks had no saved page before 18 Dec 2026
                 snap = snaps[sym] = {}
-            if (snap.get("mg_v") or 0) >= 2 or n >= limit or storage.screener_blocked():   # 2 = management + business numbers
+            if (snap.get("mg_v") or 0) >= 3 or n >= limit or storage.screener_blocked():   # 3 = management + business + cash tax
                 continue
             if snap.get("mg_try") == today:
                 continue

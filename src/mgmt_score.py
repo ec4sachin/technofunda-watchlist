@@ -226,6 +226,10 @@ def accounts(f, x):
     if oi is not None and oi > 25:
         pts -= 0.5
         why.append(f"-0.5 other income {oi:g}% of profit before tax")
+    ct = _g(f, "cash_tax_3y")    # 24 Dec 2026: cash tax paid vs tax in the P&L, 3 years (ideal 0.8-1.2)
+    if ct is not None and ct < 0.6:
+        pts -= 0.5
+        why.append(f"-0.5 cash tax paid only {ct * 100:.0f}% of the tax in the P&L (3y) - profit may be overstated")
     cl, nw = _num((x or {}).get("contingent_cr")), _g(f, "mg_networth")
     if cl is not None and nw and nw > 0 and cl / nw > 0.25:
         pts -= 0.5

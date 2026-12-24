@@ -430,7 +430,16 @@ def _mgmt_metrics(m, pl_head, pl, bs, r, prom):
                 f0, c0 = _avail(fa, -1), (_avail(cw, -1) if cw else 0) or 0
                 if f0 is not None and f0 + c0 > 0:
                     m["bz_asset_turn"] = round(last_sales / (f0 + c0), 2)
-        m["mg_v"] = 2       # 1 = management numbers, 2 = + business numbers
+        # Tax expense in the P&L per full year = profit before tax x tax % (24 Dec 2026: cash tax ratio)
+        taxp = _row(pl, "tax %")
+        if pbt and taxp and len(taxp) >= full:
+            te = {}
+            for h, b_, t_ in zip(heads, pbt[:full], taxp[:full]):
+                if b_ is not None and t_ is not None:
+                    te[h] = round(b_ * t_ / 100, 2)
+            if te:
+                m["_tax_exp"] = te
+        m["mg_v"] = 3       # 1 = management numbers, 2 = + business numbers, 3 = + cash tax ratio
     except Exception:   # a page layout surprise must never stop the normal marks
         pass
 
@@ -445,7 +454,8 @@ SNAPSHOT_KEYS = ("market_cap", "price", "high_52w", "low_52w", "pe", "book_value
                  "exq_sales_g", "exq_profit_g", "exq_op", "exq_profit", "exq_eps", "exq_sales",
                  "mg_other_inc_pct", "mg_inc_roce", "mg_cwip_pct", "mg_cwip_years", "mg_payout_3y", "mg_roce_3y_ago",
                  "mg_debtor_days_3y_ago", "mg_inv_days", "mg_inv_days_3y_ago", "mg_prom_change_3y", "mg_networth", "mg_v",
-                 "bz_opm_avg", "bz_opm_sd", "bz_opm_years", "bz_pricing", "bz_sales_down", "bz_sales_years", "bz_asset_turn")
+                 "bz_opm_avg", "bz_opm_sd", "bz_opm_years", "bz_pricing", "bz_sales_down", "bz_sales_years", "bz_asset_turn",
+                 "cash_tax_3y", "cash_tax_1y")
 
 
 def snapshot(m, today=""):
@@ -505,7 +515,59 @@ def fetch_metrics(code, consolidated=True, session=None, pause=2.0):
     if best is not None:
         add_outlook(best, code)
         best["_code"] = code
+        try:
+            add_cash_tax(best, s, pause)
+        except Exception:   # never stop the normal marks for this
+            pass
     return best
+
+
+def _num_txt(v):
+    try:
+        return float(str(v).replace(",", "").strip())
+    except (TypeError, ValueError):
+        return None
+
+
+def cash_tax_ratio(direct_taxes, tax_exp, years=3):
+    """Cash tax ÷ tax expense. direct_taxes = {"Mar 2026": -12.3, ...} from the cash flow (taxes paid are negative),
+    tax_exp = {"Mar 2026": 13.1, ...} from the P&L. Returns (ratio over the last `years` common years, latest year ratio)."""
+    common = [h for h in tax_exp if h in direct_taxes and direct_taxes[h] is not None and tax_exp[h] is not None]
+    common.sort(key=lambda h: _month_index(h) or 0)
+    if not common:
+        return None, None
+    last = common[-years:]
+    paid = sum(-direct_taxes[h] for h in last)
+    exp = sum(tax_exp[h] for h in last)
+    r3 = round(paid / exp, 2) if exp > 0 else None
+    h = common[-1]
+    r1 = round(-direct_taxes[h] / tax_exp[h], 2) if tax_exp[h] > 0 else None
+    return r3, r1
+
+
+def add_cash_tax(m, s, pause=2.0):
+    """Cash tax to tax expense (24 Dec 2026, Sacheen): taxes actually paid in cash (cash flow, 'Direct taxes') vs the
+    tax charged in the P&L. Reads Screener's cash-flow break-up for the company."""
+    cid, te = m.get("_company_id"), m.pop("_tax_exp", None)
+    if not cid or not te:
+        return m
+    cons = "consolidated" if "consolidated" in m.get("_path", "") else ""
+    url = f"{BASE}/api/company/{cid}/schedules/?parent=Cash+from+Operating+Activity&section=cash-flow&consolidated={cons}"
+    r = _get(s, url)
+    time.sleep(pause)
+    if r is None or r.status_code != 200:
+        return m
+    data = r.json()
+    row = next((v for k, v in data.items() if "direct tax" in k.lower() and isinstance(v, dict)), None)
+    if not row:
+        return m
+    dt = {h: _num_txt(v) for h, v in row.items() if _month_index(h)}
+    r3, r1 = cash_tax_ratio(dt, te)
+    if r3 is not None:
+        m["cash_tax_3y"] = r3
+    if r1 is not None:
+        m["cash_tax_1y"] = r1
+    return m
 
 
 OUTLOOK_FILE = "outlook.json"   # written by Claude after reading concalls / PPTs / announcements (on your request)

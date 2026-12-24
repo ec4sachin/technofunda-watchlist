@@ -626,7 +626,7 @@ function mgmtHTML(sym){
   const partsLine = S.parts ? `<span class="mut mgp">${MG_PARTS.map(([k, l, n]) => `<span title="${esc(l)} ${P[k] == null ? "not scored yet" : P[k] + "/" + n}: ${esc((Y[k] || []).join(" · "))}">${l.split(" ")[0]} ${dots(P[k], n)}</span>`).join(" · ")}</span>` : "";
   const robotNums = () => {
     const it = [["Return on new capital (3y)", f.mg_inc_roce, "%"], ["ROCE now / 3y ago", f.roce != null ? f.roce + (f.mg_roce_3y_ago != null ? " / " + f.mg_roce_3y_ago : "") : null, "%"],
-      ["Cash conversion CFO/profit (5y)", f.cfo_to_profit_5y, ""], ["Other income / profit before tax", f.mg_other_inc_pct, "%"],
+      ["Cash conversion CFO/profit (5y)", f.cfo_to_profit_5y, ""], ["Cash tax / tax expense (3y · last yr)", f.cash_tax_3y != null ? f.cash_tax_3y + (f.cash_tax_1y != null ? " · " + f.cash_tax_1y : "") : null, ""], ["Other income / profit before tax", f.mg_other_inc_pct, "%"],
       ["Capital work in progress", f.mg_cwip_pct, "%"], ["Dividend payout (3y avg)", f.mg_payout_3y, "%"],
       ["Debtor days now / 3y ago", f.debtor_days != null ? f.debtor_days + (f.mg_debtor_days_3y_ago != null ? " / " + f.mg_debtor_days_3y_ago : "") : null, ""],
       ["Promoter holding change 1y / 3y", pc != null ? pc + (f.mg_prom_change_3y != null ? " / " + f.mg_prom_change_3y : "") : null, " pts"]];
@@ -1736,7 +1736,7 @@ function fundHTML(f){
       kv("Profit TTM", pc(f.profit_growth_ttm)), kv("Profit 3 years", pc(f.profit_growth_3y)), kv("Profit 5 years", pc(f.profit_growth_5y)),
       kv(half ? "Sales, latest half vs LY" : "Sales, latest qtr vs LY", pc(f.sales_growth_qtr_yoy)), kv(half ? "Profit, latest half vs LY" : "Profit, latest qtr vs LY", pc(f.profit_growth_qtr_yoy))]) +
     grp("Health", [kv("Debt / Equity", fmtN(f.debt_to_equity)), kv("Interest cover", f.interest_coverage == null ? "—" : f.interest_coverage >= 999 ? "No interest" : fmtN(f.interest_coverage, 1) + "×"),
-      kv("CFO / Profit 5Y", fmtN(f.cfo_to_profit_5y)), kv("Debtor days", fmtN(f.debtor_days, 0)), kv("Working cap. days", fmtN(f.working_capital_days, 0)),
+      kv("CFO / Profit 5Y", fmtN(f.cfo_to_profit_5y)), kv("Cash tax / Tax exp. 3Y", fmtN(f.cash_tax_3y)), kv("Debtor days", fmtN(f.debtor_days, 0)), kv("Working cap. days", fmtN(f.working_capital_days, 0)),
       kv("OPM latest " + (half ? "half" : "qtr"), pc(f.opm_latest_qtr)), kv("OPM last year", pc(f.opm_last_year)), kv("Net profit TTM", f.net_profit_ttm != null ? "₹" + fmtN(f.net_profit_ttm, 1) + " Cr" : "—")]) +
     grp("Shareholding", [kv("Promoters", pc(f.promoter_holding)), kv("Promoter change 1Y", f.promoter_change_1y != null ? (f.promoter_change_1y > 0 ? "+" : "") + fmtN(f.promoter_change_1y) + " pts" : "—"),
       kv("FII + DII", pc(f.fii_dii_latest)), kv("Shareholders", fmtN(f.shareholders_latest, 0))]);
