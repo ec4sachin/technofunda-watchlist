@@ -373,7 +373,7 @@ main.wide{max-width:max(1080px,80vw)}
 .steps{margin:12px 0 0;padding-left:20px;color:var(--muted);font-size:13.5px;display:flex;flex-direction:column;gap:4px}
 
 .cs.mg{margin-top:12px}.mgl{margin:4px 0 6px 18px;padding:0}.mgl li{margin:2px 0}.sun.lo{background:color-mix(in srgb,var(--down) 15%,transparent);color:var(--down)}
-.mgv{margin:4px 0 6px}.mgr{display:flex;gap:8px;font-size:13px;line-height:1.4;padding:3px 0;border-top:1px dashed var(--line)}.mgk{flex:0 0 118px;color:var(--muted);white-space:nowrap}.mgp{font-size:11px;font-weight:500;margin-left:6px;letter-spacing:.5px}.mgd{margin-top:6px}.mgt{font-size:12px;border-collapse:collapse}.mgt td{padding:1px 8px 1px 0}.mgw{font-size:12px;margin:3px 0}.mgd summary{cursor:pointer;color:var(--muted);font-size:12px}
+.mgv{margin:4px 0 6px}.mgr{display:flex;gap:8px;font-size:13px;line-height:1.4;padding:3px 0;border-top:1px dashed var(--line)}.mgk{flex:0 0 118px;color:var(--muted);white-space:nowrap}.mgp{font-size:11px;font-weight:500;margin-left:6px;letter-spacing:.5px}.mgd{margin-top:6px}table.rs td{padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}.mgt{font-size:12px;border-collapse:collapse}.mgt td{padding:1px 8px 1px 0}.mgw{font-size:12px;margin:3px 0}.mgd summary{cursor:pointer;color:var(--muted);font-size:12px}
 </style>
 
 <header><div class="wrap">
@@ -382,6 +382,7 @@ main.wide{max-width:max(1080px,80vw)}
     <button class="tab" role="tab" data-v="sp" id="t-sp">SP<b id="c-sp">0</b></button>
     <button class="tab" role="tab" data-v="dt" id="t-dt">DT<b id="c-dt">0</b></button>
     <button class="tab" role="tab" data-v="mr" id="t-mr" title="Monthly Removed – checked again every monthly review">MR<b id="c-mr">0</b></button>
+    <button class="tab" role="tab" data-v="rs" id="t-rs" title="RS scanner – smallcaps stronger than the Smallcap 100 over 12 and 52 weeks, above 200 EMA">RS<b id="c-rs">0</b></button>
     <button class="tab" role="tab" data-v="today" id="t-today">Today<b id="c-today">0</b></button>
     <button class="tab" role="tab" data-v="history" id="t-history">History</button>
     <button class="tab" role="tab" data-v="alerts" id="t-alerts">Alerts<b id="c-alerts">0</b></button>
@@ -436,6 +437,7 @@ main.wide{max-width:max(1080px,80vw)}
   <section id="v-alerts" hidden></section>
   <section id="v-strategy" hidden></section>
   <section id="v-sector" hidden></section>
+  <section id="v-rs" hidden></section>
   <section id="v-tasks" hidden></section>
 
   <section class="viewer" id="panel" hidden aria-label="Stock chart and details">
@@ -2534,7 +2536,7 @@ async function refreshTasks(){
 
 document.addEventListener("click", e => { const b = e.target.closest("[data-v-go]"); if (b) { location.hash = b.dataset.vGo; show(b.dataset.vGo); } });
 function show(v){
-  if (!["sp", "dt", "mr", "today", "history", "alerts", "strategy", "sector", "tasks"].includes(v)) v = "sp";
+  if (!["sp", "dt", "mr", "rs", "today", "history", "alerts", "strategy", "sector", "tasks"].includes(v)) v = "sp";
   view = v;
   if (cur) { if (chartObj) { chartObj.remove(); chartObj = null; } cur = null; document.getElementById("panel").hidden = true;
     document.getElementById("strip").hidden = false; document.querySelector("main").classList.remove("wide"); document.body.classList.remove("viewing"); }
@@ -2545,6 +2547,7 @@ function show(v){
   document.getElementById("v-alerts").hidden = v !== "alerts";
   document.getElementById("v-strategy").hidden = v !== "strategy";
   document.getElementById("v-sector").hidden = v !== "sector";
+  document.getElementById("v-rs").hidden = v !== "rs";
   document.getElementById("v-tasks").hidden = v !== "tasks";
   // the 4 count boxes (SP / DT / changes / average marks) only on the SP, DT and Sector Rotation tabs (2 Dec 2026)
   document.getElementById("strip").hidden = !["sp", "dt", "sector"].includes(v);
@@ -2552,6 +2555,38 @@ function show(v){
   if (v === "sp" || v === "dt" || v === "mr") drawList();
   if (v === "strategy") drawStrategies();
   if (v === "sector") drawSectors();
+  if (v === "rs") drawRS();
+}
+// RS scanner (24 Dec 2026, src/rs_scan.py): smallcaps (AMFI rank 251+, avg mcap ₹500 cr+) beating the Smallcap 100 over
+// 12 weeks AND 52 weeks and trading above the 200 EMA. Independent of SP / DT / MR.
+let rsSort = "score";
+function drawRS(){
+  const R = D.rs || {}, el = document.getElementById("v-rs");
+  if (!R.as_of) { el.innerHTML = `<div class="empty">The RS scanner fills after the next robot run (the first price download takes 2 runs).</div>`; return; }
+  const q = "";
+  const key = {score: x => -x.score, rs12: x => -x.rs12, rs52: x => -x.rs52, mcap: x => -x.mcap, ema: x => x.above_ema_pct, new: x => -Date.parse(x.since || 0), name: x => x.name.toLowerCase()}[rsSort];
+  const rows = (R.stocks || []).filter(x => !q || (x.name + " " + x.nse + " " + x.code).toLowerCase().includes(q)).slice().sort((a, b) => { const p = key(a), r = key(b); return p < r ? -1 : p > r ? 1 : 0; });
+  const pc = v => v == null ? "–" : `<span class="${v >= 0 ? "up" : "down"}">${v > 0 ? "+" : ""}${(+v).toFixed(1)}%</span>`;
+  const ix = R.index || {};
+  const days = d => Math.round((Date.parse(R.as_of) - Date.parse(d)) / 864e5);
+  const fmtCr = v => v >= 1000 ? "₹" + (v / 1000).toFixed(1) + "k cr" : "₹" + Math.round(v) + " cr";
+  const tr = rows.map((x, i) => {
+    const nw = days(x.since) <= 7;
+    const scr = `https://www.screener.in/company/${encodeURIComponent(x.nse || x.code)}/`, tv = `https://www.tradingview.com/chart/?symbol=${x.nse ? "NSE:" + encodeURIComponent(x.nse) : "BSE:" + x.code}`;
+    return `<tr><td class="mut">${i + 1}</td><td><b>${esc(x.name)}</b>${nw ? ` <b class="nb">NEW</b>` : ""}<br><span class="mut sym">${esc(x.nse || x.bse_sym || "")} · ${esc(x.code)}</span></td>
+      <td>₹${(+x.close).toLocaleString("en-IN")}<br><span class="mut">${pc(x.above_ema_pct)} vs 200 EMA</span></td>
+      <td>${pc(x.r12)}<br><span class="mut">RS ${pc(x.rs12)}</span></td><td>${pc(x.r52)}<br><span class="mut">RS ${pc(x.rs52)}</span></td>
+      <td><b>${(+x.score).toFixed(1)}</b></td><td>${fmtCr(x.mcap)}<br><span class="mut">${x.value_cr != null ? "₹" + x.value_cr + " cr/day" : ""}</span></td>
+      <td><a href="${scr}" target="_blank" rel="noopener">Screener</a><br><a href="${tv}" target="_blank" rel="noopener">Chart</a></td></tr>`; }).join("");
+  const opt = [["score", "RS score (strongest first)"], ["rs12", "12-week RS"], ["rs52", "52-week RS"], ["mcap", "Market cap"], ["ema", "Closest to 200 EMA"], ["new", "Newest in list"], ["name", "Name"]];
+  el.innerHTML = `<div class="st-head"><div><h2 style="margin:0">RS scanner – smallcaps stronger than the Smallcap 100</h2>
+      <div class="meta">${esc(R.as_of)} · Smallcap 100: 12 weeks ${pc(ix.r12)}, 52 weeks ${pc(ix.r52)} · ${R.count} of ${R.measured} smallcaps pass (AMFI ${esc(R.amfi_period || "")} list: rank 251+, avg market cap ₹500 cr+, ${R.smallcaps} stocks, ${R.with_bse} on BSE)
+      ${R.complete === false || (R.too_short || 0) > (R.measured || 0) ? `<br>⏳ Price history is still filling – the list grows over the next runs.` : ""}</div></div>
+      <label class="mut">Sort <select id="rs-sort">${opt.map(([k, l]) => `<option value="${k}"${k === rsSort ? " selected" : ""}>${l}</option>`).join("")}</select></label></div>
+    <div class="aform" style="display:block;overflow-x:auto"><table class="rc rs" style="width:100%;border-collapse:collapse;font:500 13px var(--f-mono)">
+      <tr style="text-align:left;color:var(--muted)"><th>#</th><th>Stock</th><th>Price</th><th>12 weeks</th><th>52 weeks</th><th>RS score</th><th>Mcap</th><th></th></tr>${tr || `<tr><td colspan="8" class="mut">No stock matches.</td></tr>`}</table>
+      <p class="src" style="margin:8px 0 0">Rules: return over 12 weeks AND 52 weeks better than the Nifty Smallcap 100 (RS above 0), and price above the 200-day EMA. RS = how much more the stock gained than the index. RS score = average of the 12-week and 52-week RS. Updated every robot run. Not linked to SP / DT / MR.</p></div>`;
+  const sel = document.getElementById("rs-sort"); if (sel) sel.onchange = () => { rsSort = sel.value; drawRS(); };
 }
 
 let drawStrip = () => {};
@@ -2561,6 +2596,7 @@ let drawStrip = () => {};
   document.getElementById("c-sp").textContent = D.SP.length;
   document.getElementById("c-dt").textContent = D.DT.length;
   document.getElementById("c-mr").textContent = (D.MR || []).length;
+  document.getElementById("c-rs").textContent = ((D.rs || {}).stocks || []).length;
   document.getElementById("c-today").textContent = changes;
   document.getElementById("runline").textContent = r.run_at ? "Last run " + r.run_at + (r.price_date ? " · prices of " + r.price_date : "") + (r.charts_at ? " · charts " + r.charts_at : "") : "Waiting for first run";
   const stat = (k, v, sub, cls) => `<div class="stat"><div class="k">${k}</div><div class="v ${cls || ""}">${v}${sub ? `<small>${sub}</small>` : ""}</div></div>`;
@@ -2697,6 +2733,15 @@ def _biz_scores(sp, dt):
         return {}
 
 
+def _rs_scan():
+    """data/rs_scan.json (src/rs_scan.py, 24 Dec 2026): the RS scanner list."""
+    try:
+        import storage
+        return storage.load_json("rs_scan.json", {}) or {}
+    except Exception:
+        return {}
+
+
 def _cat_scores(sp, dt):
     """data/cat_scores.json (src/cat_score.py, 18 Dec 2026)."""
     try:
@@ -2823,7 +2868,7 @@ def page_data(sp, dt, run, history, rules_cfg, banner="", snaps=None, charts=Non
         return [{**items[s], "symbol": s, "chart": chart_url(s),
                  "screener": screener_url(s, items[s].get("consolidated", "yes"))} for s in sorted(items)]
     return {
-        "SP": rows(sp), "DT": rows(dt), "MR": rows(mr_), "run": run or {}, "history": history or [],
+        "SP": rows(sp), "DT": rows(dt), "MR": rows(mr_), "run": run or {}, "history": history or [], "rs": _rs_scan(),
         "fund": {k: v for k, v in (snaps or {}).items() if k in sp or k in dt or k in mr_},
         "alerts": _alerts_view(alerts),
         "catalysts": _catalysts(sp, dt),

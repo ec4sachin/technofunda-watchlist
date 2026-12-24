@@ -1299,6 +1299,15 @@ def main():
     storage.save_list("SP", sp)
     storage.save_list("MR", mr)
     storage.save_list("DT", dt)
+    # RS scanner (24 Dec 2026): smallcaps beating the Smallcap 100 over 12 and 52 weeks, above the 200 EMA
+    if mode != "charts" and not storage.out_of_time():
+        try:
+            import rs_scan
+            rsr = rs_scan.run(today)
+            if rsr.get("error"):
+                report["warnings"].append(f"RS scanner: {rsr['error']}")
+        except Exception as e:   # never stop the run for this
+            report["warnings"].append(f"RS scanner failed: {e}")
     listed = set(sp) | set(dt) | set(mr)      # MR kept too (18 Dec 2026: management numbers of MR stocks)
     snaps = {k: v for k, v in snaps.items() if k in listed}
     storage.save_json("fundamentals.json", snaps)

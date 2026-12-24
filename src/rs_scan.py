@@ -1,0 +1,237 @@
+"""RS scanner (24 Dec 2026, Sacheen): smallcap stocks stronger than the Nifty Smallcap 100 over BOTH 12 weeks and 52 weeks,
+and trading above their 200-day EMA. Independent of the SP / DT / MR watchlists.
+
+Universe = every listed small cap by SEBI / AMFI: ranked below 250 by 6-month average market cap (AMFI's half-yearly
+list), with an average market cap of at least MIN_MCAP_CR. Prices = BSE daily price files (data/rs_days/, raw prices,
+split / bonus gaps adjusted). Index = data/index_smallcap100.csv.
+
+  12-week return  = close today / close 12 weeks (84 days) ago - 1      52-week return = same over 364 days
+  RS 12w / 52w    = (1 + stock return) / (1 + Smallcap 100 return) - 1, in %  (above 0 = it beat the index)
+  RS score        = average of RS 12w and RS 52w (the list is sorted by it, strongest first)
+Result: data/rs_scan.json."""
+import csv
+import io
+import os
+from datetime import datetime, timedelta
+
+import bhav
+import market
+import prices
+import storage
+import universe
+
+MIN_MCAP_CR = 500          # Sacheen 24 Dec 2026: "All smallcaps ... above ₹500 cr"
+SMALL_FROM_RANK = 251      # SEBI: 1-100 large, 101-250 mid, 251+ small
+DAY_DIR = "rs_days"
+DAYS_BACK = 420            # calendar days of BSE files kept (52 weeks + room for the 200 EMA)
+FILES_PER_RUN = 150        # the first fill takes 2 runs, then 1 file a day
+AMFI_FILE = "amfi_mcap.json"
+OUT = "rs_scan.json"
+URLS = ["https://portal.amfiindia.com/spages/AverageMarketCapitalization{d}.xlsx",
+        "https://www.amfiindia.com/Themes/Theme1/downloads/AverageMarketCapitalization{d}.xlsx",
+        "https://portal.amfiindia.com/spages/AverageMarketCapitalization{d}.xls"]
+
+
+def _periods(today):
+    """AMFI half-year list dates, newest first: 31Dec / 30Jun (published early Jan / Jul)."""
+    y = int(today[:4])
+    out = []
+    for yy in (y, y - 1, y - 2):
+        out += [f"31Dec{yy}", f"30Jun{yy}"]
+    ok = []
+    for p in out:
+        d = datetime.strptime(p, "%d%b%Y")
+        if d + timedelta(days=5) <= datetime.strptime(today, "%Y-%m-%d"):
+            ok.append(p)
+    return ok
+
+
+def parse_amfi(content):
+    """AMFI 'Average Market Capitalization' Excel -> [{name, isin, bse, nse, mcap, rank, cat}] (rank 1 = largest)."""
+    import pandas as pd
+    raw = pd.read_excel(io.BytesIO(content), header=None)
+    hdr = None
+    for i in range(min(15, len(raw))):
+        cells = [str(x).strip().lower() for x in raw.iloc[i].tolist()]
+        if any("isin" in c for c in cells):
+            hdr = i
+            break
+    if hdr is None:
+        return []
+    cols = [str(x).strip().lower() for x in raw.iloc[hdr].tolist()]
+
+    def col(*keys, avoid=()):
+        for j, c in enumerate(cols):
+            if all(k in c for k in keys) and not any(a in c for a in avoid):
+                return j
+        return None
+    ci, cn, cb, cs = col("isin"), col("company"), col("bse", "symbol"), col("nse", "symbol")
+    cm = col("average of all") if col("average of all") is not None else col("average", "all")
+    cc = col("categor")
+    if ci is None or cm is None:
+        return []
+    out = []
+    for _, r in raw.iloc[hdr + 1:].iterrows():
+        isin = str(r.iloc[ci]).strip().upper()
+        try:
+            mc = float(str(r.iloc[cm]).replace(",", ""))
+        except ValueError:
+            continue
+        if len(isin) != 12 or not isin.startswith("IN") or mc != mc:
+            continue
+        g = lambda j: "" if j is None or str(r.iloc[j]) == "nan" else str(r.iloc[j]).strip()  # noqa: E731
+        out.append({"name": g(cn), "isin": isin, "bse": g(cb), "nse": g(cs).upper(), "mcap": round(mc, 1), "cat": g(cc)})
+    out.sort(key=lambda x: -x["mcap"])
+    for i, x in enumerate(out, 1):
+        x["rank"] = i
+    return out
+
+
+def amfi_list(today, session):
+    """The newest AMFI list (downloaded once per half-year, kept in data/amfi_mcap.json)."""
+    have = storage.load_json(AMFI_FILE, {}) or {}
+    for p in _periods(today):
+        if have.get("period") == p:
+            return have
+        if p in (have.get("tried") or {}).get(today, []):
+            continue
+        for u in URLS:
+            try:
+                r = session.get(u.format(d=p), headers=bhav.UA, timeout=60)
+            except Exception:
+                continue
+            if r.status_code == 200 and len(r.content) > 10000:
+                try:
+                    rows = parse_amfi(r.content)
+                except Exception:
+                    rows = []
+                if len(rows) > 1000:
+                    data = {"period": p, "url": u.format(d=p), "count": len(rows), "rows": rows, "got": today}
+                    storage.save_json(AMFI_FILE, data)
+                    return data
+        have.setdefault("tried", {}).setdefault(today, []).append(p)
+        if have.get("rows"):          # an older list we already have is better than nothing
+            have["tried"] = {today: have["tried"][today]}
+            storage.save_json(AMFI_FILE, have)
+            return have
+    return have if have.get("rows") else None
+
+
+def smallcaps(am):
+    return [x for x in am["rows"] if x["rank"] >= SMALL_FROM_RANK and x["mcap"] >= MIN_MCAP_CR]
+
+
+def _close_on(t, c, day):
+    """Close on the last trading day on or before `day` (t sorted dates)."""
+    import bisect
+    i = bisect.bisect_right(t, day) - 1
+    return c[i] if i >= 0 else None
+
+
+def ema(vals, n=200):
+    k, e = 2 / (n + 1), None
+    for v in vals:
+        e = v if e is None else v * k + e * (1 - k)
+    return e
+
+
+def measure(t, c, it, ic):
+    """Stock dates/closes t, c and index dates/closes it, ic -> numbers, or None if too little history.
+    Both are measured up to the same day (the earlier of the two last days)."""
+    if len(t) < 200:
+        return None
+    last = min(t[-1], it[-1])
+    d12 = (datetime.strptime(last, "%Y-%m-%d") - timedelta(days=84)).strftime("%Y-%m-%d")
+    d52 = (datetime.strptime(last, "%Y-%m-%d") - timedelta(days=364)).strftime("%Y-%m-%d")
+    if t[0] > d52:
+        return None                       # listed less than 52 weeks ago
+    p, p12, p52 = _close_on(t, c, last), _close_on(t, c, d12), _close_on(t, c, d52)
+    i0, i12, i52 = _close_on(it, ic, last), _close_on(it, ic, d12), _close_on(it, ic, d52)
+    if not all([p, p12, p52, i0, i12, i52]):
+        return None
+    s12, s52, x12, x52 = p / p12 - 1, p / p52 - 1, i0 / i12 - 1, i0 / i52 - 1
+    e = ema(c, 200)
+    rs12, rs52 = ((1 + s12) / (1 + x12) - 1) * 100, ((1 + s52) / (1 + x52) - 1) * 100
+    return {"close": round(p, 2), "ema200": round(e, 2), "above_ema_pct": round((p / e - 1) * 100, 1),
+            "r12": round(s12 * 100, 1), "r52": round(s52 * 100, 1), "rs12": round(rs12, 1), "rs52": round(rs52, 1),
+            "score": round((rs12 + rs52) / 2, 1), "date": last}
+
+
+def series(days):
+    """{date: (o, h, l, c, v)} raw BSE candles -> (dates, closes) with split / bonus gaps adjusted."""
+    ds = sorted(days)
+    rows = [list(days[d]) for d in ds]
+    universe._raw_adjust(rows)
+    return ds, [r[3] for r in rows], [r[4] for r in rows]
+
+
+def run(today, session=None):
+    import requests
+    s = session or requests.Session()
+    prev = storage.load_json(OUT, {}) or {}
+    am = amfi_list(today, s)
+    if not am:
+        return {"error": "AMFI market-cap list could not be downloaded"}
+    small = smallcaps(am)
+    # ISIN -> BSE code from the latest BSE price file
+    ex = bhav.Exchange("BSE", bhav.BSE_URLS, s)
+    now = datetime.now(prices.IST).replace(tzinfo=None)
+    rows = None
+    for k in range(1, 8):
+        d = now - timedelta(days=k)
+        if d.weekday() < 5:
+            rows = ex.day(d)
+            if rows:
+                break
+    if not rows:
+        return {"error": "BSE price file could not be downloaded"}
+    by_isin = {}
+    for r in rows:
+        if r.get("isin") and str(r.get("code", "")).isdigit():
+            by_isin.setdefault(r["isin"], r)
+    want = {}
+    for x in small:
+        r = by_isin.get(x["isin"])
+        if r:
+            want[r["code"]] = {**x, "code": r["code"], "bse_sym": r.get("symbol", "")}
+    days = universe._bse_days(sorted(want), s, limit=FILES_PER_RUN, day_dir=DAY_DIR, days_back=DAYS_BACK)
+    idx = market.cached() or {}
+    it, ic = idx.get("t") or [], idx.get("c") or []
+    if not it:
+        return {"error": "Smallcap 100 index closes missing"}
+    since = {x["code"]: x.get("since", today) for x in prev.get("stocks") or []}
+    i_last = it[-1]
+    d12 = (datetime.strptime(i_last, "%Y-%m-%d") - timedelta(days=84)).strftime("%Y-%m-%d")
+    d52 = (datetime.strptime(i_last, "%Y-%m-%d") - timedelta(days=364)).strftime("%Y-%m-%d")
+    ix = {"date": i_last, "r12": round((ic[-1] / _close_on(it, ic, d12) - 1) * 100, 1),
+          "r52": round((ic[-1] / _close_on(it, ic, d52) - 1) * 100, 1)}
+    out, measured, short = [], 0, 0
+    for code, x in want.items():
+        dd = days.get(code)
+        if not dd:
+            continue
+        t, c, v = series(dd)
+        if t[-1] < (datetime.strptime(i_last, "%Y-%m-%d") - timedelta(days=10)).strftime("%Y-%m-%d"):
+            continue                       # not traded lately
+        m = measure(t, c, it, ic)
+        if m is None:
+            short += 1
+            continue
+        measured += 1
+        if m["rs12"] > 0 and m["rs52"] > 0 and m["close"] > m["ema200"]:
+            val = sum(cc * vv for cc, vv in zip(c[-20:], v[-20:])) / max(1, len(c[-20:])) / 1e7
+            out.append({"code": code, "nse": x.get("nse", ""), "bse_sym": x.get("bse_sym", ""), "name": x["name"],
+                        "mcap": x["mcap"], "amfi_rank": x["rank"], "value_cr": round(val, 2),
+                        "since": since.get(code, today), **m})
+    out.sort(key=lambda z: -z["score"])
+    for i, z in enumerate(out, 1):
+        z["rank"] = i
+    old = {x["code"] for x in prev.get("stocks") or []}
+    new = {x["code"] for x in out}
+    res = {"as_of": today, "index": ix, "amfi_period": am.get("period"), "smallcaps": len(small), "with_bse": len(want),
+           "measured": measured, "too_short": short, "count": len(out),
+           "complete": len(days) >= 0.8 * len(want), "stocks": out,
+           "dropped": [{"code": x["code"], "name": x["name"]} for x in prev.get("stocks") or [] if x["code"] not in new][:50] if prev.get("as_of") != today else prev.get("dropped", []),
+           "new_today": sorted(new - old) if prev.get("as_of") != today else prev.get("new_today", [])}
+    storage.save_json(OUT, res)
+    return res

@@ -296,11 +296,13 @@ def _save_day(folder, ds, rows, want, keep=None):
                 w.writerow([code, *row])
 
 
-def _bse_days(codes, session, today=None, limit=MAX_BSE_FILES_PER_RUN, exchange=None):
+def _bse_days(codes, session, today=None, limit=MAX_BSE_FILES_PER_RUN, exchange=None, day_dir=None, days_back=None):
     """BSE daily price files -> data/bse_days/YYYY-MM-DD.csv with only the rows of `codes`.
     Codes added to the list later get the days already saved filled in too (a few hundred files per run).
     Returns {code: {date: (o, h, l, c, v)}}."""
-    folder = os.path.join(storage.DATA, DAY_DIR)
+    day_dir = day_dir or DAY_DIR                 # the RS scanner keeps its own folder (24 Dec 2026)
+    days_back = days_back or BSE_DAYS_BACK
+    folder = os.path.join(storage.DATA, day_dir)
     os.makedirs(folder, exist_ok=True)
     pt = os.path.join(folder, "no_file.txt")
     no_file = set(open(pt).read().split()) if os.path.exists(pt) else set()
@@ -309,7 +311,7 @@ def _bse_days(codes, session, today=None, limit=MAX_BSE_FILES_PER_RUN, exchange=
     now = today or datetime.now(prices.IST).replace(tzinfo=None)
     want = set(codes)
     # which codes the saved day files cover. Files saved before this note existed: the codes found in them.
-    cov_name = os.path.join(DAY_DIR, "covered.json")
+    cov_name = os.path.join(day_dir, "covered.json")
     cov = storage.load_json(cov_name, None)
     if not isinstance(cov, dict):
         found = set()
@@ -325,7 +327,7 @@ def _bse_days(codes, session, today=None, limit=MAX_BSE_FILES_PER_RUN, exchange=
     if new_codes:   # codes that joined the list: the days already saved get their rows too
         refill = {"codes": sorted(set(refill.get("codes", [])) | new_codes), "done": []}
     tried, new_missing = 0, []
-    for k in range(BSE_DAYS_BACK):
+    for k in range(days_back):
         d = now - timedelta(days=k)
         ds = d.strftime("%Y-%m-%d")
         if d.weekday() >= 5 or ds in files or (ds in no_file and k > 5):
@@ -368,7 +370,7 @@ def _bse_days(codes, session, today=None, limit=MAX_BSE_FILES_PER_RUN, exchange=
     if new_missing:
         with open(pt, "w") as f:
             f.write("\n".join(sorted(no_file | set(new_missing))))
-    cut = (now - timedelta(days=BSE_DAYS_BACK + 30)).strftime("%Y-%m-%d")
+    cut = (now - timedelta(days=days_back + 30)).strftime("%Y-%m-%d")
     out = {}
     for f in sorted(glob.glob(os.path.join(folder, "????-??-??.csv"))):
         ds = os.path.basename(f)[:10]

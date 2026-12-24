@@ -40,6 +40,7 @@ COLS = {
     "low": ("LwPric", "LOW_PRICE", "LOW"),
     "close": ("ClsPric", "CLOSE_PRICE", "CLOSE"),
     "volume": ("TtlTradgVol", "TTL_TRD_QNTY", "NO_OF_SHRS", "TOTTRDQTY"),
+    "isin": ("ISIN", "ISIN_CODE"),
 }
 NSE_EQ_SERIES = {"EQ", "BE", "BZ", "SM", "ST", "SZ", "MT"}
 
@@ -76,7 +77,8 @@ def parse(text):
         if None in (o, h, l, c):
             continue
         out.append({"code": g("code"), "symbol": g("symbol").upper(), "series": g("series").upper(),
-                    "open": o, "high": h, "low": l, "close": c, "volume": int(_f(g("volume")) or 0)})
+                    "open": o, "high": h, "low": l, "close": c, "volume": int(_f(g("volume")) or 0),
+                    "isin": g("isin").upper()})
     return out
 
 
