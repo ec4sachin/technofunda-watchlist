@@ -1,182 +1,7 @@
 {
  "as_of": "2026-12-24",
- "count": 218,
+ "count": 193,
  "queue": [
-  {
-   "symbol": "OCCLLTD",
-   "name": "OCCL",
-   "list": "SP",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "PRASOLCHEM",
-   "name": "Prasol Chemicals",
-   "list": "SP",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "KMCSHIL",
-   "name": "KMC Speciality",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "KRN",
-   "name": "KRN Heat Exchanger and Refrigeration Ltd",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
-   "symbol": "LAXMIINDIA",
-   "name": "Laxmi India Finance Ltd",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "LRRPL",
-   "name": "Lead Reclaim",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "LTFOODS",
-   "name": "L T Foods Ltd",
-   "list": "MR",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
-   "symbol": "LUXIND",
-   "name": "Lux Industries Ltd",
-   "list": "MR",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "MANAV",
-   "name": "Manav Infra",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "MANINDS",
-   "name": "Man Industries (India) Ltd",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
-   "symbol": "MARUSHIKA",
-   "name": "Marushika Tech.",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "MAYURUNIQ",
-   "name": "Mayur Uniquoters",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
-   "symbol": "MEGATHERM",
-   "name": "Megatherm Induction Ltd",
-   "list": "MR",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "MONARCH",
-   "name": "Monarch Networth",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
-   "symbol": "MPIMANIPAL",
-   "name": "Manipal Payment and Identity Solutions Ltd",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "MPSLTD",
-   "name": "MPS Ltd",
-   "list": "MR",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
-   "symbol": "MVGJL",
-   "name": "Manoj Vaibhav",
-   "list": "MR",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "MYMUDRA",
-   "name": "My Mudra Fin.",
-   "list": "MR",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "NEOCHEM",
-   "name": "Neochem Bio",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "NITINSPIN",
-   "name": "Nitin Spinners Ltd",
-   "list": "MR",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "NUVAMA",
-   "name": "Nuvama Wealth Management Ltd",
-   "list": "MR",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
-   "symbol": "ORIRAIL",
-   "name": "Oriental Rail Infrastructure Ltd",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": true
-  },
-  {
-   "symbol": "OSELDEVICE",
-   "name": "OSEL Devices Ltd",
-   "list": "MR",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "PPL",
-   "name": "Prakash Pipes Ltd",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": false
-  },
-  {
-   "symbol": "PRAKASH",
-   "name": "Prakash Industries Ltd",
-   "list": "MR",
-   "why": "no note",
-   "consolidated": false
-  },
   {
    "symbol": "PRATHAM",
    "name": "Pratham EPC Projects Ltd",
@@ -871,13 +696,6 @@
    "consolidated": false
   },
   {
-   "symbol": "DEEPAKFERT",
-   "name": "Deepak Fertilisers & Petrochemicals Corp Ltd",
-   "list": "SP",
-   "why": "old format (v1)",
-   "consolidated": true
-  },
-  {
    "symbol": "DURLAX",
    "name": "Durlax Top",
    "list": "SP",
@@ -943,6 +761,13 @@
   {
    "symbol": "HMAAGRO",
    "name": "HMA Agro Inds.",
+   "list": "SP",
+   "why": "old format (v1)",
+   "consolidated": true
+  },
+  {
+   "symbol": "HOACFOODS",
+   "name": "Hoac Foods",
    "list": "SP",
    "why": "old format (v1)",
    "consolidated": true
@@ -1431,6 +1256,13 @@
    "consolidated": false
   },
   {
+   "symbol": "DEEPAKFERT",
+   "name": "Deepak Fertilisers & Petrochemicals Corp Ltd",
+   "list": "DT",
+   "why": "old format (v1)",
+   "consolidated": true
+  },
+  {
    "symbol": "DHARARAIL",
    "name": "Dhara Rail Pro.",
    "list": "DT",
@@ -1468,13 +1300,6 @@
   {
    "symbol": "GNA",
    "name": "GNA Axles",
-   "list": "DT",
-   "why": "old format (v1)",
-   "consolidated": true
-  },
-  {
-   "symbol": "HOACFOODS",
-   "name": "Hoac Foods",
    "list": "DT",
    "why": "old format (v1)",
    "consolidated": true

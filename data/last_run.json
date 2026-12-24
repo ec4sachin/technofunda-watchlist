@@ -1,8 +1,20 @@
 {
  "added": [],
  "rejected": [],
- "to_dt": [],
- "to_sp": [],
+ "to_dt": [
+  [
+   "DEEPAKFERT",
+   "Deepak Fertilisers & Petrochemicals Corp Ltd",
+   "close 1349.6 < 200 EMA 1361.97"
+  ]
+ ],
+ "to_sp": [
+  [
+   "HOACFOODS",
+   "Hoac Foods",
+   "close 732 > 200 EMA 718.85"
+  ]
+ ],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -58,12 +70,12 @@
   [
    "BPLPHARMA",
    "Bharat Parenterals Ltd",
-   "close 2483.7 vs 20 EMA 2401.54 → SP"
+   "close 2514.8 vs 20 EMA 2412.33 → SP"
   ],
   [
    "DHABRIYA",
    "Dhabriya Poly.",
-   "close 503.35 vs 20 EMA 489 → SP"
+   "close 506.25 vs 20 EMA 490.65 → SP"
   ],
   [
    "ESDS",
@@ -83,7 +95,7 @@
   [
    "INVPRECQ",
    "Inv.& Prec.Cast.",
-   "close 1510 vs 20 EMA 1475.64 → SP"
+   "close 1536.7 vs 20 EMA 1481.45 → SP"
   ],
   [
    "MKJEWELS",
@@ -113,12 +125,12 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 656.95 vs 20 EMA 549.2 → SP"
+   "close 656.95 vs 20 EMA 549.36 → SP"
   ],
   [
    "TANFACIND",
    "Tanfac Industries Ltd",
-   "close 3544 (too new for any EMA)"
+   "close 3513.6 (too new for any EMA)"
   ],
   [
    "TEAMTECH",
@@ -183,7 +195,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 519.6 vs 20 EMA 529.29"
+   "close 519.6 vs 20 EMA 529.31"
   ],
   [
    "FEDDERSHOL",
@@ -203,12 +215,12 @@
   [
    "HEXAGON",
    "Hexagon Nutri.",
-   "close 56.18 vs 20 EMA 59.49"
+   "close 56.94 vs 20 EMA 59.25"
   ],
   [
    "JSIPL",
    "Jindal Supreme",
-   "close 149.74 vs 20 EMA 159.77"
+   "close 144.99 vs 20 EMA 158.36"
   ],
   [
    "KANOHAR",
@@ -248,12 +260,12 @@
   [
    "ORIRAIL",
    "Oriental Rail Infrastructure Ltd",
-   "close 109.62 vs 20 EMA 115.16"
+   "close 110.65 vs 20 EMA 114.73"
   ],
   [
    "PERMAGN",
    "Permanent Magnet",
-   "close 1068.8 vs 20 EMA 1186.16"
+   "close 1024.6 vs 20 EMA 1170.77"
   ],
   [
    "RAMBHAJO",
@@ -273,7 +285,7 @@
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 186.07 vs 20 EMA 189.84"
+   "close 186.07 vs 20 EMA 189.82"
   ],
   [
    "TAALTECH",
@@ -283,7 +295,7 @@
   [
    "TAMBOLIIN",
    "Tamboli Industri",
-   "close 305.95 vs 20 EMA 320.06"
+   "close 307.1 vs 20 EMA 318.83"
   ],
   [
    "TECHNOCRAF",
@@ -298,17 +310,17 @@
   [
    "TRANSPEK",
    "Transpek Industry Ltd",
-   "close 1293.1 vs 20 EMA 1307.24"
+   "close 1275 vs 20 EMA 1304.17"
   ],
   [
    "UDAYJEW",
    "Uday Jewellery",
-   "close 198.11 vs 20 EMA 202.71"
+   "close 200.8 vs 20 EMA 202.53"
   ],
   [
    "XTRANET",
    "Xtranet Techno.",
-   "close 208.45 vs 20 EMA 234.72"
+   "close 214 vs 20 EMA 232.75"
   ]
  ],
  "per_alert": {
@@ -324,7 +336,7 @@
  "already_listed": 0,
  "price_date": "23 Dec 2026",
  "monthly_pass": 0,
- "mode": "auto",
+ "mode": "daily",
  "monthly_done": false,
- "run_at": "24 Dec 2026, 01:06 PM IST"
+ "run_at": "24 Dec 2026, 01:57 PM IST"
 }
