@@ -1,116 +1,8 @@
 {
  "added": [],
- "rejected": [
-  [
-   "ASKAUTOLTD",
-   "ASK Automotive",
-   "13/13 · 3-month RS 62 (need above 70)"
-  ],
-  [
-   "MONOMARK",
-   "Monomark Eng",
-   "4.6/13"
-  ],
-  [
-   "STEAMHOUSE",
-   "Steamhouse India",
-   "5.2/13"
-  ]
- ],
- "to_dt": [
-  [
-   "544501",
-   "Sugs Lloyd",
-   "close 194.75 < 200 EMA 197.58"
-  ],
-  [
-   "544516",
-   "Airfloa Rail",
-   "close 418.35 < 200 EMA 422.87"
-  ],
-  [
-   "544682",
-   "GRE Renew",
-   "close 173.4 < 200 EMA 178.65"
-  ],
-  [
-   "COMSYN",
-   "Commerl. Synbags",
-   "close 157.4 < 200 EMA 219.98"
-  ],
-  [
-   "DCI",
-   "DC Infotech",
-   "close 310.05 < 200 EMA 311.85"
-  ],
-  [
-   "DOLPHIN",
-   "Dolphin Offshore",
-   "close 528.65 < 200 EMA 531.34"
-  ],
-  [
-   "GALAXYSURF",
-   "Galaxy Surfact.",
-   "close 2121.3 < 200 EMA 2134.56"
-  ],
-  [
-   "HOACFOODS",
-   "Hoac Foods",
-   "close 715 < 200 EMA 718.72"
-  ],
-  [
-   "PRIMECAB",
-   "Prime Cable Ind.",
-   "close 148 < 200 EMA 157.57"
-  ]
- ],
- "to_sp": [
-  [
-   "519097",
-   "Ritesh Intl.",
-   "close 75.45 > 200 EMA 73.63"
-  ],
-  [
-   "544774",
-   "SMR Jewels",
-   "close 74.7 > 20 EMA 74.12"
-  ],
-  [
-   "BETA",
-   "Beta Drugs Ltd",
-   "close 1836.6 > 200 EMA 1832.76"
-  ],
-  [
-   "ESDS",
-   "ESDS Software Solution Ltd",
-   "close 1052.1 > 20 EMA 1051.33"
-  ],
-  [
-   "OCCLLTD",
-   "OCCL",
-   "close 148.67 > 200 EMA 142.97"
-  ],
-  [
-   "PRASOLCHEM",
-   "Prasol Chemicals",
-   "close 750.45 > 20 EMA 743.73"
-  ],
-  [
-   "SGFIN",
-   "SG Finserve Ltd",
-   "close 622.3 > 200 EMA 612.53"
-  ],
-  [
-   "SHUKRAMED",
-   "Shukra Medtech",
-   "close 107.63 > 20 EMA 100.6"
-  ],
-  [
-   "VENUSREM",
-   "Venus Remedies",
-   "close 1385 > 200 EMA 1359.86"
-  ]
- ],
+ "rejected": [],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -144,6 +36,11 @@
    "close 362.25 vs 20 EMA 347.47 → SP"
   ],
   [
+   "544774",
+   "SMR Jewels",
+   "close 74.7 vs 20 EMA 74.12 → SP"
+  ],
+  [
    "544844",
    "Poojaa Precision Engg. Ltd",
    "close 1230.55 vs 20 EMA 1134.48 → SP"
@@ -169,6 +66,11 @@
    "close 503.35 vs 20 EMA 489 → SP"
   ],
   [
+   "ESDS",
+   "ESDS Software Solution Ltd",
+   "close 1052.1 vs 20 EMA 1051.33 → SP"
+  ],
+  [
    "HALDYNGL",
    "Haldyn Glass",
    "close 170.3 vs 20 EMA 157.81 → SP"
@@ -192,6 +94,16 @@
    "OMNI",
    "Omnitech Engg.",
    "close 678.35 vs 20 EMA 601.71 → SP"
+  ],
+  [
+   "PRASOLCHEM",
+   "Prasol Chemicals",
+   "close 750.45 vs 20 EMA 743.73 → SP"
+  ],
+  [
+   "SHUKRAMED",
+   "Shukra Medtech",
+   "close 107.63 vs 20 EMA 100.6 → SP"
   ],
   [
    "SIMCA",
@@ -234,11 +146,6 @@
    "close 378.8 vs 20 EMA 388.54"
   ],
   [
-   "544774",
-   "SMR Jewels",
-   "close 74.7 vs 20 EMA 74.12"
-  ],
-  [
    "544810",
    "Sampark India",
    "close 109.7 vs 20 EMA 121.3"
@@ -277,11 +184,6 @@
    "AONESTEELS",
    "A-One Steels",
    "close 519.6 vs 20 EMA 529.29"
-  ],
-  [
-   "ESDS",
-   "ESDS Software Solution Ltd",
-   "close 1052.1 vs 20 EMA 1051.33"
   ],
   [
    "FEDDERSHOL",
@@ -354,11 +256,6 @@
    "close 1068.8 vs 20 EMA 1186.16"
   ],
   [
-   "PRASOLCHEM",
-   "Prasol Chemicals",
-   "close 750.45 vs 20 EMA 743.73"
-  ],
-  [
    "RAMBHAJO",
    "Advit Jewels",
    "close 275.65 vs 20 EMA 296.67"
@@ -367,11 +264,6 @@
    "RSL",
    "Rajputana Stain.",
    "close 156.45 vs 20 EMA 161.03"
-  ],
-  [
-   "SHUKRAMED",
-   "Shukra Medtech",
-   "close 107.63 vs 20 EMA 100.6"
   ],
   [
    "SONA",
@@ -420,19 +312,19 @@
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 2,
-  "52W High": 8,
-  "Daily Volume Scan": 4,
-  "Weekly Volume Scan": 2,
+  "TTM Profit > 30%": 0,
+  "52W High": 0,
+  "Daily Volume Scan": 0,
+  "Weekly Volume Scan": 0,
   "Ready after 6 Months": 0,
   "Mukul Mahavir Agrawal": 0,
-  "Ashish Kacholia": 1
+  "Ashish Kacholia": 0
  },
- "email_total": 12,
- "already_listed": 9,
+ "email_total": 0,
+ "already_listed": 0,
  "price_date": "23 Dec 2026",
  "monthly_pass": 0,
- "mode": "daily",
+ "mode": "auto",
  "monthly_done": false,
- "run_at": "24 Dec 2026, 10:01 AM IST"
+ "run_at": "24 Dec 2026, 01:06 PM IST"
 }
