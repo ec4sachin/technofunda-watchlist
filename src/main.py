@@ -124,6 +124,10 @@ def daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, cha
         if no_g:          # no revenue guidance: TTM profit growth must be 25%+ instead (rule of 21 Nov 2026)
             ok = False
             mk = f"{mk} · {no_g}"
+        low_ct = _low_cash_tax(m, rules_cfg) if ok and not fa else None
+        if low_ct:        # cash tax / tax expense (3y) not above 0.6: not added (24 Dec 2026)
+            ok = False
+            mk = f"{mk} · {low_ct}"
         rs_note = ""
         min_rs, min_rs3 = float(rules_cfg.get("new_stock_min_rs") or 0), float(rules_cfg.get("new_stock_min_rs3") or 0)
         if ok and not slow and s.get("force"):   # Sacheen asked to add it anyway (13 Dec 2026): marks must pass, RS rule skipped
@@ -613,6 +617,18 @@ def _delivered(m, rules_cfg):
         return False
 
 
+def _low_cash_tax(m, rules_cfg):
+    """24 Dec 2026 (Sacheen): cash tax paid (cash flow) / tax expense (P&L) over 3 years must be ABOVE min_cash_tax_ratio
+    (0.6). Not known (no tax paid / Screener break-up missing) = not judged."""
+    level = rules_cfg.get("min_cash_tax_ratio")
+    ct = (m or {}).get("cash_tax_3y")
+    if level in (None, "", 0) or ct is None:
+        return None
+    if ct > float(level):
+        return None
+    return f"cash tax only {ct:g}× the tax in the P&L (3 years, needs above {float(level):g})"
+
+
 def _guided_high(code, snap, rules_cfg, catalysts=None):
     """16 Dec 2026 (Sacheen): TTM profit growth below 20% is forgiven when management's revenue guidance
     (current or next year, range = middle) is MORE than monthly_min_revenue_guidance (20%)."""
@@ -712,6 +728,8 @@ def monthly(sp, dt, rules_cfg, today, report, history, snaps, charts=None, mr=No
             elif _low_guidance(sym, snaps[sym], rules_cfg, "monthly_min_revenue_guidance", cats) \
                     and not _delivered(m, rules_cfg):   # rule of 13 Nov 2026; 4 Dec 2026: actual TTM sales growth 20%+ beats low guidance
                 reason = f"marks {mk} OK, but " + _low_guidance(sym, snaps[sym], rules_cfg, "monthly_min_revenue_guidance", cats)
+            elif _low_cash_tax(m, rules_cfg):   # 24 Dec 2026: cash tax paid / tax in the P&L (3y) must be above 0.6
+                reason = f"marks {mk} OK, but " + _low_cash_tax(m, rules_cfg)
             elif list_name != "MR" and (min_rs or min_rs3) and (list_name in rs_in or row.get("rs_dt")):   # RS (12-month and 3-month) must be above the levels
                 try:
                     status, _, note = rs.check(sym, m, min_rs, chart=(charts or {}).get(sym), min_rs3=min_rs3)

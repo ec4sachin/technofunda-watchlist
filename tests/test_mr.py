@@ -61,3 +61,18 @@ def test_guided_high_beats_slow_profit():
 if __name__ == "__main__":
     test_guided_high_beats_slow_profit()
     print("guided_high ok")
+
+
+def test_low_cash_tax():
+    import main
+    cfg = {"min_cash_tax_ratio": 0.6}
+    assert main._low_cash_tax({"cash_tax_3y": 0.45}, cfg)
+    assert main._low_cash_tax({"cash_tax_3y": 0.6}, cfg)          # must be ABOVE 0.6
+    assert main._low_cash_tax({"cash_tax_3y": 0.61}, cfg) is None
+    assert main._low_cash_tax({}, cfg) is None                     # not known = not judged
+    assert main._low_cash_tax({"cash_tax_3y": 0.1}, {"min_cash_tax_ratio": 0}) is None
+
+
+if __name__ == "__main__":
+    test_low_cash_tax()
+    print("cash tax rule ok")
