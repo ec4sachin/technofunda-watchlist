@@ -1,20 +1,20 @@
 {
- "last": "2026-12-23",
+ "last": "2026-12-24",
  "status": {
   "bse": {
-   "days": 1,
+   "days": 2,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 1,
-   "rows": 126,
+   "days": 2,
+   "rows": 644,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 80,
    "nse_only_codes": 249,
-   "new": 4
+   "new": 9
   }
  },
  "items": {
@@ -79,6 +79,14 @@
    }
   ],
   "APSISAERO": [
+   {
+    "d": "2026-12-24",
+    "t": "Apsis Aerocom Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/APSIS2025_24122026093919_Dislcosure_under_Reg30_Work_order_23122026.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-24"
+   },
    {
     "d": "2026-11-12",
     "t": "Apsis Aerocom Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
@@ -709,6 +717,30 @@
    }
   ],
   "HEXAGON": [
+   {
+    "d": "2026-12-23",
+    "t": "Hexagon Nutrition Limited has informed the Exchange regarding 'Acquisition of 10000 Shares by Mr. Vikram Kelkar, Promoter & Managing Director of the Company.",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/HEXAGONNUTRITION_23122026180115_HNL-Promoter-VK-signed.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-24"
+   },
+   {
+    "d": "2026-12-23",
+    "t": "Hexagon Nutrition Limited has informed the Exchange regarding 'Acquisition of 19,400 Equity Shares by Dr. Nikhil Kelkar, Promoter & Joint Managing Director of the Company'.",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/HEXAGONNUTRITION_23122026175035_HNL-Promoter-NK-signed.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-24"
+   },
+   {
+    "d": "2026-12-23",
+    "t": "Hexagon Nutrition Limited has informed the Exchange regarding acquisition of 85000 Equity Shares by Mr. Arun Kelkar, Promoter & Director of the Company.",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/HEXAGONNUTRITION_23122026174524_HNL-Promoter-ArunK-signed.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-24"
+   },
    {
     "d": "2026-11-24",
     "t": "Hexagon Nutrition Limited has informed the Exchange regarding 'Dr. Nikhil Kelkar, Promoter and Joint Managing Director of the Company acquired 35,000 Equity shares through open market transactions'.",
@@ -1556,6 +1588,54 @@
     "url": "https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_23122026125908_outcomeofbm23122026signed.pdf",
     "ex": "NSE",
     "seen": "2026-12-23"
+   },
+   {
+    "d": "2026-12-23",
+    "t": "Aeroflex Industries Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Aeroflex Industries Limited approves fundraise upto Rs. 200.53 Crore, further expansion of liquid cooling capacity to 40,000 pieces and entry into the US Market.\".",
+    "k": "Capacity",
+    "url": "https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_23122026155826_pressrelease.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-24"
+   }
+  ],
+  "INTEGRIS": [
+   {
+    "d": "2026-12-23",
+    "t": "Integris Medtech Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Integris Medtech Announces Q2 & H1 FY 27 Results\".",
+    "k": "Business update",
+    "url": "https://nsearchives.nseindia.in/corporate/INTEGRIS_23122026210052_Press_Release_Integris.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-24"
+   }
+  ],
+  "ONEPOINT": [
+   {
+    "d": "2026-12-23",
+    "t": "One Point One Solutions Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Intimation of Press Release regarding India Ratings and Research assigning 'IND A-/Stable/IND A2+' rating to the Company's bank loan facilities and affirming the…",
+    "k": "Business update",
+    "url": "https://nsearchives.nseindia.in/corporate/ONEPOINT_23122026182824_ONEPOINT.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-24"
+   }
+  ],
+  "XTRANET": [
+   {
+    "d": "2026-12-23",
+    "t": "Xtranet Technologies Limited has informed the Exchange regarding a press release dated December 23, 2026, titled \"Xtranet Technologies Ltd. EntersStrategic Alliance with Evolution Cloud Services Inc. to Pursue Opportunities across DataCenters, AI and Cloud Infrastructure\".",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/XTRANET_23122026180700_Intimation_Media_Release_23122026_XTL.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-24"
+   }
+  ],
+  "SAMBHV": [
+   {
+    "d": "2026-12-23",
+    "t": "Sambhv Steel Tubes Limited has informed the Exchange about Capacity addition",
+    "k": "Capacity",
+    "url": "https://nsearchives.nseindia.in/corporate/SAMBHAV2024_23122026133945_OutcomeofBM.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-24"
    }
   ]
  }
