@@ -3169,7 +3169,7 @@
     ],
     "integrity": [
      "+0.5 promoters bought shares from the market",
-     "+0.5 promoter stake 72.73% and steady"
+     "+0.5 promoter stake 74.9% and steady"
     ],
     "accounts": [
      "-0.5 debtor days up 84→171"
@@ -3269,6 +3269,7 @@
     ],
     "accounts": [
      "-0.5 other income 40.6% of profit before tax",
+     "-0.5 cash tax paid only 27% of the tax in the P&L (3y) - profit may be overstated",
      "-0.5 inventory days up 75→194"
     ]
    },
@@ -3306,6 +3307,38 @@
     ]
    },
    "total": 3.0,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
+  },
+  "HOACFOODS": {
+   "parts": {
+    "capability": 0.5,
+    "capital": 0.5,
+    "walk": 1.5,
+    "integrity": 2.0,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 ROCE 29.4%",
+     "-0.5 ROCE falling (37.69% 3 years ago)"
+    ],
+    "capital": [
+     "+0.5 return on new capital 15.1% (3y)"
+    ],
+    "walk": [
+     "1.5: from the older note (walk 2/3) - provisional"
+    ],
+    "integrity": [
+     "2: from the older note (integrity 3/4) - provisional"
+    ],
+    "accounts": [
+     "-1 operating cash flow negative (CFO/profit -0.71, 5y)",
+     "-0.5 inventory days up 96.51→143.88"
+    ]
+   },
+   "total": 4.5,
    "provisional": true,
    "robot": true,
    "stale": "old format (v1)"
@@ -6799,38 +6832,6 @@
    "robot": true,
    "stale": "old format (v1)"
   },
-  "HOACFOODS": {
-   "parts": {
-    "capability": 0.5,
-    "capital": 0.5,
-    "walk": 1.5,
-    "integrity": 2.0,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 ROCE 29.4%",
-     "-0.5 ROCE falling (37.69% 3 years ago)"
-    ],
-    "capital": [
-     "+0.5 return on new capital 15.1% (3y)"
-    ],
-    "walk": [
-     "1.5: from the older note (walk 2/3) - provisional"
-    ],
-    "integrity": [
-     "2: from the older note (integrity 3/4) - provisional"
-    ],
-    "accounts": [
-     "-1 operating cash flow negative (CFO/profit -0.71, 5y)",
-     "-0.5 inventory days up 96.51→143.88"
-    ]
-   },
-   "total": 4.5,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
-  },
   "513502": {
    "parts": {
     "capability": 2.0,
@@ -8442,6 +8443,39 @@
    "provisional": false,
    "robot": true,
    "stale": null
+  },
+  "DEEPAKFERT": {
+   "parts": {
+    "capability": 0.0,
+    "capital": 0.5,
+    "walk": 0.5,
+    "integrity": 2.0,
+    "accounts": 1.0
+   },
+   "why": {
+    "capability": [
+     "+0.5 profit growth 13%/yr (5y)",
+     "0 ROCE 11.4%",
+     "-0.5 ROCE falling (25% 3 years ago)"
+    ],
+    "capital": [
+     "0 return on new capital -19.3% (3y)",
+     "+0.5 dividend payout 18.3% (3y avg)"
+    ],
+    "walk": [
+     "0.5: from the older note (walk 1/3) - provisional"
+    ],
+    "integrity": [
+     "2: from the older note (integrity 3/4) - provisional"
+    ],
+    "accounts": [
+     "1: clean (cash conversion and other checks fine)"
+    ]
+   },
+   "total": 4.0,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
   },
   "DHARARAIL": {
    "parts": {
@@ -10750,39 +10784,6 @@
    "provisional": false,
    "robot": true,
    "stale": "no note"
-  },
-  "DEEPAKFERT": {
-   "parts": {
-    "capability": 0.0,
-    "capital": 0.5,
-    "walk": 0.5,
-    "integrity": 2.0,
-    "accounts": 1.0
-   },
-   "why": {
-    "capability": [
-     "+0.5 profit growth 13%/yr (5y)",
-     "0 ROCE 11.4%",
-     "-0.5 ROCE falling (25% 3 years ago)"
-    ],
-    "capital": [
-     "0 return on new capital -19.3% (3y)",
-     "+0.5 dividend payout 18.3% (3y avg)"
-    ],
-    "walk": [
-     "0.5: from the older note (walk 1/3) - provisional"
-    ],
-    "integrity": [
-     "2: from the older note (integrity 3/4) - provisional"
-    ],
-    "accounts": [
-     "1: clean (cash conversion and other checks fine)"
-    ]
-   },
-   "total": 4.0,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
   },
   "500220": {
    "parts": {

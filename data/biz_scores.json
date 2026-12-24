@@ -3683,6 +3683,43 @@
    "total": 5.5,
    "stale": null
   },
+  "HOACFOODS": {
+   "parts": {
+    "moat": 1.5,
+    "runway": 1.5,
+    "revenue": 1.0,
+    "risks": 0.5,
+    "pricing": 1.0
+   },
+   "why": {
+    "moat": [
+     "+1 entry barriers: brand, distribution network",
+     "+0.5 high returns kept up (ROCE 29.4%, 37.69% 3 years ago)"
+    ],
+    "runway": [
+     "+0.5 sunrise exposure score 4.1/10",
+     "+0.5 new capacity / products coming: Vidisha (MP) plant 50,000 MT phased, ~75% built May 2026; atta 40-50 t/day/shift",
+     "+0.5 tailwind: Shift from loose to packaged staples; New Vidisha plant capacity"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 big regulation / policy risk"
+    ],
+    "pricing": [
+     "+0.5 fairly steady margin (±4.6 pts)",
+     "+0.5 sales fell in only 0 of 6 years",
+     "+0.5 asset-light (₹5.23 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 4.1,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 4.1,
+   "total": 5.5,
+   "stale": null
+  },
   "ICIL": {
    "parts": {
     "moat": 2.0,
@@ -7078,43 +7115,6 @@
    "total": null,
    "stale": "no note"
   },
-  "HOACFOODS": {
-   "parts": {
-    "moat": 1.5,
-    "runway": 1.5,
-    "revenue": 1.0,
-    "risks": 0.5,
-    "pricing": 1.0
-   },
-   "why": {
-    "moat": [
-     "+1 entry barriers: brand, distribution network",
-     "+0.5 high returns kept up (ROCE 29.4%, 37.69% 3 years ago)"
-    ],
-    "runway": [
-     "+0.5 sunrise exposure score 4.1/10",
-     "+0.5 new capacity / products coming: Vidisha (MP) plant 50,000 MT phased, ~75% built May 2026; atta 40-50 t/day/shift",
-     "+0.5 tailwind: Shift from loose to packaged staples; New Vidisha plant capacity"
-    ],
-    "revenue": [
-     "1: average (no visibility or concentration facts stand out)"
-    ],
-    "risks": [
-     "-0.5 big regulation / policy risk"
-    ],
-    "pricing": [
-     "+0.5 fairly steady margin (±4.6 pts)",
-     "+0.5 sales fell in only 0 of 6 years",
-     "+0.5 asset-light (₹5.23 sales per ₹1 of plant)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 4.1,
-   "exposure_pct": 100.0,
-   "sunrise_eff": 4.1,
-   "total": 5.5,
-   "stale": null
-  },
   "513502": {
    "parts": {
     "pricing": 1.0
@@ -8117,6 +8117,42 @@
    "exposure_pct": 20.0,
    "sunrise_eff": 0.9,
    "total": 5.0,
+   "stale": null
+  },
+  "DEEPAKFERT": {
+   "parts": {
+    "moat": 1.5,
+    "runway": 1.0,
+    "revenue": 1.0,
+    "risks": 0.0,
+    "pricing": 0.5
+   },
+   "why": {
+    "moat": [
+     "+1.5 entry barriers: approvals / licences, scale / cost leader, raw material access"
+    ],
+    "runway": [
+     "0 sunrise exposure score 1.2/10",
+     "+0.5 new capacity / products coming: Gopalpur TAN 376 KTPA (Rs 2,675 cr) and Dahej nitric acid 300 KTPA (Rs 1,983 cr)",
+     "+0.5 tailwind: Mining and coal output growth; Import substitution of TAN"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 big regulation / policy risk"
+    ],
+    "pricing": [
+     "+0.5 fairly steady margin (±4.2 pts)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+6.7 pts)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 2.8,
+   "exposure_pct": 44.0,
+   "sunrise_eff": 1.2,
+   "total": 4.0,
    "stale": null
   },
   "DHARARAIL": {
@@ -9418,42 +9454,6 @@
    "sunrise_eff": null,
    "total": null,
    "stale": "no note"
-  },
-  "DEEPAKFERT": {
-   "parts": {
-    "moat": 1.5,
-    "runway": 1.0,
-    "revenue": 1.0,
-    "risks": 0.0,
-    "pricing": 0.5
-   },
-   "why": {
-    "moat": [
-     "+1.5 entry barriers: approvals / licences, scale / cost leader, raw material access"
-    ],
-    "runway": [
-     "0 sunrise exposure score 1.2/10",
-     "+0.5 new capacity / products coming: Gopalpur TAN 376 KTPA (Rs 2,675 cr) and Dahej nitric acid 300 KTPA (Rs 1,983 cr)",
-     "+0.5 tailwind: Mining and coal output growth; Import substitution of TAN"
-    ],
-    "revenue": [
-     "1: average (no visibility or concentration facts stand out)"
-    ],
-    "risks": [
-     "-0.5 depends on imported / China raw material",
-     "-0.5 big regulation / policy risk"
-    ],
-    "pricing": [
-     "+0.5 fairly steady margin (±4.2 pts)",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (+6.7 pts)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 2.8,
-   "exposure_pct": 44.0,
-   "sunrise_eff": 1.2,
-   "total": 4.0,
-   "stale": null
   },
   "500220": {
    "parts": {
