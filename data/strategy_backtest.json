@@ -2,32 +2,32 @@
  "swing": {
   "entry_test": {
    "old": {
-    "return_pct": 31.3,
-    "trades": 187,
-    "win_rate": 42.2,
+    "return_pct": 31.4,
+    "trades": 188,
+    "win_rate": 42.6,
     "max_drawdown_pct": 14.4,
     "skipped": 83
    },
    "new": {
-    "return_pct": 27.0,
-    "trades": 189,
-    "win_rate": 41.8,
+    "return_pct": 27.1,
+    "trades": 190,
+    "win_rate": 42.1,
     "max_drawdown_pct": 16.1,
     "skipped": 82
    },
    "gap3": {
-    "return_pct": 28.2,
-    "trades": 187,
-    "win_rate": 41.2,
+    "return_pct": 28.3,
+    "trades": 188,
+    "win_rate": 41.5,
     "max_drawdown_pct": 16.1,
     "skipped": 80
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 25.6,
-    "trades": 168,
-    "win_rate": 42.3,
+    "return_pct": 25.7,
+    "trades": 169,
+    "win_rate": 42.6,
     "max_drawdown_pct": 15.1,
     "skipped": 74,
     "addons": 0,
@@ -36,9 +36,9 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 27.0,
-    "trades": 189,
-    "win_rate": 41.8,
+    "return_pct": 27.1,
+    "trades": 190,
+    "win_rate": 42.1,
     "max_drawdown_pct": 16.1,
     "skipped": 82,
     "addons": 43,
@@ -49,29 +49,29 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 27.0,
-    "trades": 189,
-    "win_rate": 41.8,
+    "return_pct": 27.1,
+    "trades": 190,
+    "win_rate": 42.1,
     "max_drawdown_pct": 16.1,
     "skipped": 82
    },
    "old_high_abc": {
-    "return_pct": 24.7,
-    "trades": 203,
-    "win_rate": 45.8,
+    "return_pct": 24.8,
+    "trades": 204,
+    "win_rate": 46.1,
     "max_drawdown_pct": 18.3,
     "skipped": 79
    },
-   "below_old_high": 262
+   "below_old_high": 263
   },
   "report": {
    "trades": 266,
-   "open": 19,
+   "open": 20,
    "wins": 111,
    "losses": 155,
    "win_rate": 41.7,
    "total_pnl": 466268.46,
-   "open_pnl": 97278.26,
+   "open_pnl": 98868.79,
    "avg_win": 10831.92,
    "avg_loss": -4748.87,
    "profit_factor": 1.63,
@@ -1180,6 +1180,22 @@
   },
   "trades": [
    {
+    "symbol": "NGLFINE",
+    "name": "NGL Fine Chem",
+    "entry_date": "2026-12-24",
+    "entry": 3060.3,
+    "qty": 32,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": 333.23,
+    "type": "swing",
+    "regime": ""
+   },
+   {
     "symbol": "OMFREIGHT",
     "name": "Om Freight Forwa",
     "entry_date": "2026-12-23",
@@ -1296,7 +1312,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1693.91,
+    "open_pnl": -655.47,
     "type": "swing",
     "regime": ""
    },
@@ -1337,7 +1353,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 891.49,
+    "open_pnl": 716.34,
     "type": "swing",
     "regime": ""
    },
@@ -1451,7 +1467,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 8095.95,
+    "open_pnl": 8489.96,
     "type": "swing",
     "regime": ""
    },
@@ -8625,21 +8641,21 @@
     "regime": ""
    }
   ],
-  "as_of": "2026-12-24",
-  "stocks": 208,
+  "as_of": "2026-12-25",
+  "stocks": 205,
   "last2y": {
-   "start": "2024-12-24",
+   "start": "2024-12-25",
    "capital": 1000000.0,
    "pct": 13.0,
-   "final": 1270192.41,
-   "profit": 270192.41,
-   "open_trades": 9,
-   "return_pct": 27.0,
-   "trades": 189,
+   "final": 1270754.29,
+   "profit": 270754.29,
+   "open_trades": 10,
+   "return_pct": 27.1,
+   "trades": 190,
    "skipped": 82,
-   "wins": 79,
+   "wins": 80,
    "pauses": 0,
-   "win_rate": 41.8,
+   "win_rate": 42.1,
    "max_drawdown_pct": 16.1,
    "months": {
     "2025-01": -18937.3,
@@ -8665,7 +8681,7 @@
     "2026-09": 37194.52,
     "2026-10": 32777.71,
     "2026-11": 20636.49,
-    "2026-12": 87116.36
+    "2026-12": 87678.24
    },
    "curve": [
     [
@@ -8762,11 +8778,21 @@
     ],
     [
      "2026-12",
-     1270192.39
+     1270754.27
     ]
    ],
    "first_trade": "2025-01-02",
    "trades_list": [
+    {
+     "name": "NGL Fine Chem",
+     "symbol": "NGLFINE",
+     "entry_date": "2026-12-24",
+     "closed_on": "2026-12-24",
+     "open": true,
+     "money": 165125,
+     "pnl": 561.88,
+     "pnl_pct": 0.34
+    },
     {
      "name": "Om Freight Forwa",
      "symbol": "OMFREIGHT",
@@ -10660,7 +10686,7 @@
    ]
   },
   "year2": {
-   "start": "2024-12-24",
+   "start": "2024-12-25",
    "capital": 1000000.0,
    "pct": 13.0,
    "final": 861520.77,
@@ -11547,18 +11573,18 @@
    ]
   },
   "year1": {
-   "start": "2025-12-24",
+   "start": "2025-12-25",
    "capital": 1000000.0,
    "pct": 13.0,
-   "final": 1482805.75,
-   "profit": 482805.75,
-   "open_trades": 9,
+   "final": 1483461.68,
+   "profit": 483461.68,
+   "open_trades": 10,
    "return_pct": 48.3,
-   "trades": 108,
+   "trades": 109,
    "skipped": 80,
-   "wins": 54,
+   "wins": 55,
    "pauses": 0,
-   "win_rate": 50.0,
+   "win_rate": 50.5,
    "max_drawdown_pct": 2.4,
    "months": {
     "2026-01": 3367.81,
@@ -11572,7 +11598,7 @@
     "2026-09": 43420.39,
     "2026-10": 38264.26,
     "2026-11": 24090.76,
-    "2026-12": 101698.48
+    "2026-12": 102354.41
    },
    "curve": [
     [
@@ -11621,11 +11647,21 @@
     ],
     [
      "2026-12",
-     1482805.77
+     1483461.7
     ]
    ],
    "first_trade": "2025-12-29",
    "trades_list": [
+    {
+     "name": "NGL Fine Chem",
+     "symbol": "NGLFINE",
+     "entry_date": "2026-12-24",
+     "closed_on": "2026-12-24",
+     "open": true,
+     "money": 192765,
+     "pnl": 655.93,
+     "pnl_pct": 0.34
+    },
     {
      "name": "Om Freight Forwa",
      "symbol": "OMFREIGHT",
@@ -12783,11 +12819,11 @@
     "max_drawdown_pct": 14.4
    },
    "2026": {
-    "final": 1477828.71,
-    "open_trades": 9,
+    "final": 1478482.44,
+    "open_trades": 10,
     "return_pct": 47.8,
-    "trades": 107,
-    "win_rate": 49.5,
+    "trades": 108,
+    "win_rate": 50.0,
     "max_drawdown_pct": 2.4
    }
   },
@@ -12807,23 +12843,23 @@
  "positional": {
   "entry_test": {
    "old": {
-    "return_pct": 50.7,
-    "trades": 129,
-    "win_rate": 34.1,
+    "return_pct": 50.8,
+    "trades": 130,
+    "win_rate": 34.6,
     "max_drawdown_pct": 9.7,
     "skipped": 88
    },
    "new": {
     "return_pct": 44.9,
-    "trades": 131,
-    "win_rate": 32.8,
+    "trades": 132,
+    "win_rate": 33.3,
     "max_drawdown_pct": 11.4,
     "skipped": 85
    },
    "gap3": {
-    "return_pct": 45.0,
-    "trades": 129,
-    "win_rate": 33.3,
+    "return_pct": 45.1,
+    "trades": 130,
+    "win_rate": 33.8,
     "max_drawdown_pct": 11.4,
     "skipped": 85
    }
@@ -12831,8 +12867,8 @@
   "pyramid_test": {
    "none": {
     "return_pct": 45.6,
-    "trades": 109,
-    "win_rate": 36.7,
+    "trades": 110,
+    "win_rate": 37.3,
     "max_drawdown_pct": 8.5,
     "skipped": 77,
     "addons": 0,
@@ -12842,8 +12878,8 @@
    },
    "add1": {
     "return_pct": 44.9,
-    "trades": 131,
-    "win_rate": 32.8,
+    "trades": 132,
+    "win_rate": 33.3,
     "max_drawdown_pct": 11.4,
     "skipped": 85,
     "addons": 54,
@@ -12855,28 +12891,28 @@
   "oldhigh_test": {
    "current": {
     "return_pct": 44.9,
-    "trades": 131,
-    "win_rate": 32.8,
+    "trades": 132,
+    "win_rate": 33.3,
     "max_drawdown_pct": 11.4,
     "skipped": 85
    },
    "old_high_abc": {
-    "return_pct": 72.1,
-    "trades": 136,
-    "win_rate": 41.2,
+    "return_pct": 72.2,
+    "trades": 137,
+    "win_rate": 41.6,
     "max_drawdown_pct": 10.8,
     "skipped": 84
    },
-   "below_old_high": 220
+   "below_old_high": 221
   },
   "report": {
    "trades": 208,
-   "open": 30,
+   "open": 31,
    "wins": 69,
    "losses": 139,
    "win_rate": 33.2,
    "total_pnl": 925672.63,
-   "open_pnl": 310348.33,
+   "open_pnl": 306191.83,
    "avg_win": 24432.99,
    "avg_loss": -5469.09,
    "profit_factor": 2.22,
@@ -13752,6 +13788,22 @@
   },
   "trades": [
    {
+    "symbol": "NGLFINE",
+    "name": "NGL Fine Chem",
+    "entry_date": "2026-12-24",
+    "entry": 3060.3,
+    "qty": 32,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": 333.23,
+    "type": "positional",
+    "regime": ""
+   },
+   {
     "symbol": "OMFREIGHT",
     "name": "Om Freight Forwa",
     "entry_date": "2026-12-23",
@@ -13852,7 +13904,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1693.91,
+    "open_pnl": -655.47,
     "type": "positional",
     "regime": ""
    },
@@ -13893,7 +13945,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 891.49,
+    "open_pnl": 716.34,
     "type": "positional",
     "regime": ""
    },
@@ -13991,7 +14043,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 8095.95,
+    "open_pnl": 8489.96,
     "type": "positional",
     "regime": ""
    },
@@ -14080,7 +14132,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 435.23,
+    "open_pnl": -332.99,
     "type": "positional",
     "regime": ""
    },
@@ -15412,7 +15464,7 @@
       "charges": 90.69
      }
     ],
-    "open_pnl": 6612.53,
+    "open_pnl": 5659.44,
     "type": "positional",
     "regime": ""
    },
@@ -15918,7 +15970,7 @@
       "charges": 229.51
      }
     ],
-    "open_pnl": 26607.74,
+    "open_pnl": 25441.29,
     "type": "positional",
     "regime": ""
    },
@@ -16001,7 +16053,7 @@
       "charges": 168.15
      }
     ],
-    "open_pnl": 24160.94,
+    "open_pnl": 21301.67,
     "type": "positional",
     "regime": ""
    },
@@ -19887,21 +19939,21 @@
     "regime": ""
    }
   ],
-  "as_of": "2026-12-24",
-  "stocks": 208,
+  "as_of": "2026-12-25",
+  "stocks": 205,
   "last2y": {
-   "start": "2024-12-24",
+   "start": "2024-12-25",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1448742.39,
-   "profit": 448742.39,
-   "open_trades": 9,
+   "final": 1449333.95,
+   "profit": 449333.95,
+   "open_trades": 10,
    "return_pct": 44.9,
-   "trades": 131,
+   "trades": 132,
    "skipped": 85,
-   "wins": 43,
+   "wins": 44,
    "pauses": 0,
-   "win_rate": 32.8,
+   "win_rate": 33.3,
    "max_drawdown_pct": 11.4,
    "months": {
     "2025-01": -34512.61,
@@ -19925,7 +19977,7 @@
     "2026-09": 18759.04,
     "2026-10": 94368.72,
     "2026-11": 92080.78,
-    "2026-12": 27580.65
+    "2026-12": 28172.22
    },
    "curve": [
     [
@@ -20014,11 +20066,21 @@
     ],
     [
      "2026-12",
-     1448742.34
+     1449333.91
     ]
    ],
    "first_trade": "2025-01-02",
    "trades_list": [
+    {
+     "name": "NGL Fine Chem",
+     "symbol": "NGLFINE",
+     "entry_date": "2026-12-24",
+     "closed_on": "2026-12-24",
+     "open": true,
+     "money": 173849,
+     "pnl": 591.57,
+     "pnl_pct": 0.34
+    },
     {
      "name": "Om Freight Forwa",
      "symbol": "OMFREIGHT",
@@ -21332,7 +21394,7 @@
    ]
   },
   "year2": {
-   "start": "2024-12-24",
+   "start": "2024-12-25",
    "capital": 1000000.0,
    "pct": 12.0,
    "final": 1025406.2,
@@ -22039,18 +22101,18 @@
    ]
   },
   "year1": {
-   "start": "2025-12-24",
+   "start": "2025-12-25",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1442375.27,
-   "profit": 442375.27,
-   "open_trades": 9,
-   "return_pct": 44.2,
-   "trades": 66,
+   "final": 1442964.24,
+   "profit": 442964.24,
+   "open_trades": 10,
+   "return_pct": 44.3,
+   "trades": 67,
    "skipped": 77,
-   "wins": 28,
+   "wins": 29,
    "pauses": 0,
-   "win_rate": 42.4,
+   "win_rate": 43.3,
    "max_drawdown_pct": 1.7,
    "months": {
     "2026-02": -10995.4,
@@ -22062,7 +22124,7 @@
     "2026-09": 12054.6,
     "2026-10": 96813.05,
     "2026-11": 94938.58,
-    "2026-12": 27573.58
+    "2026-12": 28162.55
    },
    "curve": [
     [
@@ -22103,11 +22165,21 @@
     ],
     [
      "2026-12",
-     1442375.23
+     1442964.2
     ]
    ],
    "first_trade": "2025-12-31",
    "trades_list": [
+    {
+     "name": "NGL Fine Chem",
+     "symbol": "NGLFINE",
+     "entry_date": "2026-12-24",
+     "closed_on": "2026-12-24",
+     "open": true,
+     "money": 173085,
+     "pnl": 588.97,
+     "pnl_pct": 0.34
+    },
     {
      "name": "Om Freight Forwa",
      "symbol": "OMFREIGHT",
@@ -22845,11 +22917,11 @@
     "max_drawdown_pct": 10.3
    },
    "2026": {
-    "final": 1434559.73,
-    "open_trades": 9,
+    "final": 1435145.5,
+    "open_trades": 10,
     "return_pct": 43.5,
-    "trades": 65,
-    "win_rate": 41.5,
+    "trades": 66,
+    "win_rate": 42.4,
     "max_drawdown_pct": 1.7
    }
   },
@@ -22869,32 +22941,32 @@
  "switch": {
   "entry_test": {
    "old": {
-    "return_pct": 63.1,
-    "trades": 147,
-    "win_rate": 36.1,
+    "return_pct": 63.4,
+    "trades": 148,
+    "win_rate": 36.5,
     "max_drawdown_pct": 8.6,
     "skipped": 85
    },
    "new": {
-    "return_pct": 55.2,
-    "trades": 150,
-    "win_rate": 34.7,
+    "return_pct": 55.5,
+    "trades": 151,
+    "win_rate": 35.1,
     "max_drawdown_pct": 9.9,
     "skipped": 83
    },
    "gap3": {
-    "return_pct": 54.7,
-    "trades": 149,
-    "win_rate": 34.9,
+    "return_pct": 54.8,
+    "trades": 150,
+    "win_rate": 35.3,
     "max_drawdown_pct": 9.9,
     "skipped": 81
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 47.9,
-    "trades": 125,
-    "win_rate": 37.6,
+    "return_pct": 48.2,
+    "trades": 126,
+    "win_rate": 38.1,
     "max_drawdown_pct": 9.5,
     "skipped": 78,
     "addons": 0,
@@ -22903,9 +22975,9 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 55.2,
-    "trades": 150,
-    "win_rate": 34.7,
+    "return_pct": 55.5,
+    "trades": 151,
+    "win_rate": 35.1,
     "max_drawdown_pct": 9.9,
     "skipped": 83,
     "addons": 50,
@@ -22916,29 +22988,29 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 55.2,
-    "trades": 150,
-    "win_rate": 34.7,
+    "return_pct": 55.5,
+    "trades": 151,
+    "win_rate": 35.1,
     "max_drawdown_pct": 9.9,
     "skipped": 83
    },
    "old_high_abc": {
-    "return_pct": 45.4,
-    "trades": 156,
-    "win_rate": 42.9,
+    "return_pct": 45.5,
+    "trades": 157,
+    "win_rate": 43.3,
     "max_drawdown_pct": 11.6,
     "skipped": 88
    },
-   "below_old_high": 234
+   "below_old_high": 235
   },
   "report": {
    "trades": 227,
-   "open": 26,
+   "open": 27,
    "wins": 80,
    "losses": 147,
    "win_rate": 35.2,
    "total_pnl": 904650.18,
-   "open_pnl": 165454.14,
+   "open_pnl": 164768.24,
    "avg_win": 20841.64,
    "avg_loss": -5188.31,
    "profit_factor": 2.19,
@@ -23890,6 +23962,22 @@
   },
   "trades": [
    {
+    "symbol": "NGLFINE",
+    "name": "NGL Fine Chem",
+    "entry_date": "2026-12-24",
+    "entry": 3060.3,
+    "qty": 32,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": 333.23,
+    "type": "positional",
+    "regime": "Smallcap 100 19,832 above EMA 50 19,536 → Positional exits"
+   },
+   {
     "symbol": "OMFREIGHT",
     "name": "Om Freight Forwa",
     "entry_date": "2026-12-23",
@@ -23974,7 +24062,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1376.43,
+    "open_pnl": -2116.41,
     "type": "positional",
     "regime": "Smallcap 100 20,004 above EMA 50 19,508 → Positional exits"
    },
@@ -23990,7 +24078,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -1693.91,
+    "open_pnl": -655.47,
     "type": "positional",
     "regime": "Smallcap 100 19,839 above EMA 50 19,488 → Positional exits"
    },
@@ -24031,7 +24119,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 891.49,
+    "open_pnl": 716.34,
     "type": "positional",
     "regime": "Smallcap 100 19,839 above EMA 50 19,488 → Positional exits"
    },
@@ -24129,7 +24217,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 8095.95,
+    "open_pnl": 8489.96,
     "type": "positional",
     "regime": "Smallcap 100 20,100 above EMA 50 19,399 → Positional exits"
    },
@@ -24202,7 +24290,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 870.47,
+    "open_pnl": -665.98,
     "type": "positional",
     "regime": "Smallcap 100 19,719 above EMA 50 19,323 → Positional exits"
    },
@@ -30480,21 +30568,21 @@
     "regime": "Smallcap 100 18,960 above EMA 50 18,815 → Positional exits"
    }
   ],
-  "as_of": "2026-12-24",
-  "stocks": 208,
+  "as_of": "2026-12-25",
+  "stocks": 205,
   "last2y": {
-   "start": "2024-12-24",
+   "start": "2024-12-25",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1551935.03,
-   "profit": 551935.03,
-   "open_trades": 11,
-   "return_pct": 55.2,
-   "trades": 150,
+   "final": 1555064.75,
+   "profit": 555064.75,
+   "open_trades": 12,
+   "return_pct": 55.5,
+   "trades": 151,
    "skipped": 83,
-   "wins": 52,
+   "wins": 53,
    "pauses": 0,
-   "win_rate": 34.7,
+   "win_rate": 35.1,
    "max_drawdown_pct": 9.9,
    "months": {
     "2025-01": -15638.05,
@@ -30519,7 +30607,7 @@
     "2026-09": 203331.76,
     "2026-10": 123384.57,
     "2026-11": -40136.49,
-    "2026-12": 120469.0
+    "2026-12": 123598.71
    },
    "curve": [
     [
@@ -30612,20 +30700,50 @@
     ],
     [
      "2026-12",
-     1551935.0
+     1555064.71
     ]
    ],
    "first_trade": "2025-01-02",
    "trades_list": [
+    {
+     "name": "NGL Fine Chem",
+     "symbol": "NGLFINE",
+     "entry_date": "2026-12-24",
+     "closed_on": "2026-12-24",
+     "open": true,
+     "money": 186532,
+     "pnl": 634.72,
+     "pnl_pct": 0.34
+    },
     {
      "name": "Om Freight Forwa",
      "symbol": "OMFREIGHT",
      "entry_date": "2026-12-23",
      "closed_on": "2026-12-23",
      "open": true,
-     "money": 185848,
-     "pnl": 3201.05,
+     "money": 184460,
+     "pnl": 3177.14,
      "pnl_pct": 1.72
+    },
+    {
+     "name": "Aeroflex Enter.",
+     "symbol": "AEROENTER",
+     "entry_date": "2026-12-18",
+     "closed_on": "2026-12-24",
+     "open": true,
+     "money": 174331,
+     "pnl": -1143.78,
+     "pnl_pct": -0.66
+    },
+    {
+     "name": "Shaily Engineering Plastics Ltd",
+     "symbol": "SHAILY",
+     "entry_date": "2026-12-10",
+     "closed_on": "2026-12-24",
+     "open": true,
+     "money": 178339,
+     "pnl": 15231.26,
+     "pnl_pct": 8.54
     },
     {
      "name": "KDDL Ltd",
@@ -30636,16 +30754,6 @@
      "money": 173075,
      "pnl": -8071.14,
      "pnl_pct": -4.66
-    },
-    {
-     "name": "Aeroflex Enter.",
-     "symbol": "AEROENTER",
-     "entry_date": "2026-12-18",
-     "closed_on": "2026-12-23",
-     "open": true,
-     "money": 174331,
-     "pnl": -2955.82,
-     "pnl_pct": -1.7
     },
     {
      "name": "Yatharth Hospital & Trauma Care Services Ltd",
@@ -30666,16 +30774,6 @@
      "money": 174331,
      "pnl": 9535.08,
      "pnl_pct": 5.47
-    },
-    {
-     "name": "Shaily Engineering Plastics Ltd",
-     "symbol": "SHAILY",
-     "entry_date": "2026-12-10",
-     "closed_on": "2026-12-23",
-     "open": true,
-     "money": 178339,
-     "pnl": 14524.4,
-     "pnl_pct": 8.14
     },
     {
      "name": "Metropolis Healt",
@@ -32120,7 +32218,7 @@
    ]
   },
   "year2": {
-   "start": "2024-12-24",
+   "start": "2024-12-25",
    "capital": 1000000.0,
    "pct": 12.0,
    "final": 944710.48,
@@ -32947,18 +33045,18 @@
    ]
   },
   "year1": {
-   "start": "2025-12-24",
+   "start": "2025-12-25",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1649265.87,
-   "profit": 649265.87,
-   "open_trades": 11,
-   "return_pct": 64.9,
-   "trades": 75,
+   "final": 1652591.87,
+   "profit": 652591.87,
+   "open_trades": 12,
+   "return_pct": 65.3,
+   "trades": 76,
    "skipped": 77,
-   "wins": 32,
+   "wins": 33,
    "pauses": 0,
-   "win_rate": 42.7,
+   "win_rate": 43.4,
    "max_drawdown_pct": 2.7,
    "months": {
     "2026-01": 3108.74,
@@ -32971,7 +33069,7 @@
     "2026-09": 216083.87,
     "2026-10": 131122.71,
     "2026-11": -42653.67,
-    "2026-12": 128024.27
+    "2026-12": 131350.28
    },
    "curve": [
     [
@@ -33016,20 +33114,50 @@
     ],
     [
      "2026-12",
-     1649265.8
+     1652591.81
     ]
    ],
    "first_trade": "2025-12-29",
    "trades_list": [
+    {
+     "name": "NGL Fine Chem",
+     "symbol": "NGLFINE",
+     "entry_date": "2026-12-24",
+     "closed_on": "2026-12-24",
+     "open": true,
+     "money": 198230,
+     "pnl": 674.53,
+     "pnl_pct": 0.34
+    },
     {
      "name": "Om Freight Forwa",
      "symbol": "OMFREIGHT",
      "entry_date": "2026-12-23",
      "closed_on": "2026-12-23",
      "open": true,
-     "money": 197504,
-     "pnl": 3401.8,
+     "money": 196028,
+     "pnl": 3376.39,
      "pnl_pct": 1.72
+    },
+    {
+     "name": "Aeroflex Enter.",
+     "symbol": "AEROENTER",
+     "entry_date": "2026-12-18",
+     "closed_on": "2026-12-24",
+     "open": true,
+     "money": 185265,
+     "pnl": -1215.51,
+     "pnl_pct": -0.66
+    },
+    {
+     "name": "Shaily Engineering Plastics Ltd",
+     "symbol": "SHAILY",
+     "entry_date": "2026-12-10",
+     "closed_on": "2026-12-24",
+     "open": true,
+     "money": 189524,
+     "pnl": 16186.5,
+     "pnl_pct": 8.54
     },
     {
      "name": "KDDL Ltd",
@@ -33040,16 +33168,6 @@
      "money": 183929,
      "pnl": -8577.33,
      "pnl_pct": -4.66
-    },
-    {
-     "name": "Aeroflex Enter.",
-     "symbol": "AEROENTER",
-     "entry_date": "2026-12-18",
-     "closed_on": "2026-12-23",
-     "open": true,
-     "money": 185265,
-     "pnl": -3141.2,
-     "pnl_pct": -1.7
     },
     {
      "name": "Yatharth Hospital & Trauma Care Services Ltd",
@@ -33070,16 +33188,6 @@
      "money": 185265,
      "pnl": 10133.08,
      "pnl_pct": 5.47
-    },
-    {
-     "name": "Shaily Engineering Plastics Ltd",
-     "symbol": "SHAILY",
-     "entry_date": "2026-12-10",
-     "closed_on": "2026-12-23",
-     "open": true,
-     "money": 189524,
-     "pnl": 15435.3,
-     "pnl_pct": 8.14
     },
     {
      "name": "Metropolis Healt",
@@ -33848,11 +33956,11 @@
     "max_drawdown_pct": 9.9
    },
    "2026": {
-    "final": 1644154.61,
-    "open_trades": 11,
-    "return_pct": 64.4,
-    "trades": 74,
-    "win_rate": 41.9,
+    "final": 1647470.31,
+    "open_trades": 12,
+    "return_pct": 64.7,
+    "trades": 75,
+    "win_rate": 42.7,
     "max_drawdown_pct": 2.7
    }
   },
@@ -38154,10 +38262,10 @@
     "regime": ""
    }
   ],
-  "as_of": "2026-12-24",
-  "stocks": 208,
+  "as_of": "2026-12-25",
+  "stocks": 205,
   "last2y": {
-   "start": "2024-12-24",
+   "start": "2024-12-25",
    "capital": 1000000.0,
    "pct": 10.0,
    "final": 1325962.24,
@@ -39139,7 +39247,7 @@
    ]
   },
   "year2": {
-   "start": "2024-12-24",
+   "start": "2024-12-25",
    "capital": 1000000.0,
    "pct": 10.0,
    "final": 826848.5,
@@ -39636,7 +39744,7 @@
    ]
   },
   "year1": {
-   "start": "2025-12-24",
+   "start": "2025-12-25",
    "capital": 1000000.0,
    "pct": 10.0,
    "final": 1604768.93,
@@ -40293,7 +40401,7 @@
     "partial": false
    },
    "2026": {
-    "change": 12.0,
+    "change": 11.5,
     "above_ema50_days_pct": 65,
     "phase": "sideways",
     "partial": true

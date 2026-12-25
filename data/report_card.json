@@ -88,6 +88,10 @@
    [
     "2026-12-24",
     1062533.62
+   ],
+   [
+    "2026-12-25",
+    1062533.62
    ]
   ],
   "positional": [
@@ -177,6 +181,10 @@
    ],
    [
     "2026-12-24",
+    993026.22
+   ],
+   [
+    "2026-12-25",
     993026.22
    ]
   ],
@@ -268,6 +276,10 @@
    [
     "2026-12-24",
     993026.22
+   ],
+   [
+    "2026-12-25",
+    993026.22
    ]
   ],
   "growth_switch": [
@@ -358,6 +370,10 @@
    [
     "2026-12-24",
     971457.09
+   ],
+   [
+    "2026-12-25",
+    971457.09
    ]
   ],
   "weekly": [
@@ -428,10 +444,14 @@
    [
     "2026-12-24",
     1000000.0
+   ],
+   [
+    "2026-12-25",
+    1000000.0
    ]
   ]
  },
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "cards": [
   {
    "id": "swing",
@@ -450,7 +470,7 @@
     "profit_factor": 1.59,
     "max_drawdown_pct": 0.7,
     "open": 9,
-    "index_pct": 3.7
+    "index_pct": 3.2
    },
    "backtest": {
     "win_rate": 41.7,
@@ -481,7 +501,7 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 2.1,
     "open": 10,
-    "index_pct": 3.7
+    "index_pct": 3.2
    },
    "backtest": {
     "win_rate": 33.2,
@@ -512,14 +532,14 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 2.1,
     "open": 10,
-    "index_pct": 3.7
+    "index_pct": 3.2
    },
    "backtest": {
     "win_rate": 35.2,
     "profit_factor": 2.19,
     "avg_return_pct": 4.45,
     "trades": 227,
-    "per_year": 24.6,
+    "per_year": 24.7,
     "source": "SP list, last 2 years"
    },
    "unusual_pct": 2.0,
@@ -543,7 +563,7 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 2.9,
     "open": 14,
-    "index_pct": 3.7
+    "index_pct": 3.2
    },
    "backtest": {
     "win_rate": 32.8,
@@ -574,7 +594,7 @@
     "profit_factor": null,
     "max_drawdown_pct": 0.0,
     "open": 6,
-    "index_pct": -0.6
+    "index_pct": -1.0
    },
    "backtest": {
     "win_rate": 23.3,

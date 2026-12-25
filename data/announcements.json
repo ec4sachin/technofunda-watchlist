@@ -1,20 +1,20 @@
 {
- "last": "2026-12-24",
+ "last": "2026-12-25",
  "status": {
   "bse": {
-   "days": 1,
+   "days": 2,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 1,
-   "rows": 289,
+   "days": 2,
+   "rows": 875,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 80,
    "nse_only_codes": 249,
-   "new": 0
+   "new": 9
   }
  },
  "items": {
@@ -58,14 +58,6 @@
     "url": "https://nsearchives.nseindia.in/corporate/BIKEWO2016_17112026125503_presssrelease.pdf",
     "ex": "NSE",
     "seen": "2026-11-18"
-   },
-   {
-    "d": "2026-11-09",
-    "t": "Bikewo Green Tech Limited has informed the Exchange about Memorandum of Understanding/Agreements",
-    "k": "Acquisition / JV",
-    "url": "https://nsearchives.nseindia.com/corporate/BIKEWO2016_09112026123508_Agreement.pdf",
-    "ex": "NSE",
-    "seen": "2026-11-13"
    }
   ],
   "USHAFIN": [
@@ -562,6 +554,14 @@
     "seen": "2026-12-24"
    },
    {
+    "d": "2026-12-24",
+    "t": "Update regarding Proposed Acquisition of Equity Shares in Roofsol Rays Private Limited",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/AONESTEELS_24122026202738_SE_Intimation-Roofsol-S.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-25"
+   },
+   {
     "d": "2026-12-18",
     "t": "A-One Steels India Limited has informed the Exchange about Update on completion of Acquisition of additional equity stake in Vanya Steels Private Limited",
     "k": "Acquisition / JV",
@@ -595,6 +595,14 @@
    }
   ],
   "KRYSTAL": [
+   {
+    "d": "2026-12-24",
+    "t": "Krystal Integrated Services Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/KISL123_24122026175005_Reg30intimationUrbanDevelopmentDept.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-25"
+   },
    {
     "d": "2026-12-17",
     "t": "Krystal Integrated Services Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
@@ -725,6 +733,22 @@
    }
   ],
   "HEXAGON": [
+   {
+    "d": "2026-12-24",
+    "t": "Hexagon Nutrition Limited has informed the Exchange regarding Acquisition of 10000 Shares by Mr. Vikram Kelkar, Promoter and Managing Director of the Company.",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/HEXAGONNUTRITION_24122026143554_Intimation-Vikram_Kelkar-Final.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-25"
+   },
+   {
+    "d": "2026-12-24",
+    "t": "Hexagon Nutrition Limited has informed the Exchange regarding Acquisition of 25000 shares by Mr. Arun Kelkar, Promoter & Director of the Company.",
+    "k": "Acquisition / JV",
+    "url": "https://nsearchives.nseindia.in/corporate/HEXAGONNUTRITION_24122026143300_Intimation-Arun_Kelkar-Final.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-25"
+   },
    {
     "d": "2026-12-23",
     "t": "Hexagon Nutrition Limited has informed the Exchange regarding 'Acquisition of 10000 Shares by Mr. Vikram Kelkar, Promoter & Managing Director of the Company.",
@@ -1190,6 +1214,14 @@
   ],
   "PANACHE": [
    {
+    "d": "2026-12-24",
+    "t": "Panache Digilife Limited has informed the Exchange regarding a press release dated December 24, 2026, titled \"Panache Digilife Limited enters into Contract Manufacturing Agreement for manufacturing of Projectors with Indian Subsidiary of a Taiwan-Based Company\".",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/PANACHE_24122026170958_Press_Release_CMA_Projector_Signed.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-25"
+   },
+   {
     "d": "2026-12-07",
     "t": "Panache Digilife Limited has informed the Exchange regarding a press release dated December 07, 2026, titled \"Panache Digilife Limited Expands Telecom Footprint with Order from One of India s Largest Telecom Service Providers through its Subsidiary, Panache Newage Technology Pri…",
     "k": "Order",
@@ -1652,6 +1684,46 @@
     "url": "https://nsearchives.nseindia.in/corporate/SAMBHAV2024_23122026133945_OutcomeofBM.pdf",
     "ex": "NSE",
     "seen": "2026-12-24"
+   }
+  ],
+  "TRUALT": [
+   {
+    "d": "2026-12-24",
+    "t": "TruAlt Bioenergy Limited has informed the Exchange regarding 'TruAlt Sumi Gas Private Limited ( TSGPL ), a 51% subsidiary of theCompany, has received In-Principle Approvals for Capital Assistance of up to &#8377;75 crore under the GOBARdhanScheme'.",
+    "k": "Product / approval",
+    "url": "https://nsearchives.nseindia.in/corporate/TRUALTNSE123_24122026202715_Regulation_30_SEBI_LODR-_Sanction_Letter-Sd.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-25"
+   }
+  ],
+  "DEEPAKFERT": [
+   {
+    "d": "2026-12-24",
+    "t": "Deepak Fertilizers And Petrochemicals Corporation Limited has informed the Exchange about Action(s) taken or orders passed",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/DEEPAKFERT_24122026183454_Intimation_to_Stock_Exchange.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-25"
+   }
+  ],
+  "NRAIL": [
+   {
+    "d": "2026-12-24",
+    "t": "Significant increase in volume has been observed in N R Agarwal Industries Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written…",
+    "k": "Order",
+    "url": "-",
+    "ex": "NSE",
+    "seen": "2026-12-25"
+   }
+  ],
+  "WSTCSTPAPR": [
+   {
+    "d": "2026-12-24",
+    "t": "Significant increase in volume has been observed in West Coast Paper Mills Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written…",
+    "k": "Order",
+    "url": "-",
+    "ex": "NSE",
+    "seen": "2026-12-25"
    }
   ]
  }
