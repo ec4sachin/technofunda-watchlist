@@ -8,6 +8,7 @@ split / bonus gaps adjusted). Index = data/index_smallcap100.csv.
   12-week return  = close today / close 12 weeks (84 days) ago - 1      52-week return = same over 364 days
   RS 12w / 52w    = (1 + stock return) / (1 + Smallcap 100 return) - 1, in %  (above 0 = it beat the index)
   RS score        = average of RS 12w and RS 52w (the list is sorted by it, strongest first)
+Leaders only (25 Dec 2026): RS 12w >= +20%, RS 52w >= +40%, price within 30% of the 52-week high, above the 200 EMA.
 Result: data/rs_scan.json."""
 import csv
 import io
@@ -25,6 +26,8 @@ SMALL_FROM_RANK = 251      # SEBI: 1-100 large, 101-250 mid, 251+ small
 DAY_DIR = "rs_days"
 DAYS_BACK = 420            # calendar days of BSE files kept (52 weeks + room for the 200 EMA)
 FILES_PER_RUN = 150        # the first fill takes 2 runs, then 1 file a day
+# Leaders only (Sacheen 25 Dec 2026): RS 12 weeks at least +20%, RS 52 weeks at least +40%, price within 30% of the 52-week high
+MIN_RS12, MIN_RS52, MAX_FROM_HIGH = 20.0, 40.0, 30.0
 AMFI_FILE = "amfi_mcap.json"
 OUT = "rs_scan.json"
 URLS = ["https://portal.amfiindia.com/spages/AverageMarketCapitalization{d}.xlsx",
@@ -135,7 +138,7 @@ def ema(vals, n=200):
     return e
 
 
-def measure(t, c, it, ic):
+def measure(t, c, it, ic, h=None):
     """Stock dates/closes t, c and index dates/closes it, ic -> numbers, or None if too little history.
     Both are measured up to the same day (the earlier of the two last days)."""
     if len(t) < 200:
@@ -152,17 +155,24 @@ def measure(t, c, it, ic):
     s12, s52, x12, x52 = p / p12 - 1, p / p52 - 1, i0 / i12 - 1, i0 / i52 - 1
     e = ema(c, 200)
     rs12, rs52 = ((1 + s12) / (1 + x12) - 1) * 100, ((1 + s52) / (1 + x52) - 1) * 100
+    hi = max(x for d, x in zip(t, h or c) if d52 < d <= last)
     return {"close": round(p, 2), "ema200": round(e, 2), "above_ema_pct": round((p / e - 1) * 100, 1),
+            "high52": round(hi, 2), "from_high_pct": round((1 - p / hi) * 100, 1) if hi else None,
             "r12": round(s12 * 100, 1), "r52": round(s52 * 100, 1), "rs12": round(rs12, 1), "rs52": round(rs52, 1),
             "score": round((rs12 + rs52) / 2, 1), "date": last}
 
 
+def leader(m):
+    return (m["rs12"] >= MIN_RS12 and m["rs52"] >= MIN_RS52 and m["close"] > m["ema200"]
+            and m.get("from_high_pct") is not None and m["from_high_pct"] <= MAX_FROM_HIGH)
+
+
 def series(days):
-    """{date: (o, h, l, c, v)} raw BSE candles -> (dates, closes) with split / bonus gaps adjusted."""
+    """{date: (o, h, l, c, v)} raw BSE candles -> (dates, closes, volumes, highs) with split / bonus gaps adjusted."""
     ds = sorted(days)
     rows = [list(days[d]) for d in ds]
     universe._raw_adjust(rows)
-    return ds, [r[3] for r in rows], [r[4] for r in rows]
+    return ds, [r[3] for r in rows], [r[4] for r in rows], [max(r[1], r[3]) for r in rows]
 
 
 def run(today, session=None):
@@ -210,15 +220,15 @@ def run(today, session=None):
         dd = days.get(code)
         if not dd:
             continue
-        t, c, v = series(dd)
+        t, c, v, hs = series(dd)
         if t[-1] < (datetime.strptime(i_last, "%Y-%m-%d") - timedelta(days=10)).strftime("%Y-%m-%d"):
             continue                       # not traded lately
-        m = measure(t, c, it, ic)
+        m = measure(t, c, it, ic, hs)
         if m is None:
             short += 1
             continue
         measured += 1
-        if m["rs12"] > 0 and m["rs52"] > 0 and m["close"] > m["ema200"]:
+        if leader(m):
             val = sum(cc * vv for cc, vv in zip(c[-20:], v[-20:])) / max(1, len(c[-20:])) / 1e7
             out.append({"code": code, "nse": x.get("nse", ""), "bse_sym": x.get("bse_sym", ""), "name": x["name"],
                         "mcap": x["mcap"], "amfi_rank": x["rank"], "value_cr": round(val, 2),
@@ -228,7 +238,7 @@ def run(today, session=None):
         z["rank"] = i
     old = {x["code"] for x in prev.get("stocks") or []}
     new = {x["code"] for x in out}
-    res = {"as_of": today, "index": ix, "amfi_period": am.get("period"), "smallcaps": len(small), "with_bse": len(want),
+    res = {"as_of": today, "index": ix, "rules": {"rs12": MIN_RS12, "rs52": MIN_RS52, "from_high": MAX_FROM_HIGH}, "amfi_period": am.get("period"), "smallcaps": len(small), "with_bse": len(want),
            "measured": measured, "too_short": short, "count": len(out),
            "complete": len(days) >= 0.8 * len(want), "stocks": out,
            "dropped": [{"code": x["code"], "name": x["name"]} for x in prev.get("stocks") or [] if x["code"] not in new][:50] if prev.get("as_of") != today else prev.get("dropped", []),

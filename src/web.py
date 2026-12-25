@@ -2564,7 +2564,7 @@ function drawRS(){
   const R = D.rs || {}, el = document.getElementById("v-rs");
   if (!R.as_of) { el.innerHTML = `<div class="empty">The RS scanner fills after the next robot run (the first price download takes 2 runs).</div>`; return; }
   const q = "";
-  const key = {score: x => -x.score, rs12: x => -x.rs12, rs52: x => -x.rs52, mcap: x => -x.mcap, ema: x => x.above_ema_pct, new: x => -Date.parse(x.since || 0), name: x => x.name.toLowerCase()}[rsSort];
+  const key = {score: x => -x.score, rs12: x => -x.rs12, rs52: x => -x.rs52, mcap: x => -x.mcap, ema: x => x.above_ema_pct, high: x => x.from_high_pct ?? 99, new: x => -Date.parse(x.since || 0), name: x => x.name.toLowerCase()}[rsSort];
   const rows = (R.stocks || []).filter(x => !q || (x.name + " " + x.nse + " " + x.code).toLowerCase().includes(q)).slice().sort((a, b) => { const p = key(a), r = key(b); return p < r ? -1 : p > r ? 1 : 0; });
   const pc = v => v == null ? "–" : `<span class="${v >= 0 ? "up" : "down"}">${v > 0 ? "+" : ""}${(+v).toFixed(1)}%</span>`;
   const ix = R.index || {};
@@ -2574,18 +2574,18 @@ function drawRS(){
     const nw = days(x.since) <= 7;
     const scr = `https://www.screener.in/company/${encodeURIComponent(x.nse || x.code)}/`, tv = `https://www.tradingview.com/chart/?symbol=${x.nse ? "NSE:" + encodeURIComponent(x.nse) : "BSE:" + x.code}`;
     return `<tr><td class="mut">${i + 1}</td><td><b>${esc(x.name)}</b>${nw ? ` <b class="nb">NEW</b>` : ""}<br><span class="mut sym">${esc(x.nse || x.bse_sym || "")} · ${esc(x.code)}</span></td>
-      <td>₹${(+x.close).toLocaleString("en-IN")}<br><span class="mut">${pc(x.above_ema_pct)} vs 200 EMA</span></td>
+      <td>₹${(+x.close).toLocaleString("en-IN")}<br><span class="mut">${pc(x.above_ema_pct)} vs 200 EMA${x.from_high_pct != null ? ` · ${(+x.from_high_pct).toFixed(0)}% below 52w high` : ""}</span></td>
       <td>${pc(x.r12)}<br><span class="mut">RS ${pc(x.rs12)}</span></td><td>${pc(x.r52)}<br><span class="mut">RS ${pc(x.rs52)}</span></td>
       <td><b>${(+x.score).toFixed(1)}</b></td><td>${fmtCr(x.mcap)}<br><span class="mut">${x.value_cr != null ? "₹" + x.value_cr + " cr/day" : ""}</span></td>
       <td><a href="${scr}" target="_blank" rel="noopener">Screener</a><br><a href="${tv}" target="_blank" rel="noopener">Chart</a></td></tr>`; }).join("");
-  const opt = [["score", "RS score (strongest first)"], ["rs12", "12-week RS"], ["rs52", "52-week RS"], ["mcap", "Market cap"], ["ema", "Closest to 200 EMA"], ["new", "Newest in list"], ["name", "Name"]];
-  el.innerHTML = `<div class="st-head"><div><h2 style="margin:0">RS scanner – smallcaps stronger than the Smallcap 100</h2>
+  const opt = [["score", "RS score (strongest first)"], ["rs12", "12-week RS"], ["rs52", "52-week RS"], ["mcap", "Market cap"], ["ema", "Closest to 200 EMA"], ["high", "Closest to 52-week high"], ["new", "Newest in list"], ["name", "Name"]];
+  el.innerHTML = `<div class="st-head"><div><h2 style="margin:0">RS scanner – smallcap leaders vs the Smallcap 100</h2>
       <div class="meta">${esc(R.as_of)} · Smallcap 100: 12 weeks ${pc(ix.r12)}, 52 weeks ${pc(ix.r52)} · ${R.count} of ${R.measured} smallcaps pass (AMFI ${esc(R.amfi_period || "")} list: rank 251+, avg market cap ₹500 cr+, ${R.smallcaps} stocks, ${R.with_bse} on BSE)
       ${R.complete === false || (R.too_short || 0) > (R.measured || 0) ? `<br>⏳ Price history is still filling – the list grows over the next runs.` : ""}</div></div>
       <label class="mut">Sort <select id="rs-sort">${opt.map(([k, l]) => `<option value="${k}"${k === rsSort ? " selected" : ""}>${l}</option>`).join("")}</select></label></div>
     <div class="aform" style="display:block;overflow-x:auto"><table class="rc rs" style="width:100%;border-collapse:collapse;font:500 13px var(--f-mono)">
       <tr style="text-align:left;color:var(--muted)"><th>#</th><th>Stock</th><th>Price</th><th>12 weeks</th><th>52 weeks</th><th>RS score</th><th>Mcap</th><th></th></tr>${tr || `<tr><td colspan="8" class="mut">No stock matches.</td></tr>`}</table>
-      <p class="src" style="margin:8px 0 0">Rules: return over 12 weeks AND 52 weeks better than the Nifty Smallcap 100 (RS above 0), and price above the 200-day EMA. RS = how much more the stock gained than the index. RS score = average of the 12-week and 52-week RS. Updated every robot run. Not linked to SP / DT / MR.</p></div>`;
+      <p class="src" style="margin:8px 0 0">Leaders only: RS 12 weeks at least +${(R.rules || {}).rs12 ?? 20}%, RS 52 weeks at least +${(R.rules || {}).rs52 ?? 40}% (better than the Nifty Smallcap 100 by that much), price within ${(R.rules || {}).from_high ?? 30}% of its 52-week high, and above the 200-day EMA. RS = how much more the stock gained than the index. RS score = average of the 12-week and 52-week RS. Updated every robot run. Not linked to SP / DT / MR.</p></div>`;
   const sel = document.getElementById("rs-sort"); if (sel) sel.onchange = () => { rsSort = sel.value; drawRS(); };
 }
 

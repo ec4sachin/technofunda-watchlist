@@ -23,9 +23,11 @@ def _days(n, start=100.0, step=0.001):
 
 def test():
     it, ic = _days(480, 1000, 0.0003)            # index slowly up
-    t, c = _days(480, 100, 0.0015)               # stock up faster
+    t, c = _days(480, 100, 0.004)                # stock up much faster
     m = R.measure(t, c, it, ic)
     assert m and m["rs12"] > 0 and m["rs52"] > 0 and m["close"] > m["ema200"], m
+    assert m["from_high_pct"] == 0 and R.leader(m), m
+    assert not R.leader(dict(m, from_high_pct=31)) and not R.leader(dict(m, rs12=19.9)) and not R.leader(dict(m, rs52=39))
     t2, c2 = _days(480, 100, -0.0005)            # stock falling
     m2 = R.measure(t2, c2, it, ic)
     assert m2["rs12"] < 0 and m2["close"] < m2["ema200"]
@@ -34,7 +36,7 @@ def test():
     days = {d: (x, x, x, x, 1000) for d, x in zip(t, c)}
     half = t[len(t) // 2]
     days = {d: tuple(v / 2 if d >= half else v for v in vals[:4]) + (vals[4],) for d, vals in days.items()}
-    ts, cs, _ = R.series(days)
+    ts, cs, _, _ = R.series(days)
     assert abs(cs[-1] / cs[0] - c[-1] / c[0]) < 0.01, (cs[-1] / cs[0], c[-1] / c[0])
     assert R._periods("2026-12-24")[0] == "30Jun2026" and R._periods("2027-01-10")[0] == "31Dec2026"
     print("RS scanner OK")
