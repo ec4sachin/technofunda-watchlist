@@ -1,56 +1,8 @@
 {
  "added": [],
- "rejected": [
-  [
-   "NEPHROPLUS",
-   "Nephrocare Health Services",
-   "9.8/13 · 3-month RS 63 (need above 70)"
-  ],
-  [
-   "GOODLUCK",
-   "Goodluck India",
-   "7.2/13 · 3-month RS 65 (need above 70)"
-  ]
- ],
- "to_dt": [
-  [
-   "513472",
-   "Simplex Castings",
-   "close 113.95 < 200 EMA 113.99"
-  ],
-  [
-   "514280",
-   "Sanrhea Tech.",
-   "close 145 < 200 EMA 148.6"
-  ],
-  [
-   "544623",
-   "Mother Nutri",
-   "close 161 < 20 EMA 164.54"
-  ],
-  [
-   "544774",
-   "SMR Jewels",
-   "close 74.05 < 20 EMA 74.11"
-  ],
-  [
-   "DANISH",
-   "Danish Power",
-   "close 874.55 < 200 EMA 883.51"
-  ]
- ],
- "to_sp": [
-  [
-   "543542",
-   "Kesar India",
-   "close 1197.5 > 200 EMA 1189.63"
-  ],
-  [
-   "544501",
-   "Sugs Lloyd",
-   "close 197.85 > 200 EMA 197.66"
-  ]
- ],
+ "rejected": [],
+ "to_dt": [],
+ "to_sp": [],
  "removed": [],
  "unchecked": [],
  "investor_moves": [],
@@ -58,11 +10,6 @@
  "warnings": [],
  "first_marked": [],
  "new_listing": [
-  [
-   "544623",
-   "Mother Nutri",
-   "close 161 vs 20 EMA 164.54 → DT"
-  ],
   [
    "544694",
    "Accretion Nutraveda",
@@ -82,11 +29,6 @@
    "544765",
    "Vegorama Punjabi",
    "close 361 vs 20 EMA 348.76 → SP"
-  ],
-  [
-   "544774",
-   "SMR Jewels",
-   "close 74.05 vs 20 EMA 74.11 → DT"
   ],
   [
    "544844",
@@ -179,6 +121,11 @@
    "close 141.75 vs 20 EMA 145.74"
   ],
   [
+   "544623",
+   "Mother Nutri",
+   "close 161 vs 20 EMA 164.54"
+  ],
+  [
    "544746",
    "Safety Controls & Devices Ltd",
    "close 64.25 vs 20 EMA 67.1"
@@ -192,6 +139,11 @@
    "544773",
    "Merritronix",
    "close 381.45 vs 20 EMA 387.87"
+  ],
+  [
+   "544774",
+   "SMR Jewels",
+   "close 74.05 vs 20 EMA 74.11"
   ],
   [
    "544810",
@@ -360,19 +312,19 @@
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 5,
-  "52W High": 7,
-  "Daily Volume Scan": 4,
-  "Weekly Volume Scan": 1,
-  "Ready after 6 Months": 2,
+  "TTM Profit > 30%": 0,
+  "52W High": 0,
+  "Daily Volume Scan": 0,
+  "Weekly Volume Scan": 0,
+  "Ready after 6 Months": 0,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 12,
- "already_listed": 10,
+ "email_total": 0,
+ "already_listed": 0,
  "price_date": "24 Dec 2026",
  "monthly_pass": 0,
- "mode": "auto",
+ "mode": "daily",
  "monthly_done": false,
- "run_at": "25 Dec 2026, 10:24 AM IST"
+ "run_at": "25 Dec 2026, 11:14 AM IST"
 }
