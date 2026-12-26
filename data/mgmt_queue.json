@@ -1,7 +1,14 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "count": 168,
  "queue": [
+  {
+   "symbol": "UDAYJEW",
+   "name": "Uday Jewellery",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": false
+  },
   {
    "symbol": "TECHERA",
    "name": "Techera Engineering India Ltd",
@@ -36,13 +43,6 @@
    "list": "DT",
    "why": "no note",
    "consolidated": true
-  },
-  {
-   "symbol": "UDAYJEW",
-   "name": "Uday Jewellery",
-   "list": "DT",
-   "why": "no note",
-   "consolidated": false
   },
   {
    "symbol": "UNIDT",
@@ -542,6 +542,13 @@
    "consolidated": true
   },
   {
+   "symbol": "FONEBOX",
+   "name": "Fonebox Retail",
+   "list": "SP",
+   "why": "old format (v1)",
+   "consolidated": false
+  },
+  {
    "symbol": "GALAPREC",
    "name": "Gala Precis. Eng",
    "list": "SP",
@@ -551,6 +558,13 @@
   {
    "symbol": "GANDHAR",
    "name": "Gandhar Oil Ref.",
+   "list": "SP",
+   "why": "old format (v1)",
+   "consolidated": true
+  },
+  {
+   "symbol": "GNA",
+   "name": "GNA Axles",
    "list": "SP",
    "why": "old format (v1)",
    "consolidated": true
@@ -778,6 +792,13 @@
    "list": "SP",
    "why": "old format (v1)",
    "consolidated": false
+  },
+  {
+   "symbol": "PRECOT",
+   "name": "Precot",
+   "list": "SP",
+   "why": "old format (v1)",
+   "consolidated": true
   },
   {
    "symbol": "PRIZOR",
@@ -1102,13 +1123,6 @@
    "consolidated": true
   },
   {
-   "symbol": "FONEBOX",
-   "name": "Fonebox Retail",
-   "list": "DT",
-   "why": "old format (v1)",
-   "consolidated": false
-  },
-  {
    "symbol": "FRONTSP",
    "name": "Frontier Springs",
    "list": "DT",
@@ -1118,13 +1132,6 @@
   {
    "symbol": "GALAXYSURF",
    "name": "Galaxy Surfact.",
-   "list": "DT",
-   "why": "old format (v1)",
-   "consolidated": true
-  },
-  {
-   "symbol": "GNA",
-   "name": "GNA Axles",
    "list": "DT",
    "why": "old format (v1)",
    "consolidated": true
@@ -1160,13 +1167,6 @@
   {
    "symbol": "PERMAGN",
    "name": "Permanent Magnet",
-   "list": "DT",
-   "why": "old format (v1)",
-   "consolidated": true
-  },
-  {
-   "symbol": "PRECOT",
-   "name": "Precot",
    "list": "DT",
    "why": "old format (v1)",
    "consolidated": true

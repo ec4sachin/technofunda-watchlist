@@ -72,6 +72,10 @@
    [
     "2026-12-25",
     1103202.22
+   ],
+   [
+    "2026-12-26",
+    1096918.82
    ]
   ],
   "positional": [
@@ -146,6 +150,10 @@
    [
     "2026-12-25",
     1073346.55
+   ],
+   [
+    "2026-12-26",
+    1073305.7
    ]
   ],
   "switch": [
@@ -220,6 +228,10 @@
    [
     "2026-12-25",
     1073346.55
+   ],
+   [
+    "2026-12-26",
+    1073305.7
    ]
   ],
   "growth_switch": [
@@ -294,6 +306,10 @@
    [
     "2026-12-25",
     1042597.1
+   ],
+   [
+    "2026-12-26",
+    1046584.17
    ]
   ],
   "weekly": [
@@ -368,6 +384,10 @@
    [
     "2026-12-25",
     1028315.33
+   ],
+   [
+    "2026-12-26",
+    1031184.96
    ]
   ]
  },
@@ -377,11 +397,11 @@
     "2026-27": {
      "fy": "2026-27",
      "from": "2026-11-05",
-     "to": "2026-12-25",
+     "to": "2026-12-26",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1042597,
-     "return_pct": 4.26,
+     "end_equity": 1046584,
+     "return_pct": 4.66,
      "booked_pnl": -28543,
      "closed": 10,
      "wins": 0,
@@ -406,10 +426,10 @@
     "2026-27": {
      "fy": "2026-27",
      "from": "2026-11-05",
-     "to": "2026-12-25",
+     "to": "2026-12-26",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1073347,
+     "end_equity": 1073306,
      "return_pct": 7.33,
      "booked_pnl": -6974,
      "closed": 9,
@@ -435,11 +455,11 @@
     "2026-27": {
      "fy": "2026-27",
      "from": "2026-11-05",
-     "to": "2026-12-25",
+     "to": "2026-12-26",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1103202,
-     "return_pct": 10.32,
+     "end_equity": 1096919,
+     "return_pct": 9.69,
      "booked_pnl": 62534,
      "closed": 16,
      "wins": 7,
@@ -449,7 +469,7 @@
      "profit_factor": 1.59,
      "best_pct": 23.86,
      "worst_pct": -8.67,
-     "max_drawdown_pct": 0.9,
+     "max_drawdown_pct": 1.1,
      "open_at_end": 9,
      "index_pct": 3.2,
      "beat_index": true
@@ -464,10 +484,10 @@
     "2026-27": {
      "fy": "2026-27",
      "from": "2026-11-05",
-     "to": "2026-12-25",
+     "to": "2026-12-26",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1073347,
+     "end_equity": 1073306,
      "return_pct": 7.33,
      "booked_pnl": -6974,
      "closed": 9,
@@ -493,11 +513,11 @@
     "2026-27": {
      "fy": "2026-27",
      "from": "2026-12-10",
-     "to": "2026-12-25",
+     "to": "2026-12-26",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1028315,
-     "return_pct": 2.83,
+     "end_equity": 1031185,
+     "return_pct": 3.12,
      "booked_pnl": 0,
      "closed": 0,
      "wins": 0,
@@ -508,7 +528,7 @@
      "best_pct": null,
      "worst_pct": null,
      "max_drawdown_pct": 0.9,
-     "open_at_end": 6,
+     "open_at_end": 10,
      "index_pct": -0.9,
      "beat_index": true
     }
@@ -518,5 +538,5 @@
    "on": true
   }
  },
- "as_of": "2026-12-25"
+ "as_of": "2026-12-26"
 }

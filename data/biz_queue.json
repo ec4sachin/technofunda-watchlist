@@ -1,7 +1,51 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "count": 142,
  "queue": [
+  {
+   "symbol": "FONEBOX",
+   "name": "Fonebox Retail",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Retail",
+   "sub_sector": "Mobile & electronics retail",
+   "sunrise_name": "Consumer durables & electronics retail",
+   "sunrise_score": 3.8,
+   "consolidated": false
+  },
+  {
+   "symbol": "GNA",
+   "name": "GNA Axles",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Auto & Auto Parts",
+   "sub_sector": "Axles & drivetrain",
+   "sunrise_name": "Auto components",
+   "sunrise_score": 4.8,
+   "consolidated": true
+  },
+  {
+   "symbol": "PRECOT",
+   "name": "Precot",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Textiles & Apparel",
+   "sub_sector": "Cotton yarn & fabrics",
+   "sunrise_name": "Textiles & apparel",
+   "sunrise_score": 0.3,
+   "consolidated": true
+  },
+  {
+   "symbol": "UDAYJEW",
+   "name": "Uday Jewellery",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Jewellery",
+   "sub_sector": "Gold jewellery manufacturing",
+   "sunrise_name": "Gold jewellery manufacturing",
+   "sunrise_score": 1.7,
+   "consolidated": false
+  },
   {
    "symbol": "544435",
    "name": "Adcounty Media India Ltd",
@@ -465,17 +509,6 @@
    "consolidated": true
   },
   {
-   "symbol": "FONEBOX",
-   "name": "Fonebox Retail",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Retail",
-   "sub_sector": "Mobile & electronics retail",
-   "sunrise_name": "Consumer durables & electronics retail",
-   "sunrise_score": 3.8,
-   "consolidated": false
-  },
-  {
    "symbol": "FRONTSP",
    "name": "Frontier Springs",
    "list": "DT",
@@ -506,17 +539,6 @@
    "sub_sector": "Façades & glazing",
    "sunrise_name": "Infrastructure construction & building materials",
    "sunrise_score": 5.5,
-   "consolidated": true
-  },
-  {
-   "symbol": "GNA",
-   "name": "GNA Axles",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Auto & Auto Parts",
-   "sub_sector": "Axles & drivetrain",
-   "sunrise_name": "Auto components",
-   "sunrise_score": 4.8,
    "consolidated": true
   },
   {
@@ -1037,17 +1059,6 @@
    "consolidated": true
   },
   {
-   "symbol": "PRECOT",
-   "name": "Precot",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Textiles & Apparel",
-   "sub_sector": "Cotton yarn & fabrics",
-   "sunrise_name": "Textiles & apparel",
-   "sunrise_score": 0.3,
-   "consolidated": true
-  },
-  {
    "symbol": "PREMIERPOL",
    "name": "Premier Polyfilm",
    "list": "DT",
@@ -1431,17 +1442,6 @@
    "sunrise_name": "Power & energy transition",
    "sunrise_score": 10.0,
    "consolidated": true
-  },
-  {
-   "symbol": "UDAYJEW",
-   "name": "Uday Jewellery",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Jewellery",
-   "sub_sector": "Gold jewellery manufacturing",
-   "sunrise_name": "Gold jewellery manufacturing",
-   "sunrise_score": 1.7,
-   "consolidated": false
   },
   {
    "symbol": "UNIDT",
