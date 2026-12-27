@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-26",
+ "as_of": "2026-12-27",
  "accuracy": {
   "claude": {
    "hits": 0,
@@ -3614,7 +3614,7 @@
     "ret_since": 29.8,
     "since": "2026-10-13",
     "since_what": "Order book tripled to ₹133 cr (Sep-2026) from ₹44 cr",
-    "peg": 0.87
+    "peg": 0.88
    },
    "sales_annual": 227.0,
    "total": 3.0,
@@ -3841,6 +3841,24 @@
    "forecast": null,
    "stale": null
   },
+  "FONEBOX": {
+   "parts": {
+    "priced": 1.0
+   },
+   "why": {
+    "priced": [
+     "1: not priced in yet (6m +50.3%, PEG 0.2)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 50.3,
+    "peg": 0.2
+   },
+   "sales_annual": 750.0,
+   "total": null,
+   "forecast": null,
+   "stale": "no catalyst checklist"
+  },
   "FORCAS": {
    "parts": {
     "size": 0.5,
@@ -4016,6 +4034,23 @@
    "total": 1.5,
    "forecast": null,
    "stale": null
+  },
+  "GNA": {
+   "parts": {
+    "priced": 1.0
+   },
+   "why": {
+    "priced": [
+     "1: not priced in yet (6m +15.6%)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 15.6
+   },
+   "sales_annual": 1777.0,
+   "total": null,
+   "forecast": null,
+   "stale": "no catalyst checklist"
   },
   "GRCL": {
    "parts": {
@@ -6269,6 +6304,24 @@
    "forecast": null,
    "stale": null
   },
+  "PRECOT": {
+   "parts": {
+    "priced": 1.0
+   },
+   "why": {
+    "priced": [
+     "1: not priced in yet (6m -9.1%, PEG 0.22)"
+    ]
+   },
+   "priced": {
+    "ret_6m": -9.1,
+    "peg": 0.22
+   },
+   "sales_annual": 995.0,
+   "total": null,
+   "forecast": null,
+   "stale": "no catalyst checklist"
+  },
   "PRIZOR": {
    "parts": {
     "size": 0.0,
@@ -8096,6 +8149,24 @@
    "forecast": null,
    "stale": null
   },
+  "UDAYJEW": {
+   "parts": {
+    "priced": 1.0
+   },
+   "why": {
+    "priced": [
+     "1: not priced in yet (6m +39.9%, PEG 0.3)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 39.9,
+    "peg": 0.3
+   },
+   "sales_annual": 782.0,
+   "total": null,
+   "forecast": null,
+   "stale": "no catalyst checklist"
+  },
   "UHTL": {
    "parts": {
     "size": 3.0,
@@ -8735,77 +8806,6 @@
    "total": 4.5,
    "forecast": null,
    "stale": null
-  },
-  "FONEBOX": {
-   "parts": {
-    "priced": 1.0
-   },
-   "why": {
-    "priced": [
-     "1: not priced in yet (6m +50.3%, PEG 0.18)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 50.3,
-    "peg": 0.18
-   },
-   "sales_annual": 750.0,
-   "total": null,
-   "forecast": null,
-   "stale": "no catalyst checklist"
-  },
-  "GNA": {
-   "parts": {
-    "priced": 1.0
-   },
-   "why": {
-    "priced": [
-     "1: not priced in yet (6m +15.6%)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 15.6
-   },
-   "sales_annual": 1777.0,
-   "total": null,
-   "forecast": null,
-   "stale": "no catalyst checklist"
-  },
-  "PRECOT": {
-   "parts": {
-    "priced": 1.0
-   },
-   "why": {
-    "priced": [
-     "1: not priced in yet (6m -9.1%, PEG 0.22)"
-    ]
-   },
-   "priced": {
-    "ret_6m": -9.1,
-    "peg": 0.22
-   },
-   "sales_annual": 995.0,
-   "total": null,
-   "forecast": null,
-   "stale": "no catalyst checklist"
-  },
-  "UDAYJEW": {
-   "parts": {
-    "priced": 1.0
-   },
-   "why": {
-    "priced": [
-     "1: not priced in yet (6m +39.9%, PEG 0.29)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 39.9,
-    "peg": 0.29
-   },
-   "sales_annual": 782.0,
-   "total": null,
-   "forecast": null,
-   "stale": "no catalyst checklist"
   },
   "513472": {
    "parts": {
@@ -10232,6 +10232,51 @@
    "forecast": null,
    "stale": null
   },
+  "AEROPLANE": {
+   "parts": {
+    "size": 0.5,
+    "timing": 1.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
+    "priced": 0.5
+   },
+   "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+0.5 1 catalyst(s) due in 6-12 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 policy / duty change risk",
+     "-0.5 Receivables up 58% since March; H1 operating cash flow negative",
+     "-0.5 Basmati export policy/MEP and Middle-East demand risk"
+    ],
+    "priced": [
+     "-0.5 already up 106.1% in 6 months"
+    ]
+   },
+   "priced": {
+    "ret_6m": 106.1,
+    "ret_since": 46.0,
+    "since": "2026-03-01",
+    "since_what": "₹440 cr IPO (Mar 2026) used for working capital/debt cut – f",
+    "peg": 0.25
+   },
+   "sales_annual": 2624.0,
+   "total": 3.0,
+   "forecast": null,
+   "stale": null
+  },
   "AGARIND": {
    "parts": {
     "size": 3.0,
@@ -10747,6 +10792,51 @@
    "forecast": null,
    "stale": null
   },
+  "BETA": {
+   "parts": {
+    "size": 0.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 1.0,
+    "negatives": 0.0,
+    "priced": 0.5
+   },
+   "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-10)"
+    ],
+    "money": [
+     "+0.5 smart money buying (Ashish Kacholia (existing holder, directly and via Suryavans)",
+     "+0.5 re-rating trigger: Vision 2030 revenue target ₹850–900 cr; H2-weighted FY27 guidance (≥₹535 cr) implies stronger H2"
+    ],
+    "negatives": [
+     "-0.5 plant shutdown / fire / strike",
+     "-0.5 Platinum API supply constraints",
+     "-0.5 Derma hit by supply-chain disruption"
+    ],
+    "priced": [
+     "-0.5 expensive for its growth (PEG 3.55)"
+    ]
+   },
+   "priced": {
+    "ret_6m": -16.9,
+    "ret_since": -8.8,
+    "since": "2026-10-22",
+    "since_what": "Q2 FY27 PAT +52%; H1 revenue +29% to ₹263 cr, EBITDA margin ",
+    "peg": 3.55
+   },
+   "sales_annual": 444.0,
+   "total": 4.5,
+   "forecast": null,
+   "stale": null
+  },
   "BRANDMAN": {
    "parts": {
     "size": 0.5,
@@ -11057,7 +11147,7 @@
     "ret_since": 66.4,
     "since": "2025-04-08",
     "since_what": "3-yr lease of DP2 accommodation barge 'Prabha' to Ballast Sh",
-    "peg": 0.26
+    "peg": 0.24
    },
    "sales_annual": 162.0,
    "total": 5.5,
@@ -11070,12 +11160,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -24.3%, PEG 0.49)"
+     "1: not priced in yet (6m -24.3%, PEG 0.5)"
     ]
    },
    "priced": {
     "ret_6m": -24.3,
-    "peg": 0.49
+    "peg": 0.5
    },
    "sales_annual": 2176.0,
    "total": null,
@@ -11106,12 +11196,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +24.1%, PEG 0.2)"
+     "1: not priced in yet (6m +24.1%, PEG 0.19)"
     ]
    },
    "priced": {
     "ret_6m": 24.1,
-    "peg": 0.2
+    "peg": 0.19
    },
    "sales_annual": 387.0,
    "total": null,
@@ -11219,12 +11309,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -17%, PEG 0.61)"
+     "1: not priced in yet (6m -17%, PEG 0.62)"
     ]
    },
    "priced": {
     "ret_6m": -17.0,
-    "peg": 0.61
+    "peg": 0.62
    },
    "sales_annual": 1155.0,
    "total": null,
@@ -11308,12 +11398,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -36.5%, PEG 0.15)"
+     "1: not priced in yet (6m -36.5%, PEG 0.14)"
     ]
    },
    "priced": {
     "ret_6m": -36.5,
-    "peg": 0.15
+    "peg": 0.14
    },
    "sales_annual": 2861.0,
    "total": null,
@@ -11362,12 +11452,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +9.7%, PEG 0.13)"
+     "1: not priced in yet (6m +9.7%, PEG 0.12)"
     ]
    },
    "priced": {
     "ret_6m": 9.7,
-    "peg": 0.13
+    "peg": 0.12
    },
    "sales_annual": 809.0,
    "total": null,
@@ -11380,12 +11470,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -10.8%, PEG 0.12)"
+     "1: not priced in yet (6m -10.8%, PEG 0.11)"
     ]
    },
    "priced": {
     "ret_6m": -10.8,
-    "peg": 0.12
+    "peg": 0.11
    },
    "sales_annual": 2289.0,
    "total": null,
@@ -11398,12 +11488,12 @@
    },
    "why": {
     "priced": [
-     "-0.5 expensive for its growth (PEG 2.33)"
+     "-0.5 expensive for its growth (PEG 2.34)"
     ]
    },
    "priced": {
     "ret_6m": 23.9,
-    "peg": 2.33
+    "peg": 2.34
    },
    "sales_annual": 349.0,
    "total": null,
@@ -11416,12 +11506,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +12.7%, PEG 1.51)"
+     "1: not priced in yet (6m +12.7%, PEG 1.48)"
     ]
    },
    "priced": {
     "ret_6m": 12.7,
-    "peg": 1.51
+    "peg": 1.48
    },
    "sales_annual": 623.0,
    "total": null,
@@ -11444,6 +11534,49 @@
    "total": null,
    "forecast": null,
    "stale": "no catalyst checklist"
+  },
+  "KRYSTAL": {
+   "parts": {
+    "size": 2.5,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.5,
+    "priced": 1.0
+   },
+   "why": {
+    "size": [
+     "2: catalysts worth ₹390 cr = 27% of yearly sales (₹1,446 cr)",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1.5 3 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 working capital / government receivables"
+    ],
+    "priced": [
+     "1: not priced in yet (6m -0.1%, PEG 0.62)"
+    ]
+   },
+   "priced": {
+    "ret_6m": -0.1,
+    "ret_since": 2.2,
+    "since": "2026-11-23",
+    "since_what": "₹144.7 cr Maharashtra health manpower contract, 3 yrs (Dec 2",
+    "peg": 0.62
+   },
+   "sales_annual": 1446.0,
+   "total": 7.0,
+   "forecast": null,
+   "stale": null
   },
   "LAXMIINDIA": {
    "parts": {
@@ -11469,12 +11602,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -3.9%, PEG 0.19)"
+     "1: not priced in yet (6m -3.9%, PEG 0.2)"
     ]
    },
    "priced": {
     "ret_6m": -3.9,
-    "peg": 0.19
+    "peg": 0.2
    },
    "sales_annual": 54.04,
    "total": null,
@@ -11505,12 +11638,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +12.7%, PEG 0.48)"
+     "1: not priced in yet (6m +12.7%, PEG 0.49)"
     ]
    },
    "priced": {
     "ret_6m": 12.7,
-    "peg": 0.48
+    "peg": 0.49
    },
    "sales_annual": 4250.0,
    "total": null,
@@ -11544,7 +11677,7 @@
      "-0.5 Working-capital heavy"
     ],
     "priced": [
-     "1: not priced in yet (6m +6%, PEG 0.46)"
+     "1: not priced in yet (6m +6%, PEG 0.27)"
     ]
    },
    "priced": {
@@ -11552,7 +11685,7 @@
     "ret_since": -1.3,
     "since": "2026-06-10",
     "since_what": "₹33.19 cr order from Vikran Engineering for NTPC renewable p",
-    "peg": 0.46
+    "peg": 0.27
    },
    "sales_annual": 284.0,
    "total": 6.0,
@@ -11583,12 +11716,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -16.6%, PEG 0.55)"
+     "1: not priced in yet (6m -16.6%, PEG 0.57)"
     ]
    },
    "priced": {
     "ret_6m": -16.6,
-    "peg": 0.55
+    "peg": 0.57
    },
    "sales_annual": 1062.0,
    "total": null,
@@ -11601,12 +11734,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -6.9%, PEG 0.2)"
+     "1: not priced in yet (6m -6.9%, PEG 0.21)"
     ]
    },
    "priced": {
     "ret_6m": -6.9,
-    "peg": 0.2
+    "peg": 0.21
    },
    "sales_annual": 405.0,
    "total": null,
@@ -11647,6 +11780,48 @@
    "total": null,
    "forecast": null,
    "stale": "no catalyst checklist"
+  },
+  "OCCLLTD": {
+   "parts": {
+    "size": 0.0,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
+    "priced": 1.0
+   },
+   "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "+0.5 re-rating trigger: Higher anti-dumping duty (USD 485/t) after anti-absorption review strengthens import protection; Q2 revenue +115% may re-base earnings if China supply stays tight"
+    ],
+    "negatives": [
+     "-0.5 China-driven demand boost may be temporary (Huatai closure, precautionary stocking)",
+     "-0.5 Q1 profit boosted by inventory valuation gain"
+    ],
+    "priced": [
+     "1: not priced in yet (6m +14.8%, PEG 0.01)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 14.8,
+    "ret_since": 10.2,
+    "since": "2026-12-17",
+    "since_what": "Anti-dumping duty on Chinese insoluble sulphur raised from U",
+    "peg": 0.01
+   },
+   "sales_annual": 740.0,
+   "total": 3.0,
+   "forecast": null,
+   "stale": null
   },
   "ORIRAIL": {
    "parts": {
@@ -12311,181 +12486,6 @@
    "total": null,
    "forecast": null,
    "stale": "no catalyst checklist"
-  },
-  "AEROPLANE": {
-   "parts": {
-    "size": 0.5,
-    "timing": 1.0,
-    "guidance": 1.0,
-    "money": 0.0,
-    "negatives": 0.0,
-    "priced": 0.5
-   },
-   "why": {
-    "size": [
-     "0: no ₹-sized positive catalyst",
-     "+0.5 structural change at an early stage"
-    ],
-    "timing": [
-     "+0.5 1 catalyst(s) due in 6-12 months",
-     "+0.5 structural change early stage"
-    ],
-    "guidance": [
-     "1: no guidance change or results check yet"
-    ],
-    "money": [
-     "0: no smart-money buying or re-rating trigger"
-    ],
-    "negatives": [
-     "-0.5 policy / duty change risk",
-     "-0.5 Receivables up 58% since March; H1 operating cash flow negative",
-     "-0.5 Basmati export policy/MEP and Middle-East demand risk"
-    ],
-    "priced": [
-     "-0.5 already up 106.1% in 6 months"
-    ]
-   },
-   "priced": {
-    "ret_6m": 106.1,
-    "ret_since": 46.0,
-    "since": "2026-03-01",
-    "since_what": "₹440 cr IPO (Mar 2026) used for working capital/debt cut – f",
-    "peg": 0.25
-   },
-   "sales_annual": 2624.0,
-   "total": 3.0,
-   "forecast": null,
-   "stale": null
-  },
-  "BETA": {
-   "parts": {
-    "size": 0.0,
-    "timing": 2.0,
-    "guidance": 1.0,
-    "money": 1.0,
-    "negatives": 0.0,
-    "priced": 0.5
-   },
-   "why": {
-    "size": [
-     "0: no ₹-sized positive catalyst"
-    ],
-    "timing": [
-     "+1.5 2 catalyst(s) due within 6 months",
-     "+0.5 structural change middle stage"
-    ],
-    "guidance": [
-     "0 guidance kept (2026-10)"
-    ],
-    "money": [
-     "+0.5 smart money buying (Ashish Kacholia (existing holder, directly and via Suryavans)",
-     "+0.5 re-rating trigger: Vision 2030 revenue target ₹850–900 cr; H2-weighted FY27 guidance (≥₹535 cr) implies stronger H2"
-    ],
-    "negatives": [
-     "-0.5 plant shutdown / fire / strike",
-     "-0.5 Platinum API supply constraints",
-     "-0.5 Derma hit by supply-chain disruption"
-    ],
-    "priced": [
-     "-0.5 expensive for its growth (PEG 3.55)"
-    ]
-   },
-   "priced": {
-    "ret_6m": -16.9,
-    "ret_since": -8.8,
-    "since": "2026-10-22",
-    "since_what": "Q2 FY27 PAT +52%; H1 revenue +29% to ₹263 cr, EBITDA margin ",
-    "peg": 3.55
-   },
-   "sales_annual": 444.0,
-   "total": 4.5,
-   "forecast": null,
-   "stale": null
-  },
-  "KRYSTAL": {
-   "parts": {
-    "size": 2.5,
-    "timing": 2.0,
-    "guidance": 1.0,
-    "money": 0.0,
-    "negatives": 0.5,
-    "priced": 1.0
-   },
-   "why": {
-    "size": [
-     "2: catalysts worth ₹390 cr = 27% of yearly sales (₹1,446 cr)",
-     "+0.5 structural change at an early stage"
-    ],
-    "timing": [
-     "+1.5 3 catalyst(s) due within 6 months",
-     "+0.5 structural change early stage"
-    ],
-    "guidance": [
-     "1: no guidance change or results check yet"
-    ],
-    "money": [
-     "0: no smart-money buying or re-rating trigger"
-    ],
-    "negatives": [
-     "-0.5 working capital / government receivables"
-    ],
-    "priced": [
-     "1: not priced in yet (6m -0.1%, PEG 0.62)"
-    ]
-   },
-   "priced": {
-    "ret_6m": -0.1,
-    "ret_since": 2.2,
-    "since": "2026-11-23",
-    "since_what": "₹144.7 cr Maharashtra health manpower contract, 3 yrs (Dec 2",
-    "peg": 0.62
-   },
-   "sales_annual": 1446.0,
-   "total": 7.0,
-   "forecast": null,
-   "stale": null
-  },
-  "OCCLLTD": {
-   "parts": {
-    "size": 0.0,
-    "timing": 0.5,
-    "guidance": 1.0,
-    "money": 0.5,
-    "negatives": 0.0,
-    "priced": 1.0
-   },
-   "why": {
-    "size": [
-     "0: no ₹-sized positive catalyst"
-    ],
-    "timing": [
-     "+0.5 structural change middle stage"
-    ],
-    "guidance": [
-     "1: no guidance change or results check yet"
-    ],
-    "money": [
-     "+0.5 re-rating trigger: Higher anti-dumping duty (USD 485/t) after anti-absorption review strengthens import protection; Q2 revenue +115% may re-base earnings if China supply stays tight"
-    ],
-    "negatives": [
-     "-0.5 China-driven demand boost may be temporary (Huatai closure, precautionary stocking)",
-     "-0.5 Q1 profit boosted by inventory valuation gain"
-    ],
-    "priced": [
-     "1: not priced in yet (6m +14.8%, PEG 0.01)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 14.8,
-    "ret_since": 10.2,
-    "since": "2026-12-17",
-    "since_what": "Anti-dumping duty on Chinese insoluble sulphur raised from U",
-    "peg": 0.01
-   },
-   "sales_annual": 740.0,
-   "total": 3.0,
-   "forecast": null,
-   "stale": null
   },
   "500220": {
    "parts": {
