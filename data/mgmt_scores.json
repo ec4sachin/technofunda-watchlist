@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27",
+ "as_of": "2026-12-28",
  "scores": {
   "504240": {
    "parts": {
@@ -9705,6 +9705,7 @@
     ],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.78, 5y)",
+     "-0.5 cash tax paid only 40% of the tax in the P&L (3y) - profit may be overstated",
      "-0.5 debtor days up 107→161",
      "-1 auditor qualification / auditor resigned"
     ]
@@ -9940,6 +9941,7 @@
     ],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.67, 5y)",
+     "-0.5 cash tax paid only 49% of the tax in the P&L (3y) - profit may be overstated",
      "-0.5 debtor days up 70→110"
     ]
    },
@@ -10010,6 +10012,7 @@
     ],
     "accounts": [
      "-0.5 weak cash conversion (CFO/profit 0.36, 5y)",
+     "-0.5 cash tax paid only 9% of the tax in the P&L (3y) - profit may be overstated",
      "-0.5 inventory days up 139→217"
     ]
    },
@@ -10146,7 +10149,8 @@
     ],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.26, 5y)",
-     "-0.5 other income 76.9% of profit before tax"
+     "-0.5 other income 76.9% of profit before tax",
+     "-0.5 cash tax paid only 13% of the tax in the P&L (3y) - profit may be overstated"
     ]
    },
    "total": 3.0,
@@ -10320,6 +10324,7 @@
     ],
     "accounts": [
      "-0.5 weak cash conversion (CFO/profit 0.55, 5y)",
+     "-0.5 cash tax paid only -15% of the tax in the P&L (3y) - profit may be overstated",
      "-0.5 inventory days up 257→305"
     ]
    },
@@ -10334,7 +10339,7 @@
     "capital": 0.5,
     "walk": 1.0,
     "integrity": 1.0,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
     "capability": [
@@ -10354,10 +10359,10 @@
      "+0.5 promoter stake 55.79% and steady"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 cash tax paid only -10000% of the tax in the P&L (3y) - profit may be overstated"
     ]
    },
-   "total": 3.5,
+   "total": 3.0,
    "provisional": false,
    "robot": true,
    "stale": null
@@ -10682,6 +10687,7 @@
     "integrity": [],
     "accounts": [
      "-0.5 other income 66.2% of profit before tax",
+     "-0.5 cash tax paid only 17% of the tax in the P&L (3y) - profit may be overstated",
      "-0.5 inventory days up 112→173"
     ]
    },

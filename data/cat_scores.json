@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-27",
+ "as_of": "2026-12-28",
  "accuracy": {
   "claude": {
    "hits": 0,
@@ -174,7 +174,7 @@
    },
    "priced": {
     "ret_6m": 24.3,
-    "ret_since": 3.7,
+    "ret_since": 3.3,
     "since": "2023-07-01",
     "since_what": "Dahej Unit III volumes ramping; Q1-Q2 FY27 sales up ~25% YoY"
    },
@@ -347,7 +347,7 @@
    },
    "priced": {
     "ret_6m": 26.2,
-    "ret_since": 44.8,
+    "ret_since": 39.5,
     "since": "2025-11-13",
     "since_what": "Exclusive super-stockist deal with Kai (knives, shavers, gro",
     "peg": 0.61
@@ -1027,7 +1027,7 @@
      "-0.5 promoter group gifted 13.26% to Gautam Makker (2 Dec 2026, intra-promoter)"
     ],
     "priced": [
-     "1: not priced in yet (6m +57.5%, PEG 1.07)"
+     "1: not priced in yet (6m +57.5%, PEG 1.09)"
     ]
    },
    "priced": {
@@ -1035,7 +1035,7 @@
     "ret_since": 28.4,
     "since": "2026-11-06",
     "since_what": "51:49 JV with TKMS Atlas Elektronik for sonar/anti-submarine",
-    "peg": 1.07
+    "peg": 1.09
    },
    "sales_annual": null,
    "total": 3.0,
@@ -1144,7 +1144,7 @@
      "0: no ₹-sized positive catalyst"
     ],
     "timing": [
-     "+1.5 3 catalyst(s) due within 6 months",
+     "+1.5 4 catalyst(s) due within 6 months",
      "+0.5 structural change middle stage"
     ],
     "guidance": [
@@ -2219,7 +2219,7 @@
     "ret_since": 45.8,
     "since": "2026-10-23",
     "since_what": "Order book ~₹1,180 cr (48% non-auto) to execute over 2 years",
-    "peg": 1.81
+    "peg": 1.76
    },
    "sales_annual": 379.0,
    "total": 5.5,
@@ -2608,7 +2608,7 @@
    },
    "priced": {
     "ret_6m": -4.6,
-    "ret_since": 15.1,
+    "ret_since": 18.3,
     "since": "2025-08-08",
     "since_what": "IPO-funded Rajkot capex: extra floor + new machinery (₹13.7 ",
     "peg": 0.16
@@ -3702,7 +3702,7 @@
     "ret_since": 59.7,
     "since": "2025-07-30",
     "since_what": "₹139.29 cr 3-yr enterprise software/support order from domes",
-    "peg": 0.55
+    "peg": 0.53
    },
    "sales_annual": null,
    "total": 3.0,
@@ -3739,7 +3739,7 @@
      "-0.5 Customer count fell to 1,709; SaaS/managed-services funnel weak"
     ],
     "priced": [
-     "1: not priced in yet (6m +16.5%, PEG 0.91)"
+     "1: not priced in yet (6m +16.5%, PEG 0.9)"
     ]
    },
    "priced": {
@@ -3747,7 +3747,7 @@
     "ret_since": 16.5,
     "since": "2026-09-04",
     "since_what": "₹720 cr IPO listed 4 Sep 2026 at ₹429; ~₹576 cr for DC serve",
-    "peg": 0.91
+    "peg": 0.9
    },
    "sales_annual": 534.0,
    "total": 7.5,
@@ -3843,21 +3843,46 @@
   },
   "FONEBOX": {
    "parts": {
+    "size": 0.5,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 30 lakh new shares issued for NWOM (equity dilution done)",
+     "-0.5 retail margins ~2%"
+    ],
     "priced": [
      "1: not priced in yet (6m +50.3%, PEG 0.2)"
     ]
    },
    "priced": {
     "ret_6m": 50.3,
+    "ret_since": 30.9,
+    "since": "2026-05-22",
+    "since_what": "Acquired 100% of NWOM Retailers (Gujarat) via share swap, 30",
     "peg": 0.2
    },
    "sales_annual": 750.0,
-   "total": null,
+   "total": 3.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "FORCAS": {
    "parts": {
@@ -4037,20 +4062,46 @@
   },
   "GNA": {
    "parts": {
+    "size": 0.0,
+    "timing": 1.0,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 1 catalyst(s) due in 6-12 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-10)"
+    ],
+    "money": [
+     "+0.5 smart money buying (FII +1.67)"
+    ],
+    "negatives": [
+     "-0.5 policy / duty change risk",
+     "-0.5 US tariffs hit FY26 exports",
+     "-0.5 whole-time director resigned 30 Nov 2026"
+    ],
     "priced": [
      "1: not priced in yet (6m +15.6%)"
     ]
    },
    "priced": {
-    "ret_6m": 15.6
+    "ret_6m": 15.6,
+    "ret_since": -3.7,
+    "since": "2026-10-23",
+    "since_what": "Strong order backlog from North American & European truck ma"
    },
    "sales_annual": 1777.0,
-   "total": null,
+   "total": 3.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "GRCL": {
    "parts": {
@@ -4386,7 +4437,7 @@
      "-0.5 Muted listing (+1.5%), IPO subscribed only 1.95x"
     ],
     "priced": [
-     "1: not priced in yet (6m +0%, PEG 1.93)"
+     "1: not priced in yet (6m +0%, PEG 2)"
     ]
    },
    "priced": {
@@ -4394,7 +4445,7 @@
     "ret_since": 0.0,
     "since": "2026-12-23",
     "since_what": "Q2 FY27: revenue +15% to ₹776 cr, EBITDA +30%, margin 18.1%,",
-    "peg": 1.93
+    "peg": 2.0
    },
    "sales_annual": 2669.0,
    "total": 5.5,
@@ -5207,7 +5258,7 @@
      "-0.5 weak operating cash flow, borrowings ~₹74 cr"
     ],
     "priced": [
-     "1: not priced in yet (6m +11%, PEG 0.07)"
+     "1: not priced in yet (6m +11%, PEG 0.08)"
     ]
    },
    "priced": {
@@ -5215,7 +5266,7 @@
     "ret_since": 11.0,
     "since": "2026-11-04",
     "since_what": "IPO: ₹220 cr fresh issue, listed 4 Nov 2026",
-    "peg": 0.07
+    "peg": 0.08
    },
    "sales_annual": null,
    "total": 3.0,
@@ -6289,7 +6340,7 @@
      "-0.5 Growth mostly price-led; domestic volume single-digit"
     ],
     "priced": [
-     "-0.5 expensive for its growth (PEG 2.15)"
+     "-0.5 expensive for its growth (PEG 2.14)"
     ]
    },
    "priced": {
@@ -6297,7 +6348,7 @@
     "ret_since": 13.5,
     "since": "2026-09",
     "since_what": "₹500 cr IPO (Sep 2026) with anchors incl. Kotak MF, Tata MF,",
-    "peg": 2.15
+    "peg": 2.14
    },
    "sales_annual": 1480.0,
    "total": 6.5,
@@ -6306,21 +6357,47 @@
   },
   "PRECOT": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+0.5 1 catalyst(s) due in 6-12 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 cotton price volatility (AR calls outlook very volatile)",
+     "-0.5 debt-to-equity ~0.8"
+    ],
     "priced": [
      "1: not priced in yet (6m -9.1%, PEG 0.22)"
     ]
    },
    "priced": {
     "ret_6m": -9.1,
+    "ret_since": -8.6,
+    "since": "2026-11-13",
+    "since_what": "Q2 FY27 revenue +32% to ₹270 cr, PAT 4.3x to ₹30.3 cr, EBITD",
     "peg": 0.22
    },
    "sales_annual": 995.0,
-   "total": null,
+   "total": 3.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "PRIZOR": {
    "parts": {
@@ -7325,7 +7402,7 @@
     "guidance": 1.0,
     "money": 0.5,
     "negatives": 0.0,
-    "priced": 1.0
+    "priced": 0.5
    },
    "why": {
     "size": [
@@ -7347,17 +7424,17 @@
      "-0.5 ~9% of growth from currency; weak cash flow"
     ],
     "priced": [
-     "1: not priced in yet (6m +0%)"
+     "-0.5 already up 73.1% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 0.0,
-    "ret_since": 0.0,
+    "ret_6m": 73.1,
+    "ret_since": 22.4,
     "since": "2026-11-13",
     "since_what": "Hydra TAVI with AVDC delivery system launch in Europe"
    },
    "sales_annual": null,
-   "total": 4.5,
+   "total": 4.0,
    "forecast": null,
    "stale": null
   },
@@ -7926,7 +8003,7 @@
     "ret_since": 29.4,
     "since": "2026-10-01",
     "since_what": "₹9.44 cr formwork order from Lloyds",
-    "peg": 0.52
+    "peg": 0.53
    },
    "sales_annual": null,
    "total": 3.5,
@@ -8151,21 +8228,45 @@
   },
   "UDAYJEW": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 gold price swings",
+     "-0.5 thin cash (~₹2 cr)"
+    ],
     "priced": [
      "1: not priced in yet (6m +39.9%, PEG 0.3)"
     ]
    },
    "priced": {
     "ret_6m": 39.9,
+    "ret_since": 39.9,
+    "since": "2026-01-21",
+    "since_what": "NCLT approved Narbada Gems & Jewellery merger (appointed dat",
     "peg": 0.3
    },
    "sales_annual": 782.0,
-   "total": null,
+   "total": 2.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "UHTL": {
    "parts": {
@@ -9014,7 +9115,7 @@
    },
    "priced": {
     "ret_6m": -0.4,
-    "ret_since": -32.5,
+    "ret_since": -33.6,
     "since": "2025-12-01",
     "since_what": "Pune IV-fluid plant (6 cr bottles/yr) ramp: utilisation 45% "
    },
@@ -10522,12 +10623,12 @@
      "-0.5 Bellary II utilisation only 60%"
     ],
     "priced": [
-     "1: not priced in yet (6m +0%)"
+     "1: not priced in yet (6m +24.7%)"
     ]
    },
    "priced": {
-    "ret_6m": 0.0,
-    "ret_since": 0.0,
+    "ret_6m": 24.7,
+    "ret_since": 24.7,
     "since": "2026-10-01",
     "since_what": "IPO (listed 1 Oct 2026): ₹250 cr of fresh money to prepay de"
    },
@@ -10930,21 +11031,46 @@
   },
   "CONNPLEX": {
    "parts": {
+    "size": 0.0,
+    "timing": 1.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 2 catalyst(s) due in 6-12 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-05)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 screen additions slow: only +9 screens in Q1 FY27 vs 80–85 FY27 guidance",
+     "-0.5 margins compressing (OPM 24% vs 28%)"
+    ],
     "priced": [
      "1: not priced in yet (6m +10%, PEG 0.09)"
     ]
    },
    "priced": {
     "ret_6m": 10.0,
+    "ret_since": -6.4,
+    "since": "2026-05-19",
+    "since_what": "Guided 80–85 new screens in FY27 (100+ possible); 230+ scree",
     "peg": 0.09
    },
    "sales_annual": 182.0,
-   "total": null,
+   "total": 3.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "DANISH": {
    "parts": {
@@ -11077,39 +11203,91 @@
   },
   "DHARARAIL": {
    "parts": {
+    "size": 3.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "3: catalysts worth ₹36 cr = 57% of yearly sales (₹64 cr)"
+    ],
+    "timing": [
+     "+1.5 3 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Single customer (Indian Railways ~95% direct)",
+     "-0.5 3–4 month payment cycles; competition from low-cost local bidders"
+    ],
     "priced": [
      "1: not priced in yet (6m -21.1%, PEG 0.06)"
     ]
    },
    "priced": {
     "ret_6m": -21.1,
+    "ret_since": -26.6,
+    "since": "2026-11-27",
+    "since_what": "22 new Indian Railways orders worth ₹70.11 cr won in FY27 so",
     "peg": 0.06
    },
    "sales_annual": 64.0,
-   "total": null,
+   "total": 7.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "DMCC": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: catalysts worth ₹38 cr = 4% of yearly sales (₹854 cr)",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-05)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 raw material price spike",
+     "-0.5 Working capital up sharply; interest cost ~doubled YoY",
+     "-0.5 Europe speciality demand seen as structurally weak"
+    ],
     "priced": [
      "1: not priced in yet (6m -17.2%, PEG 0.22)"
     ]
    },
    "priced": {
     "ret_6m": -17.2,
+    "ret_since": -7.4,
+    "since": "2026-11-01",
+    "since_what": "Approved EOR (oilfield) polymer intermediate in commercial s",
     "peg": 0.22
    },
    "sales_annual": 854.29,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "DOLPHIN": {
    "parts": {
@@ -11156,75 +11334,177 @@
   },
   "EBGNG": {
    "parts": {
+    "size": 0.0,
+    "timing": 2.0,
+    "guidance": 2.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "+1 guidance raised (2026-11: FY27 PAT margin improvement (pts over FY26))"
+    ],
+    "money": [
+     "+0.5 smart money buying (Goldman Sachs Asia Equity, Motilal Oswal, Mirae, ITI, Edelwe)"
+    ],
+    "negatives": [
+     "-0.5 policy / duty change risk",
+     "-0.5 Promoter stake down 78.7%→71.8% in two quarters via block sales",
+     "-0.5 GST search (Dec 2026) – possible tax demand"
+    ],
     "priced": [
      "1: not priced in yet (6m -24.3%, PEG 0.5)"
     ]
    },
    "priced": {
     "ret_6m": -24.3,
+    "ret_since": -34.7,
+    "since": "2026-11-01",
+    "since_what": "FY27 guidance raised to ~40% revenue growth and +150 bps PAT",
     "peg": 0.5
    },
    "sales_annual": 2176.0,
-   "total": null,
+   "total": 5.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "EPACKPEB": {
    "parts": {
+    "size": 0.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 re-rating trigger: ICRA A+ rating reconfirmed"
+    ],
+    "negatives": [
+     "-0.5 raw material price spike",
+     "-0.5 Working capital ~60 days vs 40–45 guided; operating cash flow negative",
+     "-0.5 ₹155 cr order delayed to end-Dec on customer civil-work delays"
+    ],
     "priced": [
      "1: not priced in yet (6m -13.3%, PEG 0.38)"
     ]
    },
    "priced": {
     "ret_6m": -13.3,
+    "ret_since": 2.6,
+    "since": "2026-04-29",
+    "since_what": "Mambattu (Andhra) PEB plant expansion started production; ut",
     "peg": 0.38
    },
    "sales_annual": 1663.0,
-   "total": null,
+   "total": 4.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "FEDDERSHOL": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "0: no dated catalyst in the next 12 months"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Repeated audit qualifications on consolidated accounts",
+     "-0.5 Lumpy, treasury-type earnings; very high P/E"
+    ],
     "priced": [
      "1: not priced in yet (6m +24.1%, PEG 0.19)"
     ]
    },
    "priced": {
     "ret_6m": 24.1,
+    "ret_since": 24.1,
+    "since": "2026-03-02",
+    "since_what": "Subsidiary Fedders Electric and Engineering delisted after N",
     "peg": 0.19
    },
    "sales_annual": 387.0,
-   "total": null,
+   "total": 2.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "FRONTSP": {
    "parts": {
+    "size": 1.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "1: catalysts worth ₹30 cr = 9% of yearly sales (₹342 cr)",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 FY27 revenue guidance cut; H1 revenue only +12.7%",
+     "-0.5 Dependence on Indian Railways tender timing"
+    ],
     "priced": [
      "1: not priced in yet (6m +9.8%, PEG 0.25)"
     ]
    },
    "priced": {
     "ret_6m": 9.8,
+    "ret_since": -1.9,
+    "since": "2026-11-16",
+    "since_what": "FIBA system (RDSO approved) moved to commercial supply: ₹10–",
     "peg": 0.25
    },
    "sales_annual": 342.0,
-   "total": null,
+   "total": 5.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "GALAXYSURF": {
    "parts": {
@@ -11270,235 +11550,572 @@
   },
   "GKSL": {
    "parts": {
+    "size": 0.0,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 1.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "+0.5 smart money buying (FII +1.63)",
+     "+0.5 re-rating trigger: Presented at Centrum Orion V conference (Dec 2026) – wider institutional visibility"
+    ],
+    "negatives": [
+     "-0.5 Growth mostly acquisition-led; integration risk",
+     "-0.5 Government/insurance receivables can take 6+ months"
+    ],
     "priced": [
      "1: not priced in yet (6m -2.6%, PEG 0.05)"
     ]
    },
    "priced": {
     "ret_6m": -2.6,
+    "ret_since": -20.4,
+    "since": "2026-11-05",
+    "since_what": "Plan to raise stakes in Blue Tree, Raj Kamal (Bharuch) and P",
     "peg": 0.05
    },
    "sales_annual": 126.21000000000001,
-   "total": null,
+   "total": 4.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "GLASSWALL": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 re-rating trigger: Newly listed (Sep 2026) – first broker coverage likely; Q2 call hosted by Motilal Oswal"
+    ],
+    "negatives": [
+     "-0.5 Q2 revenue only +3% YoY; H2 must deliver for guidance",
+     "-0.5 US project deferrals; client-side delays on domestic projects"
+    ],
     "priced": [
      "1: not priced in yet (6m +11%)"
     ]
    },
    "priced": {
-    "ret_6m": 11.0
+    "ret_6m": 11.0,
+    "ret_since": 11.0,
+    "since": "2026-09-16",
+    "since_what": "Mainboard IPO ₹427.9 cr (₹60 cr fresh, rest OFS); listed BSE"
    },
    "sales_annual": 484.0,
-   "total": null,
+   "total": 4.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "GOLDIAM": {
    "parts": {
+    "size": 0.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 policy / duty change risk",
+     "-0.5 US tariff exposure on India exports",
+     "-0.5 lab-grown diamond price deflation"
+    ],
     "priced": [
      "1: not priced in yet (6m -17%, PEG 0.62)"
     ]
    },
    "priced": {
     "ret_6m": -17.0,
+    "ret_since": 3.4,
+    "since": "2025-08-21",
+    "since_what": "ORIGEM LGD retail: 70-90 new stores in 18-24 months (29 stor",
     "peg": 0.62
    },
    "sales_annual": 1155.0,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "HEXAGON": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 re-rating trigger: Newly listed (Jun 2026) – coverage build-up possible"
+    ],
+    "negatives": [
+     "-0.5 margin compression (EBITDA 10.6% vs 13.3%)",
+     "-0.5 inventory up to ₹136 cr from ₹84 cr; H1 OCF negative"
+    ],
     "priced": [
      "1: not priced in yet (6m -12.3%)"
     ]
    },
    "priced": {
-    "ret_6m": -12.3
+    "ret_6m": -12.3,
+    "ret_since": -10.4,
+    "since": "2026-11-17",
+    "since_what": "Planned Uzbekistan facility as Central Asia export base; new"
    },
    "sales_annual": 428.55,
-   "total": null,
+   "total": 4.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "HUHTAMAKI": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 raw material price spike",
+     "-0.5 EBITDA margin fell to 8.8%",
+     "-0.5 restructuring charge for Baddi closure"
+    ],
     "priced": [
      "1: not priced in yet (6m +10.4%, PEG 0.35)"
     ]
    },
    "priced": {
     "ret_6m": 10.4,
+    "ret_since": 12.6,
+    "since": "2026-10-27",
+    "since_what": "Closed loss-making Baddi labels plant; volumes moved to Ambe",
     "peg": 0.35
    },
    "sales_annual": 2755.0,
-   "total": null,
+   "total": 2.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "IMFA": {
    "parts": {
+    "size": 0.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 earnings tied to ferro-chrome prices and stainless-steel demand",
+     "-0.5 profit dipped QoQ from record Q1"
+    ],
     "priced": [
      "1: not priced in yet (6m -27.2%, PEG 0.41)"
     ]
    },
    "priced": {
     "ret_6m": -27.2,
+    "ret_since": -20.9,
+    "since": "2025-11-01",
+    "since_what": "Acquired Tata Steel's Kalinganagar ferro-chrome plant for ₹6",
     "peg": 0.41
    },
    "sales_annual": 3394.0,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "INFOBEAN": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-10)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 AI & sales investment may pressure margins",
+     "-0.5 client concentration; US tech-spend dependence"
+    ],
     "priced": [
      "1: not priced in yet (6m -9.1%, PEG 0.46)"
     ]
    },
    "priced": {
     "ret_6m": -9.1,
+    "ret_since": -12.6,
+    "since": "2026-10-15",
+    "since_what": "Anthropic Claude Select Services partner status (dozen+ cert",
     "peg": 0.46
    },
    "sales_annual": 592.0,
-   "total": null,
+   "total": 2.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "JAYBARMARU": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+0.5 2 catalyst(s) due in 6-12 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 raw material price spike",
+     "-0.5 Heavy dependence on Maruti Suzuki",
+     "-0.5 Incentives (₹29.8 cr in Q2) are a large part of EBITDA"
+    ],
     "priced": [
      "1: not priced in yet (6m -36.5%, PEG 0.14)"
     ]
    },
    "priced": {
     "ret_6m": -36.5,
+    "ret_since": -9.9,
+    "since": "2026-11-03",
+    "since_what": "Q2 FY27 revenue +42% to ₹829 cr, PAT +73% to ₹31 cr on highe",
     "peg": 0.14
    },
    "sales_annual": 2861.0,
-   "total": null,
+   "total": 3.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "JSIPL": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 raw material price spike",
+     "-0.5 Anchor 90-day lock-in ended 19 Dec 2026",
+     "-0.5 Working-capital days up to 64 from 57; negative operating cash flow in H1"
+    ],
     "priced": [
      "1: not priced in yet (6m +14.7%, PEG 0.11)"
     ]
    },
    "priced": {
     "ret_6m": 14.7,
+    "ret_since": 14.7,
+    "since": "2026-09-23",
+    "since_what": "Mainboard IPO ₹124.9 cr (₹99.9 cr fresh) listed 23 Sep 2026 ",
     "peg": 0.11
    },
    "sales_annual": null,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "KANOHAR": {
    "parts": {
+    "size": 3.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "3: catalysts worth ₹510 cr = 69% of yearly sales (₹743 cr)"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 89% of order book from government clients",
+     "-0.5 H2 must deliver ~₹600 cr to meet FY27 guidance"
+    ],
     "priced": [
      "1: not priced in yet (6m +22.5%, PEG 0.55)"
     ]
    },
    "priced": {
     "ret_6m": 22.5,
+    "ret_since": -10.3,
+    "since": "2026-11-03",
+    "since_what": "Q2 FY27 order inflow ~₹867 cr; order book ₹2,711 cr (+34% Qo",
     "peg": 0.55
    },
    "sales_annual": 743.0,
-   "total": null,
+   "total": 7.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "KANPRPLA": {
    "parts": {
+    "size": 1.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "1: catalysts worth ₹121 cr = 15% of yearly sales (₹809 cr)",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-10)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 raw material price spike",
+     "-0.5 plant shutdown / fire / strike",
+     "-0.5 High polymer prices and freight costs",
+     "-0.5 Only 3–4 weeks of demand visibility"
+    ],
     "priced": [
      "1: not priced in yet (6m +9.7%, PEG 0.12)"
     ]
    },
    "priced": {
     "ret_6m": 9.7,
+    "ret_since": -16.4,
+    "since": "2026-10-29",
+    "since_what": "Greenfield needle-punch non-woven plant 12,000 t/yr (₹58 cr)",
     "peg": 0.12
    },
    "sales_annual": 809.0,
-   "total": null,
+   "total": 5.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "KHAZANCHI": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.0,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+0.5 1 catalyst(s) due in 6-12 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 re-rating trigger: Plans to obtain a credit rating"
+    ],
+    "negatives": [
+     "-0.5 Revenue growth slowed to ~10% in Q2",
+     "-0.5 Gold-price volatility; thin B2B margins (5–6%)"
+    ],
     "priced": [
      "1: not priced in yet (6m -10.8%, PEG 0.11)"
     ]
    },
    "priced": {
     "ret_6m": -10.8,
+    "ret_since": -8.6,
+    "since": "2026-11-17",
+    "since_what": "Retail (B2C) revenue ₹87 cr in Q2 FY27 vs ₹30 cr; ~14% of bu",
     "peg": 0.11
    },
    "sales_annual": 2289.0,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "KMCSHIL": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+0.5 2 catalyst(s) due in 6-12 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Expansion funded partly by term debt (amount not disclosed)",
+     "-0.5 New-bed start-up costs may weigh on margins from FY28"
+    ],
     "priced": [
      "-0.5 expensive for its growth (PEG 2.34)"
     ]
    },
    "priced": {
     "ret_6m": 23.9,
+    "ret_since": 23.9,
+    "since": "2026-08-14",
+    "since_what": "Board approves ₹519 cr expansion adding ~591 beds (Trichy + ",
     "peg": 2.34
    },
    "sales_annual": 349.0,
-   "total": null,
+   "total": 3.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "KPL": {
    "parts": {
@@ -11847,12 +12464,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -8.2%, PEG 0.18)"
+     "1: not priced in yet (6m -8.2%, PEG 0.19)"
     ]
    },
    "priced": {
     "ret_6m": -8.2,
-    "peg": 0.18
+    "peg": 0.19
    },
    "sales_annual": 1027.0,
    "total": null,
@@ -11899,12 +12516,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +13.4%, PEG 0.51)"
+     "1: not priced in yet (6m +13.4%, PEG 0.53)"
     ]
    },
    "priced": {
     "ret_6m": 13.4,
-    "peg": 0.51
+    "peg": 0.53
    },
    "sales_annual": 350.72,
    "total": null,
@@ -11939,7 +12556,7 @@
      "-0.5 thin ~5% margin"
     ],
     "priced": [
-     "1: not priced in yet (6m +15.5%, PEG 0.05)"
+     "1: not priced in yet (6m +15.5%, PEG 0.04)"
     ]
    },
    "priced": {
@@ -11947,7 +12564,7 @@
     "ret_since": -14.7,
     "since": "2026-11-29",
     "since_what": "Ghiloth MV cable line inaugurated, ₹150 cr peak yearly reven",
-    "peg": 0.05
+    "peg": 0.04
    },
    "sales_annual": 340.0,
    "total": 7.0,
@@ -11960,12 +12577,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +51.9%, PEG 0.67)"
+     "1: not priced in yet (6m +51.9%, PEG 0.63)"
     ]
    },
    "priced": {
     "ret_6m": 51.9,
-    "peg": 0.67
+    "peg": 0.63
    },
    "sales_annual": 187.0,
    "total": null,
@@ -12030,12 +12647,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +21.1%, PEG 0.67)"
+     "1: not priced in yet (6m +21.1%, PEG 0.64)"
     ]
    },
    "priced": {
     "ret_6m": 21.1,
-    "peg": 0.67
+    "peg": 0.64
    },
    "sales_annual": 1173.0,
    "total": null,
@@ -12083,12 +12700,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -3.5%, PEG 0.27)"
+     "1: not priced in yet (6m -3.5%, PEG 0.21)"
     ]
    },
    "priced": {
     "ret_6m": -3.5,
-    "peg": 0.27
+    "peg": 0.21
    },
    "sales_annual": 2752.0,
    "total": null,
@@ -12136,12 +12753,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -12.7%, PEG 0.22)"
+     "1: not priced in yet (6m -12.7%, PEG 0.21)"
     ]
    },
    "priced": {
     "ret_6m": -12.7,
-    "peg": 0.22
+    "peg": 0.21
    },
    "sales_annual": 5213.0,
    "total": null,
@@ -12154,12 +12771,12 @@
    },
    "why": {
     "priced": [
-     "-0.5 expensive for its growth (PEG 8.12)"
+     "-0.5 expensive for its growth (PEG 7.82)"
     ]
    },
    "priced": {
     "ret_6m": -13.3,
-    "peg": 8.12
+    "peg": 7.82
    },
    "sales_annual": 1854.0,
    "total": null,
@@ -12208,11 +12825,11 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m +0%, PEG 0.22)"
+     "1: not priced in yet (6m -11.5%, PEG 0.22)"
     ]
    },
    "priced": {
-    "ret_6m": 0.0,
+    "ret_6m": -11.5,
     "peg": 0.22
    },
    "sales_annual": 504.0,
@@ -12226,12 +12843,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -2.6%, PEG 1.87)"
+     "1: not priced in yet (6m -2.6%, PEG 1.85)"
     ]
    },
    "priced": {
     "ret_6m": -2.6,
-    "peg": 1.87
+    "peg": 1.85
    },
    "sales_annual": 237.0,
    "total": null,
@@ -12284,7 +12901,7 @@
    },
    "priced": {
     "ret_6m": 64.4,
-    "peg": 0.71
+    "peg": 0.66
    },
    "sales_annual": 393.0,
    "total": null,
@@ -12297,12 +12914,12 @@
    },
    "why": {
     "priced": [
-     "-0.5 expensive for its growth (PEG 3.4)"
+     "-0.5 expensive for its growth (PEG 3.5)"
     ]
    },
    "priced": {
     "ret_6m": 38.0,
-    "peg": 3.4
+    "peg": 3.5
    },
    "sales_annual": 963.0,
    "total": null,
@@ -12332,12 +12949,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -26.5%, PEG 0.22)"
+     "1: not priced in yet (6m -26.5%, PEG 0.33)"
     ]
    },
    "priced": {
     "ret_6m": -26.5,
-    "peg": 0.22
+    "peg": 0.33
    },
    "sales_annual": 2747.0,
    "total": null,
@@ -12368,12 +12985,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -5.3%, PEG 1.05)"
+     "1: not priced in yet (6m -5.3%, PEG 1.09)"
     ]
    },
    "priced": {
     "ret_6m": -5.3,
-    "peg": 1.05
+    "peg": 1.09
    },
    "sales_annual": 440.59000000000003,
    "total": null,
@@ -12386,12 +13003,12 @@
    },
    "why": {
     "priced": [
-     "-0.5 expensive for its growth (PEG 2.58)"
+     "-0.5 expensive for its growth (PEG 2.54)"
     ]
    },
    "priced": {
     "ret_6m": -1.2,
-    "peg": 2.58
+    "peg": 2.54
    },
    "sales_annual": 500.0,
    "total": null,
@@ -12404,12 +13021,12 @@
    },
    "why": {
     "priced": [
-     "1: not priced in yet (6m -35.9%, PEG 0.52)"
+     "1: not priced in yet (6m -35.9%, PEG 0.53)"
     ]
    },
    "priced": {
     "ret_6m": -35.9,
-    "peg": 0.52
+    "peg": 0.53
    },
    "sales_annual": 2178.0,
    "total": null,
@@ -13374,289 +13991,703 @@
   },
   "CANARYS": {
    "parts": {
+    "size": 0.5,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-12)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 revenue growth stalled vs ≥20% yearly target",
+     "-0.5 ₹76 cr trade receivables"
+    ],
     "priced": [
      "1: not priced in yet (6m +3.1%, PEG 0.53)"
     ]
    },
    "priced": {
     "ret_6m": 3.1,
+    "ret_since": 7.8,
+    "since": "2026-12-02",
+    "since_what": "First US sale of AURYIS life-sciences compliance platform (A",
     "peg": 0.53
    },
    "sales_annual": 195.0,
-   "total": null,
+   "total": 3.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "CAPACITE": {
    "parts": {
+    "size": 2.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "2: catalysts worth ₹496 cr = 18% of yearly sales (₹2,787 cr)"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 order book falling",
+     "-0.5 policy / duty change risk",
+     "-0.5 order book ₹13,013 cr in Sep 2026 vs ₹13,498 cr in Mar 2026",
+     "-0.5 NCR construction-ban disruption risk"
+    ],
     "priced": [
      "1: not priced in yet (6m -40.6%, PEG 0.3)"
     ]
    },
    "priced": {
     "ret_6m": -40.6,
+    "ret_since": -6.1,
+    "since": "2026-12-18",
+    "since_what": "₹981 cr CPWD LOA: 1,504 residential quarters in Amaravati (E",
     "peg": 0.3
    },
    "sales_annual": 2787.0,
-   "total": null,
+   "total": 6.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "CARYSIL": {
    "parts": {
+    "size": 0.0,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 raw material price spike",
+     "-0.5 policy / duty change risk",
+     "-0.5 raw-material & freight hit Q2 margin by ~1.5–2.2 pts",
+     "-0.5 US tariff uncertainty; UK surfaces subsidiary weak"
+    ],
     "priced": [
      "1: not priced in yet (6m -28.2%, PEG 0.93)"
     ]
    },
    "priced": {
     "ret_6m": -28.2,
+    "ret_since": -9.1,
+    "since": "2026-11-05",
+    "since_what": "Capacity by end-FY27: +250k quartz sinks, +150k stainless si",
     "peg": 0.93
    },
    "sales_annual": 995.0,
-   "total": null,
+   "total": 3.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "DBREALTY": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 1 catalyst(s) due in 6-12 months"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 lumpy project-completion revenue; Q4 FY26 loss ₹59 cr",
+     "-0.5 rising borrowings (current debt ₹491 cr → ₹723 cr in H1 FY27)"
+    ],
     "priced": [
      "1: not priced in yet (6m -31.7%)"
     ]
    },
    "priced": {
-    "ret_6m": -31.7
+    "ret_6m": -31.7,
+    "ret_since": -25.2,
+    "since": "2026-03-18",
+    "since_what": "Goa govt LOA for International Convention Centre + hotel at "
    },
    "sales_annual": 883.3,
-   "total": null,
+   "total": 2.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "DEEPA": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-10)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 gold price swings (94% hedged)",
+     "-0.5 thin margins; mix shift to plain gold pressured margin"
+    ],
     "priced": [
      "1: not priced in yet (6m -10.8%, PEG 0.21)"
     ]
    },
    "priced": {
     "ret_6m": -10.8,
+    "ret_since": -16.5,
+    "since": "2026-10-26",
+    "since_what": "In-house Hyderabad manufacturing facility commenced; utilisa",
     "peg": 0.21
    },
    "sales_annual": 2100.0,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "DENTALKART": {
    "parts": {
+    "size": 0.5,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 smart money buying (FII +0.74)"
+    ],
+    "negatives": [
+     "-0.5 Order count falling (−1.8%); management says revenue flywheel slower than expected",
+     "-0.5 Rupee/import costs not passed through in real time"
+    ],
     "priced": [
      "-0.5 expensive for its growth (PEG 11.36)"
     ]
    },
    "priced": {
     "ret_6m": 1.6,
+    "ret_since": -37.1,
+    "since": "2025-09-01",
+    "since_what": "Digital Dentistry division launched (scanners, CAD/CAM, 3D p",
     "peg": 11.36
    },
    "sales_annual": 312.08,
-   "total": null,
+   "total": 4.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "EPWINDIA": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Exchange clarification sought on H1 FY27 results (Dec 2026)",
+     "-0.5 Dubai acquisition bought from the promoter/CMD (related party)"
+    ],
     "priced": [
      "1: not priced in yet (6m -8.4%, PEG 0.03)"
     ]
    },
    "priced": {
     "ret_6m": -8.4,
+    "ret_since": -31.9,
+    "since": "2026-10-01",
+    "since_what": "Acquired 100% of Dubai trader Exclusive PC World (related pa",
     "peg": 0.03
    },
    "sales_annual": 128.0,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "HIRECT": {
    "parts": {
+    "size": 1.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "1: catalysts worth ₹63 cr = 6% of yearly sales (₹1,131 cr)",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 order book falling",
+     "-0.5 policy / duty change risk",
+     "-0.5 Railway budgets cut/diverted to defence; orders delayed",
+     "-0.5 subsidiary losses dragging consolidated PAT"
+    ],
     "priced": [
      "1: not priced in yet (6m -42.9%)"
     ]
    },
    "priced": {
-    "ret_6m": -42.9
+    "ret_6m": -42.9,
+    "ret_since": -50.4,
+    "since": "2026-07-24",
+    "since_what": "First Indian Railways propulsion orders ₹120 cr (Vande Metro"
    },
    "sales_annual": 1131.35,
-   "total": null,
+   "total": 5.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "IFBIND": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+0.5 1 catalyst(s) due in 6-12 months"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 raw material price spike",
+     "-0.5 commodity and rupee cost pressure",
+     "-0.5 net profit −25% in Q2 FY27"
+    ],
     "priced": [
      "1: not priced in yet (6m -3.4%, PEG 0.33)"
     ]
    },
    "priced": {
     "ret_6m": -3.4,
+    "ret_since": 8.5,
+    "since": "2026-11-05",
+    "since_what": "Gujarat EV/electric-engine product plant (₹102 cr capex, Tat",
     "peg": 0.33
    },
    "sales_annual": 5851.0,
-   "total": null,
+   "total": 2.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "INDIAGLYCO": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 re-rating trigger: Demerger completed Sep 2026 – pure-play chemicals re-rating; IGL Spirits separate listing"
+    ],
+    "negatives": [
+     "-0.5 raw material price spike",
+     "-0.5 ₹450 cr long-term debt allocated, ~₹125 cr/yr repayment",
+     "-0.5 post-demerger numbers not comparable YoY"
+    ],
     "priced": [
      "1: not priced in yet (6m +18.7%, PEG 0.19)"
     ]
    },
    "priced": {
     "ret_6m": 18.7,
+    "ret_since": 4.7,
+    "since": "2026-09-01",
+    "since_what": "Demerger into India Glycols (chemicals), IGL Spirits and Enn",
     "peg": 0.19
    },
    "sales_annual": 2797.0,
-   "total": null,
+   "total": 4.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "INDOAMIN": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "0: no dated catalyst in the next 12 months"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 plant shutdown / fire / strike",
+     "-0.5 H1 operating cash flow −₹18.7 cr on inventory/receivable build-up",
+     "-0.5 short-term borrowings up to ₹283 cr"
+    ],
     "priced": [
      "1: not priced in yet (6m -15.4%, PEG 0.52)"
     ]
    },
    "priced": {
     "ret_6m": -15.4,
+    "ret_since": -8.7,
+    "since": "2026-11-06",
+    "since_what": "CWIP up to ₹42 cr from ₹31 cr (ongoing capex)",
     "peg": 0.52
    },
    "sales_annual": 1354.73,
-   "total": null,
+   "total": 2.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "INTEGRITY": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "0: no dated catalyst in the next 12 months"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 fresh share issue / dilution planned",
+     "-0.5 warrant allotment – conversion would dilute",
+     "-0.5 thin margins (~6% operating)"
+    ],
     "priced": [
      "1: not priced in yet (6m +20.9%, PEG 0.06)"
     ]
    },
    "priced": {
     "ret_6m": 20.9,
+    "ret_since": -1.7,
+    "since": "2026-11-06",
+    "since_what": "H1 FY27 revenue ₹119 cr (+82% YoY vs ₹65 cr), PAT ₹3.1 cr",
     "peg": 0.06
    },
    "sales_annual": 228.0,
-   "total": null,
+   "total": 2.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "J&KBANK": {
    "parts": {
+    "size": 0.0,
+    "timing": 2.0,
+    "guidance": 2.0,
+    "money": 0.5,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "+1 guidance raised (2026-10: FY27 GNPA % (below))"
+    ],
+    "money": [
+     "+0.5 smart money buying (FII +2.2)"
+    ],
+    "negatives": [
+     "-0.5 policy / duty change risk",
+     "-0.5 ECL provisioning impact still being assessed",
+     "-0.5 Shares fell ~14% after Q2 results; margin recovery needed"
+    ],
     "priced": [
      "1: not priced in yet (6m -13.8%, PEG 0.24)"
     ]
    },
    "priced": {
     "ret_6m": -13.8,
+    "ret_since": 1.9,
+    "since": "2026-10-22",
+    "since_what": "Q2 FY27 PAT ₹546 cr +10.6% YoY, +29% QoQ; GNPA 2.23%",
     "peg": 0.24
    },
    "sales_annual": 13864.0,
-   "total": null,
+   "total": 5.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "JKIL": {
    "parts": {
+    "size": 3.0,
+    "timing": 1.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "3: catalysts worth ₹2,188 cr = 37% of yearly sales (₹5,922 cr)"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 H1 FY27 revenue growth only ~8%; H2 must exceed 15% to meet guidance",
+     "-0.5 ~₹1,500 cr government dues pending at Sep 2026; working capital ~100 days"
+    ],
     "priced": [
      "1: not priced in yet (6m -16.8%, PEG 0.58)"
     ]
    },
    "priced": {
     "ret_6m": -16.8,
+    "ret_since": -10.1,
+    "since": "2026-04-01",
+    "since_what": "₹2,360 cr NHAI Vadhavan Port–NH48 expressway EPC (JV), 30 mo",
     "peg": 0.58
    },
    "sales_annual": 5922.0,
-   "total": null,
+   "total": 6.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "KILITCH": {
    "parts": {
+    "size": 0.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 1.0
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 fresh share issue / dilution planned",
+     "-0.5 Ethiopian subsidiary sale removes that revenue (supply agreement proposed)",
+     "-0.5 Borrowings up to ₹97 cr (Sep 2026); cash low"
+    ],
     "priced": [
      "1: not priced in yet (6m +3.9%, PEG 0.67)"
     ]
    },
    "priced": {
     "ret_6m": 3.9,
+    "ret_since": -4.2,
+    "since": "2026-10-22",
+    "since_what": "Sale of entire stake in Ethiopian subsidiary Kilitch Estro B",
     "peg": 0.67
    },
    "sales_annual": 238.51,
-   "total": null,
+   "total": 4.0,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "KIRLFER": {
    "parts": {
+    "size": 0.0,
+    "timing": 0.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
     "priced": 0.5
    },
    "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "0: no dated catalyst in the next 12 months"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-05)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 raw material price spike",
+     "-0.5 plant shutdown / fire / strike",
+     "-0.5 Margins falling despite record revenue",
+     "-0.5 Tubes segment flat"
+    ],
     "priced": [
      "-0.5 expensive for its growth (PEG 2.47)"
     ]
    },
    "priced": {
     "ret_6m": -26.2,
+    "ret_since": -21.6,
+    "since": "2026-05-15",
+    "since_what": "Seamless tube capacity expansion to 4 lakh MTPA (>₹500 cr ca",
     "peg": 2.47
    },
    "sales_annual": 7254.0,
-   "total": null,
+   "total": 1.5,
    "forecast": null,
-   "stale": "no catalyst checklist"
+   "stale": null
   },
   "LTFOODS": {
    "parts": {
