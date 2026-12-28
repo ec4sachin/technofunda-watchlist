@@ -271,3 +271,32 @@ def run(today, session=None):
            "new_today": sorted(new - old) if prev.get("as_of") != today else prev.get("new_today", [])}
     storage.save_json(OUT, res)
     return res
+
+
+def charts_for(codes):
+    """{code: {t, o, h, l, c, v}} from the saved BSE day files (data/rs_days/), split / bonus gaps adjusted.
+    Used by the RS Smart Switch strategy (28 Dec 2026)."""
+    import glob
+    codes = set(codes)
+    days = {}
+    for f in sorted(glob.glob(os.path.join(storage.DATA, DAY_DIR, "*.csv"))):
+        ds = os.path.basename(f)[:-4]
+        if len(ds) != 10:
+            continue
+        with open(f, encoding="utf-8") as fh:
+            for row in csv.reader(fh):
+                if len(row) < 6 or row[0] not in codes:
+                    continue
+                try:
+                    days.setdefault(row[0], {})[ds] = tuple(float(x) for x in row[1:6])
+                except ValueError:
+                    pass
+    out = {}
+    for code, dd in days.items():
+        ds = sorted(dd)
+        rr = [list(dd[d]) for d in ds]
+        universe._raw_adjust(rr)
+        o, h, l, c, v = (list(z) for z in zip(*rr))
+        out[code] = {"t": ds, "o": o, "h": h, "l": l, "c": c, "v": v}
+    return out
+

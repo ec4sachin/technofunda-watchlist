@@ -38,7 +38,7 @@ TYPES = {"swing": "Swing Strategy rules", "positional": "Positional Trading rule
          "switch": "Smart Switch (Smallcap 100 decides the exits)",
          "weekly": "Weekly Investment rules (weekly candles)", "none": "Rules not added yet"}
 TRADING_TYPES = ("swing", "positional", "switch", "weekly")
-LISTS = ("SP", "DT", "BOTH", "GROWTH")   # GROWTH = your own stock list in data/universe/
+LISTS = ("SP", "DT", "BOTH", "GROWTH", "RS")   # GROWTH = your own stock list in data/universe/; RS = the RS scanner list (28 Dec 2026)
 DEFAULT = [{"id": "swing", "name": "Swing Strategy", "type": "swing", "list": "SP", "capital": 1000000, "pct": 13, "rank": "low_risk",
             "on": False, "note": "EMA stack + tight 5-candle base breakout", "added": ""},
            {"id": "positional", "name": "Positional Trading", "type": "positional", "list": "SP", "capital": 1000000, "pct": 12, "rank": "low_risk",
@@ -926,7 +926,7 @@ def _log_sell(s, t):
             "hold_days": _days(t["entry_date"], s["date"]), "trade_id": t["id"]}
 
 
-def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
+def run(settings, book, charts, sp, dt, today="", mood=None, growth=None, rs=None):
     """Process new daily candles for every ON strategy. Changes `book` (trades file) in place.
     Returns events for the Telegram message and the dashboard; events["log"] = rows for the trade log.
     growth: {symbol: name} of your own stock list (strategies with list "GROWTH"); None when not loaded today."""
@@ -940,7 +940,8 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
     frames = {s: f for s, f in frames.items() if f is not None}
     daily_frames, weekly_frames, tune_keep = frames, None, None
     growth = growth or {}
-    names = {s: (sp.get(s) or dt.get(s) or {}).get("name") or growth.get(s) or s for s in frames}
+    rs = rs or {}
+    names = {s: (sp.get(s) or dt.get(s) or {}).get("name") or growth.get(s) or rs.get(s) or s for s in frames}
     growth_loaded = growth is not None
     for st in settings.get("strategies", []):
         sid = st.get("id")
@@ -962,7 +963,8 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None):
         on = bool(st.get("on"))
         if not on and not mine and not adds:
             continue  # OFF and nothing open. (OFF with open trades: they are still managed until they close)
-        scan = set(sp) if lst == "SP" else set(dt) if lst == "DT" else set(growth) if lst == "GROWTH" else set(sp) | set(dt)
+        scan = (set(sp) if lst == "SP" else set(dt) if lst == "DT" else set(growth) if lst == "GROWTH"
+                else set(rs) if lst == "RS" else set(sp) | set(dt))
         stop_buys = paused(st, book)   # safety rule: no new buys (open trades are still managed)
         if not on:
             scan = set()

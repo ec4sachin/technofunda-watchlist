@@ -528,7 +528,7 @@ def run(settings, mood, today, now_year, stocks=None, charts=None, missing=None)
                                  and charts[s]["o"] and charts[s]["o"][0] is None),
            "missing": missing[:300], "strategies": {}, "rank_names": strategy.RANKS}
     for st in settings.get("strategies", []):
-        if st.get("type") not in strategy.TRADING_TYPES:
+        if st.get("type") not in strategy.TRADING_TYPES or st.get("list") == "RS":   # RS: own study (src/rs_study.py)
             continue
         cap, pct = float(st.get("capital", strategy.DEF_CAPITAL)), float(st.get("pct", strategy.DEF_PCT))
         strategy.SIZE_FN = strategy.size_fn_of(st, mood)   # market-based size (14 Dec 2026)

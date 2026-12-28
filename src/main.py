@@ -1156,7 +1156,19 @@ def main():
             except Exception as e:
                 strategy.OVERALL = {}
                 report["warnings"].append(f"Overall rank failed: {e}")
-            report["strategy"] = strategy.run(strat_cfg, book, {**g_charts, **charts}, sp, dt, today=today, mood=mood, growth=growth)
+            # RS Smart Switch (28 Dec 2026): stocks of the RS scanner list, prices from the saved BSE day files
+            rs_names, rs_charts = None, {}
+            if any(x.get("list") == "RS" and x.get("type") in strategy.TRADING_TYPES for x in strat_cfg.get("strategies", [])):
+                try:
+                    import rs_scan
+                    rs_names = {x["code"]: x["name"] for x in (storage.load_json("rs_scan.json", {}) or {}).get("stocks") or []}
+                    rs_ids = {x.get("id") for x in strat_cfg.get("strategies", []) if x.get("list") == "RS"}
+                    held = {t_["symbol"] for t_ in book.get("open", []) if t_.get("strategy") in rs_ids}
+                    rs_charts = rs_scan.charts_for(set(rs_names) | held)
+                except Exception as e:
+                    report["warnings"].append(f"RS Smart Switch prices failed: {e}")
+            report["strategy"] = strategy.run(strat_cfg, book, {**g_charts, **rs_charts, **charts}, sp, dt, today=today, mood=mood,
+                                              growth=growth, rs=rs_names)
             try:   # again with the "buy tomorrow" stocks (full chart-setup points), saved for the dashboard
                 ready = {x["symbol"] for lst in (book.get("setups") or {}).values() for x in (lst or [])}
                 ov = overall.build(sp, dt, snaps, cat_notes, ov_rs3, strategy.SUNRISE, ready, full=float(rules_cfg.get("full_marks", 13)))
@@ -1184,8 +1196,8 @@ def main():
                 if st_.get("type") not in strategy.TRADING_TYPES:
                     continue
                 lst = st_.get("list", "SP")
-                if lst == "GROWTH":
-                    continue  # tested in the stock-list backtest below
+                if lst in ("GROWTH", "RS"):
+                    continue  # tested in the stock-list backtest below / the RS study (data/rs_study.json)
                 syms = sorted(sp) if lst == "SP" else sorted(dt) if lst == "DT" else sorted(set(sp) | set(dt))
                 strategy.set_tf(st_)   # Weekly Investment (8 Dec 2026): weekly candles of the same stocks
                 tune_keep = strategy.apply_tune(st_)   # feedback-loop settings (12 Dec 2026)

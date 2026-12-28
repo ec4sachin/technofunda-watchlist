@@ -88,7 +88,11 @@ def run():
     variants = [("base", "80/85", 10, None, False), ("size_8", "80/85", 8, None, False), ("size_12", "80/85", 12, None, False),
                 ("fall10_x075", "80/85", 10, {"weak": "fall_10pct", "mult": 0.75}, False),
                 ("below50_stop", "80/85", 10, {"weak": "below_ema50", "mult": 0}, False),
-                ("leave_exit", "80/85", 10, None, True), ("strict_85_90", "85/90", 10, None, False)]
+                ("leave_exit", "80/85", 10, None, True), ("strict_85_90", "85/90", 10, None, False),
+                ("below50_strict", "85/90", 10, {"weak": "below_ema50", "mult": 0}, False),
+                ("below50_leave", "80/85", 10, {"weak": "below_ema50", "mult": 0}, True),
+                ("below50_size12", "80/85", 12, {"weak": "below_ema50", "mult": 0}, False),
+                ("below50_size8", "80/85", 8, {"weak": "below_ema50", "mult": 0}, False)]
     first = closes.index[260] if len(closes) > 260 else closes.index[0]
     out = {"as_of": today, "stocks": len(charts), "from": first, "to": closes.index[-1],
            "avg_list": {k: round(np.mean([len(x) for d, x in v.items() if d >= first]), 1) for k, v in lists.items()},

@@ -384,7 +384,8 @@ def run(force=False):
     states = fb.setdefault("strategies", {})
     global MOOD
     mood = MOOD = market.Mood(market.history())
-    sts = [s for s in cfg.get("strategies") or [] if s.get("on") and s.get("type") in strategy.TRADING_TYPES]
+    sts = [s for s in cfg.get("strategies") or [] if s.get("on") and s.get("type") in strategy.TRADING_TYPES
+           and s.get("list") != "RS"]   # RS Smart Switch: needs the day-by-day RS list (src/rs_study.py)
     w_charts = w_names = g_charts = g_names = None
     msgs = []
     for st in sts:
