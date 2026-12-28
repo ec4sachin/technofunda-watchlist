@@ -586,6 +586,9 @@ def manage(t, df, j, mood=None):
     done = []
     t["days"] = t.get("days", 0) + 1
     t["peak"] = round(max(float(t.get("peak") or 0), h), 2)   # highest price since the buy
+    if LEAVE_EXIT is not None and not t.get("booked") and LEAVE_EXIT(t["symbol"], day):   # RS study: left the RS list
+        s = _sell(t, day, t["remaining"], c, "Left the RS list")
+        return [s] if s else []
     # stop loss (whole remaining quantity). Gap down: sold at the open.
     if l <= t["stop"]:
         s = _sell(t, day, t["remaining"], min(o, t["stop"]), t.get("stop_reason", "Stop loss"))
@@ -849,8 +852,16 @@ def backtest_with(overrides, *args, **kw):
         g.update(keep)
 
 
+# Study hooks (28 Dec 2026, RS Smart Switch backtest): ALLOW(sym, date) -> may a trade start from that day's setup;
+# LEAVE_EXIT(sym, date) -> sell the whole trade at the close (stock left the RS list). None = not used (live trading).
+ALLOW = None
+LEAVE_EXIT = None
+
+
 def try_entry(st, sym, name, df, j, mode="paper", money=None, mood=None):
     """Entry on candle j if the setup on the candle before is triggered. Returns (trade, sells on the same day) or (None, [])."""
+    if ALLOW is not None and not ALLOW(sym, df.index[j - 1]):   # RS study (28 Dec 2026): only stocks in the list that day
+        return None, []
     plan = setup_of(st, df, j - 1)
     if plan and not liquid(st, df, j - 1):
         return None, []
