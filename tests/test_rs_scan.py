@@ -39,6 +39,8 @@ def test():
     ts, cs, _, _ = R.series(days)
     assert abs(cs[-1] / cs[0] - c[-1] / c[0]) < 0.01, (cs[-1] / cs[0], c[-1] / c[0])
     assert R._periods("2026-12-24")[0] == "30Jun2026" and R._periods("2027-01-10")[0] == "31Dec2026"
+    vals = sorted([1.0, 2.0, 3.0, 4.0, 5.0])
+    assert R.percentile(vals, 5.0) == 99 and R.percentile(vals, 1.0) == 1 and R.percentile(vals, 3.0) == 50
     print("RS scanner OK")
 
 

@@ -8,6 +8,7 @@ split / bonus gaps adjusted). Index = data/index_smallcap100.csv.
   12-week return  = close today / close 12 weeks (84 days) ago - 1      52-week return = same over 364 days
   RS 12w / 52w    = (1 + stock return) / (1 + Smallcap 100 return) - 1, in %  (above 0 = it beat the index)
   RS score        = average of RS 12w and RS 52w (the list is sorted by it, strongest first)
+  Percentile 12w / 52w = rank of the stock's return among all smallcaps measured (1-99; 99 = top 1%) - shown on the website
 Leaders only (25 Dec 2026): RS 12w >= +20%, RS 52w >= +40%, price within 30% of the 52-week high, above the 200 EMA.
 Result: data/rs_scan.json."""
 import csv
@@ -162,6 +163,16 @@ def measure(t, c, it, ic, h=None):
             "score": round((rs12 + rs52) / 2, 1), "date": last}
 
 
+def percentile(sorted_vals, v):
+    """1-99: share of the stocks with a lower value (99 = stronger than 99% of all smallcaps)."""
+    import bisect
+    n = len(sorted_vals)
+    if n < 2:
+        return None
+    below = bisect.bisect_left(sorted_vals, v)
+    return max(1, min(99, round(below / (n - 1) * 98 + 1)))
+
+
 def leader(m):
     return (m["rs12"] >= MIN_RS12 and m["rs52"] >= MIN_RS52 and m["close"] > m["ema200"]
             and m.get("from_high_pct") is not None and m["from_high_pct"] <= MAX_FROM_HIGH)
@@ -218,7 +229,7 @@ def run(today, session=None):
     d52 = (datetime.strptime(i_last, "%Y-%m-%d") - timedelta(days=364)).strftime("%Y-%m-%d")
     ix = {"date": i_last, "r12": round((ic[-1] / _close_on(it, ic, d12) - 1) * 100, 1),
           "r52": round((ic[-1] / _close_on(it, ic, d52) - 1) * 100, 1)}
-    out, measured, short = [], 0, 0
+    out, measured, short, allm = [], 0, 0, []
     for code, x in want.items():
         dd = days.get(code)
         if not dd:
@@ -231,11 +242,17 @@ def run(today, session=None):
             short += 1
             continue
         measured += 1
+        allm.append(m)
         if leader(m):
             val = sum(cc * vv for cc, vv in zip(c[-20:], v[-20:])) / max(1, len(c[-20:])) / 1e7
             out.append({"code": code, "nse": x.get("nse", ""), "bse_sym": x.get("bse_sym", ""), "name": x["name"],
                         "mcap": x["mcap"], "amfi_rank": x["rank"], "value_cr": round(val, 2),
                         "since": since.get(code, today), **m})
+    # percentile rank (1-99) of the 12-week and 52-week return among ALL smallcaps measured today (28 Dec 2026)
+    for key, pk in (("r12", "p12"), ("r52", "p52")):
+        vals = sorted(m[key] for m in allm)
+        for z in out:
+            z[pk] = percentile(vals, z[key])
     out.sort(key=lambda z: -z["score"])
     for i, z in enumerate(out, 1):
         z["rank"] = i
