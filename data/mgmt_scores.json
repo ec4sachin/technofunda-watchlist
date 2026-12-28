@@ -10827,6 +10827,7 @@
     "integrity": [],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.17, 5y)",
+     "-0.5 cash tax paid only 47% of the tax in the P&L (3y) - profit may be overstated",
      "-0.5 debtor days up 205→246"
     ]
    },
@@ -10877,7 +10878,7 @@
     ],
     "capital": [
      "0 return on new capital -57.7% (3y)",
-     "+0.5 dividend payout 39.3% (3y avg)"
+     "+0.5 dividend payout 30% (3y avg)"
     ],
     "walk": [],
     "integrity": [],
@@ -11086,6 +11087,7 @@
     ],
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.28, 5y)",
+     "-0.5 cash tax paid only -34% of the tax in the P&L (3y) - profit may be overstated",
      "-0.5 contingent liabilities ₹16.5 cr = 37% of net worth"
     ]
    },
@@ -11280,7 +11282,7 @@
     "capital": 0.5,
     "walk": 1.5,
     "integrity": 1.5,
-    "accounts": 0.5
+    "accounts": 0.0
    },
    "why": {
     "capability": [
@@ -11299,10 +11301,11 @@
      "-0.5 no segment break-up (low transparency)"
     ],
     "accounts": [
+     "-0.5 cash tax paid only 3% of the tax in the P&L (3y) - profit may be overstated",
      "-0.5 inventory days up 107→216"
     ]
    },
-   "total": 5.5,
+   "total": 5.0,
    "provisional": false,
    "robot": true,
    "stale": null
@@ -11336,6 +11339,7 @@
     ],
     "accounts": [
      "-0.5 weak cash conversion (CFO/profit 0.43, 5y)",
+     "-0.5 cash tax paid only 21% of the tax in the P&L (3y) - profit may be overstated",
      "-0.5 debtor days up 61.65→217.54",
      "-1 auditor qualification / auditor resigned"
     ]
@@ -11373,6 +11377,7 @@
     ],
     "accounts": [
      "-0.5 weak cash conversion (CFO/profit 0.25, 5y)",
+     "-0.5 cash tax paid only 35% of the tax in the P&L (3y) - profit may be overstated",
      "-0.5 debtor days up 108→157",
      "-1 auditor qualification / auditor resigned"
     ]
@@ -11448,6 +11453,7 @@
     "accounts": [
      "-1 operating cash flow negative (CFO/profit -0.71, 5y)",
      "-0.5 other income 29.6% of profit before tax",
+     "-0.5 cash tax paid only 44% of the tax in the P&L (3y) - profit may be overstated",
      "-0.5 debtor days up 27→151",
      "-0.5 inventory days up 58→139"
     ]
@@ -11549,7 +11555,8 @@
      "+0.5 promoter stake 65.44% and steady"
     ],
     "accounts": [
-     "-1 operating cash flow negative (CFO/profit -0.12, 5y)"
+     "-1 operating cash flow negative (CFO/profit -0.12, 5y)",
+     "-0.5 cash tax paid only 45% of the tax in the P&L (3y) - profit may be overstated"
     ]
    },
    "total": 5.5,
@@ -11598,7 +11605,7 @@
     "capital": 0.5,
     "walk": 1.0,
     "integrity": 1.5,
-    "accounts": 0.5
+    "accounts": 0.0
    },
    "why": {
     "capability": [
@@ -11620,10 +11627,11 @@
      "+0.5 promoter stake 53.99% and steady"
     ],
     "accounts": [
-     "-0.5 weak cash conversion (CFO/profit 0.19, 5y)"
+     "-0.5 weak cash conversion (CFO/profit 0.19, 5y)",
+     "-0.5 cash tax paid only 56% of the tax in the P&L (3y) - profit may be overstated"
     ]
    },
-   "total": 5.5,
+   "total": 5.0,
    "provisional": false,
    "robot": true,
    "stale": null
@@ -11789,6 +11797,7 @@
     ],
     "accounts": [
      "-0.5 other income 250.9% of profit before tax",
+     "-0.5 cash tax paid only 25% of the tax in the P&L (3y) - profit may be overstated",
      "-0.5 contingent liabilities ₹4190 cr = 102% of net worth"
     ]
    },
