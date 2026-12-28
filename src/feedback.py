@@ -16,6 +16,8 @@ Runs once a month (1st, 6 PM India time, .github/workflows/feedback.yml), after 
 2. FIX SEARCH - only when the strategy closed at least 10 trades since its last review. Each fix changes ONE setting
    one step (stop %, base range, gap limit, buy level, distance from the EMA, Smallcap 100 filter, target, booking, ...).
    Each fix is backtested on 10 years (SP + DT + MR stocks, or the growth list for growth strategies) and KEPT ONLY IF:
+   (RS strategies, 28 Dec 2026: backtested on today's smallcaps with the RS list rebuilt for every past day, about 2 years
+   from Jan 2025 - so "older years / last 3 years" = first half / second half of that period and "5-year" = whole period)
      - profit factor (money won / money lost) at least 5% better,
      - better in BOTH the older years and the last 3 years (no luck of one period),
      - last-5-year return not lower and biggest fall not more than 2 points worse,
@@ -41,7 +43,9 @@ import universe
 IST = timezone(timedelta(hours=5, minutes=30))
 FILE = "feedback.json"
 MIN_NEW_TRADES = 10
+MIN_BT_TRADES_RS = 30   # RS strategies: only ~2 years of backtest - no fix search on fewer closed backtest trades
 MOOD = None   # Smallcap 100 history (set in run) for the market-based size
+RS = None     # RS strategies: {"charts", "names", "closes", "highs", "vals", "first", "mid", "lists", "breadth"} (set in run)
 SHADOW_DAYS = 90
 
 MISTAKES = {
@@ -64,6 +68,11 @@ DAILY_KNOBS = [
     ("g", "MARKET_FILTER", [False, True], None, None, "Smallcap 100 filter: {v}"),
     ("r", "target", 0.05, 0.10, 0.45, "Profit booking at +{v:.0%}"),
     ("r", "book", [0.3, 0.5, 0.7], None, None, "Book {v:.0%} at the target"),
+]
+RS_KNOBS = [   # RS strategies only (28 Dec 2026). The live RS list is 80 / 85, so the strategy limits cannot go lower.
+    ("s", "min_p12", 5, 80, 95, "Buy only RS stocks with a 12-week percentile of at least {v:g}"),
+    ("s", "min_p52", 5, 85, 95, "Buy only RS stocks with a 52-week percentile of at least {v:g}"),
+    ("s", "min_rs_count", 10, 40, 80, "No new buys when the RS list has fewer than {v:g} stocks"),
 ]
 WEEKLY_KNOBS = [
     ("g", "W_MAX_RISK", 0.02, 0.06, 0.15, "Stop at most {v:.0%} below the buy price"),
@@ -114,6 +123,9 @@ def knobs_for(st):
     ks = [k for k in DAILY_KNOBS]
     if st.get("type") == "switch":            # Smart Switch borrows Swing / Positional exits: no exit-rule knobs
         ks = [k for k in ks if k[0] != "r"]
+    if st.get("list") == "RS":
+        ks = [k for k in ks if k[1] != "MARKET_FILTER"]   # RS strategies already stop buying below EMA 50 (size_rule)
+        ks += [k for k in RS_KNOBS if k[1] != "min_rs_count" or st.get("min_rs_count")]
     return ks
 
 
@@ -132,7 +144,10 @@ def current(st, knob):
     if name == "gap_pct":
         g = strategy.gap_of(st)
         return None if g is None else round(g * 100, 2)
-    return round(strategy.trigger_of(st) * 100, 2)
+    if name == "trigger_pct":
+        return round(strategy.trigger_of(st) * 100, 2)
+    v = st.get(name)
+    return None if v is None else float(v)
 
 
 def with_value(st, knob, v):
@@ -180,7 +195,35 @@ def describe(knob, v):
 
 
 # ------------------------------------------------------------------ backtest and its numbers
+def _rs_list(p12, p52):
+    import rs_study
+    k = (float(p12), float(p52))
+    if k not in RS["lists"]:
+        RS["lists"][k] = rs_study.leaders_by_day(RS["closes"], RS["highs"], RS["vals"], *k)
+    return RS["lists"][k]
+
+
+def run_bt_rs(st, mood):
+    """RS strategy backtest: a trade may start only on a day the stock was in that day's RS list (its own limits) and,
+    with min_rs_count, only when that day's 80 / 85 RS list had enough stocks (market breadth)."""
+    L = _rs_list(st.get("min_p12", 80), st.get("min_p52", 85))
+    bmin, br = st.get("min_rs_count"), RS["breadth"]
+    strategy.ALLOW = lambda sym, day: sym in L.get(day, ()) and (not bmin or br.get(day, 0) >= float(bmin))
+    keep = strategy.apply_tune(st)
+    size_keep = strategy.SIZE_FN
+    strategy.SIZE_FN = strategy.size_fn_of(st, mood)
+    try:
+        tr = strategy.backtest(st, RS["charts"], RS["names"], sorted(RS["charts"]), mood=mood)
+    finally:
+        strategy.ALLOW = None
+        strategy.SIZE_FN = size_keep
+        strategy.restore_tune(keep)
+    return [t for t in tr if t["entry_date"] >= RS["first"]]
+
+
 def run_bt(st, charts, names, mood, today):
+    if st.get("list") == "RS":
+        return run_bt_rs(st, mood)
     strategy.set_tf(st)
     keep = strategy.apply_tune(st)
     try:
@@ -200,6 +243,8 @@ def _pf(cl):
 def metrics(trades, st, today, since=None):
     cut = (datetime.fromisoformat(today) - timedelta(days=3 * 365)).strftime("%Y-%m-%d")
     d5 = (datetime.fromisoformat(today) - timedelta(days=5 * 365)).strftime("%Y-%m-%d")
+    if st.get("list") == "RS":            # only ~2 years of RS data: halves of the period, return of the whole period
+        cut, d5 = RS["mid"], RS["first"]
     cl = [t for t in trades if t["status"] == "closed" and (since is None or t["entry_date"] >= since)]
     old, new = [t for t in cl if t["entry_date"] < cut], [t for t in cl if t["entry_date"] >= cut]
     cap, pct = float(st.get("capital", 1e6)), float(st.get("pct", 10))
@@ -208,7 +253,7 @@ def metrics(trades, st, today, since=None):
     return {"trades": len(cl), "pf": _pf(cl), "pf_old": _pf(old), "pf_new": _pf(new),
             "avg": round(sum(t["pnl_pct"] for t in cl) / len(cl), 2) if cl else 0.0,
             "win": round(sum(1 for t in cl if t["pnl"] > 0) / len(cl) * 100, 1) if cl else 0.0,
-            "ret": pf5["return_pct"], "dd": pf5["max_drawdown_pct"]}
+            "ret": pf5["return_pct"], "dd": pf5["max_drawdown_pct"], **({"span": "rs"} if st.get("list") == "RS" else {})}
 
 
 def passes(b, c):
@@ -220,7 +265,7 @@ def passes(b, c):
     if c["pf_old"] < b["pf_old"] or c["pf_new"] < b["pf_new"]:
         why.append("not better in both the older years and the last 3 years")
     if c["ret"] < b["ret"]:
-        why.append("5-year return lower")
+        why.append("5-year return lower" if b.get("span") != "rs" else "2-year return lower")
     if c["dd"] > b["dd"] + 2:
         why.append("biggest fall worse")
     return not why, why
@@ -341,6 +386,9 @@ def review(st, book, charts, names, mood, today, state, msgs):
         pass
     elif len(new_closed) < MIN_NEW_TRADES:
         rec["status"] = f"Waiting for more trades: {len(new_closed)} of {MIN_NEW_TRADES} closed since the last review"
+    elif st.get("list") == "RS" and base["trades"] < MIN_BT_TRADES_RS:
+        rec["status"] = f"No change: only {base['trades']} closed backtest trades (at least {MIN_BT_TRADES_RS} needed)"
+        state["last_review"] = today
     else:
         tested, best = [], None
         for knob, cur, v in candidates(st):
@@ -384,12 +432,22 @@ def run(force=False):
     states = fb.setdefault("strategies", {})
     global MOOD
     mood = MOOD = market.Mood(market.history())
-    sts = [s for s in cfg.get("strategies") or [] if s.get("on") and s.get("type") in strategy.TRADING_TYPES
-           and s.get("list") != "RS"]   # RS Smart Switch: needs the day-by-day RS list (src/rs_study.py)
+    sts = [s for s in cfg.get("strategies") or [] if s.get("on") and s.get("type") in strategy.TRADING_TYPES]
     w_charts = w_names = g_charts = g_names = None
+    global RS
+    if any(s.get("list") == "RS" for s in sts):   # RS strategies (28 Dec 2026): day-by-day RS list, src/rs_study.py
+        import rs_study
+        _, ch, nm, closes, highs, vals = rs_study.load_data()
+        first = rs_study.first_of(closes)
+        last = closes.index[-1]
+        mid = (datetime.fromisoformat(first) + (datetime.fromisoformat(last) - datetime.fromisoformat(first)) / 2).strftime("%Y-%m-%d")
+        RS = {"charts": ch, "names": nm, "closes": closes, "highs": highs, "vals": vals, "first": first, "mid": mid, "lists": {}}
+        RS["breadth"] = {d: len(v) for d, v in _rs_list(80, 85).items()}
     msgs = []
     for st in sts:
-        if st.get("list") == "GROWTH":
+        if st.get("list") == "RS":
+            ch, nm = RS["charts"], RS["names"]
+        elif st.get("list") == "GROWTH":
             if g_charts is None:
                 g = universe.load_list()
                 g_charts, _ = universe.get_charts(g, span="max")
@@ -418,5 +476,29 @@ def run(force=False):
     telegram.send(os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID"), text)
 
 
+def rs_check():
+    """Test run for the RS strategies (28 Dec 2026): mistake report and fix search NOW, without the 10-live-trade wait,
+    changing nothing. Result -> data/rs_feedback_check.json (study workflow, set rs_feedback_check)."""
+    global MIN_NEW_TRADES, MOOD, RS
+    import rs_study
+    today = now_ist().strftime("%Y-%m-%d")
+    mood = MOOD = market.Mood(market.history())
+    _, ch, nm, closes, highs, vals = rs_study.load_data()
+    first, last = rs_study.first_of(closes), closes.index[-1]
+    mid = (datetime.fromisoformat(first) + (datetime.fromisoformat(last) - datetime.fromisoformat(first)) / 2).strftime("%Y-%m-%d")
+    RS = {"charts": ch, "names": nm, "closes": closes, "highs": highs, "vals": vals, "first": first, "mid": mid, "lists": {}}
+    RS["breadth"] = {d: len(v) for d, v in _rs_list(80, 85).items()}
+    MIN_NEW_TRADES = 0
+    cfg = storage.load_json("strategies.json", {})
+    out = {"as_of": today, "from": first, "mid": mid, "to": last, "strategies": {}}
+    for st in cfg.get("strategies") or []:
+        if st.get("list") == "RS" and st.get("on"):
+            out["strategies"][st["id"]] = review(copy.deepcopy(st), {}, ch, nm, mood, today, {}, [])
+    storage.save_json("rs_feedback_check.json", out)
+
+
 if __name__ == "__main__":
-    run(force=len(sys.argv) > 1 and sys.argv[1] == "force")
+    if len(sys.argv) > 1 and sys.argv[1] == "rs_check":
+        rs_check()
+    else:
+        run(force=len(sys.argv) > 1 and sys.argv[1] == "force")

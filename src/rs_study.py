@@ -46,7 +46,9 @@ def leaders_by_day(closes, highs, vals, p12=80, p52=85, from_high=30.0, min_val=
     return out
 
 
-def run(which="v1"):
+def load_data():
+    """Prices of today's smallcaps (BSE day files) -> (today, charts, names, closes, highs, values). Also used by the
+    monthly feedback loop of the RS strategies (src/feedback.py, 28 Dec 2026)."""
     today = datetime.now(prices.IST).strftime("%Y-%m-%d")
     s = requests.Session()
     am = rs_scan.amfi_list(today, s)
@@ -79,6 +81,11 @@ def run(which="v1"):
     closes, highs, vals = pd.DataFrame(cl).sort_index(), pd.DataFrame(hi).sort_index(), pd.DataFrame(va).sort_index()
     print("stocks with prices", len(charts), "days", len(closes), closes.index[0], closes.index[-1], flush=True)
     names = {c: want[c]["name"] for c in charts}
+    return today, charts, names, closes, highs, vals
+
+
+def run(which="v1"):
+    today, charts, names, closes, highs, vals = load_data()
     mood = market.Mood(market.history())
     cfg = storage.load_json("strategies.json", {})
     base = next(x for x in cfg["strategies"] if x["id"] == "switch")
