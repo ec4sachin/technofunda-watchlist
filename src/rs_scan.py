@@ -7,7 +7,7 @@ split / bonus gaps adjusted). Index = data/index_smallcap100.csv.
 
   12-week return  = close today / close 12 weeks (84 days) ago - 1      52-week return = same over 364 days
   RS 12w / 52w    = (1 + stock return) / (1 + Smallcap 100 return) - 1, in %  (above 0 = it beat the index)
-  RS score        = average of RS 12w and RS 52w (the list is sorted by it, strongest first)
+  RS score        = average of the 12-week and 52-week percentile ranks, 1-99 (the list is sorted by it, strongest first)
   Percentile 12w / 52w = rank of the stock's return among all smallcaps measured (1-99; 99 = top 1%) - shown on the website
 Leaders only (25 Dec 2026): RS 12w >= +20%, RS 52w >= +40%, price within 30% of the 52-week high, above the 200 EMA.
 Result: data/rs_scan.json."""
@@ -253,7 +253,9 @@ def run(today, session=None):
         vals = sorted(m[key] for m in allm)
         for z in out:
             z[pk] = percentile(vals, z[key])
-    out.sort(key=lambda z: -z["score"])
+    for z in out:   # RS score = average of the two percentiles (28 Dec 2026, was the average of the two outperformance %)
+        z["score"] = round(((z.get("p12") or 0) + (z.get("p52") or 0)) / 2, 1)
+    out.sort(key=lambda z: (-z["score"], -z["p12"] if z.get("p12") is not None else 0, -z["rs12"]))
     for i, z in enumerate(out, 1):
         z["rank"] = i
     old = {x["code"] for x in prev.get("stocks") or []}

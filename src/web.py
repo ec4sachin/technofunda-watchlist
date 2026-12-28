@@ -2577,7 +2577,7 @@ function drawRS(){
     return `<tr><td class="mut">${i + 1}</td><td><b>${esc(x.name)}</b>${nw ? ` <b class="nb">NEW</b>` : ""}<br><span class="mut sym">${esc(x.nse || x.bse_sym || "")} · ${esc(x.code)}</span></td>
       <td>₹${(+x.close).toLocaleString("en-IN")}<br><span class="mut">${pc(x.above_ema_pct)} vs 200 EMA${x.from_high_pct != null ? ` · ${(+x.from_high_pct).toFixed(0)}% below 52w high` : ""}</span></td>
       <td>${prk(x.p12)}</td><td>${prk(x.p52)}</td>
-      <td><b>${(+x.score).toFixed(1)}</b></td><td>${fmtCr(x.mcap)}<br><span class="mut">${x.value_cr != null ? "₹" + x.value_cr + " cr/day" : ""}</span></td>
+      <td>${prk(Math.round(x.score))}</td><td>${fmtCr(x.mcap)}<br><span class="mut">${x.value_cr != null ? "₹" + x.value_cr + " cr/day" : ""}</span></td>
       <td><a href="${scr}" target="_blank" rel="noopener">Screener</a><br><a href="${tv}" target="_blank" rel="noopener">Chart</a></td></tr>`; }).join("");
   const opt = [["score", "RS score (strongest first)"], ["rs12", "12-week percentile"], ["rs52", "52-week percentile"], ["mcap", "Market cap"], ["ema", "Closest to 200 EMA"], ["high", "Closest to 52-week high"], ["new", "Newest in list"], ["name", "Name"]];
   el.innerHTML = `<div class="st-head"><div><h2 style="margin:0">RS scanner – smallcap leaders vs the Smallcap 100</h2>
@@ -2586,7 +2586,7 @@ function drawRS(){
       <label class="mut">Sort <select id="rs-sort">${opt.map(([k, l]) => `<option value="${k}"${k === rsSort ? " selected" : ""}>${l}</option>`).join("")}</select></label></div>
     <div class="aform" style="display:block;overflow-x:auto"><table class="rc rs" style="width:100%;border-collapse:collapse;font:500 13px var(--f-mono)">
       <tr style="text-align:left;color:var(--muted)"><th>#</th><th>Stock</th><th>Price</th><th title="Percentile rank of the 12-week return among all smallcaps (99 = top 1%)">12 weeks</th><th title="Percentile rank of the 52-week return among all smallcaps (99 = top 1%)">52 weeks</th><th>RS score</th><th>Mcap</th><th></th></tr>${tr || `<tr><td colspan="8" class="mut">No stock matches.</td></tr>`}</table>
-      <p class="src" style="margin:8px 0 0">Leaders only: RS 12 weeks at least +${(R.rules || {}).rs12 ?? 20}%, RS 52 weeks at least +${(R.rules || {}).rs52 ?? 40}% (better than the Nifty Smallcap 100 by that much), price within ${(R.rules || {}).from_high ?? 30}% of its 52-week high, and above the 200-day EMA. 12 weeks / 52 weeks = percentile rank of the stock's return among all ${R.measured || ""} smallcaps checked (99 = stronger than 99% of them). RS score = average of how much the stock beat the index over 12 and 52 weeks. Updated every robot run. Not linked to SP / DT / MR.</p></div>`;
+      <p class="src" style="margin:8px 0 0">Leaders only: RS 12 weeks at least +${(R.rules || {}).rs12 ?? 20}%, RS 52 weeks at least +${(R.rules || {}).rs52 ?? 40}% (better than the Nifty Smallcap 100 by that much), price within ${(R.rules || {}).from_high ?? 30}% of its 52-week high, and above the 200-day EMA. 12 weeks / 52 weeks = percentile rank of the stock's return among all ${R.measured || ""} smallcaps checked (99 = stronger than 99% of them). RS score = average of the 12-week and 52-week percentiles (1–99). Updated every robot run. Not linked to SP / DT / MR.</p></div>`;
   const sel = document.getElementById("rs-sort"); if (sel) sel.onchange = () => { rsSort = sel.value; drawRS(); };
 }
 
