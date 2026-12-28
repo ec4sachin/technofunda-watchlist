@@ -1,5 +1,5 @@
-"""RS scanner (24 Dec 2026, Sacheen): smallcap stocks stronger than the Nifty Smallcap 100 over BOTH 12 weeks and 52 weeks,
-and trading above their 200-day EMA. Independent of the SP / DT / MR watchlists.
+"""RS scanner (24 Dec 2026, Sacheen): smallcap leaders - the strongest smallcaps over BOTH 12 weeks and 52 weeks
+(percentile rank among all smallcaps), near their 52-week high and above the 200-day EMA. Independent of the SP / DT / MR watchlists.
 
 Universe = every listed small cap by SEBI / AMFI: ranked below 250 by 6-month average market cap (AMFI's half-yearly
 list), with an average market cap of at least MIN_MCAP_CR. Prices = BSE daily price files (data/rs_days/, raw prices,
@@ -9,7 +9,7 @@ split / bonus gaps adjusted). Index = data/index_smallcap100.csv.
   RS 12w / 52w    = (1 + stock return) / (1 + Smallcap 100 return) - 1, in %  (above 0 = it beat the index)
   RS score        = average of the 12-week and 52-week percentile ranks, 1-99 (the list is sorted by it, strongest first)
   Percentile 12w / 52w = rank of the stock's return among all smallcaps measured (1-99; 99 = top 1%) - shown on the website
-Leaders only (25 Dec 2026): RS 12w >= +20%, RS 52w >= +40%, price within 30% of the 52-week high, above the 200 EMA.
+Leaders only (28 Dec 2026): 12-week percentile >= 85, 52-week percentile >= 90, within 30% of the 52-week high, above the 200 EMA.
 Result: data/rs_scan.json."""
 import csv
 import io
@@ -27,8 +27,10 @@ SMALL_FROM_RANK = 251      # SEBI: 1-100 large, 101-250 mid, 251+ small
 DAY_DIR = "rs_days"
 DAYS_BACK = 420            # calendar days of BSE files kept (52 weeks + room for the 200 EMA)
 FILES_PER_RUN = 150        # the first fill takes 2 runs, then 1 file a day
-# Leaders only (Sacheen 25 Dec 2026): RS 12 weeks at least +20%, RS 52 weeks at least +40%, price within 30% of the 52-week high
-MIN_RS12, MIN_RS52, MAX_FROM_HIGH = 20.0, 40.0, 30.0
+# Leaders only (Sacheen 28 Dec 2026, was +20% / +40% vs the index on 25 Dec): 12-week return percentile at least 85 and
+# 52-week return percentile at least 90 among all smallcaps (works in bull and bear markets), price within 30% of the
+# 52-week high and above the 200 EMA
+MIN_P12, MIN_P52, MAX_FROM_HIGH = 85, 90, 30.0
 AMFI_FILE = "amfi_mcap.json"
 OUT = "rs_scan.json"
 URLS = ["https://portal.amfiindia.com/spages/AverageMarketCapitalization{d}.xlsx",
@@ -174,7 +176,8 @@ def percentile(sorted_vals, v):
 
 
 def leader(m):
-    return (m["rs12"] >= MIN_RS12 and m["rs52"] >= MIN_RS52 and m["close"] > m["ema200"]
+    """m must carry p12 / p52 (percentiles among all smallcaps measured)."""
+    return ((m.get("p12") or 0) >= MIN_P12 and (m.get("p52") or 0) >= MIN_P52 and m["close"] > m["ema200"]
             and m.get("from_high_pct") is not None and m["from_high_pct"] <= MAX_FROM_HIGH)
 
 
@@ -242,17 +245,16 @@ def run(today, session=None):
             short += 1
             continue
         measured += 1
-        allm.append(m)
-        if leader(m):
-            val = sum(cc * vv for cc, vv in zip(c[-20:], v[-20:])) / max(1, len(c[-20:])) / 1e7
-            out.append({"code": code, "nse": x.get("nse", ""), "bse_sym": x.get("bse_sym", ""), "name": x["name"],
-                        "mcap": x["mcap"], "amfi_rank": x["rank"], "value_cr": round(val, 2),
-                        "since": since.get(code, today), **m})
+        val = sum(cc * vv for cc, vv in zip(c[-20:], v[-20:])) / max(1, len(c[-20:])) / 1e7
+        allm.append({"code": code, "nse": x.get("nse", ""), "bse_sym": x.get("bse_sym", ""), "name": x["name"],
+                     "mcap": x["mcap"], "amfi_rank": x["rank"], "value_cr": round(val, 2),
+                     "since": since.get(code, today), **m})
     # percentile rank (1-99) of the 12-week and 52-week return among ALL smallcaps measured today (28 Dec 2026)
     for key, pk in (("r12", "p12"), ("r52", "p52")):
         vals = sorted(m[key] for m in allm)
-        for z in out:
+        for z in allm:
             z[pk] = percentile(vals, z[key])
+    out = [z for z in allm if leader(z)]
     for z in out:   # RS score = average of the two percentiles (28 Dec 2026, was the average of the two outperformance %)
         z["score"] = round(((z.get("p12") or 0) + (z.get("p52") or 0)) / 2, 1)
     out.sort(key=lambda z: (-z["score"], -z["p12"] if z.get("p12") is not None else 0, -z["rs12"]))
@@ -260,7 +262,7 @@ def run(today, session=None):
         z["rank"] = i
     old = {x["code"] for x in prev.get("stocks") or []}
     new = {x["code"] for x in out}
-    res = {"as_of": today, "index": ix, "rules": {"rs12": MIN_RS12, "rs52": MIN_RS52, "from_high": MAX_FROM_HIGH}, "amfi_period": am.get("period"), "smallcaps": len(small), "with_bse": len(want),
+    res = {"as_of": today, "index": ix, "rules": {"p12": MIN_P12, "p52": MIN_P52, "from_high": MAX_FROM_HIGH}, "amfi_period": am.get("period"), "smallcaps": len(small), "with_bse": len(want),
            "measured": measured, "too_short": short, "count": len(out),
            "complete": len(days) >= 0.8 * len(want), "stocks": out,
            "dropped": [{"code": x["code"], "name": x["name"]} for x in prev.get("stocks") or [] if x["code"] not in new][:50] if prev.get("as_of") != today else prev.get("dropped", []),
