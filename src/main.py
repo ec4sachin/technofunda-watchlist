@@ -1161,7 +1161,8 @@ def main():
             if any(x.get("list") == "RS" and x.get("type") in strategy.TRADING_TYPES for x in strat_cfg.get("strategies", [])):
                 try:
                     import rs_scan
-                    rs_names = {x["code"]: x["name"] for x in (storage.load_json("rs_scan.json", {}) or {}).get("stocks") or []}
+                    rs_names = {x["code"]: {"name": x["name"], "p12": x.get("p12"), "p52": x.get("p52")}
+                                for x in (storage.load_json("rs_scan.json", {}) or {}).get("stocks") or []}
                     rs_ids = {x.get("id") for x in strat_cfg.get("strategies", []) if x.get("list") == "RS"}
                     held = {t_["symbol"] for t_ in book.get("open", []) if t_.get("strategy") in rs_ids}
                     rs_charts = rs_scan.charts_for(set(rs_names) | held)

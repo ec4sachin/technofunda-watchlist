@@ -1840,7 +1840,7 @@ const SD = D.strat || {settings: [], setups: {}, open: [], closed: []};
 let STRAT = (SD.settings || []).map(x => Object.assign({}, x)), stForm = null, stPending = {};
 let LOCAL_ST = []; try { LOCAL_ST = JSON.parse(localStorage.getItem("tf-strategies") || "[]"); if (!Array.isArray(LOCAL_ST)) LOCAL_ST = []; } catch (e) {}
 LOCAL_ST = LOCAL_ST.filter(l => !STRAT.some(t => t.name.toLowerCase() === String(l.name || "").toLowerCase()));
-const LISTS = {SP: "SP", DT: "DT", BOTH: "SP + DT", GROWTH: "Growth list"}, TYPES = {swing: "Swing Strategy rules", positional: "Positional Trading rules", switch: "Smart Switch (Smallcap 100 decides the exits)", weekly: "Weekly Investment rules (weekly candles)", none: "Rules not added yet"};
+const LISTS = {SP: "SP", DT: "DT", BOTH: "SP + DT", GROWTH: "Growth list", RS: "RS list"}, TYPES = {swing: "Swing Strategy rules", positional: "Positional Trading rules", switch: "Smart Switch (Smallcap 100 decides the exits)", weekly: "Weekly Investment rules (weekly candles)", none: "Rules not added yet"};
 const RULED = t => t.type === "swing" || t.type === "positional" || t.type === "switch" || t.type === "weekly";
 const inr0 = v => v == null || !isFinite(v) ? "—" : "₹" + Number(v).toLocaleString("en-IN", {maximumFractionDigits: 0});
 const inr2 = v => v == null || !isFinite(v) ? "—" : "₹" + Number(v).toLocaleString("en-IN", {maximumFractionDigits: 2});
@@ -2114,13 +2114,28 @@ function perfHTML(t){
         ${capitalCard((SD.capital || {})[t.id])}
         ${perfTable(live, t.on ? "No closed paper trades yet — they appear here as the strategy trades." : "Switch the strategy ON to start paper trading.")}
         <div class="ph2" style="margin-top:12px">Ready for real money?</div>${readiness(live)}</div>
-      ${t.list === "GROWTH" ? growthBt(t) : `<div class="pcol"><div class="ph2">🧪 Backtest · last 2 years <span class="mut">(same rules on the past prices of ${esc(bt.stocks || 0)} stocks in ${LISTS[t.list] || "SP"}, ₹1,00,000 per trade, costs included${bt.as_of ? ", " + esc(bt.as_of) : ""})</span></div>
+      ${t.list === "GROWTH" ? growthBt(t) : t.list === "RS" ? rsBt(t) : `<div class="pcol"><div class="ph2">🧪 Backtest · last 2 years <span class="mut">(same rules on the past prices of ${esc(bt.stocks || 0)} stocks in ${LISTS[t.list] || "SP"}, ₹1,00,000 per trade, costs included${bt.as_of ? ", " + esc(bt.as_of) : ""})</span></div>
         ${perfTable(bt.report, "Backtest appears after the next robot run.")}
         <p class="src">Backtest uses the stocks in the list <b>today</b> (they are strong now), so it looks better than real trading would have. Use it to compare rule changes; trust the paper trading log for the real decision.</p>
         ${btTrades(bt.trades)}</div>`}
     </div>
-    ${t.list === "GROWTH" ? "" : last2HTML(bt.last2y).replace('<div class="kgrid">', yearSplit(bt) + '<div class="kgrid">')}
+    ${t.list === "GROWTH" || t.list === "RS" ? "" : last2HTML(bt.last2y).replace('<div class="kgrid">', yearSplit(bt) + '<div class="kgrid">')}
     <h2>${esc(t.name)} · trade log</h2>${logTable(SD.log || [], t.id)}`;
+}
+// RS Smart Switch backtest (28 Dec 2026, src/rs_study.py): the RS list rebuilt for every past day
+function rsBt(t){
+  const R = SD.rs_study || {}, V = R.variants || {};
+  if (!V.base) return `<div class="pcol"><div class="ph2">🧪 Backtest on the RS list</div><div class="empty">Appears after the RS study run.</div></div>`;
+  const nm = {base: "Your rules · 10% a trade", below50_stop: "No new buys while Smallcap 100 is below EMA 50", fall10_x075: "¾ size while Smallcap 100 is 10%+ below its high",
+    leave_exit: "Sell when the stock leaves the RS list", strict_85_90: "Stricter list (85 / 90)", size_8: "8% a trade", size_12: "12% a trade",
+    below50_strict: "EMA 50 rule + stricter list", below50_leave: "EMA 50 rule + sell when it leaves the list", below50_size12: "EMA 50 rule + 12% a trade", below50_size8: "EMA 50 rule + 8% a trade"};
+  const p = v => v == null ? "—" : `<span class="${v >= 0 ? "up" : "down"}">${v > 0 ? "+" : ""}${(+v).toFixed(1)}%</span>`;
+  const mine = Object.entries(V).find(([k, v]) => k === (t.rs_variant || "base"));
+  const rows = Object.entries(V).map(([k, v]) => `<tr${mine && mine[0] === k ? ' style="font-weight:700"' : ""}><td>${esc(nm[k] || k)}${mine && mine[0] === k ? " ← in use" : ""}</td><td class="num ra">${p(v.full.ret)}</td><td class="num ra">${p(v.full.cagr)}</td>
+    <td class="num ra down">${esc(v.full.dd)}%</td><td class="num ra">${esc(v.trades)}</td><td class="num ra">${Object.entries(v.years || {}).map(([y, z]) => `${y.slice(2)}: ${p(z.ret)}`).join(" · ")}</td></tr>`).join("");
+  return `<div class="pcol"><div class="ph2">🧪 Backtest on the RS list <span class="mut">(${esc(R.from)} to ${esc(R.to)}, the RS list rebuilt for every day from ${esc(R.stocks)} smallcaps, ₹10 lakh, costs included, ${esc(R.as_of)})</span></div>
+    <div class="tbl"><table><thead><tr><th>Version</th><th class="ra">Total</th><th class="ra">Per year</th><th class="ra">Worst fall</th><th class="ra">Trades</th><th class="ra">By year</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="src">Prices from BSE files (only from Jan 2024, so about 2 years can be tested). The smallcap list is today's, so results are a bit optimistic.</p></div>`
 }
 function growthBt(t){
   const u = SD.universe || {}, x = (u.strategies || {})[t.id];
@@ -2666,7 +2681,8 @@ def _strategy_view(strategies, sp, dt):
                        for t in [x for x in book.get("closed", []) if x.get("strategy") == sid][-100:]][::-1],
             "backtest": strategies.get("backtest") or {}, "log": (strategies.get("log") or [])[-400:][::-1],
             "capital": {st.get("id"): _stg.capital_of(st, book) for st in (strategies.get("settings") or {}).get("strategies", [])},
-            "mood": book.get("mood", {}), "universe": strategies.get("universe"), "health": _stg.edge(book.get("closed"))}
+            "mood": book.get("mood", {}), "universe": strategies.get("universe"), "health": _stg.edge(book.get("closed")),
+            "rs_study": _rs_study()}
 
 
 def _catalysts(sp, dt):
@@ -2730,6 +2746,15 @@ def _biz_scores(sp, dt):
         sc = (storage.load_json("biz_scores.json", {}) or {}).get("scores") or {}
         mr = _mr_list()
         return {k: v for k, v in sc.items() if k in sp or k in dt or k in mr}
+    except Exception:
+        return {}
+
+
+def _rs_study():
+    """data/rs_study.json (src/rs_study.py, 28 Dec 2026): RS Smart Switch backtest."""
+    try:
+        import storage
+        return storage.load_json("rs_study.json", {}) or {}
     except Exception:
         return {}
 

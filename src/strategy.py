@@ -940,8 +940,8 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None, rs=Non
     frames = {s: f for s, f in frames.items() if f is not None}
     daily_frames, weekly_frames, tune_keep = frames, None, None
     growth = growth or {}
-    rs = rs or {}
-    names = {s: (sp.get(s) or dt.get(s) or {}).get("name") or growth.get(s) or rs.get(s) or s for s in frames}
+    rs = rs or {}    # {code: {"name", "p12", "p52"}} of the RS scanner list
+    names = {s: (sp.get(s) or dt.get(s) or {}).get("name") or growth.get(s) or (rs.get(s) or {}).get("name") or s for s in frames}
     growth_loaded = growth is not None
     for st in settings.get("strategies", []):
         sid = st.get("id")
@@ -964,7 +964,8 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None, rs=Non
         if not on and not mine and not adds:
             continue  # OFF and nothing open. (OFF with open trades: they are still managed until they close)
         scan = (set(sp) if lst == "SP" else set(dt) if lst == "DT" else set(growth) if lst == "GROWTH"
-                else set(rs) if lst == "RS" else set(sp) | set(dt))
+                else {c for c, x in rs.items() if (x.get("p12") or 0) >= float(st.get("min_p12", 0))
+                      and (x.get("p52") or 0) >= float(st.get("min_p52", 0))} if lst == "RS" else set(sp) | set(dt))
         stop_buys = paused(st, book)   # safety rule: no new buys (open trades are still managed)
         if not on:
             scan = set()

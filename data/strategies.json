@@ -79,6 +79,20 @@
    "added": "2026-12-08",
    "rank": "low_risk",
    "on_since": "2026-12-08"
+  },
+  {
+   "id": "rs_switch",
+   "name": "RS · Smart Switch",
+   "type": "switch",
+   "list": "RS",
+   "capital": 1000000,
+   "pct": 10,
+   "rank": "low_risk",
+   "on": true,
+   "note": "Smart Switch entry & exit rules on the RS list (smallcap leaders) · 10% per trade",
+   "added": "2026-12-28",
+   "on_since": "2026-12-28",
+   "rs_variant": "base"
   }
  ]
 }
