@@ -205,7 +205,10 @@ def run(today, session=None):
         if r:
             want[r["code"]] = {**x, "code": r["code"], "bse_sym": r.get("symbol", "")}
     days = universe._bse_days(sorted(want), s, limit=FILES_PER_RUN, day_dir=DAY_DIR, days_back=DAYS_BACK)
-    idx = market.cached() or {}
+    try:
+        idx = market.history() or market.cached() or {}     # fresh (Yahoo / NSE): has today's close in the evening run
+    except Exception:
+        idx = market.cached() or {}
     it, ic = idx.get("t") or [], idx.get("c") or []
     if not it:
         return {"error": "Smallcap 100 index closes missing"}

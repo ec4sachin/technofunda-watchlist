@@ -1064,6 +1064,22 @@ def build_message(r, sp, dt, today_label, dashboard_url=""):
     return "\n".join(L)
 
 
+def run_rs_only(sp, dt, rules_cfg, today, now):
+    import rs_scan
+    res = rs_scan.run(today)
+    print("RS scanner:", res.get("error") or f"{res.get('count')} leaders, prices of {(res.get('index') or {}).get('date')}")
+    summary = {**storage.load_json("last_run.json", {}), "rs_at": now.strftime("%d %b %Y, %I:%M %p IST")}
+    storage.save_json("last_run.json", summary)
+    try:
+        web.build(sp, dt, summary, storage.load_history(), {**rules_cfg, "_repo": os.getenv("GITHUB_REPOSITORY", "")},
+                  snaps=storage.load_json("fundamentals.json", {}), alerts=storage.load_json("alerts.json", {}),
+                  strategies={"settings": strategy.load_settings(), "book": storage.load_json("strategy_trades.json", {}),
+                              "backtest": storage.load_json("strategy_backtest.json", {}),
+                              "universe": storage.load_json("universe_backtest.json", None), "log": storage.load_trade_log()})
+    except Exception as e:
+        print("Dashboard build failed:", e)
+
+
 def main():
     mode = (sys.argv[1] if len(sys.argv) > 1 else "auto").lower()
     settings, rules_cfg = cfg("settings.yaml"), cfg("rules.yaml")
@@ -1083,6 +1099,9 @@ def main():
         dt.pop(sym)
         report["warnings"].append(f"{sym} was in both SP and DT — kept it in SP only")
 
+    if mode == "rs":        # 7:15 PM Mon-Fri (28 Dec 2026): RS scanner with today's close + the website, nothing else
+        run_rs_only(sp, dt, rules_cfg, today, now)
+        return
     if mode in ("auto", "daily"):
         daily(sp, dt, settings, rules_cfg, state, today, report, history, snaps, charts, mr=mr, mr_charts=mr_charts)
     if mode == "charts" and str(state.get("last_charts", ""))[:10] == today and now.hour * 60 + now.minute >= 15 * 60 + 35 \
