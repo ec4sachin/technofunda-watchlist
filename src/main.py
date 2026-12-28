@@ -529,7 +529,8 @@ def judge(res, period, short=20):
 def _slow_growth(m, rules_cfg, key):
     """Reason text when the stock fails the profit growth rule (11 Nov 2026), else None:
     TTM profit growth below 20% fails - unless the latest quarter's profit growth (vs the same quarter last year)
-    is above 35%. TTM growth not known (no number on the page): never removed for that."""
+    is above profit_growth_qtr_exception in config/rules.yaml (20% since 17 Dec 2026). TTM growth not known (no number
+    on the page): never removed for that."""
     level = rules_cfg.get(key)
     g = (m or {}).get("profit_growth_ttm")
     if level in (None, "", 0) or g is None or g >= float(level):
