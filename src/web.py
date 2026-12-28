@@ -2213,7 +2213,7 @@ function feedbackHTML(){
     const mk = (lv.market || {}), mb = (bt.market || {});
     const reg = (x, t) => x ? `${t}: ${x.trades} trades, win ${x.win ?? "—"}%, avg ${p(x.avg)}` : "";
     const tested = (L.tested || []).length ? `<details style="margin-top:6px"><summary class="mut">Fixes tested this time (${L.tested.length})</summary><table style="width:100%;font-size:12px">
-        ${L.tested.map(r => `<tr><td>${r.pass ? "✅" : "✖"} ${esc(r.what)}</td><td class="ra">PF ${r.pf ?? "—"}</td><td class="ra">5y ${p(r.ret)}</td><td class="mut">${esc((r.why_not || []).join("; "))}</td></tr>`).join("")}</table></details>` : "";
+        ${L.tested.map(r => `<tr><td>${r.pass ? "✅" : "✖"} ${esc(r.what)}</td><td class="ra">PF ${r.pf ?? "—"}</td><td class="ra">${/^rs_/.test(sid) ? "2y" : "5y"} ${p(r.ret)}</td><td class="mut">${esc((r.why_not || []).join("; "))}</td></tr>`).join("")}</table></details>` : "";
     const pend = f.pending ? `<div class="how">🔧 Last change ${esc(f.pending.date)}: <b>${esc(f.pending.what)}</b> · shadow check after 90 days against the old rules</div>` : "";
     const hist = (f.history || []).length ? `<div class="mut" style="font-size:12px;margin-top:4px">History: ${f.history.slice().reverse().map(h => `${esc(h.date)} ${h.event === "changed" ? "🔧" : h.event === "kept" ? "✅ kept" : "↩️ switched back"} ${esc(h.what || "")}`).join(" · ")}</div>` : "";
     return `<div style="border-top:1px solid var(--line);padding:10px 0"><b>${esc(L.name || sid)}</b> <span class="mut">· reviewed ${esc(L.date || "—")}</span>

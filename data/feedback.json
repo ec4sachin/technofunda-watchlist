@@ -1004,6 +1004,1157 @@
      }
     }
    ],
+   "last_review": "2026-12-28",
+   "last": {
+    "date": "2026-12-28",
+    "name": "RS · Balanced (A)",
+    "live": {
+     "closed": 0,
+     "losses": 0,
+     "count": {
+      "quick_stop": 0,
+      "weak_market": 0,
+      "late_entry": 0,
+      "gap_buy": 0,
+      "gave_back": 0,
+      "sold_early": 0,
+      "wide_stop": 0
+     },
+     "market": {
+      "up": {
+       "trades": 0,
+       "win": null,
+       "avg": null,
+       "pf": 0.0
+      },
+      "down": {
+       "trades": 0,
+       "win": null,
+       "avg": null,
+       "pf": 0.0
+      }
+     }
+    },
+    "backtest2y": {
+     "closed": 182,
+     "losses": 140,
+     "count": {
+      "quick_stop": 55,
+      "weak_market": 65,
+      "late_entry": 89,
+      "gap_buy": 2,
+      "gave_back": 23,
+      "sold_early": 31,
+      "wide_stop": 12
+     },
+     "market": {
+      "up": {
+       "trades": 117,
+       "win": 26.5,
+       "avg": 2.42,
+       "pf": 1.523
+      },
+      "down": {
+       "trades": 65,
+       "win": 16.9,
+       "avg": -4.42,
+       "pf": 0.418
+      }
+     }
+    },
+    "new_closed": 0,
+    "settings": {
+     "MAX_RISK": 0.06,
+     "BASE_RANGE": 0.06,
+     "gap_pct": 5.0,
+     "trigger_pct": 1.0,
+     "EMA50_MAX": null,
+     "target": 0.3,
+     "book": 0.5,
+     "min_p12": 85.0,
+     "min_p52": 90.0,
+     "min_rs_count": 60.0
+    },
+    "baseline": {
+     "trades": 182,
+     "pf": 1.008,
+     "pf_old": 0.844,
+     "pf_new": 1.19,
+     "avg": -0.02,
+     "win": 23.1,
+     "ret": 55.1,
+     "dd": 4.8,
+     "span": "rs"
+    },
+    "tested": [
+     {
+      "knob": "MAX_RISK",
+      "from": 0.06,
+      "to": 0.05,
+      "what": "Stop at most 5% below the buy price",
+      "result": {
+       "trades": 188,
+       "pf": 0.968,
+       "pf_old": 0.877,
+       "pf_new": 1.073,
+       "avg": -0.19,
+       "win": 19.7,
+       "ret": 45.9,
+       "dd": 4.3,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "gave_back",
+       "wide_stop"
+      ]
+     },
+     {
+      "knob": "MAX_RISK",
+      "from": 0.06,
+      "to": 0.07,
+      "what": "Stop at most 7% below the buy price",
+      "result": {
+       "trades": 180,
+       "pf": 1.005,
+       "pf_old": 0.813,
+       "pf_new": 1.211,
+       "avg": -0.11,
+       "win": 25.0,
+       "ret": 60.1,
+       "dd": 4.6,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years"
+      ],
+      "fixes": [
+       "gave_back",
+       "wide_stop"
+      ]
+     },
+     {
+      "knob": "BASE_RANGE",
+      "from": 0.06,
+      "to": 0.05,
+      "what": "Tight base: 5-candle range within 5%",
+      "result": {
+       "trades": 93,
+       "pf": 1.244,
+       "pf_old": 1.278,
+       "pf_new": 1.201,
+       "avg": 0.85,
+       "win": 23.7,
+       "ret": 27.1,
+       "dd": 3.5,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "too few trades left",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "quick_stop"
+      ]
+     },
+     {
+      "knob": "BASE_RANGE",
+      "from": 0.06,
+      "to": 0.07,
+      "what": "Tight base: 5-candle range within 7%",
+      "result": {
+       "trades": 287,
+       "pf": 0.812,
+       "pf_old": 0.649,
+       "pf_new": 0.954,
+       "avg": -0.99,
+       "win": 20.6,
+       "ret": 44.8,
+       "dd": 6.7,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "quick_stop"
+      ]
+     },
+     {
+      "knob": "gap_pct",
+      "from": 5.0,
+      "to": 4.0,
+      "what": "No buy when the open is more than 4% above the base top",
+      "result": {
+       "trades": 182,
+       "pf": 1.008,
+       "pf_old": 0.844,
+       "pf_new": 1.19,
+       "avg": -0.02,
+       "win": 23.1,
+       "ret": 55.1,
+       "dd": 4.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better"
+      ],
+      "fixes": [
+       "gap_buy"
+      ]
+     },
+     {
+      "knob": "gap_pct",
+      "from": 5.0,
+      "to": 6.0,
+      "what": "No buy when the open is more than 6% above the base top",
+      "result": {
+       "trades": 182,
+       "pf": 1.008,
+       "pf_old": 0.844,
+       "pf_new": 1.19,
+       "avg": -0.02,
+       "win": 23.1,
+       "ret": 55.1,
+       "dd": 4.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better"
+      ],
+      "fixes": [
+       "gap_buy"
+      ]
+     },
+     {
+      "knob": "trigger_pct",
+      "from": 1.0,
+      "to": 0.5,
+      "what": "Buy 0.5% above the base top",
+      "result": {
+       "trades": 208,
+       "pf": 1.091,
+       "pf_old": 0.907,
+       "pf_new": 1.274,
+       "avg": 0.13,
+       "win": 23.6,
+       "ret": 67.5,
+       "dd": 4.7,
+       "span": "rs"
+      },
+      "pass": true,
+      "why_not": [],
+      "fixes": [
+       "quick_stop"
+      ]
+     },
+     {
+      "knob": "trigger_pct",
+      "from": 1.0,
+      "to": 1.5,
+      "what": "Buy 1.5% above the base top",
+      "result": {
+       "trades": 150,
+       "pf": 1.151,
+       "pf_old": 1.01,
+       "pf_new": 1.289,
+       "avg": 0.95,
+       "win": 25.3,
+       "ret": 63.3,
+       "dd": 3.6,
+       "span": "rs"
+      },
+      "pass": true,
+      "why_not": [],
+      "fixes": [
+       "quick_stop"
+      ]
+     },
+     {
+      "knob": "EMA50_MAX",
+      "from": null,
+      "to": 0.1,
+      "what": "Buy only within 10% of the daily EMA 50",
+      "result": {
+       "trades": 38,
+       "pf": 0.912,
+       "pf_old": 0.465,
+       "pf_new": 1.869,
+       "avg": -0.69,
+       "win": 21.1,
+       "ret": 10.6,
+       "dd": 4.3,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "too few trades left",
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "late_entry"
+      ]
+     },
+     {
+      "knob": "EMA50_MAX",
+      "from": null,
+      "to": 0.15,
+      "what": "Buy only within 15% of the daily EMA 50",
+      "result": {
+       "trades": 98,
+       "pf": 0.658,
+       "pf_old": 0.387,
+       "pf_new": 1.098,
+       "avg": -2.72,
+       "win": 18.4,
+       "ret": 14.2,
+       "dd": 7.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "too few trades left",
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower",
+       "biggest fall worse"
+      ],
+      "fixes": [
+       "late_entry"
+      ]
+     },
+     {
+      "knob": "EMA50_MAX",
+      "from": null,
+      "to": 0.2,
+      "what": "Buy only within 20% of the daily EMA 50",
+      "result": {
+       "trades": 139,
+       "pf": 0.789,
+       "pf_old": 0.54,
+       "pf_new": 1.088,
+       "avg": -1.45,
+       "win": 20.1,
+       "ret": 25.6,
+       "dd": 6.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "late_entry"
+      ]
+     },
+     {
+      "knob": "target",
+      "from": 0.3,
+      "to": 0.25,
+      "what": "Profit booking at +25%",
+      "result": {
+       "trades": 182,
+       "pf": 1.059,
+       "pf_old": 0.855,
+       "pf_new": 1.264,
+       "avg": 0.18,
+       "win": 23.6,
+       "ret": 46.2,
+       "dd": 4.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "2-year return lower"
+      ],
+      "fixes": [
+       "gave_back",
+       "sold_early"
+      ]
+     },
+     {
+      "knob": "target",
+      "from": 0.3,
+      "to": 0.35,
+      "what": "Profit booking at +35%",
+      "result": {
+       "trades": 182,
+       "pf": 1.075,
+       "pf_old": 0.89,
+       "pf_new": 1.282,
+       "avg": 0.36,
+       "win": 22.5,
+       "ret": 54.5,
+       "dd": 6.0,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "2-year return lower"
+      ],
+      "fixes": [
+       "gave_back",
+       "sold_early"
+      ]
+     },
+     {
+      "knob": "book",
+      "from": 0.5,
+      "to": 0.3,
+      "what": "Book 30% at the target",
+      "result": {
+       "trades": 182,
+       "pf": 1.018,
+       "pf_old": 0.813,
+       "pf_new": 1.244,
+       "avg": 0.03,
+       "win": 22.5,
+       "ret": 51.1,
+       "dd": 5.2,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "gave_back",
+       "sold_early"
+      ]
+     },
+     {
+      "knob": "book",
+      "from": 0.5,
+      "to": 0.7,
+      "what": "Book 70% at the target",
+      "result": {
+       "trades": 182,
+       "pf": 0.999,
+       "pf_old": 0.874,
+       "pf_new": 1.137,
+       "avg": -0.07,
+       "win": 23.1,
+       "ret": 54.0,
+       "dd": 4.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "gave_back",
+       "sold_early"
+      ]
+     },
+     {
+      "knob": "min_p12",
+      "from": 85.0,
+      "to": 80.0,
+      "what": "Buy only RS stocks with a 12-week percentile of at least 80",
+      "result": {
+       "trades": 224,
+       "pf": 0.961,
+       "pf_old": 0.818,
+       "pf_new": 1.111,
+       "avg": -0.26,
+       "win": 24.6,
+       "ret": 42.9,
+       "dd": 4.9,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": []
+     },
+     {
+      "knob": "min_p12",
+      "from": 85.0,
+      "to": 90.0,
+      "what": "Buy only RS stocks with a 12-week percentile of at least 90",
+      "result": {
+       "trades": 137,
+       "pf": 1.085,
+       "pf_old": 0.97,
+       "pf_new": 1.211,
+       "avg": 0.64,
+       "win": 22.6,
+       "ret": 53.9,
+       "dd": 2.9,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "2-year return lower"
+      ],
+      "fixes": []
+     },
+     {
+      "knob": "min_p52",
+      "from": 90.0,
+      "to": 85.0,
+      "what": "Buy only RS stocks with a 52-week percentile of at least 85",
+      "result": {
+       "trades": 265,
+       "pf": 0.835,
+       "pf_old": 0.777,
+       "pf_new": 0.895,
+       "avg": -0.91,
+       "win": 20.0,
+       "ret": 33.8,
+       "dd": 5.5,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": []
+     },
+     {
+      "knob": "min_p52",
+      "from": 90.0,
+      "to": 95.0,
+      "what": "Buy only RS stocks with a 52-week percentile of at least 95",
+      "result": {
+       "trades": 75,
+       "pf": 1.222,
+       "pf_old": 1.119,
+       "pf_new": 1.378,
+       "avg": 0.78,
+       "win": 25.3,
+       "ret": 50.5,
+       "dd": 1.5,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "too few trades left",
+       "2-year return lower"
+      ],
+      "fixes": []
+     },
+     {
+      "knob": "min_rs_count",
+      "from": 60.0,
+      "to": 50.0,
+      "what": "No new buys when the RS list has fewer than 50 stocks",
+      "result": {
+       "trades": 194,
+       "pf": 1.008,
+       "pf_old": 0.86,
+       "pf_new": 1.194,
+       "avg": -0.02,
+       "win": 23.2,
+       "ret": 52.9,
+       "dd": 5.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "2-year return lower"
+      ],
+      "fixes": []
+     },
+     {
+      "knob": "min_rs_count",
+      "from": 60.0,
+      "to": 70.0,
+      "what": "No new buys when the RS list has fewer than 70 stocks",
+      "result": {
+       "trades": 171,
+       "pf": 0.893,
+       "pf_old": 0.768,
+       "pf_new": 1.025,
+       "avg": -0.6,
+       "win": 22.2,
+       "ret": 38.8,
+       "dd": 4.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": []
+     }
+    ],
+    "status": "Changed (test review, approved by you): Buy 1.5% above the base top",
+    "top": []
+   }
+  },
+  "rs_concentrated": {
+   "last": {
+    "date": "2026-12-28",
+    "name": "RS · Concentrated (B)",
+    "live": {
+     "closed": 0,
+     "losses": 0,
+     "count": {
+      "quick_stop": 0,
+      "weak_market": 0,
+      "late_entry": 0,
+      "gap_buy": 0,
+      "gave_back": 0,
+      "sold_early": 0,
+      "wide_stop": 0
+     },
+     "market": {
+      "up": {
+       "trades": 0,
+       "win": null,
+       "avg": null,
+       "pf": 0.0
+      },
+      "down": {
+       "trades": 0,
+       "win": null,
+       "avg": null,
+       "pf": 0.0
+      }
+     }
+    },
+    "backtest2y": {
+     "closed": 66,
+     "losses": 51,
+     "count": {
+      "quick_stop": 19,
+      "weak_market": 27,
+      "late_entry": 40,
+      "gap_buy": 1,
+      "gave_back": 13,
+      "sold_early": 13,
+      "wide_stop": 9
+     },
+     "market": {
+      "up": {
+       "trades": 39,
+       "win": 28.2,
+       "avg": 5.99,
+       "pf": 2.349
+      },
+      "down": {
+       "trades": 27,
+       "win": 14.8,
+       "avg": -5.27,
+       "pf": 0.401
+      }
+     }
+    },
+    "new_closed": 0,
+    "settings": {
+     "MAX_RISK": 0.06,
+     "BASE_RANGE": 0.06,
+     "gap_pct": 5.0,
+     "trigger_pct": 1.0,
+     "EMA50_MAX": null,
+     "target": 0.3,
+     "book": 0.5,
+     "min_p12": 90.0,
+     "min_p52": 95.0
+    },
+    "baseline": {
+     "trades": 66,
+     "pf": 1.253,
+     "pf_old": 1.485,
+     "pf_new": 0.943,
+     "avg": 1.39,
+     "win": 22.7,
+     "ret": 69.1,
+     "dd": 3.8,
+     "span": "rs"
+    },
+    "tested": [
+     {
+      "knob": "MAX_RISK",
+      "from": 0.06,
+      "to": 0.05,
+      "what": "Stop at most 5% below the buy price",
+      "result": {
+       "trades": 67,
+       "pf": 1.066,
+       "pf_old": 1.588,
+       "pf_new": 0.399,
+       "avg": 0.48,
+       "win": 19.4,
+       "ret": 52.1,
+       "dd": 4.6,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "gave_back",
+       "wide_stop"
+      ]
+     },
+     {
+      "knob": "MAX_RISK",
+      "from": 0.06,
+      "to": 0.07,
+      "what": "Stop at most 7% below the buy price",
+      "result": {
+       "trades": 66,
+       "pf": 1.207,
+       "pf_old": 1.404,
+       "pf_new": 0.965,
+       "avg": 1.16,
+       "win": 24.2,
+       "ret": 66.4,
+       "dd": 4.3,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "gave_back",
+       "wide_stop"
+      ]
+     },
+     {
+      "knob": "BASE_RANGE",
+      "from": 0.06,
+      "to": 0.05,
+      "what": "Tight base: 5-candle range within 5%",
+      "result": {
+       "trades": 35,
+       "pf": 3.023,
+       "pf_old": 4.776,
+       "pf_new": 1.588,
+       "avg": 7.55,
+       "win": 31.4,
+       "ret": 48.9,
+       "dd": 1.9,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "too few trades left",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "quick_stop"
+      ]
+     },
+     {
+      "knob": "BASE_RANGE",
+      "from": 0.06,
+      "to": 0.07,
+      "what": "Tight base: 5-candle range within 7%",
+      "result": {
+       "trades": 103,
+       "pf": 0.956,
+       "pf_old": 1.215,
+       "pf_new": 0.723,
+       "avg": -0.27,
+       "win": 19.4,
+       "ret": 48.8,
+       "dd": 3.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "quick_stop"
+      ]
+     },
+     {
+      "knob": "gap_pct",
+      "from": 5.0,
+      "to": 4.0,
+      "what": "No buy when the open is more than 4% above the base top",
+      "result": {
+       "trades": 66,
+       "pf": 1.253,
+       "pf_old": 1.485,
+       "pf_new": 0.943,
+       "avg": 1.39,
+       "win": 22.7,
+       "ret": 69.1,
+       "dd": 3.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better"
+      ],
+      "fixes": [
+       "gap_buy"
+      ]
+     },
+     {
+      "knob": "gap_pct",
+      "from": 5.0,
+      "to": 6.0,
+      "what": "No buy when the open is more than 6% above the base top",
+      "result": {
+       "trades": 66,
+       "pf": 1.253,
+       "pf_old": 1.485,
+       "pf_new": 0.943,
+       "avg": 1.39,
+       "win": 22.7,
+       "ret": 69.1,
+       "dd": 3.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better"
+      ],
+      "fixes": [
+       "gap_buy"
+      ]
+     },
+     {
+      "knob": "trigger_pct",
+      "from": 1.0,
+      "to": 0.5,
+      "what": "Buy 0.5% above the base top",
+      "result": {
+       "trades": 76,
+       "pf": 1.177,
+       "pf_old": 1.325,
+       "pf_new": 1.011,
+       "avg": 0.93,
+       "win": 23.7,
+       "ret": 62.9,
+       "dd": 4.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "quick_stop"
+      ]
+     },
+     {
+      "knob": "trigger_pct",
+      "from": 1.0,
+      "to": 1.5,
+      "what": "Buy 1.5% above the base top",
+      "result": {
+       "trades": 53,
+       "pf": 1.706,
+       "pf_old": 2.702,
+       "pf_new": 1.026,
+       "avg": 3.63,
+       "win": 28.3,
+       "ret": 54.8,
+       "dd": 3.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "2-year return lower"
+      ],
+      "fixes": [
+       "quick_stop"
+      ]
+     },
+     {
+      "knob": "EMA50_MAX",
+      "from": null,
+      "to": 0.1,
+      "what": "Buy only within 10% of the daily EMA 50",
+      "result": {
+       "trades": 6,
+       "pf": 24.416,
+       "pf_old": 12.331,
+       "pf_new": 9.99,
+       "avg": 25.56,
+       "win": 66.7,
+       "ret": 22.8,
+       "dd": 0.0,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "too few trades left",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "late_entry"
+      ]
+     },
+     {
+      "knob": "EMA50_MAX",
+      "from": null,
+      "to": 0.15,
+      "what": "Buy only within 15% of the daily EMA 50",
+      "result": {
+       "trades": 26,
+       "pf": 0.981,
+       "pf_old": 0.646,
+       "pf_new": 1.623,
+       "avg": -0.39,
+       "win": 19.2,
+       "ret": 30.9,
+       "dd": 1.0,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "too few trades left",
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "late_entry"
+      ]
+     },
+     {
+      "knob": "EMA50_MAX",
+      "from": null,
+      "to": 0.2,
+      "what": "Buy only within 20% of the daily EMA 50",
+      "result": {
+       "trades": 40,
+       "pf": 1.301,
+       "pf_old": 1.126,
+       "pf_new": 1.566,
+       "avg": 1.81,
+       "win": 25.0,
+       "ret": 50.7,
+       "dd": 1.9,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "late_entry"
+      ]
+     },
+     {
+      "knob": "target",
+      "from": 0.3,
+      "to": 0.25,
+      "what": "Profit booking at +25%",
+      "result": {
+       "trades": 67,
+       "pf": 1.15,
+       "pf_old": 1.316,
+       "pf_new": 0.927,
+       "avg": 0.89,
+       "win": 23.9,
+       "ret": 58.7,
+       "dd": 3.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "gave_back",
+       "sold_early"
+      ]
+     },
+     {
+      "knob": "target",
+      "from": 0.3,
+      "to": 0.35,
+      "what": "Profit booking at +35%",
+      "result": {
+       "trades": 66,
+       "pf": 1.304,
+       "pf_old": 1.522,
+       "pf_new": 1.007,
+       "avg": 1.72,
+       "win": 21.2,
+       "ret": 77.0,
+       "dd": 3.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better"
+      ],
+      "fixes": [
+       "gave_back",
+       "sold_early"
+      ]
+     },
+     {
+      "knob": "book",
+      "from": 0.5,
+      "to": 0.3,
+      "what": "Book 30% at the target",
+      "result": {
+       "trades": 66,
+       "pf": 1.278,
+       "pf_old": 1.475,
+       "pf_new": 1.018,
+       "avg": 1.53,
+       "win": 21.2,
+       "ret": 74.3,
+       "dd": 3.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years"
+      ],
+      "fixes": [
+       "gave_back",
+       "sold_early"
+      ]
+     },
+     {
+      "knob": "book",
+      "from": 0.5,
+      "to": 0.7,
+      "what": "Book 70% at the target",
+      "result": {
+       "trades": 66,
+       "pf": 1.227,
+       "pf_old": 1.494,
+       "pf_new": 0.87,
+       "avg": 1.25,
+       "win": 22.7,
+       "ret": 62.7,
+       "dd": 3.8,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": [
+       "gave_back",
+       "sold_early"
+      ]
+     },
+     {
+      "knob": "min_p12",
+      "from": 90.0,
+      "to": 85.0,
+      "what": "Buy only RS stocks with a 12-week percentile of at least 85",
+      "result": {
+       "trades": 84,
+       "pf": 1.17,
+       "pf_old": 1.056,
+       "pf_new": 1.378,
+       "avg": 0.56,
+       "win": 25.0,
+       "ret": 71.0,
+       "dd": 2.6,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years"
+      ],
+      "fixes": []
+     },
+     {
+      "knob": "min_p12",
+      "from": 90.0,
+      "to": 95.0,
+      "what": "Buy only RS stocks with a 12-week percentile of at least 95",
+      "result": {
+       "trades": 42,
+       "pf": 1.611,
+       "pf_old": 3.115,
+       "pf_new": 0.346,
+       "avg": 2.9,
+       "win": 26.2,
+       "ret": 26.9,
+       "dd": 4.2,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": []
+     },
+     {
+      "knob": "min_p52",
+      "from": 95.0,
+      "to": 90.0,
+      "what": "Buy only RS stocks with a 52-week percentile of at least 90",
+      "result": {
+       "trades": 148,
+       "pf": 1.09,
+       "pf_old": 0.989,
+       "pf_new": 1.218,
+       "avg": 0.64,
+       "win": 23.0,
+       "ret": 52.2,
+       "dd": 5.3,
+       "span": "rs"
+      },
+      "pass": false,
+      "why_not": [
+       "profit factor not 5% better",
+       "not better in both the older years and the last 3 years",
+       "2-year return lower"
+      ],
+      "fixes": []
+     }
+    ],
+    "status": "No change (test review): none of the tested fixes passed all the checks",
+    "top": []
+   },
    "last_review": "2026-12-28"
   }
  },
