@@ -515,6 +515,12 @@
     "2026-12-28",
     1000000.0
    ]
+  ],
+  "rs_concentrated": [
+   [
+    "2026-12-28",
+    1000000.0
+   ]
   ]
  },
  "as_of": "2026-12-28",
@@ -676,7 +682,31 @@
   },
   {
    "id": "rs_switch",
-   "name": "RS · Smart Switch",
+   "name": "RS · Balanced (A)",
+   "list": "RS",
+   "live": {
+    "since": "2026-12-28",
+    "return_pct": 0.0,
+    "equity": 1000000,
+    "closed": 0,
+    "wins": 0,
+    "win_rate": null,
+    "avg_win_pct": null,
+    "avg_loss_pct": null,
+    "avg_return_pct": null,
+    "profit_factor": null,
+    "max_drawdown_pct": 0.0,
+    "open": 0,
+    "index_pct": null
+   },
+   "backtest": null,
+   "unusual_pct": null,
+   "verdict": "early",
+   "why": "Too early – 0 of 20 closed trades needed for a fair verdict"
+  },
+  {
+   "id": "rs_concentrated",
+   "name": "RS · Concentrated (B)",
    "list": "RS",
    "live": {
     "since": "2026-12-28",
