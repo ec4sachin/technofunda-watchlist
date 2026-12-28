@@ -2575,7 +2575,7 @@ function drawRS(){
     const nw = days(x.since) <= 7;
     const scr = `https://www.screener.in/company/${encodeURIComponent(x.nse || x.code)}/`, tv = `https://www.tradingview.com/chart/?symbol=${x.nse ? "NSE:" + encodeURIComponent(x.nse) : "BSE:" + x.code}`;
     return `<tr><td class="mut">${i + 1}</td><td><b>${esc(x.name)}</b>${nw ? ` <b class="nb">NEW</b>` : ""}<br><span class="mut sym">${esc(x.nse || x.bse_sym || "")} · ${esc(x.code)}</span></td>
-      <td>₹${(+x.close).toLocaleString("en-IN")}<br><span class="mut">${pc(x.above_ema_pct)} vs 200 EMA${x.from_high_pct != null ? ` · ${(+x.from_high_pct).toFixed(0)}% below 52w high` : ""}</span></td>
+      <td>₹${(+x.close).toLocaleString("en-IN")}<br><span class="mut">${x.from_high_pct != null ? `${(+x.from_high_pct).toFixed(0)}% below 52w high` : ""}</span></td>
       <td>${prk(x.p12)}</td><td>${prk(x.p52)}</td>
       <td>${prk(Math.round(x.score))}</td><td>${fmtCr(x.mcap)}<br><span class="mut">${x.value_cr != null ? "₹" + x.value_cr + " cr/day" : ""}</span></td>
       <td><a href="${scr}" target="_blank" rel="noopener">Screener</a><br><a href="${tv}" target="_blank" rel="noopener">Chart</a></td></tr>`; }).join("");
