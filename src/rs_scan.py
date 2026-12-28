@@ -30,7 +30,7 @@ FILES_PER_RUN = 150        # the first fill takes 2 runs, then 1 file a day
 # Leaders only (Sacheen 28 Dec 2026, was +20% / +40% vs the index on 25 Dec): 12-week return percentile at least 85 and
 # 52-week return percentile at least 90 among all smallcaps (works in bull and bear markets), price within 30% of the
 # 52-week high and above the 200 EMA
-MIN_P12, MIN_P52, MAX_FROM_HIGH = 85, 90, 30.0
+MIN_P12, MIN_P52, MAX_FROM_HIGH = 80, 85, 30.0   # 80 / 85 from 28 Dec 2026 (was 85 / 90 earlier that day)
 MIN_VALUE_CR = 0.5   # 28 Dec 2026: average daily traded value (20 days) at least Rs 0.5 cr
 AMFI_FILE = "amfi_mcap.json"
 OUT = "rs_scan.json"

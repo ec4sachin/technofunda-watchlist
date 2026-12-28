@@ -27,9 +27,9 @@ def test():
     m = R.measure(t, c, it, ic)
     assert m and m["rs12"] > 0 and m["rs52"] > 0 and m["close"] > m["ema200"], m
     assert m["from_high_pct"] == 0 and not R.leader(m), m          # no percentiles yet
-    m = dict(m, p12=85, p52=90)
+    m = dict(m, p12=80, p52=85)
     assert R.leader(m) and R.leader(dict(m, value_cr=0.5)) and not R.leader(dict(m, value_cr=0.49))
-    assert not R.leader(dict(m, from_high_pct=31)) and not R.leader(dict(m, p12=84)) and not R.leader(dict(m, p52=89))
+    assert not R.leader(dict(m, from_high_pct=31)) and not R.leader(dict(m, p12=79)) and not R.leader(dict(m, p52=84))
     t2, c2 = _days(480, 100, -0.0005)            # stock falling
     m2 = R.measure(t2, c2, it, ic)
     assert m2["rs12"] < 0 and m2["close"] < m2["ema200"]
