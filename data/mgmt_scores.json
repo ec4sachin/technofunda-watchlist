@@ -13090,7 +13090,7 @@
     "capital": 0.0,
     "walk": 0.0,
     "integrity": 2.5,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
     "capability": [
@@ -13105,10 +13105,10 @@
      "-0.5 2 CFO / CS / auditor / independent director exits in 2 years"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 cash tax paid only 14% of the tax in the P&L (3y) - profit may be overstated"
     ]
    },
-   "total": 3.5,
+   "total": 3.0,
    "provisional": false,
    "robot": true,
    "stale": null
@@ -13116,73 +13116,85 @@
   "UNIDT": {
    "parts": {
     "capability": 0.0,
-    "capital": 1.0,
+    "capital": 0.5,
     "walk": 0.5,
-    "integrity": 2.0,
-    "accounts": 1.0
+    "integrity": 2.5,
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "0 profit growth -11%/yr (5y)",
+     "0 ROCE 10.4%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+0.5 dividend payout 23.3% (3y avg)"
     ],
     "walk": [
      "0.5: no number guidance to check and no concalls"
     ],
     "integrity": [
      "-0.5 no concalls / presentations (low transparency)",
-     "-0.5 no segment break-up (low transparency)"
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 74.65% and steady"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 weak cash conversion (CFO/profit 0.58, 5y)",
+     "-0.5 debtor days up 104→144"
     ]
    },
-   "total": 4.5,
+   "total": 3.5,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   },
   "YAAP": {
    "parts": {
-    "capability": 0.0,
+    "capability": 2.0,
     "capital": 1.0,
     "walk": 0.5,
-    "integrity": 2.0,
-    "accounts": 1.0
+    "integrity": 2.5,
+    "accounts": 0.0
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "+1 profit growth 57%/yr (5y)",
+     "+1 ROCE 28.5%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional"
+     "+1 return on new capital 26% (3y)"
     ],
     "walk": [
      "0.5: kept 1, partly 0, missed 2 of 3 promises (33%)"
     ],
     "integrity": [
      "-0.5 promoter / director pay 9.6% of profit",
-     "-0.5 board not independent enough"
+     "-0.5 board not independent enough",
+     "+0.5 promoter stake 59.02% and steady"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 weak cash conversion (CFO/profit 0.47, 5y)",
+     "-0.5 debtor days up 51→156"
     ]
    },
-   "total": 4.5,
+   "total": 6.0,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   },
   "ZOTA": {
    "parts": {
     "capability": 0.0,
-    "capital": 0.5,
+    "capital": 0.0,
     "walk": 1.5,
     "integrity": 2.0,
-    "accounts": 1.0
+    "accounts": 0.5
    },
    "why": {
-    "capability": [],
+    "capability": [
+     "0 ROCE -8.47%"
+    ],
     "capital": [
-     "1: robot numbers not read yet (neutral) - provisional",
+     "0 return on new capital -8.6% (3y)",
      "-0.5 4 share issues in 3 years with low return on new capital"
     ],
     "walk": [
@@ -13193,12 +13205,12 @@
      "-0.5 4 equity issues in 3 years"
     ],
     "accounts": [
-     "1: clean (cash conversion and other checks fine)"
+     "-0.5 inventory days up 183→324"
     ]
    },
-   "total": 5.0,
+   "total": 4.0,
    "provisional": false,
-   "robot": false,
+   "robot": true,
    "stale": null
   }
  }
