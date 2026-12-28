@@ -46,7 +46,7 @@ def leaders_by_day(closes, highs, vals, p12=80, p52=85, from_high=30.0, min_val=
     return out
 
 
-def run():
+def run(which="v1"):
     today = datetime.now(prices.IST).strftime("%Y-%m-%d")
     s = requests.Session()
     am = rs_scan.amfi_list(today, s)
@@ -85,6 +85,8 @@ def run():
     lists = {"80/85": leaders_by_day(closes, highs, vals), "85/90": leaders_by_day(closes, highs, vals, 85, 90)}
     for k, v in lists.items():
         print("list", k, "avg stocks/day", round(np.mean([len(x) for x in v.values()]), 1), flush=True)
+    if which == "v2":
+        return run_v2(today, charts, names, closes, highs, vals, mood, base, first_of(closes))
     variants = [("base", "80/85", 10, None, False), ("size_8", "80/85", 8, None, False), ("size_12", "80/85", 12, None, False),
                 ("fall10_x075", "80/85", 10, {"weak": "fall_10pct", "mult": 0.75}, False),
                 ("below50_stop", "80/85", 10, {"weak": "below_ema50", "mult": 0}, False),
@@ -133,5 +135,70 @@ def run():
     storage.save_json("rs_study.json", out)
 
 
+def first_of(closes):
+    return closes.index[260] if len(closes) > 260 else closes.index[0]
+
+
+def run_v2(today, charts, names, closes, highs, vals, mood, base, first):
+    """Second round (28 Dec 2026): ideas on top of the version in use (list 85 / 90 + no new buys below EMA 50, 10%)."""
+    L85 = leaders_by_day(closes, highs, vals, 85, 90)
+    L80 = leaders_by_day(closes, highs, vals, 80, 85)
+    L90 = leaders_by_day(closes, highs, vals, 90, 95)
+    L85v1 = leaders_by_day(closes, highs, vals, 85, 90, min_val=1.0)
+    breadth = {d: len(v) for d, v in L80.items()}
+    use = {"type": "switch", "pct": 10, "size_rule": {"weak": "below_ema50", "mult": 0}, "rank": "low_risk"}
+    V = [("in_use", {}, L85, None),
+         ("rank_strength", {"rank": "strength"}, L85, None), ("rank_near_high", {"rank": "near_high"}, L85, None),
+         ("rank_tight", {"rank": "tight"}, L85, None), ("rank_volume", {"rank": "volume"}, L85, None),
+         ("positional_exits", {"type": "positional"}, L85, None), ("swing_exits", {"type": "swing"}, L85, None),
+         ("base_8pct", {"tune": {"BASE_RANGE": 0.08}}, L85, None), ("stop_8pct", {"tune": {"MAX_RISK": 0.08}}, L85, None),
+         ("no_addon", {"_addon": False}, L85, None),
+         ("breadth_40", {}, L85, 40), ("breadth_60", {}, L85, 60),
+         ("list_90_95", {}, L90, None), ("liquid_1cr", {}, L85v1, None),
+         ("size_12", {"pct": 12}, L85, None), ("size_15", {"pct": 15}, L85, None), ("list_80_85", {}, L80, None)]
+    out = {"as_of": today, "round": 2, "stocks": len(charts), "from": first, "to": closes.index[-1],
+           "breadth_avg": round(float(np.mean(list(breadth.values()))), 1), "variants": {}}
+    for vid, ch, L, bmin in V:
+        st = dict(base, id="rs_switch", list="RS", **use)
+        st.pop("tune", None)
+        for k, v in ch.items():
+            if not k.startswith("_"):
+                st[k] = v
+        add_keep = strategy.ADD_ON
+        if "_addon" in ch:
+            strategy.ADD_ON = ch["_addon"]
+        strategy.ALLOW = (lambda sym, day, L=L, b=bmin: sym in L.get(day, ()) and (b is None or breadth.get(day, 0) >= b))
+        keep = strategy.apply_tune(st)
+        strategy.SIZE_FN = strategy.size_fn_of(st, mood)
+        try:
+            tr = strategy.backtest(st, charts, names, sorted(charts), mood=mood)
+        finally:
+            strategy.ALLOW = None
+            strategy.restore_tune(keep)
+            strategy.ADD_ON = add_keep
+        tr = [t for t in tr if t["entry_date"] >= first]
+        kw = dict(capital=1e6, pct=st["pct"], rank=st.get("rank"), pause_dd=strategy.PAUSE_DD, mood=mood, size_fn=strategy.size_fn_of(st, mood))
+        full = strategy.portfolio(tr, first, **kw)
+        years = {}
+        for y in range(int(first[:4]), int(today[:4]) + 1):
+            p = strategy.portfolio(tr, max(first, f"{y}-01-01"), f"{y + 1}-01-01", **kw)
+            if p["trades"]:
+                years[str(y)] = {"ret": p["return_pct"], "dd": p["max_drawdown_pct"], "trades": p["trades"]}
+        halves = {}
+        for a, b in (("2025-01-01", "2025-07-01"), ("2025-07-01", "2026-01-01"), ("2026-01-01", "2026-07-01"), ("2026-07-01", "2027-01-01")):
+            p = strategy.portfolio(tr, max(first, a), b, **kw)
+            halves[a[:7]] = p["return_pct"] if p["trades"] else 0.0
+        cl_ = [t for t in tr if t["status"] == "closed"]
+        out["variants"][vid] = {"change": {k: v for k, v in ch.items()}, "breadth_min": bmin, "full": risk(full, first, today),
+                                "trades": full["trades"], "skipped": full["skipped"], "win_rate": full.get("win_rate"),
+                                "years": years, "halves": halves,
+                                "avg_pct": round(sum(t["pnl_pct"] for t in cl_) / len(cl_), 2) if cl_ else None,
+                                "avg_days": round(sum(t.get("hold_days", 0) for t in cl_) / len(cl_), 1) if cl_ else None}
+        print(vid, out["variants"][vid]["full"], years, halves, flush=True)
+        storage.save_json("rs_study2.json", out)
+    storage.save_json("rs_study2.json", out)
+
+
 if __name__ == "__main__":
-    run()
+    import sys
+    run(sys.argv[1] if len(sys.argv) > 1 else "v1")
