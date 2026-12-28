@@ -89,10 +89,16 @@
    "pct": 10,
    "rank": "low_risk",
    "on": true,
-   "note": "Smart Switch entry & exit rules on the RS list (smallcap leaders) · 10% per trade",
+   "note": "Smart Switch rules on the RS list · only stocks with 12-week percentile ≥ 85 and 52-week ≥ 90 · no new buys while Smallcap 100 is below EMA 50 · 10% per trade",
    "added": "2026-12-28",
    "on_since": "2026-12-28",
-   "rs_variant": "base"
+   "rs_variant": "below50_strict",
+   "size_rule": {
+    "weak": "below_ema50",
+    "mult": 0
+   },
+   "min_p12": 85,
+   "min_p52": 90
   }
  ]
 }
