@@ -933,6 +933,78 @@
     "status": "Waiting for more trades: 0 of 10 closed since the last review",
     "top": []
    }
+  },
+  "rs_switch": {
+   "pending": {
+    "date": "2026-12-28",
+    "knob": "trigger_pct",
+    "what": "Buy 1.5% above the base top",
+    "old": {
+     "trigger_pct": 1.0
+    },
+    "new": {
+     "trigger_pct": 1.5
+    },
+    "before": {
+     "trades": 182,
+     "pf": 1.008,
+     "pf_old": 0.844,
+     "pf_new": 1.19,
+     "avg": -0.02,
+     "win": 23.1,
+     "ret": 55.1,
+     "dd": 4.8,
+     "span": "rs"
+    },
+    "after": {
+     "trades": 150,
+     "pf": 1.151,
+     "pf_old": 1.01,
+     "pf_new": 1.289,
+     "avg": 0.95,
+     "win": 25.3,
+     "ret": 63.3,
+     "dd": 3.6,
+     "span": "rs"
+    }
+   },
+   "history": [
+    {
+     "event": "changed",
+     "date": "2026-12-28",
+     "knob": "trigger_pct",
+     "what": "Buy 1.5% above the base top",
+     "old": {
+      "trigger_pct": 1.0
+     },
+     "new": {
+      "trigger_pct": 1.5
+     },
+     "before": {
+      "trades": 182,
+      "pf": 1.008,
+      "pf_old": 0.844,
+      "pf_new": 1.19,
+      "avg": -0.02,
+      "win": 23.1,
+      "ret": 55.1,
+      "dd": 4.8,
+      "span": "rs"
+     },
+     "after": {
+      "trades": 150,
+      "pf": 1.151,
+      "pf_old": 1.01,
+      "pf_new": 1.289,
+      "avg": 0.95,
+      "win": 25.3,
+      "ret": 63.3,
+      "dd": 3.6,
+      "span": "rs"
+     }
+    }
+   ],
+   "last_review": "2026-12-28"
   }
  },
  "as_of": "2026-12-12",

@@ -1449,7 +1449,7 @@ def rules_table(settings):
             put("Gap limit", sid, f"No buy if the week opens {W_GAP * 100:g}%+ above the buy level")
             put("Stop loss", sid, f"1% below the base low, at most {W_MAX_RISK * 100:g}% below the buy price")
         else:
-            trig = TRIGGER_GROWTH if lst == "GROWTH" else TRIGGER_SP
+            trig = trigger_of(s)   # the strategy's own buy level (trigger_pct, e.g. RS Balanced 1.5%)
             gap = GAP_GROWTH if lst == "GROWTH" else GAP_SP
             put("Trend", sid, "EMA 10 > 20 > 50 > 200")
             put("Base", sid, f"Last {BASE_CANDLES} candles within {BASE_RANGE * 100:g}% (high to low)")
