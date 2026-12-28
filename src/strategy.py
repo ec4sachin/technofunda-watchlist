@@ -967,6 +967,8 @@ def run(settings, book, charts, sp, dt, today="", mood=None, growth=None, rs=Non
                 else {c for c, x in rs.items() if (x.get("p12") or 0) >= float(st.get("min_p12", 0))
                       and (x.get("p52") or 0) >= float(st.get("min_p52", 0))} if lst == "RS" else set(sp) | set(dt))
         stop_buys = paused(st, book)   # safety rule: no new buys (open trades are still managed)
+        if lst == "RS" and st.get("min_rs_count") and len(rs) < float(st["min_rs_count"]):
+            stop_buys = True   # market breadth (28 Dec 2026): too few smallcap leaders in the RS list = weak market, no new buys
         if not on:
             scan = set()
         seen = book["last_day"].get(sid)
@@ -1459,7 +1461,11 @@ def rules_table(settings):
         mk = ("No new buys while Smallcap 100 is below EMA 50" if sr.get("weak") == "below_ema50" and not sr.get("mult")
               else f"{sr.get('mult', 1):g}× size while Smallcap 100 is 10%+ below its 1-year high" if sr.get("weak") == "fall_10pct"
               else f"{sr.get('mult', 1):g}× size while Smallcap 100 is below EMA 50" if sr.get("weak") == "below_ema50" else "None")
+        if s.get("min_rs_count"):
+            mk = (mk + " · " if mk != "None" else "") + f"no new buys when the RS list has fewer than {s['min_rs_count']:g} stocks"
         put("Market filter", sid, mk)
+        put("Buy order (money short)", sid, RANKS.get(s.get("rank") or "", "Overall rank, then sector score") if lst in ("RS", "GROWTH")
+            else "Overall rank, then sunrise sector score, then " + RANKS.get(s.get("rank") or "", "-").lower())
         put("Size", sid, f"{float(s.get('pct', DEF_PCT)):g}% of the money per trade (start ₹{float(s.get('capital', DEF_CAPITAL)) / 1e5:g} lakh)")
         put("Add-on", sid, "Add 1: half size on a new breakout while in profit" if ADD_ON else "No")
         put("Safety pause", sid, f"No new buys when money is {PAUSE_DD * 100:g}% below its high")
@@ -1497,6 +1503,6 @@ def rules_table(settings):
         if s.get("tune"):
             put("Feedback-loop change", sid, ", ".join(f"{k} = {v}" for k, v in s["tune"].items()))
     order = ["Stocks", "Candles", "Trend", "Base", "Not stretched", "Buy", "Gap limit", "Stop loss", "Market filter", "Size", "Add-on",
-             "Safety pause", "Book profit", "Rest of the trade", "Climax (sell the rest)", "Time stop", "Market decides exits", "Feedback-loop change"]
+             "Safety pause", "Buy order (money short)", "Book profit", "Rest of the trade", "Climax (sell the rest)", "Time stop", "Market decides exits", "Feedback-loop change"]
     return {"cols": [{"id": s["id"], "name": s.get("name", s["id"])} for s in sts],
             "rows": [{"k": k, "v": rows[k]} for k in order if k in rows]}

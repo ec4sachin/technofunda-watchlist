@@ -2130,7 +2130,15 @@ function rsBt(t){
   if (!V.base) return `<div class="pcol"><div class="ph2">🧪 Backtest on the RS list</div><div class="empty">Appears after the RS study run.</div></div>`;
   const nm = {base: "Your rules · 10% a trade", below50_stop: "No new buys while Smallcap 100 is below EMA 50", fall10_x075: "¾ size while Smallcap 100 is 10%+ below its high",
     leave_exit: "Sell when the stock leaves the RS list", strict_85_90: "Stricter list (85 / 90)", size_8: "8% a trade", size_12: "12% a trade",
-    below50_strict: "EMA 50 rule + stricter list", below50_leave: "EMA 50 rule + sell when it leaves the list", below50_size12: "EMA 50 rule + 12% a trade", below50_size8: "EMA 50 rule + 8% a trade"};
+    below50_strict: "EMA 50 rule + stricter list (85/90)", pos_breadth60_nearhigh: "A · Balanced: 85/90 list, EMA 50 rule, breadth ≥ 60, positional exits, nearest-high first",
+    pos_list90_size15: "B · Concentrated: 90/95 list, EMA 50 rule, positional exits, 15%", pos_breadth60: "85/90 + breadth ≥ 60 + positional exits",
+    pos_breadth60_size12: "A at 12% a trade", switch_breadth60_nearhigh: "85/90 + breadth ≥ 60 + nearest-high first (Smart Switch exits)",
+    list90_size15: "90/95 list at 15% (Smart Switch exits)", list90_size15_breadth60: "90/95 at 15% + breadth ≥ 60",
+    breadth_50: "85/90 + breadth ≥ 50", breadth_70: "85/90 + breadth ≥ 70", breadth_60: "85/90 + breadth ≥ 60", breadth_40: "85/90 + breadth ≥ 40",
+    rank_strength: "85/90 · strongest 6-month rise first", rank_near_high: "85/90 · nearest 52-week high first", rank_tight: "85/90 · tightest base first",
+    rank_volume: "85/90 · volume rising first", positional_exits: "85/90 · positional exits", swing_exits: "85/90 · swing exits",
+    base_8pct: "85/90 · base up to 8%", stop_8pct: "85/90 · stop up to 8%", no_addon: "85/90 · no Add 1", list_90_95: "90/95 list (10%)",
+    liquid_1cr: "85/90 · ₹1 cr/day minimum", list_80_85: "80/85 list + EMA 50 rule", below50_leave: "EMA 50 rule + sell when it leaves the list", below50_size12: "EMA 50 rule + 12% a trade", below50_size8: "EMA 50 rule + 8% a trade"};
   const p = v => v == null ? "—" : `<span class="${v >= 0 ? "up" : "down"}">${v > 0 ? "+" : ""}${(+v).toFixed(1)}%</span>`;
   const mine = Object.entries(V).find(([k, v]) => k === (t.rs_variant || "base"));
   const rows = Object.entries(V).map(([k, v]) => `<tr${mine && mine[0] === k ? ' style="font-weight:700"' : ""}><td>${esc(nm[k] || k)}${mine && mine[0] === k ? " ← in use" : ""}</td><td class="num ra">${p(v.full.ret)}</td><td class="num ra">${p(v.full.cagr)}</td>
@@ -2780,7 +2788,13 @@ def _rs_study():
     """data/rs_study.json (src/rs_study.py, 28 Dec 2026): RS Smart Switch backtest."""
     try:
         import storage
-        return storage.load_json("rs_study.json", {}) or {}
+        d = storage.load_json("rs_study.json", {}) or {}
+        for f in ("rs_study2.json", "rs_study2b.json"):   # later rounds (28 Dec 2026) - same period, more versions
+            x = storage.load_json(f, {}) or {}
+            for k, v in (x.get("variants") or {}).items():
+                if k != "in_use" and k not in (d.get("variants") or {}):
+                    d.setdefault("variants", {})[k] = v
+        return d
     except Exception:
         return {}
 

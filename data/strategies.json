@@ -82,23 +82,44 @@
   },
   {
    "id": "rs_switch",
-   "name": "RS · Smart Switch",
-   "type": "switch",
+   "name": "RS · Balanced (A)",
+   "type": "positional",
    "list": "RS",
    "capital": 1000000,
    "pct": 10,
-   "rank": "low_risk",
+   "rank": "near_high",
    "on": true,
-   "note": "Smart Switch rules on the RS list · only stocks with 12-week percentile ≥ 85 and 52-week ≥ 90 · no new buys while Smallcap 100 is below EMA 50 · 10% per trade",
+   "note": "RS list stocks with 12-week percentile ≥ 85 and 52-week ≥ 90 · positional exits · no new buys while Smallcap 100 is below EMA 50 or the RS list has fewer than 60 stocks · closest to 52-week high bought first · 10% per trade",
    "added": "2026-12-28",
    "on_since": "2026-12-28",
-   "rs_variant": "below50_strict",
+   "rs_variant": "pos_breadth60_nearhigh",
    "size_rule": {
     "weak": "below_ema50",
     "mult": 0
    },
    "min_p12": 85,
-   "min_p52": 90
+   "min_p52": 90,
+   "min_rs_count": 60
+  },
+  {
+   "id": "rs_concentrated",
+   "name": "RS · Concentrated (B)",
+   "type": "positional",
+   "list": "RS",
+   "capital": 1000000,
+   "pct": 15,
+   "rank": "low_risk",
+   "on": true,
+   "min_p12": 90,
+   "min_p52": 95,
+   "size_rule": {
+    "weak": "below_ema50",
+    "mult": 0
+   },
+   "rs_variant": "pos_list90_size15",
+   "added": "2026-12-28",
+   "on_since": "2026-12-28",
+   "note": "Only the top RS leaders (12-week percentile ≥ 90 and 52-week ≥ 95) · positional exits · no new buys while Smallcap 100 is below EMA 50 · 15% per trade"
   }
  ]
 }
