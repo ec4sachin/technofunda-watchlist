@@ -85,8 +85,8 @@ def run(which="v1"):
     lists = {"80/85": leaders_by_day(closes, highs, vals), "85/90": leaders_by_day(closes, highs, vals, 85, 90)}
     for k, v in lists.items():
         print("list", k, "avg stocks/day", round(np.mean([len(x) for x in v.values()]), 1), flush=True)
-    if which == "v2":
-        return run_v2(today, charts, names, closes, highs, vals, mood, base, first_of(closes))
+    if which in ("v2", "v2b"):
+        return run_v2(today, charts, names, closes, highs, vals, mood, base, first_of(closes), which)
     variants = [("base", "80/85", 10, None, False), ("size_8", "80/85", 8, None, False), ("size_12", "80/85", 12, None, False),
                 ("fall10_x075", "80/85", 10, {"weak": "fall_10pct", "mult": 0.75}, False),
                 ("below50_stop", "80/85", 10, {"weak": "below_ema50", "mult": 0}, False),
@@ -139,7 +139,7 @@ def first_of(closes):
     return closes.index[260] if len(closes) > 260 else closes.index[0]
 
 
-def run_v2(today, charts, names, closes, highs, vals, mood, base, first):
+def run_v2(today, charts, names, closes, highs, vals, mood, base, first, which_v="v2"):
     """Second round (28 Dec 2026): ideas on top of the version in use (list 85 / 90 + no new buys below EMA 50, 10%)."""
     L85 = leaders_by_day(closes, highs, vals, 85, 90)
     L80 = leaders_by_day(closes, highs, vals, 80, 85)
@@ -151,11 +151,18 @@ def run_v2(today, charts, names, closes, highs, vals, mood, base, first):
          ("rank_strength", {"rank": "strength"}, L85, None), ("rank_near_high", {"rank": "near_high"}, L85, None),
          ("rank_tight", {"rank": "tight"}, L85, None), ("rank_volume", {"rank": "volume"}, L85, None),
          ("positional_exits", {"type": "positional"}, L85, None), ("swing_exits", {"type": "swing"}, L85, None),
-         ("base_8pct", {"tune": {"BASE_RANGE": 0.08}}, L85, None), ("stop_8pct", {"tune": {"MAX_RISK": 0.08}}, L85, None),
+         ("base_8pct", {"tune": {"g": {"BASE_RANGE": 0.08}}}, L85, None), ("stop_8pct", {"tune": {"g": {"MAX_RISK": 0.08}}}, L85, None),
          ("no_addon", {"_addon": False}, L85, None),
          ("breadth_40", {}, L85, 40), ("breadth_60", {}, L85, 60),
          ("list_90_95", {}, L90, None), ("liquid_1cr", {}, L85v1, None),
          ("size_12", {"pct": 12}, L85, None), ("size_15", {"pct": 15}, L85, None), ("list_80_85", {}, L80, None)]
+    if which_v == "v2b":   # round 2b: fixed tune variants + combinations of the best single ideas
+        V = [("in_use", {}, L85, None),
+             ("base_8pct", {"tune": {"g": {"BASE_RANGE": 0.08}}}, L85, None), ("stop_8pct", {"tune": {"g": {"MAX_RISK": 0.08}}}, L85, None),
+             ("pos_breadth60", {"type": "positional"}, L85, 60), ("pos_breadth60_nearhigh", {"type": "positional", "rank": "near_high"}, L85, 60),
+             ("switch_breadth60_nearhigh", {"rank": "near_high"}, L85, 60), ("pos_breadth60_size12", {"type": "positional", "pct": 12}, L85, 60),
+             ("list90_size15", {"pct": 15}, L90, None), ("list90_size15_breadth60", {"pct": 15}, L90, 60),
+             ("pos_list90_size15", {"type": "positional", "pct": 15}, L90, None), ("breadth_50", {}, L85, 50), ("breadth_70", {}, L85, 70)]
     out = {"as_of": today, "round": 2, "stocks": len(charts), "from": first, "to": closes.index[-1],
            "breadth_avg": round(float(np.mean(list(breadth.values()))), 1), "variants": {}}
     for vid, ch, L, bmin in V:
@@ -195,8 +202,8 @@ def run_v2(today, charts, names, closes, highs, vals, mood, base, first):
                                 "avg_pct": round(sum(t["pnl_pct"] for t in cl_) / len(cl_), 2) if cl_ else None,
                                 "avg_days": round(sum(t.get("hold_days", 0) for t in cl_) / len(cl_), 1) if cl_ else None}
         print(vid, out["variants"][vid]["full"], years, halves, flush=True)
-        storage.save_json("rs_study2.json", out)
-    storage.save_json("rs_study2.json", out)
+        storage.save_json(f"rs_study{'2b' if which_v == 'v2b' else '2'}.json", out)
+    storage.save_json(f"rs_study{'2b' if which_v == 'v2b' else '2'}.json", out)
 
 
 if __name__ == "__main__":
