@@ -1416,3 +1416,87 @@ def edge(closed, last=EDGE_TRADES, min_trades=EDGE_MIN, good=EDGE_GOOD, weak=EDG
 HEALTH_LABEL = {"healthy": "🟢 Healthy", "neutral": "🟡 Neutral", "weak": "🔴 Weak", "few": "⚪ Too few trades yet",
                 "waiting": "⚪ No closed trades yet"}
 
+
+
+def rules_table(settings):
+    """Plain-English rules of every trading strategy, for the website's rules table (28 Dec 2026).
+    Returns {"cols": [{id, name}], "rows": [{"k": label, "v": {id: text}}]} built from the live settings and rule constants."""
+    sts = [s for s in (settings or {}).get("strategies", []) if s.get("type") in TRADING_TYPES]
+    LN = {"SP": "SP list", "DT": "DT list", "BOTH": "SP + DT", "GROWTH": "Growth list (~960 stocks)", "RS": "RS list (smallcap leaders)"}
+    rows = {}
+
+    def put(k, sid, txt):
+        rows.setdefault(k, {})[sid] = txt
+    for s in sts:
+        sid, typ, lst = s["id"], s.get("type"), s.get("list", "SP")
+        wk = typ == "weekly"
+        scan = LN.get(lst, lst)
+        if lst == "RS" and (s.get("min_p12") or s.get("min_p52")):
+            scan += f" · only 12-week percentile ≥ {s.get('min_p12', 0):g} and 52-week ≥ {s.get('min_p52', 0):g}"
+        if s.get("min_turnover"):
+            scan += f" · traded ₹{float(s['min_turnover']) / 1e7:g} cr+ a day"
+        if s.get("min_price"):
+            scan += f" · price ₹{float(s['min_price']):g}+"
+        put("Stocks", sid, scan)
+        put("Candles", sid, "Weekly (finished weeks)" if wk else "Daily")
+        if wk:
+            put("Trend", sid, "Weekly EMA 10 > 20 > 40")
+            put("Base", sid, f"Last {W_BASE_CANDLES} weeks within {W_BASE_RANGE * 100:g}%")
+            put("Not stretched", sid, f"Buy price at most {W_EMA10_MAX * 100:g}% above last week's EMA 10")
+            put("Buy", sid, f"{W_TRIGGER * 100:g}% above the higher open/close of the base")
+            put("Gap limit", sid, f"No buy if the week opens {W_GAP * 100:g}%+ above the buy level")
+            put("Stop loss", sid, f"1% below the base low, at most {W_MAX_RISK * 100:g}% below the buy price")
+        else:
+            trig = TRIGGER_GROWTH if lst == "GROWTH" else TRIGGER_SP
+            gap = GAP_GROWTH if lst == "GROWTH" else GAP_SP
+            put("Trend", sid, "EMA 10 > 20 > 50 > 200")
+            put("Base", sid, f"Last {BASE_CANDLES} candles within {BASE_RANGE * 100:g}% (high to low)")
+            put("Not stretched", sid, "Last high at most 10% above EMA 10")
+            put("Buy", sid, f"{trig * 100:g}% above the base high (buy-stop)")
+            put("Gap limit", sid, f"No buy if it opens {gap * 100:g}%+ above the base high")
+            put("Stop loss", sid, f"{STOP_BELOW_BASE * 100:g}% below the base low, at most {MAX_RISK * 100:g}% below the buy price")
+        sr = s.get("size_rule") or {}
+        mk = ("No new buys while Smallcap 100 is below EMA 50" if sr.get("weak") == "below_ema50" and not sr.get("mult")
+              else f"{sr.get('mult', 1):g}× size while Smallcap 100 is 10%+ below its 1-year high" if sr.get("weak") == "fall_10pct"
+              else f"{sr.get('mult', 1):g}× size while Smallcap 100 is below EMA 50" if sr.get("weak") == "below_ema50" else "None")
+        put("Market filter", sid, mk)
+        put("Size", sid, f"{float(s.get('pct', DEF_PCT)):g}% of the money per trade (start ₹{float(s.get('capital', DEF_CAPITAL)) / 1e5:g} lakh)")
+        put("Add-on", sid, "Add 1: half size on a new breakout while in profit" if ADD_ON else "No")
+        put("Safety pause", sid, f"No new buys when money is {PAUSE_DD * 100:g}% below its high")
+
+        def ex(rule_key):
+            r = RULES[rule_key]
+            book = f"{r.get('book', BOOK_FRACTION) * 100:g}% at +{r['target'] * 100:g}%"
+            if r["trail"] == "ema50_2close":
+                rest = f"After {r.get('ema50_closes', 2)} closes below EMA 50 in a row"
+            elif rule_key == "weekly":
+                rest = "1% below the low of a week that closed under weekly EMA 10"
+            else:
+                rest = "Below the low of a day that closed under EMA 10"
+            cx = r.get("climax")
+            ema = cx[0].upper().replace("E", "EMA ") if cx else ""
+            clx = (f"After booking: price {(cx[1] - 1) * 100:g}% above {ema} ({(cx[2] - 1) * 100:g}% when Smallcap 100 is below EMA 50)" if cx else "None")
+            clx_s = f"price {(cx[1] - 1) * 100:g}% above {ema}" if cx else "none"
+            clx_w = f"price {(cx[2] - 1) * 100:g}% above {ema}" if cx else "none"
+            ts = r.get("time_stop")
+            return book, rest, clx, (f"Sell all if under +{ts[1] * 100:g}% after {ts[0]} days" if ts else "None"), clx_s, clx_w
+        if typ == "switch":
+            p, w = ex("positional"), ex("swing")
+            put("Book profit", sid, f"Strong market: {p[0]} · weak market: {w[0]}")
+            put("Rest of the trade", sid, f"Strong: {p[1]} · weak: {w[1]}")
+            put("Climax (sell the rest)", sid, f"After booking – strong: {p[4]} · weak: {w[5]}")
+            put("Time stop", sid, f"Strong: none · weak: {w[3]}")
+            put("Market decides exits", sid, "Yes – Smallcap 100 above EMA 50 = positional exits, below = swing exits")
+        else:
+            b, r_, c_, t_, _, _ = ex(typ if typ in RULES else "swing")
+            put("Book profit", sid, b)
+            put("Rest of the trade", sid, r_)
+            put("Climax (sell the rest)", sid, c_)
+            put("Time stop", sid, t_)
+            put("Market decides exits", sid, "No")
+        if s.get("tune"):
+            put("Feedback-loop change", sid, ", ".join(f"{k} = {v}" for k, v in s["tune"].items()))
+    order = ["Stocks", "Candles", "Trend", "Base", "Not stretched", "Buy", "Gap limit", "Stop loss", "Market filter", "Size", "Add-on",
+             "Safety pause", "Book profit", "Rest of the trade", "Climax (sell the rest)", "Time stop", "Market decides exits", "Feedback-loop change"]
+    return {"cols": [{"id": s["id"], "name": s.get("name", s["id"])} for s in sts],
+            "rows": [{"k": k, "v": rows[k]} for k in order if k in rows]}

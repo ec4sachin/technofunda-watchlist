@@ -373,7 +373,9 @@ main.wide{max-width:max(1080px,80vw)}
 .steps{margin:12px 0 0;padding-left:20px;color:var(--muted);font-size:13.5px;display:flex;flex-direction:column;gap:4px}
 
 .cs.mg{margin-top:12px}.mgl{margin:4px 0 6px 18px;padding:0}.mgl li{margin:2px 0}.sun.lo{background:color-mix(in srgb,var(--down) 15%,transparent);color:var(--down)}
-.mgv{margin:4px 0 6px}.mgr{display:flex;gap:8px;font-size:13px;line-height:1.4;padding:3px 0;border-top:1px dashed var(--line)}.mgk{flex:0 0 118px;color:var(--muted);white-space:nowrap}.mgp{font-size:11px;font-weight:500;margin-left:6px;letter-spacing:.5px}.mgd{margin-top:6px}table.rs td{padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}.mgt{font-size:12px;border-collapse:collapse}.mgt td{padding:1px 8px 1px 0}.mgw{font-size:12px;margin:3px 0}.mgd summary{cursor:pointer;color:var(--muted);font-size:12px}
+.mgv{margin:4px 0 6px}.mgr{display:flex;gap:8px;font-size:13px;line-height:1.4;padding:3px 0;border-top:1px dashed var(--line)}.mgk{flex:0 0 118px;color:var(--muted);white-space:nowrap}.mgp{font-size:11px;font-weight:500;margin-left:6px;letter-spacing:.5px}.mgd{margin-top:6px}.rbox{margin-top:6px;font-size:12px}.rbox summary{cursor:pointer;color:var(--accent,#3150d6)}
+table.rtab{border-collapse:collapse;font-size:12px;width:100%}table.rtab td,table.rtab th{padding:4px 8px;border-top:1px solid var(--line);vertical-align:top;text-align:left}
+table.rcmp th{position:sticky;top:0;background:var(--card,#fff);min-width:150px}table.rcmp tr.same td{color:var(--muted)}table.rs td{padding:6px 8px;border-top:1px solid var(--line);vertical-align:top}.mgt{font-size:12px;border-collapse:collapse}.mgt td{padding:1px 8px 1px 0}.mgw{font-size:12px;margin:3px 0}.mgd summary{cursor:pointer;color:var(--muted);font-size:12px}
 </style>
 
 <header><div class="wrap">
@@ -2319,6 +2321,20 @@ function scoreCheckHTML(R, title, what, PN){
       <p class="src" style="margin:8px 0 0">${S.months ? `High scores beat low scores in <b>${S.high_beat_low} of ${S.months}</b> months (average month: high ${f(S.high_avg)}, low ${f(S.low_avg)}).`
         : "The first month finishes on the 1st of next month."} It needs 6–12 months before it means much. If one part keeps showing a big gap, it matters most.</p></div>`;
 }
+// Rules (28 Dec 2026): SD.rules = {cols: [{id, name}], rows: [{k, v: {id: text}}]} from src/strategy.py rules_table()
+function rulesBox(id){
+  const R = SD.rules || {}, rows = (R.rows || []).filter(r => r.v[id]);
+  if (!rows.length) return "";
+  return `<details class="rbox"><summary>📜 Rules</summary><table class="rtab">${rows.map(r => `<tr><td class="mut">${esc(r.k)}</td><td>${esc(r.v[id])}</td></tr>`).join("")}</table></details>`;
+}
+function rulesCompareHTML(){
+  const R = SD.rules || {}, cols = R.cols || [], rows = R.rows || [];
+  if (!cols.length) return "";
+  const same = r => { const v = cols.map(c => r.v[c.id] || "—"); return v.every(x => x === v[0]); };
+  return `<details class="explain" open style="margin:16px 0"><summary>📜 Rules of every strategy, side by side <small style="color:var(--muted);font-weight:500">· tap to close · grey rows are the same for all</small></summary>
+    <div style="overflow-x:auto"><table class="rtab rcmp"><tr><th>Rule</th>${cols.map(c => `<th>${esc(c.name)}</th>`).join("")}</tr>
+    ${rows.map(r => `<tr class="${same(r) ? "same" : ""}"><td class="mut"><b>${esc(r.k)}</b></td>${cols.map(c => `<td>${esc(r.v[c.id] || "—")}</td>`).join("")}</tr>`).join("")}</table></div></details>`;
+}
 function drawStrategies(){
   const on = STRAT.filter(t => t.on).length;
   document.getElementById("c-strategy").textContent = on;
@@ -2347,7 +2363,7 @@ function drawStrategies(){
     return `<article class="st ${t.on ? "on" : ""}">
       <div class="st-main"><div class="st-name">${esc(t.name)}</div>
         <div class="meta">${esc(TYPES[t.type] || TYPES.none)}${t.tf === "weekly" ? " on <b>weekly candles</b>" : ""} · scans <b>${LISTS[t.list] || "SP"}</b> · capital ${inr0(t.capital || 1000000)} · ${esc(t.pct || 10)}% per trade${t.size_rule ? ` · <b>weak market (${t.size_rule.weak === "fall_10pct" ? "Smallcap 100 10%+ below its 1-year high" : "Smallcap 100 below its EMA 50"}): ${+t.size_rule.mult ? Math.round(t.size_rule.mult * 100) + "% size" : "no new buys"}</b>` : ""}${t.note ? " · " + esc(t.note) : ""}</div>
-        <div class="st-state">${pend ? `<span class="pill p-sp">Saving…</span> ` : ""}${state}</div></div>
+        <div class="st-state">${pend ? `<span class="pill p-sp">Saving…</span> ` : ""}${state}</div>${rulesBox(t.id)}</div>
       <label class="sw" title="${t.on ? "Switch OFF" : "Switch ON"}"><input type="checkbox" data-st-toggle="${esc(t.id)}" ${t.on ? "checked" : ""} aria-label="${esc(t.name)} ON / OFF"><span></span></label>
       <div class="st-btns"><button class="btn" data-st-edit="${esc(t.id)}">Edit</button><button class="btn" data-st-del="${esc(t.id)}">Remove</button></div>
     </article>`;
@@ -2372,6 +2388,7 @@ function drawStrategies(){
     ${healthHTML()}
     ${local}${form}
     <div class="st-list">${cards || (f ? "" : `<div class="empty">No strategies yet. Tap <b>+ Add strategy</b> to create one.</div>`)}</div>
+    ${rulesCompareHTML()}
     ${compareHTML()}
     ${yearsHTML()}
     ${universeHTML()}
@@ -2682,7 +2699,7 @@ def _strategy_view(strategies, sp, dt):
             "backtest": strategies.get("backtest") or {}, "log": (strategies.get("log") or [])[-400:][::-1],
             "capital": {st.get("id"): _stg.capital_of(st, book) for st in (strategies.get("settings") or {}).get("strategies", [])},
             "mood": book.get("mood", {}), "universe": strategies.get("universe"), "health": _stg.edge(book.get("closed")),
-            "rs_study": _rs_study()}
+            "rs_study": _rs_study(), "rules": _rules_table(strategies)}
 
 
 def _catalysts(sp, dt):
@@ -2746,6 +2763,15 @@ def _biz_scores(sp, dt):
         sc = (storage.load_json("biz_scores.json", {}) or {}).get("scores") or {}
         mr = _mr_list()
         return {k: v for k, v in sc.items() if k in sp or k in dt or k in mr}
+    except Exception:
+        return {}
+
+
+def _rules_table(strategies):
+    """Plain-English rules of every strategy (src/strategy.py rules_table, 28 Dec 2026)."""
+    try:
+        import strategy as _s
+        return _s.rules_table((strategies or {}).get("settings") or {})
     except Exception:
         return {}
 
