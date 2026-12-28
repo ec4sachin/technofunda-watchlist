@@ -31,6 +31,7 @@ FILES_PER_RUN = 150        # the first fill takes 2 runs, then 1 file a day
 # 52-week return percentile at least 90 among all smallcaps (works in bull and bear markets), price within 30% of the
 # 52-week high and above the 200 EMA
 MIN_P12, MIN_P52, MAX_FROM_HIGH = 85, 90, 30.0
+MIN_VALUE_CR = 0.5   # 28 Dec 2026: average daily traded value (20 days) at least Rs 0.5 cr
 AMFI_FILE = "amfi_mcap.json"
 OUT = "rs_scan.json"
 URLS = ["https://portal.amfiindia.com/spages/AverageMarketCapitalization{d}.xlsx",
@@ -178,7 +179,8 @@ def percentile(sorted_vals, v):
 def leader(m):
     """m must carry p12 / p52 (percentiles among all smallcaps measured)."""
     return ((m.get("p12") or 0) >= MIN_P12 and (m.get("p52") or 0) >= MIN_P52 and m["close"] > m["ema200"]
-            and m.get("from_high_pct") is not None and m["from_high_pct"] <= MAX_FROM_HIGH)
+            and m.get("from_high_pct") is not None and m["from_high_pct"] <= MAX_FROM_HIGH
+            and (m.get("value_cr") is None or m["value_cr"] >= MIN_VALUE_CR))
 
 
 def series(days):
@@ -262,7 +264,7 @@ def run(today, session=None):
         z["rank"] = i
     old = {x["code"] for x in prev.get("stocks") or []}
     new = {x["code"] for x in out}
-    res = {"as_of": today, "index": ix, "rules": {"p12": MIN_P12, "p52": MIN_P52, "from_high": MAX_FROM_HIGH}, "amfi_period": am.get("period"), "smallcaps": len(small), "with_bse": len(want),
+    res = {"as_of": today, "index": ix, "rules": {"p12": MIN_P12, "p52": MIN_P52, "from_high": MAX_FROM_HIGH, "value_cr": MIN_VALUE_CR}, "amfi_period": am.get("period"), "smallcaps": len(small), "with_bse": len(want),
            "measured": measured, "too_short": short, "count": len(out),
            "complete": len(days) >= 0.8 * len(want), "stocks": out,
            "dropped": [{"code": x["code"], "name": x["name"]} for x in prev.get("stocks") or [] if x["code"] not in new][:50] if prev.get("as_of") != today else prev.get("dropped", []),
