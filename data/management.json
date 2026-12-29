@@ -2738,151 +2738,189 @@
   }
  },
  "AIMTRON": {
-  "score": 7,
-  "verdict": "Founder-run EMS firm that ==beat FY26 guidance (₹301 cr vs ₹250–280 cr)==; cash flow negative.",
+  "verdict": "Fast-growing founder-run EMS firm that beat FY26 guidance, but cash flow is negative and it sells to a promoter-linked US firm.",
   "promoters": [
    {
     "name": "Mukesh Jeram Vasani",
-    "role": "Managing Director",
-    "note": "Founder; MD since 2013; bought shares in market in 2025"
+    "role": "Chairman & Director",
+    "note": "Founder; took most promoter warrants in 2025; pay Rs 0.24 cr"
    },
    {
-    "name": "Nirmal M Vasani",
+    "name": "Nirmal Mukesh Vasani",
     "role": "Promoter, Director",
-    "note": "Family; took warrants in 2025 issue"
+    "note": "Son; converted warrants in 2026"
    },
    {
     "name": "Sharmilaben L Bambhaniya",
-    "role": "Promoter",
-    "note": "Named promoter in IPO"
+    "role": "Whole-time Director, promoter",
+    "note": "Named promoter at IPO"
    }
   ],
-  "pledge": "0%",
-  "track": "FY26 revenue ₹301 cr (+89%) and PAT ₹46 cr (+79%); ROCE 28%, ROE 24%. But 5y CFO/profit is -0.54 with 164 debtor days and 256 working-capital days, so profits are not turning into cash. Capital raised via SME IPO (₹87 cr, Jun 2024), ~₹98.5 cr warrants (2025) and ₹205 cr preferential issue to AIFs (Nov 2026); no dividend.",
-  "walk_talk": "Guided FY26 revenue ₹250–280 cr, ~20% EBITDA and ~15% PAT margin (Nov 2025); delivered ₹301 cr revenue, 22.6% EBITDA, 15.3% PAT. IPO money used fully as per objects with no deviation; warrant money for greenfield plant only ₹19 cr used by Mar 2026.",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "FY26 revenue Rs 301 cr (+89%) and PAT Rs 46 cr; ROCE 28%. But 5-year CFO/profit is negative, with 164 debtor days and 256 working-capital days. Debt is low (D/E 0.18).",
+  "capital": "Raised Rs 87 cr in a 2024 SME IPO, Rs 98.5 cr of warrants at Rs 666 in 2025 (for a Gujarat greenfield plant) and a Rs 205 cr preferential issue to AIFs in Nov 2026. No dividends. Rs 7.8 cr interest-free loan to Aimtron Mechatronics.",
+  "walk_talk": "Guided FY26 revenue of Rs 250-280 cr and delivered Rs 301 cr with margins on target. IPO money was used as per objects with no deviation.",
   "walk": "kept",
-  "integrity": "No pledge, no promoter selling (promoters bought shares); stake fell from 71.3% to 64.2% only through dilution. Weak cash conversion and frequent preferential issues are the main concerns.",
+  "integrity": "No pledge and no promoter selling. Promoter stake fell only through dilution. But it buys from and sells to US firms under the same management (Aimtron Corporation USA), and only 2 of 6 directors are independent.",
+  "accounts": "Profit does not turn into cash: 5y CFO/PAT is negative and receivables are high. Rs 25 cr is due from promoter-linked Aimtron Corporation USA, versus Rs 9 cr of sales to it in FY26. Small auditor (SPVP & Co LLP), clean opinion.",
   "flags": [
-   "Negative cash conversion (5y CFO/profit -0.54)",
-   "Very high working capital (256 days)",
-   "Frequent preferential issues (warrants 2025, ₹205 cr AIF issue Nov 2026)"
+   "Negative 5y cash conversion; 164 debtor days",
+   "Rs 25 cr receivable from promoter-linked Aimtron Corporation USA",
+   "Promoter-group RPTs about 9% of standalone revenue",
+   "Frequent equity raises (warrants 2025, Rs 205 cr preferential Nov 2026)",
+   "Only 2 of 6 directors independent"
   ],
   "other_cos": [
    {
-    "name": "Aimtron Mechatronics Pvt Ltd",
+    "name": "Aimtron Corporation (USA)",
     "listed": "unlisted",
-    "note": "New unit for plastic/sheet metal/harness parts; same business chain"
+    "note": "Same-management US firm; buys from and sells to Aimtron; Rs 25 cr owed to Aimtron"
+   },
+   {
+    "name": "American Pinball (USA)",
+    "listed": "unlisted",
+    "note": "Same-management firm; Rs 1.3 cr sales from Aimtron FY26"
+   },
+   {
+    "name": "Aimtron Systems LLC (USA)",
+    "listed": "unlisted",
+    "note": "Same-management firm; sales fell to Rs 0.3 cr"
+   },
+   {
+    "name": "Aimtron Technologies LLC (USA)",
+    "listed": "unlisted",
+    "note": "Same-management firm; small sales"
    },
    {
     "name": "Aimtron Technologies Pvt Ltd",
     "listed": "unlisted",
-    "note": "Mukesh Vasani director since 2021; same name, electronics"
+    "note": "Landlord; Rs 6 cr credit balance with Aimtron"
    },
    {
     "name": "Aimtron Foundation",
     "listed": "unlisted",
-    "note": "Non-profit/foundation"
+    "note": "Non-profit"
    }
   ],
-  "other_count": 3,
-  "date": "2026-12-14",
+  "other_count": 6,
+  "brief": {
+   "track": "FY26 revenue +89%, ROCE 28%; but 5y CFO/PAT negative",
+   "capital": "IPO, warrants and Rs 205 cr pref in 2.5 years; no dividend",
+   "walk": "FY26 Rs 301 cr beat Rs 250-280 cr guidance",
+   "integrity": "Trades with same-management US firms; 2 of 6 directors independent",
+   "accounts": "Rs 25 cr owed by promoter-linked US firm; weak cash flow"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 2,
+   "rpt_pct_sales": 9.2,
+   "promoter_loans": false,
+   "pay_pct_profit": 0.8,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": null,
+   "contingent_cr": 7.9,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "none",
+   "ipo_money_ok": true,
+   "acq_record": "none",
+   "unrelated_diversify": false,
+   "team": "one-man",
+   "succession": false,
+   "indep_board": false,
+   "concalls": "regular",
+   "segment_data": false,
+   "walk_record": {
+    "kept": 2,
+    "partly": 0,
+    "missed": 0,
+    "items": [
+     "FY26: guided revenue Rs 250-280 cr, got Rs 301 cr (kept)",
+     "IPO 2024: proceeds used fully per objects, no deviation (kept)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Chittorgarh: Aimtron IPO",
-    "https://www.chittorgarh.com/ipo_faqs/aimtron-electronics-ipo/1734/"
+    "NSE: Aimtron Annual Report FY26",
+    "https://archives.nseindia.com/annual_reports/SME_AR_29986_AIMTRON_2025_2026_A_15217082_24072026172456.pdf"
    ],
    [
-    "NSE: Statement of deviation Mar 2026",
-    "https://nsearchives.nseindia.com/corporate/AIMTRON_28042026153302_Statement_of_deviation_31-03-2026.pdf"
+    "NSE: EGM notice, warrants 2025",
+    "https://nsearchives.nseindia.com/corporate/AIMTRON_17072025165131_Notice_of_EGM.pdf"
    ],
    [
-    "Trade Brains: FY26 guidance",
-    "https://tradebrains.in/ems-stock-with-76-revenue-growth-guidance-for-fy26-to-add-to-your-watchlist/"
+    "NSE: warrant conversion Jan 2026",
+    "https://nsearchives.nseindia.com/corporate/AIMTRON_07012026223533_Intimation_of_allotment.pdf"
+   ],
+   [
+    "NSE: warrant conversion Nov 2026",
+    "https://nsearchives.nseindia.com/corporate/AIMTRON_05112026113147_Board_Meeting_Allotment_of_Warrants_04-11-2026.pdf"
+   ],
+   [
+    "Arthneeti: Aimtron insider trades",
+    "https://www.arthneeti.com/stocks/aimtron/insider-trades"
    ],
    [
     "Construction World: FY26 results",
     "https://www.constructionworld.in/amp/policy-updates-and-economic-news/aimtron-revenue-nearly-doubles-in-fy26/90849"
    ],
    [
-    "The Week: warrant issue 2025",
-    "https://www.theweek.in/wire-updates/business/2025/07/15/dcm36-biz-aimtron-fundraise.html"
-   ],
-   [
-    "Multibagg: ₹205 cr allotment to AIFs",
-    "https://www.multibagg.ai/market-pulse/articles/aimtron-preferential-allotment-seven-aifs-announcement-cmwmoq1ps001q2ymuijgp72s2"
-   ],
-   [
-    "NSE: warrant conversion Sep 2026",
-    "https://nsearchives.nseindia.com/corporate/AIMTRON_25092026132619_Board_Meeting_Allotment_of_Warrants_25-09-2026.pdf"
-   ],
-   [
-    "Trendlyne shareholding",
-    "https://trendlyne.com/equity/share-holding/2300266/AIMTRON/latest/aimtron-electronics-ltd"
-   ],
-   [
-    "Trendlyne insider trades",
-    "https://trendlyne.com/equity/insider-trading-sast/all/AIMTRON/2300266/aimtron-electronics-ltd"
-   ],
-   [
-    "Tofler: Mukesh Vasani",
-    "https://www.tofler.in/mukesh-jeram-vasani/director/06542536"
-   ],
-   [
-    "Quartr: H2 FY26 summary",
-    "https://quartr.com/events/aimtron-electronics-limited-aimtron-h2-25-26_FMUxm2Zy"
+    "ScanX: promoter shares free of encumbrance FY26",
+    "https://scanx.trade/stock-market-news/companies/aimtron-electronics-promoter-shares-free-of-encumbrance-in-fy26/43219509"
    ]
-  ],
-  "parts": {
-   "track": 2,
-   "walk": 3,
-   "integrity": 2
-  },
-  "brief": {
-   "track": "FY26 revenue +89%, ROCE 28%; 5y CFO/PAT −0.54",
-   "walk": "FY26 ₹301 cr beat ₹250–280 cr guidance",
-   "integrity": "Negative cash flow; frequent preferential issues"
-  }
+  ]
  },
  "CARRARO": {
-  "score": 7,
-  "verdict": "Italian MNC subsidiary with ==ROCE 29%, CFO/profit 1.42==, but big parent-group dealings.",
+  "verdict": "Italian MNC arm with ROCE ~29% and good cash, but heavy parent-group trade and a contested Rs 62 cr transfer-pricing addition.",
   "promoters": [
    {
-    "name": "Carraro International S.E. (Carraro Group, Italy)",
+    "name": "Carraro International S.E.",
     "role": "Promoter, 68.77%",
-    "note": "Sold ₹1,250 cr in Dec 2024 IPO (pure OFS)"
+    "note": "Italian Carraro Group holding firm; sold Rs 1,250 cr in Dec 2024 IPO (all OFS)"
    },
    {
     "name": "Enrico Carraro",
     "role": "Group Chairman",
-    "note": "Carraro family; joint holder with promoter entity"
+    "note": "Carraro family"
    },
    {
     "name": "Tomaso Carraro",
-    "role": "Vice-Chairman, director",
+    "role": "Director",
     "note": "Carraro family"
    },
    {
     "name": "Balaji Gopalan",
     "role": "Managing Director",
-    "note": "With company since 2015"
+    "note": "Professional CEO"
    }
   ],
-  "pledge": "0%",
-  "track": "Sales ₹1,498 cr (FY22) to ₹2,255 cr (FY26); PAT ₹22 cr to ₹131 cr. 3y sales growth 10%, profit growth 42%; ROCE 29%, ROE 27%, 5y CFO/profit 1.42. FY26 dividend ₹6.75/share (~30% payout); capex funded internally, no dilution (IPO was all OFS).",
-  "walk_talk": "Guided FY26 sales growth of 8–12%; delivered ~25% with EBITDA margin up to 10.8%. But FY27 guidance was cut in Nov 2026 to 10–12% growth and ~10% EBITDA margin (from 11–11.3%).",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "Sales grew from about Rs 1,800 cr (FY25) to Rs 2,255 cr (FY26); 3y profit growth ~42%, ROCE ~29%, 5y CFO/profit 1.4. Debt-to-equity 0.33.",
+  "capital": "Capex funded from internal cash (H1 FY27 Rs 20 cr on axle capacity); dividend ~1% yield. No dilution: IPO was pure OFS, so no money came to the company.",
+  "walk_talk": "Guided FY26 sales growth of 8-12% and delivered about 25%. For FY27 it cut EBITDA margin guidance from 11-11.3% to about 10% after cost shocks; H1 FY27 margin was 9.7%.",
   "walk": "partly",
-  "integrity": "No pledge or promoter selling after IPO. Large related-party deals with the Italian parent group (FY27 limit ~₹1,013 cr with Carraro Drive Tech Italia, 56% of turnover) and a draft transfer-pricing adjustment of ~₹61.7 cr (Mar 2026), which the company is contesting.",
+  "integrity": "No pledge or post-IPO selling; Deloitte audits. Large related-party trade with the parent (FY27 approval Rs 1,013 cr with Carraro Drive Tech Italia, 56% of prior-year turnover) and a transfer-pricing addition of Rs 62 cr under appeal.",
+  "accounts": "Good cash conversion (CFO/profit 1.4). Contingent liabilities ~Rs 207 cr (FY25, mostly income tax); Deloitte flagged audit-trail retention lapses.",
   "flags": [
-   "Large related-party transactions with parent group (~56% of turnover limit)",
-   "Transfer-pricing tax adjustment ~₹61.7 cr (contested)",
-   "Parent took all IPO money (pure OFS)"
+   "Related-party trade with parent group ~56% of turnover (approved limit)",
+   "Transfer-pricing addition Rs 62 cr, tax demand Rs 22 cr (appealed)",
+   "Contingent liabilities ~Rs 207 cr, mostly tax",
+   "Audit-trail not preserved as required (FY26 audit remark)",
+   "FY27 margin guidance cut"
   ],
   "other_cos": [
    {
     "name": "Carraro S.p.A.",
     "listed": "unlisted",
-    "note": "Italian parent of group"
+    "note": "Italian parent of the group"
    },
    {
     "name": "Carraro International S.E.",
@@ -2890,86 +2928,86 @@
     "note": "Holding company; 68.77% owner"
    },
    {
-    "name": "SIAP S.p.A.",
-    "listed": "unlisted",
-    "note": "Group gear maker; promoter group; same business"
-   },
-   {
     "name": "Carraro Drive Tech Italia S.p.A.",
     "listed": "unlisted",
-    "note": "Group firm; large related-party trade with Carraro India"
-   },
-   {
-    "name": "Carraro China (Qingdao)",
-    "listed": "unlisted",
-    "note": "Group plant; same business"
-   },
-   {
-    "name": "Carraro Argentina",
-    "listed": "unlisted",
-    "note": "Group plant; same business"
-   },
-   {
-    "name": "Carraro North America",
-    "listed": "unlisted",
-    "note": "Group sales unit"
-   },
-   {
-    "name": "Carraro Technologies India",
-    "listed": "unlisted",
-    "note": "Group R&D centre in India"
+    "note": "Group firm; biggest related-party counterparty"
    }
   ],
-  "other_count": 8,
-  "date": "2026-12-14",
+  "other_count": 3,
+  "brief": {
+   "track": "Sales ~Rs 2,255 cr FY26 (+25%); ROCE ~29%; CFO/profit 1.4",
+   "capital": "Self-funded capex; no dilution; IPO was all OFS",
+   "walk": "FY26 +8-12% guided, ~25% done; FY27 margin guide cut to ~10%",
+   "integrity": "No pledge; big parent RPT; Rs 62 cr TP addition contested",
+   "accounts": "Good cash; Rs 207 cr tax contingents; audit-trail remark"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": null,
+   "promoter_loans": null,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": true,
+   "kmp_exits_2y": null,
+   "contingent_cr": 207,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": null,
+   "ipo_money_ok": null,
+   "acq_record": "none",
+   "unrelated_diversify": false,
+   "team": "professional",
+   "succession": null,
+   "indep_board": null,
+   "concalls": "regular",
+   "segment_data": null,
+   "walk_record": {
+    "kept": 1,
+    "partly": 1,
+    "missed": 0,
+    "items": [
+     "FY26: guided sales +8-12%, got about +25% (kept)",
+     "FY27: margin guide 11-11.3% cut to ~10%; H1 9.7% (partly)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Value Research: Carraro India IPO analysis",
-    "https://www.valueresearchonline.com/stories/222630/carraro-india-ipo-analysis/"
+    "Multibagg - FY27 margin guidance cut",
+    "https://www.multibagg.ai/market-pulse/articles/carraro-india-fy27-margin-recovery-concall-cmwgn6ydy00gl2rpb89cjqugl"
    ],
    [
-    "Autocar Pro: IPO filing",
-    "https://www.autocarpro.in/news/carraro-india-files-for-rs-1812-crore-ipo-122203"
+    "Whalesbook - RPT approval with CDTI",
+    "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Carraro-India-Shareholders-Approve-dollar120M-Transaction-with-Italian-Affiliate/69cb9c4b3f30946a7237478e"
    ],
    [
-    "Autocar Pro: FY26 guidance 8–12%",
-    "https://www.autocarpro.in/news/carraro-india-expects-sales-to-grow-by-8–12-in-fy26-led-by-strong-domestic-demand-126635"
+    "NSE - final assessment order and demand",
+    "https://nsearchives.nseindia.com/corporate/CARRARO_09042026123928_CILIntimationofFinalAssessmentOrderandNoticeofDemandSigned.pdf"
    ],
    [
-    "Sovrenn: Q4 FY26 concall summary",
-    "https://www.sovrenn.com/knowledge/carraro-india-concall-summary-key-highlights-and-q4-fy-26-results"
+    "Goodreturns - notes to accounts",
+    "https://www.goodreturns.in/company/carraro-india/notes-to-account.html"
    ],
    [
-    "Autocar Pro: ₹4,000 cr FY30 target",
-    "https://www.autocarpro.in/news/carraro-india-plots-course-to-rs-4000-crore-revenue-by-fy30-135036"
+    "IIFL - FY26 auditor report",
+    "https://www.indiainfoline.com/company/carraro-india-ltd/reports/auditors-report"
    ],
    [
-    "Whalesbook: RPT approval with CDTI",
-    "https://www.whalesbook.com/news/English/industrial-goodsservices/Carraro-India-Seeks-Shareholder-Nod-for-INR-10129-Cr-RPT-with-Unit/69a17018fa7d0695d1ab959e"
+    "NSE - governance filing",
+    "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_GOVERNANCE_152230_23042026094321_iXBRL_WEB.html"
    ],
    [
-    "ScanX: draft tax assessment order",
-    "https://scanx.trade/stock-market-news/stocks/carraro-india-receives-draft-assessment-order-with-reduced-tax-adjustments-from-income-tax-department/34673443"
-   ],
-   [
-    "Trendlyne shareholding",
-    "https://trendlyne.com/equity/share-holding/2867597/CARRARO/latest/carraro-india-ltd/"
-   ],
-   [
-    "Carraro Group press kit 2024",
-    "https://www.carraro.com/storage/app/uploads/public/666/983/a77/cartella_stampa_gruppocarraro_2024_eng__666983a77e3a2788382008.pdf"
+    "Sovrenn - Q2 FY27 concall",
+    "https://www.sovrenn.com/knowledge/carraro-india-q2-fy27-concall-19-revenue-growth-outlook"
    ]
-  ],
-  "parts": {
-   "track": 3,
-   "walk": 2,
-   "integrity": 2
-  },
-  "brief": {
-   "track": "Sales ₹1,498→₹2,255 cr (FY22–26); ROCE 29%, CFO/PAT 1.42",
-   "walk": "Beat FY26 guide (~25% vs 8–12%); FY27 margin guide cut",
-   "integrity": "Big RPTs with Italian parent; ₹62 cr tax dispute"
-  }
+  ]
  },
  "PERMAGN": {
   "score": 6,
@@ -3298,130 +3336,129 @@
   }
  },
  "BLSE": {
-  "score": 6,
-  "parts": {
-   "track": 2,
-   "walk": 1,
-   "integrity": 3
-  },
-  "verdict": "Fast growth, but ==₹138 cr of IPO money was redirected to the Atyati buy==; parent faced MEA debarment.",
-  "brief": {
-   "track": "Sales ₹243 cr FY23 to ~₹1,330 cr TTM; ROE 11%",
-   "walk": "BLS Stores IPO object dropped; tech spend cut sharply",
-   "integrity": "IPO funds reallocated; parent's MEA ban later set aside"
-  },
+  "verdict": "Fast-growing, debt-free BLS group unit, but IPO money was moved from stores/tech to buy Atyati and profit lags sales growth.",
   "promoters": [
    {
     "name": "BLS International Services Ltd",
     "role": "Parent promoter",
-    "note": "Holds about 51%+ and kept buying shares in FY27"
+    "note": "Listed visa services parent; raised group stake to 72.5%"
    },
    {
     "name": "Shikhar Aggarwal",
     "role": "Chairman",
-    "note": "Promoter family, about 7% stake; also Jt MD of BLS International"
+    "note": "Promoter family; also Joint MD of BLS International"
    },
    {
     "name": "Diwakar Aggarwal",
     "role": "Non-executive director",
-    "note": "Founder-promoter of BLS group, about 9.5% stake"
+    "note": "Founder-promoter of BLS group"
    },
    {
     "name": "Rahul Sharma",
     "role": "Executive Director & CFO",
-    "note": "Runs finance"
+    "note": "Runs finance (professional)"
    }
   ],
-  "pledge": "0%",
-  "track": "Revenue grew from ₹243 cr (FY23) to about ₹1,330 cr TTM, and PAT from ₹20 cr to about ₹73 cr, a 77% 5-year CAGR for both. But ROE is only 11% and TTM profit grew only 7% while sales rose 51%, as margins fell to about 7% with low-margin Atyati revenue. CFO/profit is about 1.0x and the company is almost debt-free. IPO in Feb 2024 raised ₹309 cr at ₹135.",
-  "walk_talk": "The IPO promised ₹97.6 cr for technology and ₹74.8 cr for BLS Stores. By Sep 2026 only ₹19.8 cr went to tech, nothing to stores, and ₹138 cr was moved to buy Atyati Technologies. The Atyati deal also closed after the March 2026 target.",
-  "walk": "partly",
-  "integrity": "No pledge and the parent is buying more shares, but half of the IPO money was reallocated from the stated objects. Parent BLS International was debarred by MEA from tenders for 2 years in Oct 2025; the Delhi High Court set this aside in Dec 2025.",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "Revenue rose from Rs 97 cr (FY22) to Rs 1,118 cr (FY26) and Rs 1,333 cr TTM, mostly via acquisitions; profit from Rs 5 cr to Rs 69 cr (Rs 73 cr TTM). TTM profit grew only 7% while sales grew 51% as margins fell to ~7%. ROE ~11%, CFO about equal to profit, almost no debt.",
+  "capital": "Feb 2024 IPO raised about Rs 309 cr. Bought 57% of Aadifidelis for Rs 78 cr plus up to Rs 45 cr earn-out (Nov 2024) and 100% of Atyati for ~Rs 146 cr (Jul 2026), now part-selling Atyati's lending arm. Goodwill rose to Rs 204 cr; returns on these buys are not yet proven.",
+  "walk_talk": "The IPO earmarked Rs 97.6 cr for technology and Rs 74.8 cr for BLS Stores; by Mar 2025 only Rs 12 cr went to tech and nothing to stores, and Rs 138 cr of IPO money was redirected to Atyati after a Mar 2026 EGM. The Atyati deal, due by Mar 2026, closed in Jul 2026.",
+  "walk": "missed",
+  "integrity": "Zero pledge and the parent is adding shares, which is positive. But IPO objects were changed within two years of listing. Parent BLS International was debarred from MEA tenders for 2 years in Oct 2025; the Delhi High Court set this aside in Dec 2025.",
+  "accounts": "CFO roughly matches profit (5y ~1.0x) but other income is high (~27% of profit, mostly interest on IPO cash). Unmodified audit by S.S. Kothari Mehta; goodwill now Rs 204 cr from acquisitions.",
   "flags": [
-   "₹138 cr IPO proceeds reallocated to Atyati acquisition",
-   "Parent BLS International debarred by MEA, set aside by HC",
-   "Profit growth far behind sales growth"
+   "Rs 138 cr IPO proceeds redirected from stores/tech to Atyati acquisition",
+   "Parent BLS International MEA debarment (Oct 2025), set aside by Delhi HC",
+   "Profit growth far behind sales growth; margins falling",
+   "Goodwill Rs 204 cr from acquisitions"
   ],
   "other_cos": [
    {
     "name": "BLS International Services Ltd",
-    "listed": "NSE: BLS",
-    "note": "Parent; visa and consular services"
-   },
-   {
-    "name": "B. L. & Sons Ltd",
-    "listed": "unlisted",
-    "note": "Family holding company"
-   },
-   {
-    "name": "Trimurti Finvest Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Family investment company"
-   },
-   {
-    "name": "Alpha Plus Credit and Securities Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Investment company"
-   },
-   {
-    "name": "Wonder Rock Finance and Investment Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Investment company"
-   },
-   {
-    "name": "Sunil Finvest Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Investment company"
-   },
-   {
-    "name": "GRA Finvest Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Investment company"
-   },
-   {
-    "name": "Goodwork Finvest Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Investment company"
+    "listed": "NSE",
+    "note": "Parent; visa and consular services; growing; faced MEA debarment in 2025 (quashed)"
    }
   ],
-  "other_count": 8,
-  "date": "2026-12-15",
+  "other_count": 1,
+  "brief": {
+   "track": "Revenue Rs 97 cr FY22 to Rs 1,333 cr TTM; ROE ~11%; debt-free",
+   "capital": "IPO cash used for Aadifidelis and Atyati buys; goodwill Rs 204 cr",
+   "walk": "IPO stores/tech plans dropped; Atyati closed 3 months late",
+   "integrity": "Zero pledge, parent buying; IPO objects changed; parent MEA row",
+   "accounts": "CFO ~1x profit; other income ~27% of profit; clean audit"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": true,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": null,
+   "promoter_loans": false,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": true,
+   "kmp_exits_2y": 1,
+   "contingent_cr": null,
+   "regulatory": [
+    "Oct 2025: parent BLS International debarred from MEA tenders for 2 years; set aside by Delhi HC Dec 2025"
+   ],
+   "past_bad_cos": [],
+   "rating_trend": "none",
+   "ipo_money_ok": false,
+   "acq_record": "mixed",
+   "unrelated_diversify": false,
+   "team": "professional",
+   "succession": null,
+   "indep_board": null,
+   "concalls": "regular",
+   "segment_data": null,
+   "walk_record": {
+    "kept": 0,
+    "partly": 1,
+    "missed": 2,
+    "items": [
+     "IPO 2024: Rs 97.6 cr for technology - only ~Rs 12 cr used by Mar 2025, objects later changed (missed)",
+     "IPO 2024: Rs 74.8 cr for BLS Stores - nothing spent, redirected to Atyati (missed)",
+     "FY26: Atyati acquisition by 31 Mar 2026 - completed 2 Jul 2026 (partly)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Trendlyne – BLS E-Services shareholding",
-    "https://client.trendlyne.com/equity/share-holding/1960618/BLSE/latest/bls-e-services-ltd"
+    "Screener - BLS E-Services (consolidated)",
+    "https://www.screener.in/company/BLSE/consolidated/"
    ],
    [
-    "NSE – EGM notice on IPO proceeds variation (Mar 2026)",
-    "https://nsearchives.nseindia.com/corporate/PROJECTSEWA_19022026195745_EGM_Notice_16032026_signed.pdf"
+    "NSE - BLSE board outcome May 2025 (IPO use, CS change)",
+    "https://nsearchives.nseindia.com/corporate/PROJECTSEWA_14052025223535_1_Outcome_BLSE_140525_Final.pdf"
    ],
    [
-    "NSE – Monitoring agency report Q2 FY27",
-    "https://nsearchives.nseindia.com/corporate/PROJECTSEWA_12112026171034_MonitoringAgencyReport_signed_NB.pdf"
+    "NSE - Atyati acquisition approval Feb 2026",
+    "https://nsearchives.nseindia.com/corporate/PROJECTSEWA_16022026122342_OutcomeofBoardMeeting_signed_16022026_signed.pdf"
    ],
    [
-    "Chittorgarh – BLS E-Services IPO details",
-    "https://www.chittorgarh.com/ipo/bls-e-services-ipo/1632/"
+    "NSE - Atyati completion extended (Apr 2026)",
+    "https://nsearchives.nseindia.com/corporate/PROJECTSEWA_30042026194516_UpdateOnAcquisition_signed_300426.pdf"
    ],
    [
-    "Business Today – MEA bans BLS International from tenders",
-    "https://www.businesstoday.in/nri/visa/story/mea-bans-bls-international-from-new-tenders-ongoing-contracts-not-affected-497857-2025-10-12"
+    "Multibagg - Atyati completed, Rs 138 cr IPO money used",
+    "https://www.multibagg.ai/market-pulse/articles/bls-e-services-atyati-deal-sale-announcement-cmvz9jyz3002x2hlypafh19dn"
    ],
    [
-    "Khaleej Times – Delhi court lifts BLS debarment",
+    "Trendlyne - BLSE shareholding Sep 2026",
+    "https://trendlyne.com/equity/share-holding/1960618/BLSE/latest/bls-e-services-ltd/"
+   ],
+   [
+    "Khaleej Times - Delhi court lifts BLS debarment",
     "https://www.khaleejtimes.com/world/asia/delhi-court-lifts-2-year-debarment-bls-international"
    ],
    [
-    "Sahi – BLS International buys more BLSE shares",
-    "https://www.sahi.com/news/bls-international-acquires-additional-stake-in-subsidiary-bls-e-services-3317-PE1_COR"
-   ],
-   [
-    "Choice – BLSE board of directors",
-    "https://choiceindia.com/stocks/bls-eservices-ltd-board-of-directors"
-   ],
-   [
-    "Tofler – Diwakar Aggarwal directorships",
-    "https://tofler.in/diwakar-aggarwal/director/00144645"
+    "Sovrenn - BLSE Q2 FY27 concall",
+    "https://www.sovrenn.com/knowledge/bls-e-services-q2-fy27-concall-rs-428-cr-revenue-55-yoy-growth-outlook"
    ]
   ]
  },
@@ -4108,541 +4145,653 @@
   ]
  },
  "AEROFLEX": {
-  "score": 8,
-  "parts": {
-   "track": 2,
-   "walk": 2,
-   "integrity": 4
-  },
-  "verdict": "Clean group-run company; ==missed FY26 growth guide (17% vs 20–25%)== but FY27 now tracking far ahead.",
-  "brief": {
-   "track": "5-yr sales +25%, profit +50%; ROCE 19%; CFO/PAT 0.84",
-   "walk": "FY26 growth 17% vs 20–25% guided; FY27 guide raised to ~60%",
-   "integrity": "No red flags found"
-  },
+  "verdict": "Clean, professionally run flow-solutions maker now growing fast on data-centre skids; large GST show-cause notice is the main risk.",
   "promoters": [
    {
     "name": "Aeroflex Enterprises Ltd (formerly Sat Industries)",
-    "role": "Promoter (59.84%)",
-    "note": "Listed parent; sold ₹189 cr in 2023 IPO OFS"
+    "role": "Promoter, holds ~60%",
+    "note": "Listed parent; sold shares via 2023 IPO OFS"
    },
    {
     "name": "Asad Daud",
     "role": "Managing Director",
-    "note": "Runs Aeroflex; key person in parent group"
+    "note": "Runs the business; FY25 pay Rs 1.15 cr"
    },
    {
     "name": "Harikant Turgalia",
     "role": "Director",
-    "note": "Senior executive of parent Aeroflex Enterprises/Sat group"
+    "note": "Senior figure in parent Sat/Aeroflex group"
    },
    {
     "name": "Italica Global FZC",
-    "role": "Promoter (5.63%)",
-    "note": "UAE-based promoter entity"
+    "role": "Promoter group",
+    "note": "UAE entity; also buys products from the company"
    }
   ],
-  "pledge": "0%",
-  "track": "Sales grew ~25% a year over 5 years and profit ~50%; FY25 income ₹379 cr (+18%), FY26 ₹443 cr (+17%), H1 FY27 ₹354 cr (+81%). ROCE 19%, ROE 14%, nearly debt-free (D/E 0.05), 5-yr CFO/PAT 0.84. 2023 IPO raised ₹162 cr fresh (debt repayment ₹32 cr, working capital ₹84 cr) plus ₹189 cr OFS by parent; ₹202 cr capex planned to FY28.",
-  "walk_talk": "For FY26 management guided 20–25% revenue growth and delivered ~17% (₹443 cr). For FY27 it guided ~35%, then raised it to ~60% (₹715–725 cr) after H1 grew 81%; skid capacity expansion (2,000→6,000 units, target 12,000–15,000) is on track.",
+  "pledge": "0% (Sep 2026)",
+  "track": "FY25 revenue Rs 376 cr, PAT Rs 52.5 cr; FY26 income Rs 443 cr (+17%), PAT Rs 55.5 cr. H1 FY27 income Rs 354 cr (+81%), PAT Rs 55 cr. Near debt-free.",
+  "capital": "Bought Hyd-Air Engineering (100%, ~Rs 28 cr) in 2024, now being merged. Raised Rs 55 cr preferential at Rs 182.70 (Dec 2025, non-promoters incl. Kacholia) and plans Rs 200.5 cr shares+warrants at Rs 524 to ValueQuest (Dec 2026) for skid capacity. Small dividend.",
+  "walk_talk": "FY26 call guided ~35% growth for FY27; after H1 grew 81% guidance was raised to Rs 715-725 cr (~60%). Skid capacity rose from 2,000 to 6,000 units; hose-assembly line commissioned at 12,000 vs 15,000 units planned.",
   "walk": "partly",
-  "integrity": "Zero pledge, no auditor, SEBI or court issues found. Promoter stake fell from 67.0% to 65.5% in Feb 2026 with no share sale shown (likely equity base change); parent sold shares only via IPO OFS.",
-  "flags": [],
+  "integrity": "No pledge, no SEBI or court actions found. Board has 4 of 7 independent directors; preferential issues went to outside investors, not promoters. One Company Secretary change in Jul 2025.",
+  "accounts": "Cash conversion decent (5y CFO/PAT ~0.8). Contingent: GST show-cause notices of Rs 77.6 cr (export ITC refunds, stayed by Bombay HC) and Rs 3.6 cr, plus ~Rs 40 cr income-tax demand under appeal; mid-size auditor, clean opinion.",
+  "flags": [
+   "GST show-cause notice Rs 77.6 cr (FY20-25 export refunds), stayed by HC",
+   "~Rs 40 cr income-tax demand under appeal",
+   "Receivable days rising (~107)",
+   "Two preferential issues in 13 months (non-promoter)"
+  ],
   "other_cos": [
    {
     "name": "Aeroflex Enterprises Ltd (formerly Sat Industries)",
-    "listed": "NSE: AEROENTER",
-    "note": "Holding company; main promoter"
+    "listed": "NSE/BSE",
+    "note": "Listed holding company; FY26 revenue ~Rs 698 cr"
    },
    {
     "name": "Sah Polymers Ltd",
-    "listed": "NSE: SAHPOLY",
-    "note": "FIBC/polymer bags; part of the Sat/Aeroflex group"
+    "listed": "NSE",
+    "note": "FIBC/polymer bags; part of the group"
+   },
+   {
+    "name": "Italica Global FZC",
+    "listed": "unlisted",
+    "note": "UAE promoter entity; bought Rs 2.8 cr goods in FY25"
    },
    {
     "name": "Aeroflex Neu Ltd",
     "listed": "unlisted",
-    "note": "Promoter-group entity holding Aeroflex shares"
+    "note": "Group entity"
    },
    {
-    "name": "Italica Global FZC",
+    "name": "SAT Foundation",
     "listed": "unlisted",
-    "note": "UAE promoter entity"
-   },
-   {
-    "name": "Hyd-Air Engineering",
-    "listed": "unlisted",
-    "note": "Subsidiary being merged into Aeroflex"
+    "note": "Group CSR trust; got Rs 0.9 cr CSR in FY25"
    }
   ],
   "other_count": 5,
-  "date": "2026-12-15",
+  "brief": {
+   "track": "FY26 income Rs 443 cr (+17%); H1 FY27 +81%; near debt-free",
+   "capital": "Hyd-Air bought and merging; 2 non-promoter pref issues for skid capex",
+   "walk": "FY27 guide raised 35% to ~60%; hose line 12k vs 15k units planned",
+   "integrity": "No pledge, independent board, no regulatory action found",
+   "accounts": "Rs 77.6 cr GST notice (stayed) + ~Rs 40 cr IT demand; clean audit"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 2,
+   "rpt_pct_sales": 1.7,
+   "promoter_loans": false,
+   "pay_pct_profit": 2.4,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": 1,
+   "contingent_cr": 81.2,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": null,
+   "ipo_money_ok": null,
+   "acq_record": "good",
+   "unrelated_diversify": false,
+   "team": "professional",
+   "succession": null,
+   "indep_board": true,
+   "concalls": "regular",
+   "segment_data": false,
+   "walk_record": {
+    "kept": 1,
+    "partly": 1,
+    "missed": 0,
+    "items": [
+     "FY27: guided ~35% growth, H1 +81% and guide raised to ~60% (kept, on track)",
+     "Hose assembly capacity: planned 15,000 units, commissioned 12,000 (partly)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
-   [
-    "Trendlyne – Aeroflex shareholding (Sep 2026)",
-    "https://trendlyne.com/equity/share-holding/1617407/AEROFLEX/latest/aeroflex-industries-ltd/"
-   ],
-   [
-    "Chittorgarh – Aeroflex IPO details",
-    "https://www.chittorgarh.com/ipo_faqs/aeroflex-industries-ipo/1482/"
-   ],
-   [
-    "Quartr – Aeroflex Q4 FY25 summary (FY26 guidance)",
-    "https://quartr.com/events/aeroflex-industries-limited-aeroflex-q4-24-25_FM7UtGlE"
-   ],
-   [
-    "Sovrenn – Aeroflex concall summaries",
-    "https://www.sovrenn.com/concall-summary/aeroflex-industries"
-   ],
-   [
-    "Whalesbook – Aeroflex FY26 ₹443 cr, targets 35% FY27",
-    "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Aeroflex-Hits-Record-indian-rupee443-Cr-Revenue-Targets-35percent-FY27-Growth-with-AI-Data-Centers/6a01c033707d23e84443dbba"
-   ],
-   [
-    "Free Press Journal – ₹202 cr capex by Mar 2028",
-    "https://www.freepressjournal.in/business/aeroflex-industries-to-invest-202-crore-by-march-2028-eyes-500-550-crore-additional-revenue"
-   ],
    [
     "Aeroflex FY2024-25 annual report (NSE)",
     "https://nsearchives.nseindia.com/annual_reports/AR_26862_AEROFLEX_2024_2025_A_11072025191218.pdf"
+   ],
+   [
+    "IIFL - Aeroflex FY26 directors' report",
+    "https://www.indiainfoline.com/company/aeroflex-industries-ltd/reports/directors-report"
+   ],
+   [
+    "Sovrenn - Aeroflex Q4 FY26 concall",
+    "https://www.sovrenn.com/knowledge/aeroflex-concall-summary-key-highlights-and-q4-fy-26-results"
+   ],
+   [
+    "Sovrenn - Aeroflex Q2 FY27 concall",
+    "https://www.sovrenn.com/knowledge/aeroflex-industries-q2-fy27-concall-rs-36-56-cr-pat-liquid-cooling-pipeline-outlook"
+   ],
+   [
+    "Ventura - Rs 200.5 cr preferential at Rs 524",
+    "https://www.venturasecurities.com/news/stocks/fundamental-stock-analysis/aeroflex-plans-a-200-53-crore-preferential-issue-at-524-a-share-can-data-centre-liquid-cooling-justify-the-dilution/"
+   ],
+   [
+    "Indian Chemical News - Hyd-Air acquisition",
+    "https://www.indianchemicalnews.com/general/aeroflex-industries-to-acquire-hyd-air-engineering-21236"
    ]
   ]
  },
  "ARIES": {
-  "score": 9,
-  "parts": {
-   "track": 2,
-   "walk": 3,
-   "integrity": 4
-  },
-  "verdict": "Steady family firm; ==hit its ₹950 cr FY26 gross revenue target== and cut debt from ₹143 cr to ₹56 cr.",
-  "brief": {
-   "track": "Sales ₹381→740 cr FY21–26; strong cash flow; ROE ~11–13%",
-   "walk": "Targeted ₹950 cr gross FY26 revenue; reported ₹957 cr",
-   "integrity": "No red flags found"
-  },
+  "verdict": "Steady family agri-nutrient firm; hit its Rs 950 cr FY26 target and cut debt, but has Rs 108 cr lent to a UAE subsidiary.",
   "promoters": [
    {
     "name": "Rahul Mirchandani",
     "role": "Chairman & MD",
-    "note": "Second-generation promoter; ~28.7% stake; led company since 2017 as MD"
+    "note": "Second-generation promoter; pay Rs 2.5 cr FY25"
    },
    {
     "name": "Dr Jimmy Mirchandani (late)",
-    "role": "Founder, former CMD",
-    "note": "Passed away Jan 2025"
+    "role": "Founder",
+    "note": "Died Jan 2025"
    },
    {
     "name": "Nitya Mirchandani",
-    "role": "Non-Executive Director",
-    "note": "Promoter family, ~12.6 yrs on board"
+    "role": "Non-executive Director",
+    "note": "Promoter family; rents premises to company"
    },
    {
     "name": "Armaan Mirchandani",
-    "role": "Additional Director",
-    "note": "Promoter family, joined board ~2025"
+    "role": "Employee (relative)",
+    "note": "Son of director; on payroll"
    }
   ],
-  "pledge": "0%",
-  "track": "Consolidated sales rose from ₹381 cr (FY21) to ₹740 cr (FY26) and profit from ₹16 cr to ₹42 cr (5-yr ~14%/17% CAGR). Cash conversion is strong (5-yr CFO/PAT 3.2x) and borrowings fell from ₹143 cr to ₹56 cr; ROCE 20.5% but 3-yr ROE only ~11%. Dividend payout is low (5–8%); March quarters are usually loss-making due to seasonality.",
-  "walk_talk": "Management targeted gross revenue of ₹950 cr for FY26 and reported ₹957 cr (+19%) with PAT up ~26%. Promised new plants (Lucknow, Sulphur Bentonite in UAE) are under way; growth continued in H1 FY27 (Q2 revenue +22%).",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "Sales rose about 14% a year over 5 years; FY26 gross revenue Rs 957 cr and PAT Rs 42 cr. Strong cash flow (5y CFO/PAT 3.2) and debt cut sharply; ROE only 11-13%.",
+  "capital": "No equity raised; promoter stake flat at 52.66%. Low dividend (Rs 1.2-2.5/share). Capex in Lucknow plant and a UAE sulphur-bentonite unit; Rs 108 cr lent to UAE subsidiary Golden Harvest, still rising.",
+  "walk_talk": "Targeted Rs 950 cr gross revenue for FY26 and reported Rs 957 cr. New plants were announced without firm dates. Growth continued in H1 FY27 (revenue +18%).",
   "walk": "kept",
-  "integrity": "Promoters declared no encumbrance for FY26; promoter holding flat at 52.66% since 2017; auditor gave an unmodified opinion for FY25. No SEBI, default or auditor-resignation issues found.",
-  "flags": [],
+  "integrity": "No pledge, no dilution and no regulatory issues found. Half the board is independent. Related-party deals are mostly with subsidiaries; promoter rent is small.",
+  "accounts": "Cash conversion is strong and receivable days fell to 51. Clean audit, but by a small proprietor firm (Kirti D. Shah & Associates). Other income is high (about 22% of profit).",
+  "flags": [
+   "Rs 108 cr loan to UAE subsidiary Golden Harvest, rising",
+   "Small proprietor-run audit firm"
+  ],
   "other_cos": [
    {
     "name": "Golden Harvest Middle East FZC",
     "listed": "unlisted",
-    "note": "UAE subsidiary of Aries Agro"
+    "note": "UAE subsidiary; owes Aries Rs 108 cr"
    },
    {
     "name": "Amarak Chemicals FZC",
     "listed": "unlisted",
-    "note": "UAE fertiliser maker; 49% held via Golden Harvest"
+    "note": "UAE associate; Aries bought Rs 5 cr from it in H2 FY26"
    },
    {
-    "name": "Aries Agro Care Pvt Ltd",
+    "name": "Mirabelle Agro Manufacturing Pvt Ltd",
     "listed": "unlisted",
-    "note": "Plant nutrition products, group company"
+    "note": "Wholly owned subsidiary; contract maker"
    },
    {
     "name": "Aries Agro Equipments Pvt Ltd",
     "listed": "unlisted",
-    "note": "Agri/animal husbandry services, group company"
-   },
-   {
-    "name": "Aries Agro Produce Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Micronutrient products, group company"
-   },
-   {
-    "name": "Aries East-West Nutrients Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Group company"
-   },
-   {
-    "name": "Sreeni Agro Chemicals Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Group company"
-   },
-   {
-    "name": "Blossoms International Ltd",
-    "listed": "unlisted",
-    "note": "Group company"
+    "note": "Wholly owned subsidiary"
    }
   ],
-  "other_count": 8,
-  "date": "2026-12-15",
+  "other_count": 4,
+  "brief": {
+   "track": "Sales 5y +14%; CFO/PAT 3.2; debt cut; ROE ~11-13%",
+   "capital": "No dilution; low payout; Rs 108 cr lent to UAE subsidiary",
+   "walk": "Targeted Rs 950 cr gross FY26 revenue; got Rs 957 cr",
+   "integrity": "No pledge, no dilution, half board independent",
+   "accounts": "Strong cash flow; clean audit by small firm"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": 0.1,
+   "promoter_loans": false,
+   "pay_pct_profit": 7.4,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": 0,
+   "contingent_cr": null,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "up",
+   "ipo_money_ok": null,
+   "acq_record": "none",
+   "unrelated_diversify": false,
+   "team": "mixed",
+   "succession": true,
+   "indep_board": true,
+   "concalls": "regular",
+   "segment_data": false,
+   "walk_record": {
+    "kept": 1,
+    "partly": 0,
+    "missed": 0,
+    "items": [
+     "FY26: targeted gross revenue Rs 950 cr, got Rs 957 cr (kept)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Screener – Aries Agro consolidated",
-    "https://www.screener.in/company/ARIES/consolidated/"
+    "NSE: Aries FY26 press release",
+    "https://nsearchives.nseindia.com/corporate/ARIES_29052026160853_LettertoBSENSEPressRelease29052026FinalUpload.pdf"
    ],
    [
-    "Simply Wall St – Aries Agro management",
-    "https://simplywall.st/stocks/in/materials/bse-532935/aries-agro-shares/management"
+    "NSE: Aries FY26 results with RPT disclosure",
+    "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_162988_28052026192124_iXBRL_WEB.html"
    ],
    [
-    "Arthneeti – Aries Agro concall (₹950 cr target)",
-    "https://www.arthneeti.com/stocks/aries-agro/concall/q1-fy26-earnings-call-analysis"
+    "IIFL: Aries directors' report FY25",
+    "https://www.indiainfoline.com/company/aries-agro-ltd/reports/directors-report"
    ],
    [
-    "Whalesbook – Aries Agro FY26 revenue ₹957 cr",
-    "https://www.whalesbook.com/corporate-news/English/agriculture/Aries-Agro-FY26-Revenue-Jumps-19percent-To-indian-rupee957-Crore-PAT-Up-265percent/6a196b4f6ec823f1f29183ab"
-   ],
-   [
-    "IIFL – Aries Agro auditor's report",
+    "IIFL: Aries auditor's report FY25",
     "https://www.indiainfoline.com/company/aries-agro-ltd/reports/auditors-report"
    ],
    [
-    "ScanX – Promoters declare no encumbrance FY26",
-    "https://scanx.trade/stock-market-news/companies/aries-agro-promoters-declare-no-encumbrance-for-fy-2025-26/40874673"
+    "Arthneeti: Aries concall (Rs 950 cr target)",
+    "https://www.arthneeti.com/stocks/aries-agro/concall/q1-fy26-earnings-call-analysis"
    ],
    [
-    "NSE – Intimation of death of Dr Jimmy Mirchandani",
-    "https://nsearchives.nseindia.com/corporate/ARIES_27012025103334_LettertoNSEDeathJM27012025.pdf"
+    "SMEStreet: Aries H1 FY27",
+    "https://smestreet.in/infocus/aries-agro-h1-fy27-pat-rises-2662-to-3490-crore-12815961"
    ],
    [
-    "NSE – Amarak no longer a subsidiary (2019)",
-    "https://nsearchives.nseindia.com/corporate/ARIES_16092019125713_LettertoNSEAmarakNotaSubsidiary16092019_102.pdf"
-   ],
-   [
-    "MarketScreener – Mirchandani group links",
-    "https://uk.marketscreener.com/insider/RAHUL-T-MIRCHANDANI-A0U85W/relations/"
+    "NSE: governance filing (board)",
+    "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_GOVERNANCE_151777_21042026131030_iXBRL_WEB.html"
    ]
   ]
  },
  "BHAGERIA": {
-  "score": 7,
-  "parts": {
-   "track": 1,
-   "walk": 2,
-   "integrity": 4
-  },
-  "verdict": "Clean, rising promoter stake, but ==5-yr profit growth is -6% and 3-yr ROE only ~6%==; new capacity now lifting earnings.",
-  "brief": {
-   "track": "Profit ₹62 cr FY21→₹50 cr FY26; ROE ~6%; good cash",
-   "walk": "H-acid, plasticizers delivered; 26–27% margin target not reached",
-   "integrity": "No red flags found"
-  },
+  "verdict": "Clean promoters with zero pledge and good cash flow, but 5-year profit fell; new capacity is now lifting earnings sharply.",
   "promoters": [
    {
     "name": "Suresh Bhageria",
     "role": "Executive Chairman",
-    "note": "~32 yrs with company; largest individual holder"
+    "note": "Co-promoter; 30+ years in dyes and chemicals"
    },
    {
     "name": "Vinod Bhageria",
     "role": "Managing Director",
-    "note": "Long-time promoter director"
+    "note": "Co-promoter"
    },
    {
     "name": "Vikas Bhageria",
     "role": "Joint MD",
-    "note": "Next generation, ~11.5 yrs on board"
+    "note": "Next generation of the family"
    }
   ],
-  "pledge": "0%",
-  "track": "Standalone sales grew from ₹399 cr (FY21) to ₹871 cr (FY26), but profit fell from ₹62 cr to ₹50 cr after a FY23–24 slump (₹15–20 cr); 3-yr ROE ~6%, ROCE 11%. Cash conversion is good (5-yr CFO/PAT 1.46) and dividend payout ~15–29%. Borrowings rose in FY26 (consolidated non-current debt ₹76 cr) to fund ~₹152 cr capex incl. a 32 MW solar project.",
-  "walk_talk": "Management promised H-acid expansion and entry into plasticizers/ethoxylates; plasticizers began commercial production in Oct 2025 and H2 results jumped (Q2 FY27 revenue ₹453 cr, PAT ₹58 cr). The medium-term 26–27% EBITDA margin target is not yet met (~18% in Q2 FY27), and specialty-chemical share target (20–22%) has no timeline.",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "Sales roughly doubled from about Rs 399 cr (FY21) to Rs 871 cr (FY26), but profit fell from about Rs 62 cr to Rs 50 cr after a FY23-24 slump; 3-year ROE only ~6%. Cash conversion is good (5y CFO/profit 1.46) and debt is low. Q2 FY27 revenue jumped 121% to Rs 453 cr with PAT ~Rs 56-58 cr.",
+  "capital": "No equity dilution; dividend payout ~20%. Capex into plasticizers/ethoxylates and a Rs 152 cr, 32 MW solar project (70% term-loan funded), so debt rose from a very low base. Incremental returns now look good as new lines ramp up.",
+  "walk_talk": "Entry into plasticizers/polymer additives happened in H1 FY26 and earnings jumped after. The 32 MW solar project was due by early FY27; a 7 MW unit was commissioned in Feb 2026 and total solar was 21 MW in FY26, so it is only partly done. No numeric revenue or margin guidance in recent filings.",
   "walk": "partly",
-  "integrity": "Zero pledge; promoter holding has crept up from 70.9% (2021) to 71.9%; regular dividends; no SEBI, auditor or default issues found.",
-  "flags": [],
+  "integrity": "Zero pledge, promoter stake steady to slightly up (71.75% to 71.85%), regular dividends, 4 of 7 directors independent. A March 2026 oleum tank fume leak led the state pollution board to order closure of the H-acid sulphonation section; CARE put the rating on watch, then reaffirmed A/Stable in Sep 2026.",
+  "accounts": "Good cash conversion (5y CFO/PAT 1.46) and falling debtor days (93 to 67). Clean audit by Sarda & Pareek; small disputed tax dues (~Rs 2.4 cr in FY24 report).",
+  "flags": [
+   "5-year profit growth negative; 3-year ROE ~6%",
+   "Mar 2026 fume leak: MPCB closure order on H-acid sulphonation (30-35% of revenue)",
+   "Debt rising for solar capex"
+  ],
   "other_cos": [
-   {
-    "name": "Bhageria Trade-Invest Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Promoter holding company (15.16% of Bhageria)"
-   },
-   {
-    "name": "Akashdeep International Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Promoter entity (12.14% of Bhageria)"
-   },
    {
     "name": "Bhageria & Jajodia Pharmaceuticals Pvt Ltd",
     "listed": "unlisted",
-    "note": "Pharma business linked to the group"
+    "note": "Pharma unit, consolidated in Bhageria"
    },
    {
     "name": "Salasar Renewables Pvt Ltd",
     "listed": "unlisted",
-    "note": "Renewable energy"
+    "note": "Solar subsidiary"
    },
    {
     "name": "Hikaru Solar Power Pvt Ltd",
     "listed": "unlisted",
-    "note": "Solar power"
+    "note": "Solar subsidiary"
    },
    {
     "name": "New Ahilyanagar Solar Pvt Ltd",
     "listed": "unlisted",
-    "note": "Solar power"
+    "note": "Solar subsidiary"
    },
    {
     "name": "Rahuri Cleantech Pvt Ltd",
     "listed": "unlisted",
-    "note": "Clean energy"
-   },
-   {
-    "name": "Bhageria Exim Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Trading"
-   },
-   {
-    "name": "Dhanmati Investment Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Investment company"
-   },
-   {
-    "name": "Bhageria Foundation",
-    "listed": "unlisted",
-    "note": "Charitable foundation"
+    "note": "Clean energy subsidiary"
    }
   ],
-  "other_count": 10,
-  "date": "2026-12-15",
+  "other_count": null,
+  "brief": {
+   "track": "Sales 2x in 5y but profit Rs 62 cr to Rs 50 cr; ROE ~6%; now surging",
+   "capital": "No dilution; ~20% payout; debt-funded solar and plasticizer capex",
+   "walk": "Plasticizers started; 32 MW solar only partly built by early FY27",
+   "integrity": "Zero pledge, 4/7 independent; Mar 2026 pollution-board closure order",
+   "accounts": "CFO 1.46x profit over 5y; clean audit; small tax disputes"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": null,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": null,
+   "promoter_loans": false,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": null,
+   "contingent_cr": null,
+   "regulatory": [
+    "Mar 2026: Maharashtra Pollution Control Board closure notice for H-acid sulphonation section after oleum fume leak"
+   ],
+   "past_bad_cos": [],
+   "rating_trend": "stable",
+   "ipo_money_ok": null,
+   "acq_record": "none",
+   "unrelated_diversify": true,
+   "team": "mixed",
+   "succession": true,
+   "indep_board": true,
+   "concalls": "some",
+   "segment_data": true,
+   "walk_record": {
+    "kept": 1,
+    "partly": 1,
+    "missed": 0,
+    "items": [
+     "FY26: start plasticizers/polymer additives - began H1 FY26 (kept)",
+     "FY27: 32 MW solar project by early FY27 - 7 MW added Feb 2026, 21 MW total in FY26 (partly)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Screener – Bhageria Industries",
-    "https://www.screener.in/company/BHAGERIA/"
+    "CARE Ratings - Bhageria (Mar 2026, watch negative)",
+    "https://www.careratings.com/upload/CompanyFiles/PR/202603130352_Bhageria_Industries_Limited.pdf"
    ],
    [
-    "Trendlyne – Bhageria shareholding (Sep 2026)",
+    "NSE - CARE reaffirmation Sep 2026",
+    "https://nsearchives.nseindia.com/corporate/BHAGERIA_30092026114816_BSENSE_Credit_rating-26-27.pdf"
+   ],
+   [
+    "Trendlyne - Bhageria shareholding Sep 2026",
     "https://trendlyne.com/equity/share-holding/1980/BHAGERIA/latest/bhageria-industries-ltd"
    ],
    [
-    "Simply Wall St – Bhageria management",
-    "https://simplywall.st/stocks/in/materials/nse-bhageria/bhageria-industries-shares/management"
+    "Arthneeti - Bhageria Q2 FY27 results",
+    "https://www.arthneeti.com/insights/bhageria-indust-q2-fy27-earnings"
    ],
    [
-    "Arthneeti – Bhageria Q2 FY26 concall",
-    "https://www.arthneeti.com/stocks/bhageria-indust/concall/q2-fy26-earnings-call-analysis"
+    "IIFL - Bhageria auditor's report",
+    "https://www.indiainfoline.com/company/bhageria-industries-ltd/reports/auditors-report"
    ],
    [
-    "Whalesbook – Bhageria FY26 revenue +46%, debt up",
-    "https://www.whalesbook.com/corporate-news/English/chemicals/Bhageria-Industries-FY26-Revenue-Jumps-46percent-Debt-Surges-25x/69f5af4408235f0c2a424d89"
+    "Whalesbook - FY26 profit Rs 50.3 cr",
+    "https://www.whalesbook.com/corporate-news/English/chemicals/Bhageria-Industries-Posts-indian-rupee503-Cr-FY26-Profit-Recommends-indian-rupee250-Dividend/69f5aa8f08235f0c2a42459e"
    ],
    [
-    "Indian Chemical News – plasticizers & ethoxylates start",
-    "https://www.indianchemicalnews.com/chemical/bhageria-industries-commences-commercial-production-of-new-plasticizers-ethoxylates-27779"
-   ],
-   [
-    "Sahi – Q2 FY27 results",
-    "https://www.sahi.com/news/bhageria-industries-posts-q2-net-profit-of-58-3-cr-as-revenue-hits-450-cr"
-   ],
-   [
-    "Tofler – Suresh Bhageria directorships",
-    "https://tofler.in/suresh-keshavdeo-bhageria/director/00540285"
+    "Angel One - 7 MW solar plant commissioned",
+    "https://www.angelone.in/news/stocks/bhageria-industries-share-price-in-focus-subsidiary-commissions-7-mw-solar-plant-at-pimpalgaon-wagha"
    ]
   ]
  },
  "CEIGALL": {
-  "score": 8,
-  "parts": {
-   "track": 2,
-   "walk": 3,
-   "integrity": 3
-  },
-  "verdict": "Beat its own targets: ==FY26 order inflow ₹11,332 cr vs ₹5,500 cr guided==; cash flow remains negative.",
-  "brief": {
-   "track": "5-yr sales +36%, profit +22%; ROE 15–22%; CFO negative",
-   "walk": "FY26: revenue +17% vs 10–15% guide; orders double target",
-   "integrity": "Negative cash flow from HAM projects; debt rising"
-  },
+  "verdict": "Founder-led road EPC that beat its own targets; weak cash flow from HAM projects and rising debt are the watch points.",
   "promoters": [
    {
     "name": "Ramneek Sehgal",
     "role": "Chairman & MD",
-    "note": "Founder (2002); with HUF and family trust controls ~70% of company"
+    "note": "Founded the company in 2002 (Ludhiana); runs daily operations"
    },
    {
-    "name": "Simran Sehgal",
+    "name": "Sehgal family (HUF, trust, relatives)",
     "role": "Promoter group",
-    "note": "4.53% holding"
-   },
-   {
-    "name": "Mohinder Pal Singh",
-    "role": "Promoter group",
-    "note": "4.55% holding"
+    "note": "Promoter group holds 82%"
    }
   ],
-  "pledge": "0%",
-  "track": "Sales grew ~36% a year over 5 years and profit ~22%; FY26 revenue ₹4,022 cr (+17%), PAT ₹312 cr. ROE 15% (3-yr 22%), D/E 0.77. Cash from operations has been negative over 5 years (CFO/PAT -0.86) as equity goes into HAM road projects. IPO Aug 2024: ₹684 cr fresh (₹385 cr debt repayment, ₹100 cr equipment) plus ₹568 cr promoter OFS; token dividend.",
-  "walk_talk": "For FY26 management guided 10–15% revenue growth and ₹5,000–5,500 cr order inflow; it delivered 17% growth and ₹11,332 cr inflow, taking the order book to ₹18,554 cr (₹22,681 cr by Sep 2026). FY25 was weaker (PAT -5.8%). FY27 guide is 15%+ revenue and ₹5,500–6,000 cr orders; H1 revenue +21%.",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "Sales grew ~36% a year over 5 years to Rs 4,022 cr in FY26 (+17%); H1 FY27 revenue +21%, PAT +45%. ROE 15% (3y 22%). Operating cash flow negative over 5 years as equity goes into HAM roads; consolidated debt ~Rs 1,730 cr.",
+  "capital": "IPO (Aug 2024) raised Rs 684 cr fresh for debt repayment and equipment, fully used with no deviation per monitoring agency. Equity tied up in HAM SPVs; plans Rs 250 cr asset sales. Token dividend.",
+  "walk_talk": "For FY26 it guided 10-15% revenue growth and Rs 5,000-5,500 cr orders; it got 17% and about Rs 11,300 cr. FY27 guide is 15%+ revenue and Rs 6,000 cr orders; H1 revenue +21% and Rs 5,400 cr orders so far.",
   "walk": "kept",
-  "integrity": "Zero pledge, promoter holding steady at 82%; no SEBI, auditor or default issues found. Main concern is weak cash conversion and rising leverage from capital-heavy HAM projects.",
+  "integrity": "Zero pledge, stable 82% promoter stake, majority-independent board, no SEBI or default issues found. Only small exchange fines (Rs 20,000 each) for a late board-meeting notice.",
+  "accounts": "5y CFO/profit is negative (HAM); clean audit by mid-size firm B.D. Bansal & Co. Contingents ~Rs 189 cr (FY24), mainly a guarantee for an SPV.",
   "flags": [
-   "Operating cash flow negative over 5 years (HAM)",
-   "Debt-to-equity rising to 0.77"
+   "Operating cash flow negative over 5 years (HAM projects)",
+   "Consolidated debt ~Rs 1,730 cr and rising",
+   "Corporate guarantee Rs 186 cr for Bathinda-Dabwali SPV"
   ],
   "other_cos": [
    {
     "name": "Ceigall Infra Projects Pvt Ltd",
     "listed": "unlisted",
-    "note": "Subsidiary; part of IPO debt repayment"
-   },
-   {
-    "name": "Ceigall Ludhiana Rupnagar Greenfield Highway Pvt Ltd",
-    "listed": "unlisted",
-    "note": "HAM road SPV"
-   },
-   {
-    "name": "Ceigall Ludhiana Bathinda Greenfield Highway Pvt Ltd",
-    "listed": "unlisted",
-    "note": "HAM road SPV"
+    "note": "Subsidiary"
    },
    {
     "name": "Ceigall Bathinda Dabwali Highways Pvt Ltd",
     "listed": "unlisted",
-    "note": "HAM road SPV"
+    "note": "HAM SPV; up for sale"
    },
    {
     "name": "Ceigall Malout Abohar Sadhuwali Highways Pvt Ltd",
     "listed": "unlisted",
-    "note": "HAM road SPV"
+    "note": "HAM SPV"
    },
    {
     "name": "Ceigall Southern Ludhiana Bypass Pvt Ltd",
     "listed": "unlisted",
-    "note": "HAM road SPV"
+    "note": "HAM SPV"
    },
    {
     "name": "Ceigall Jalbehra Shahbad Greenfield Highway Pvt Ltd",
     "listed": "unlisted",
-    "note": "HAM road SPV"
+    "note": "HAM SPV; up for sale"
+   },
+   {
+    "name": "Ceigall Ludhiana Rupnagar Greenfield Highway Pvt Ltd",
+    "listed": "unlisted",
+    "note": "HAM SPV"
+   },
+   {
+    "name": "Ceigall Ludhiana Bathinda Greenfield Highway Pvt Ltd",
+    "listed": "unlisted",
+    "note": "HAM SPV"
    }
   ],
   "other_count": 7,
-  "date": "2026-12-15",
+  "brief": {
+   "track": "5y sales +36%/yr; FY26 Rs 4,022 cr; ROE 15%; CFO negative",
+   "capital": "IPO money used as stated; equity locked in HAM SPVs",
+   "walk": "FY26: +17% vs 10-15% guide; orders ~2x target",
+   "integrity": "No pledge, steady 82% stake, majority-independent board",
+   "accounts": "Negative CFO; Rs 186 cr SPV guarantee; mid-size auditor"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": null,
+   "promoter_loans": false,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": 0,
+   "contingent_cr": 189,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "stable",
+   "ipo_money_ok": true,
+   "acq_record": "none",
+   "unrelated_diversify": false,
+   "team": "mixed",
+   "succession": null,
+   "indep_board": true,
+   "concalls": "regular",
+   "segment_data": null,
+   "walk_record": {
+    "kept": 3,
+    "partly": 0,
+    "missed": 0,
+    "items": [
+     "FY26: guided revenue +10-15%, got +17% (kept)",
+     "FY26: guided orders Rs 5,000-5,500 cr, got ~Rs 11,300 cr (kept)",
+     "IPO objects: debt repayment/equipment fully deployed, no deviation (kept)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Trendlyne – Ceigall shareholding",
-    "https://trendlyne.com/equity/share-holding/2484735/CEIGALL/31-03-2026/ceigall-india-ltd/"
+    "TradeBrains - Q2 FY27 and FY27 guidance",
+    "https://tradebrains.in/indian-markets/ceigall-india-targets-15-revenue-growth-in-fy27-with-22681-cr-order-book-can-new-project-wins-drive-further-growth-12932108"
    ],
    [
-    "IPO Watch – Ceigall IPO objects",
-    "https://ipowatch.in/ceigall-india-ipo-details/"
+    "ScanX - FY26 results",
+    "https://scanx.trade/stock-market-news/companies/ceigall-india-fy26-results-revenue-up-17-4-022-crore/52231638"
    ],
    [
-    "Quartr – Ceigall Q4 FY25 (FY26 guidance)",
-    "https://quartr.com/events/ceigall-india-ltd-ceigall-q4-24-25_FADNBje8"
+    "NSE - India Ratings letter Jul 2026",
+    "https://nsearchives.nseindia.com/corporate/ceigall_09072026103258_Intimation.pdf"
    ],
    [
-    "Quartr – Ceigall Q4 FY26 summary",
-    "https://quartr.com/events/ceigall-india-ltd-ceigall-q4-25-26_FADNBjeG"
+    "Crisil - rating rationale Mar 2025",
+    "https://crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/CeigallIndiaLimited_March 17_ 2025_RR_363088.html"
    ],
    [
-    "StockGro – Ceigall tops FY26 order target",
-    "https://www.stockgro.club/posts/gaurav-narendra-puri/ceigall-india-tops-fy26-order-inflow-target-eyes-10-15-revenue-growth-3020b92e-790a-4da4-81fc-95ead8e6e5cf/"
+    "Goodreturns - notes to accounts",
+    "https://www.goodreturns.in/company/ceigall-india/notes-to-account.html"
    ],
    [
-    "Equitybulls – Ceigall Q2/H1 FY27",
-    "https://www.equitybulls.com/news/378574/ceigall-india-limited-reports-q2-and-h1-fy27-financial-performance"
+    "NSE - governance filing",
+    "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_GOVERNANCE_153710_28042026180350_iXBRL_WEB.html"
    ],
    [
-    "Tofler – Ramneek Sehgal directorships",
+    "Tofler - Ramneek Sehgal",
     "https://www.tofler.in/ramneek-sehgal/director/01614465"
    ]
   ]
  },
  "CORDSCABLE": {
-  "score": 8,
-  "parts": {
-   "track": 2,
-   "walk": 2,
-   "integrity": 4
-  },
-  "verdict": "Veteran-run, clean cable maker with good cash flow, but ==margins fell from ~10.5% to ~6%== over five years.",
-  "brief": {
-   "track": "5-yr sales +24%, profit +37%; ROE ~9–11%; CFO 2.6x",
-   "walk": "No public guidance found; growth steady, margins thin",
-   "integrity": "No red flags found"
-  },
+  "verdict": "Clean, family-run small cable maker with good cash flow and promoter buying; margins thin (~6%) and no public guidance.",
   "promoters": [
    {
     "name": "Naveen Sawhney",
     "role": "Chairman & MD",
-    "note": "Co-founder; mechanical engineer, 50+ yrs in cables; holds 47.2%"
+    "note": "Co-founder; MD since 1995; cable industry veteran"
    },
    {
     "name": "Varun Sawhney",
-    "role": "VP Marketing, HR & IT",
-    "note": "Promoter group, 1.86%"
+    "role": "Promoter group, executive",
+    "note": "Bought shares in market Nov 2025"
    },
    {
     "name": "Gaurav Sawhney",
-    "role": "VP Finance & Banking",
-    "note": "Promoter group, 1.54%"
+    "role": "Promoter group, executive",
+    "note": "Finance and banking role"
    },
    {
-    "name": "Pawan Maheswari",
-    "role": "Whole-Time Director",
-    "note": "Chartered accountant, 26+ yrs in finance (non-promoter)"
+    "name": "Naveen Sawhney HUF",
+    "role": "Promoter group",
+    "note": "Added to promoter group; bought shares Mar 2026"
    }
   ],
-  "pledge": "0%",
-  "track": "Sales grew ~24% a year over 5 years to ₹954 cr in FY26 (+20%) and profit ~37% a year, but from a small base: net margin ~2–3% and ROE ~9–11%. Operating margin slid from ~10.5% (FY21) to ~6%. Cash conversion is strong (5-yr CFO/PAT 2.6x), net debt/equity ~0.4; small dividend.",
-  "walk_talk": "No explicit revenue or capacity guidance found in public concall summaries. Delivery has been steady: FY26 revenue +20% and PAT +41%, Q2 FY27 revenue +56% to ₹352 cr; margin has stayed stuck near 6%.",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "Sales grew ~24% a year over 5 years to Rs 954 cr in FY26; profit ~37% a year but from a small base (net margin ~3%, ROE ~11%). 5y CFO/profit 2.6x; debt-to-equity 0.44. Q2 FY27 revenue +56%.",
+  "capital": "Growth funded from internal cash and bank debt; no equity issues. Small rising dividend (Rs 1.20/share FY26 vs Rs 1.00). No acquisitions.",
+  "walk_talk": "No concalls or public guidance found, so promises cannot be checked. Delivery has been steady growth with flat ~6% operating margin.",
   "walk": "partly",
-  "integrity": "Zero pledge; promoter holding inching up (51.8%→52.5%); no SEBI, auditor or default issues found.",
-  "flags": [],
+  "integrity": "Zero pledge; promoters bought in the market in Nov 2025 and Mar 2026; 4 of 6 directors independent; no SEBI or default issues found. CARE upgraded rating to BBB+ (Oct 2026).",
+  "accounts": "Strong cash conversion; clean audit by small firm Alok Misra & Co. Disputed GST/income-tax dues of a few crore; no loans to related parties.",
+  "flags": [
+   "Thin margins (~6% OPM, ~3% net)",
+   "No concalls or guidance",
+   "Small auditor"
+  ],
   "other_cos": [
    {
     "name": "Cords India Pvt Ltd",
     "listed": "unlisted",
-    "note": "Old promoter company, struck off"
+    "note": "Old promoter company (1985); struck off"
    }
   ],
   "other_count": 1,
-  "date": "2026-12-15",
+  "brief": {
+   "track": "5y sales +24%/yr to Rs 954 cr; ROE ~11%; CFO/profit 2.6x",
+   "capital": "Self-funded; no dilution; small rising dividend",
+   "walk": "No guidance given; steady growth, flat ~6% margin",
+   "integrity": "No pledge; promoters buying; rating upgraded to BBB+",
+   "accounts": "Strong cash; clean audit by small firm; small tax disputes"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": true,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": null,
+   "promoter_loans": false,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": 0,
+   "contingent_cr": null,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "up",
+   "ipo_money_ok": null,
+   "acq_record": "none",
+   "unrelated_diversify": false,
+   "team": "mixed",
+   "succession": true,
+   "indep_board": true,
+   "concalls": "none",
+   "segment_data": null,
+   "walk_record": {
+    "kept": 0,
+    "partly": 0,
+    "missed": 0,
+    "items": []
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Trendlyne – Cords Cable shareholding (Sep 2026)",
-    "https://trendlyne.com/equity/share-holding/281/CORDSCABLE/latest/cords-cable-industries-ltd"
+    "NSE - CARE rating upgrade Oct 2026",
+    "https://nsearchives.nseindia.com/corporate/CORDSCABLE_09102026110113_Credit_Rating.pdf"
    ],
    [
-    "Simply Wall St – Cords Cable management",
-    "https://simplywall.st/stocks/in/capital-goods/nse-cordscable/cords-cable-industries-shares/management"
+    "Trendlyne - insider trades",
+    "https://trendlyne.com/equity/insider-trading-sast/all/CORDSCABLE/281/cords-cable-industries-ltd"
    ],
    [
-    "Cords Cable – Board of directors profiles",
-    "https://cordscable.com/profile-of-board-of-directors/"
+    "IIFL - FY26 auditor report",
+    "https://www.indiainfoline.com/company/cords-cable-industries-ltd/reports/auditors-report"
    ],
    [
-    "MarketsMojo – Q4 FY26 margin pressure",
-    "https://www.marketsmojo.com/news/result-analysis/cords-cable-industries-q4-fy26-profit-surge-masks-margin-pressure-4020626"
+    "IIFL - FY26 directors report",
+    "https://www.indiainfoline.com/company/cords-cable-industries-ltd/reports/directors-report"
    ],
    [
-    "Whalesbook – Cords Cable FY26 ₹954 cr",
-    "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Cords-Cable-FY26-Revenue-Jumps-20percent-To-indian-rupee954-Cr-Profit-Soars-41percent/6a180a790c0232fe81a8f408"
-   ],
-   [
-    "Univest – Cords Cable Q2 FY27",
-    "https://univest.in/blogs/cords-cable-industries-q2-results-fy27-pat-10-crore"
-   ],
-   [
-    "Qorpiq – Naveen Sawhney directorships",
+    "Qorpiq - Naveen Sawhney directorships",
     "https://qorpiq.com/director/naveen-sawhney/00893704"
    ]
   ]
@@ -8497,49 +8646,47 @@
   ]
  },
  "AVTNPL": {
-  "score": 7,
-  "parts": {
-   "track": 2,
-   "walk": 2,
-   "integrity": 3
-  },
-  "verdict": "Steady A.V. Thomas group exporter, ==ICRA A+ (Stable), zero pledge==; weak cash conversion lately.",
-  "brief": {
-   "track": "5y sales +8%, profit +8%, ROE 12%, ~20% payout",
-   "walk": "No formal guidance; FY26 revenue +28%, profit +34%",
-   "integrity": "Clean record; cash flow weak in FY25–FY26"
-  },
+  "verdict": "Clean, debt-light A.V. Thomas group exporter with zero pledge; profits now rising, but cash conversion and working capital are weak.",
   "promoters": [
    {
     "name": "Ajit Thomas",
-    "role": "Chairman (Non-Executive)",
+    "role": "Chairman (non-executive)",
     "note": "Heads the A.V. Thomas Group"
    },
    {
-    "name": "Shanthi Thomas",
-    "role": "Director",
-    "note": "Promoter family"
+    "name": "Rahul Thomas",
+    "role": "Non-executive director",
+    "note": "Son of Ajit Thomas; on board since Jun 2024; director of AVT McCormick Ingredients"
+   },
+   {
+    "name": "Siddharth Thomas",
+    "role": "Non-executive director",
+    "note": "Son of Ajit Thomas; joined board Jun 2026; equity analyst background"
    },
    {
     "name": "K. Nandakumar",
-    "role": "Manager & CEO",
+    "role": "Manager & CEO (professional)",
     "note": "Appointed May 2026 for 5 years"
    }
   ],
-  "pledge": "0%",
-  "track": "Consolidated sales rose from ₹485 cr (FY21) to ₹713 cr (FY26) and profit from ₹45 cr to ₹65 cr; 5-year growth about 8% each, ROE 12%, ROCE 14% (down from 27% in FY22). Pays about 20% of profit as dividend; CFO/profit 0.65 over 5 years, with CFO −₹32 cr in FY25 and only ₹12 cr in FY26.",
-  "walk_talk": "No numeric guidance found. After a dip (profit ₹77 cr FY23 to ₹48 cr FY25), FY26 recovered to ₹713 cr revenue and ₹65 cr profit, and Q2 FY27 PAT rose 132% to ₹30.9 cr.",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "Sales rose from Rs 485 cr (FY21) to Rs 713 cr (FY26) and Rs 879 cr TTM; profit went from Rs 45 cr to Rs 65 cr (FY26) and Rs 101 cr TTM after a FY24-25 dip. 5-year growth is only about 8% a year and 3-year ROE about 11%. Debt is low (Rs 87 cr in Sep 2026).",
+  "capital": "No big acquisitions or equity dilution; promoter holding steady at 75%. Pays about 19-24% of profit as dividend. Borrowings rose to about Rs 114 cr in FY25-26 to fund working capital, now easing.",
+  "walk_talk": "No formal numeric guidance or concalls found, so there is little to check. Results recovered strongly: FY26 profit +35% and Q2 FY27 PAT Rs 30.9 cr vs Rs 13.3 cr a year ago.",
   "walk": "partly",
-  "integrity": "No pledge, legal or auditor issues found; ICRA reaffirmed A+ (Stable)/A1+ in Dec 2025 and gearing is low. Main concern is rising working capital (about 65% of sales) and weak recent cash flow.",
+  "integrity": "Long-standing plantation-group promoters with zero pledge and no SEBI or court actions found. Promoters are non-executive and the business is run by a hired CEO. No concalls, so disclosure is thin.",
+  "accounts": "Cash conversion is weak: CFO was Rs -32 cr in FY25 and Rs 12 cr in FY26 against Rs 48-65 cr profit, with ~123 debtor days and ~350 inventory days. Audit by Suri & Co is clean; disputed tax dues about Rs 25 cr.",
   "flags": [
-   "Weak cash flow: CFO ₹12 cr vs ₹65 cr profit FY26",
-   "Top 5 customers over 80% of sales"
+   "Weak cash flow: CFO Rs 12 cr vs Rs 65 cr profit in FY26 (Rs -32 cr in FY25)",
+   "Very high inventory (~350 days) and debtor days rising to 123",
+   "No concalls or guidance; thin disclosure",
+   "Database audit trail not enabled (auditor remark FY26)"
   ],
   "other_cos": [
    {
     "name": "Neelamalai Agro Industries",
-    "listed": "listed (BSE)",
-    "note": "A.V. Thomas group tea company; AVT's original parent"
+    "listed": "BSE",
+    "note": "A.V. Thomas group tea plantation company"
    },
    {
     "name": "A.V. Thomas & Co",
@@ -8547,245 +8694,325 @@
     "note": "Group flagship: commodities, tea, spices"
    },
    {
-    "name": "AVT McCormick Ingredients",
+    "name": "AVT McCormick Ingredients Pvt Ltd",
     "listed": "unlisted",
-    "note": "Group spice JV with McCormick"
+    "note": "Group spice JV with McCormick; Rahul Thomas is a director"
    }
   ],
   "other_count": 3,
-  "date": "2026-12-15",
+  "brief": {
+   "track": "5y sales/profit ~8% CAGR; TTM profit Rs 101 cr; ROE ~11-12%; low debt",
+   "capital": "No dilution or deals; ~20% payout; debt up for working capital",
+   "walk": "No guidance given; FY26 and H1 FY27 profits recovered strongly",
+   "integrity": "Group promoters, zero pledge, no legal issues; no concalls",
+   "accounts": "Weak CFO (Rs 12 cr vs Rs 65 cr PAT); high inventory; clean audit"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": null,
+   "promoter_loans": false,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": 0,
+   "contingent_cr": 25,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "stable",
+   "ipo_money_ok": null,
+   "acq_record": "none",
+   "unrelated_diversify": false,
+   "team": "mixed",
+   "succession": true,
+   "indep_board": null,
+   "concalls": "none",
+   "segment_data": false,
+   "walk_record": {
+    "kept": 0,
+    "partly": 0,
+    "missed": 0,
+    "items": []
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Screener – AVT Natural Products",
-    "https://www.screener.in/company/AVTNPL/consolidated/"
+    "Screener - AVT Natural Products (consolidated)",
+    "https://www.screener.in/company/AVTNPL/consolidated"
    ],
    [
-    "ICRA – AVT Natural Products rating (Dec 2025)",
-    "https://www.icra.in/Rating/ShowRationalReportFilePdf/139784"
+    "IIFL - AVT auditor's report FY26",
+    "https://www.indiainfoline.com/company/avt-natural-products-ltd/reports/auditors-report"
    ],
    [
-    "MarketsMojo – AVT company profile",
-    "https://www.marketsmojo.com/stocks-analysis/companycv/avt-natural-prod-818765-0"
+    "NSE - AVT AGM notice 2026",
+    "https://nsearchives.nseindia.com/corporate/AVTNPL_24072026161351_Submission_of_Notice_of_AGMsigned.pdf"
    ],
    [
-    "Whalesbook – FY26 results and new CEO",
-    "https://www.whalesbook.com/corporate-news/English/consumer-products/AVT-Natural-Products-Posts-Strong-FY26-Growth-Declares-Dividend-Appoints-New-CEO/6a184da00c0232fe81aa2232"
+    "Trendlyne - AVT shareholding Sep 2026",
+    "https://trendlyne.com/equity/share-holding/139/AVTNPL/latest/avt-natural-products-ltd/"
    ],
    [
-    "Sahi – AVT Q2 consolidated PAT",
+    "Sahi - AVT Q2 FY27 PAT",
     "https://www.sahi.com/news/avt-natural-products-q2-consolidated-net-profit-rises-to-30-9-crore-vs-13-3-crore-yoy"
+   ],
+   [
+    "NSE - resignation of President & Manager (Mar 2025)",
+    "https://nsearchives.nseindia.com/corporate/AVTNPL_04032025114450_BSENSEIntimationofResignation.pdf"
    ]
   ]
  },
  "BHARATSE": {
-  "score": 8,
-  "parts": {
-   "track": 3,
-   "walk": 2,
-   "integrity": 3
-  },
-  "verdict": "Strong growth and cash flow with ==Suzuki and Maruti as co-promoters (29.6%)==; only issue is a contested tax search.",
-  "brief": {
-   "track": "5y sales +29%, profit +57%, ROE 20%, CFO 2.4x profit",
-   "walk": "Capex and Suzuki supply growth delivered; no formal guidance",
-   "integrity": "Income-tax search 2023, demands contested; zero pledge"
-  },
+  "verdict": "Fast-growing Maruti seat supplier with Big-4 auditor, rating upgrades and zero pledge; tax search and GST disputes are the main overhang.",
   "promoters": [
    {
     "name": "Rohit Relan",
     "role": "Chairman & MD",
-    "note": "CA; chairman since 2016; also chairs NDR Auto Components"
+    "note": "Relan family; family trust holds the promoter stake and controls NDR Auto Components"
    },
    {
-    "name": "Maruti Suzuki India",
-    "role": "Co-promoter (14.81%)",
-    "note": "Main customer; nominee director Vipin Garg"
+    "name": "Rishabh Relan",
+    "role": "Whole-time Director",
+    "note": "Next generation; reappointment proposed from Feb 2027"
    },
    {
-    "name": "Suzuki Motor Corporation",
-    "role": "Co-promoter (14.81%)",
-    "note": "Japanese parent of Maruti"
+    "name": "Maruti Suzuki India / Suzuki Motor Corp",
+    "role": "Co-promoters (~29.6% together)",
+    "note": "Main customer group"
    }
   ],
-  "pledge": "0%",
-  "track": "5-year sales growth 29% and profit growth 57%; ROE 20%, ROCE 20% and CFO/profit 2.38 with negative working capital. Margins are thin (~2% PAT); capex of about ₹100 cr in FY25 (Kharkhoda plant) was partly debt-funded, debt/equity 0.49.",
-  "walk_talk": "ICRA (Apr 2024) noted plans for a new Kharkhoda plant and ~₹100 cr FY25 capex; revenue then rose from about ₹306 cr a quarter (Dec 2024) to ₹709 cr (Sep 2026). The company sought approval to raise Suzuki Motorcycle supplies to ₹1,000 cr from FY27; delivery on that is not yet known.",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "Revenue rose from about Rs 1,289 cr (FY25) to Rs 1,951 cr (FY26), with PAT Rs 32.7 cr to Rs 42.2 cr (Rs 52 cr TTM). 5-year sales CAGR ~29%, ROE ~20%, CFO 2.4x profit thanks to negative working capital. Margins are thin (~2% net).",
+  "capital": "Steady capex for new plants and models (about Rs 100 cr in FY25, Rs 86.6 cr approved in FY26), partly debt-funded; debt/equity ~0.5. No equity dilution; dividend payout ~21%.",
+  "walk_talk": "ICRA (Apr 2024) noted about Rs 100 cr FY25 capex incl. a new Kharkhoda plant; revenue then grew 51% in FY26 and ICRA upgraded the rating to A+ in Sep 2026. The plant's exact start date was not confirmed. No formal revenue guidance.",
   "walk": "kept",
-  "integrity": "No pledge, rating issues or auditor qualification found; ICRA A-(Stable). The auditor carries an emphasis of matter on a May 2023 income-tax search and related demands that the company is contesting. Large related-party sales to Maruti are structural.",
+  "integrity": "Zero pledge and flat promoter stake (Sep 2025 change was an inter-se family gift to a trust). Big-4 auditor, but an emphasis of matter on a May 2023 income-tax search; demands cut on appeal. Over 85% of sales go to co-promoter Maruti Suzuki, a related party.",
+  "accounts": "Cash conversion is strong (5y CFO/PAT 2.4) with low other income. Contingent items about Rs 46 cr, mainly a Rs 33.8 cr GST penalty on 2W seat classification and Rs 10 cr income-tax search demands.",
   "flags": [
-   "Income-tax search (May 2023); demands under dispute",
-   "Over 85% revenue from promoter-shareholder Maruti"
+   "Income-tax search (May 2023); auditor emphasis of matter; demands under appeal",
+   "Rs 33.8 cr GST penalty dispute",
+   "Over 85% revenue from co-promoter Maruti Suzuki (related party)"
   ],
   "other_cos": [
    {
     "name": "NDR Auto Components",
-    "listed": "NSE: NDRAUTO",
-    "note": "Relan group seating parts; holds 28.66% of Bharat Seats"
+    "listed": "NSE",
+    "note": "Relan group seating parts; holds 28.66% of Bharat Seats; Rohit Relan Family Trust owns 73.13%"
    },
    {
     "name": "Sharda Motor Industries",
-    "listed": "NSE: SHARDAMOTR",
-    "note": "Relan family auto parts; Rohit was director 1991–2020"
-   },
-   {
-    "name": "Toyota Boshoku Relan India",
-    "listed": "unlisted",
-    "note": "Seat JV with Toyota Boshoku"
-   },
-   {
-    "name": "Toyo Sharda India",
-    "listed": "unlisted",
-    "note": "Seat JV with Toyo Seat"
-   },
-   {
-    "name": "Sharda Inoac",
-    "listed": "unlisted",
-    "note": "Foam/plastic parts JV with INOAC"
-   },
-   {
-    "name": "Sharda Sejong Auto Components (India)",
-    "listed": "unlisted",
-    "note": "Auto parts JV"
-   },
-   {
-    "name": "Ndrelan Industries",
-    "listed": "unlisted",
-    "note": "Group company"
-   },
-   {
-    "name": "Relan Industrial Finance",
-    "listed": "unlisted",
-    "note": "Family finance company"
-   },
-   {
-    "name": "Progressive Engineering & Automation",
-    "listed": "unlisted",
-    "note": "Group engineering firm"
+    "listed": "NSE",
+    "note": "Relan family auto parts maker (exhausts)"
    }
   ],
-  "other_count": 9,
-  "date": "2026-12-15",
+  "other_count": 2,
+  "brief": {
+   "track": "5y sales +29% CAGR; FY26 rev Rs 1,951 cr; ROE ~20%; thin margins",
+   "capital": "Steady plant capex, partly debt; no dilution; ~21% payout",
+   "walk": "Capex delivered growth; FY26 revenue +51%; ICRA upgrade to A+",
+   "integrity": "Zero pledge, Big-4 auditor; 2023 tax search still under appeal",
+   "accounts": "CFO 2.4x profit; ~Rs 46 cr contingent (GST/tax disputes)"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": 85,
+   "promoter_loans": null,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": true,
+   "kmp_exits_2y": null,
+   "contingent_cr": 46,
+   "regulatory": [
+    "Income-tax search u/s 132 (May 2023); demands and Rs 5.2 cr penalty under appeal"
+   ],
+   "past_bad_cos": [],
+   "rating_trend": "up",
+   "ipo_money_ok": null,
+   "acq_record": "none",
+   "unrelated_diversify": false,
+   "team": "mixed",
+   "succession": true,
+   "indep_board": null,
+   "concalls": null,
+   "segment_data": false,
+   "walk_record": {
+    "kept": 1,
+    "partly": 0,
+    "missed": 0,
+    "items": [
+     "FY25: ~Rs 100 cr capex for new plants/models incl. Kharkhoda (ICRA Apr 2024) - FY26 revenue +51%, ICRA upgrade to A+ (kept; plant date not confirmed)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Trendlyne – Bharat Seats shareholding",
-    "https://trendlyne.com/equity/share-holding/2930/BHARATSE/latest/bharat-seats-ltd"
+    "IIFL - Bharat Seats auditor's report FY26",
+    "https://www.indiainfoline.com/company/bharat-seats-ltd/reports/auditors-report"
    ],
    [
-    "ICRA – Bharat Seats rating (Apr 2024)",
+    "NSE - ICRA upgrade to A+ (Sep 2026)",
+    "https://nsearchives.nseindia.com/corporate/BHARATSEATS_25092026130839_SE_Intimation.pdf"
+   ],
+   [
+    "ICRA - Bharat Seats rationale (Apr 2024)",
     "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/127086"
    ],
    [
-    "NSE – Board outcome Aug 2026",
-    "https://nsearchives.nseindia.com/corporate/BHARATSEATS_04082026135228_SE_Outcome.pdf"
+    "Trendlyne - Bharat Seats shareholding Sep 2026",
+    "https://trendlyne.com/equity/share-holding/2930/BHARATSE/latest/bharat-seats-ltd"
    ],
    [
-    "MarketScreener – Rohit Relan",
-    "https://ca.marketscreener.com/insider/ROHIT-RELAN-A0UFF6/"
+    "Whalesbook - FY26 results, Rs 86 cr capex",
+    "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Bharat-Seats-FY26-indian-rupee42-Cr-Profit-indian-rupee86-Cr-Capex-Approved-75percent-Dividend-Recommended/69fb3252d27867b982d42750"
    ],
    [
-    "Autocar Pro – Bharat Seats Q2 FY27",
-    "https://www.autocarpro.in/news/bharat-seats-q2-net-profit-up-54-percent-to-rs-152-crore-as-operational-revenue-reaches-rs-709-crore-135499"
-   ],
-   [
-    "Autocar Pro – ₹1,000 cr Suzuki Motorcycle supplies",
-    "https://www.autocarpro.in/news/bharat-seats-targets-rs-1000-crore-in-supplies-for-suzuki-motorcycles-expanding-business-133242"
+    "FilingReader - Relan Family Trust inter-se transfer",
+    "https://filingreader.com/news-wire/mumbai/2025-10-01/rohit-relan-family-trust-acquires-significant-bharat-seats-stake-in"
    ]
   ]
  },
  "BIKEWO": {
-  "score": 3,
-  "parts": {
-   "track": 1,
-   "walk": 1,
-   "integrity": 1
-  },
-  "verdict": "Small EV firm pivoting via MoUs; ==₹262 cr preferential issue exceeds its ₹206 cr market cap==; negative cash flow.",
-  "brief": {
-   "track": "Fast recent growth, ROE 8%, negative cash flow",
-   "walk": "IPO funds used; big fleet targets rest on MoUs",
-   "integrity": "Heavy repeat dilution, promoter stake down 9%, negative CFO"
-  },
+  "verdict": "Tiny SME EV firm growing fast, but heavy repeated dilution via warrants, promoter selling and small-stake deals make it high risk.",
   "promoters": [
    {
-    "name": "Katepalli Manideep",
+    "name": "Manideep Katepalli",
     "role": "Chairman & MD",
-    "note": "Founder; ex-independent director MIC Electronics"
+    "note": "Founder; also founder of Right Automobiles; ex-independent director of MIC Electronics (2021-23)"
    },
    {
     "name": "Satyapoorna Chander Yalamanchili",
     "role": "Promoter",
-    "note": "Gets 30 lakh warrants in preferential issue"
+    "note": "Got 10.3 lakh shares on warrant conversion (Dec 2026) and 30 lakh warrants proposed"
    },
    {
-    "name": "N Vidhya Sagar Reddy",
+    "name": "N. Vidhya Sagar Reddy",
     "role": "Promoter",
-    "note": "Promoter"
+    "note": "Sold shares in market (Jan 2026)"
    },
    {
     "name": "Manvi Talwar",
     "role": "Promoter",
-    "note": "Promoter"
+    "note": "Sold 2.06 lakh shares in market (Nov 2025)"
    }
   ],
-  "pledge": "not known",
-  "track": "Revenue rose from ₹25 cr (FY24) to ₹54.5 cr (FY26) and ₹44.5 cr in H1 FY27 with PAT ₹5 cr, but ROE is only 8% and 5-year CFO/profit is −0.49 with 100 debtor days. Equity is being expanded repeatedly through warrants and preferential issues.",
-  "walk_talk": "Sep 2024 NSE SME IPO (₹24.1 cr at ₹62, listed 27% lower) promised EV purchases and 11 dealer stores; funds were used as stated with no deviation. Now management targets a 10,000-vehicle fleet in FY27, backed largely by non-binding MoUs (Hala 1,000 EVs, PositiEV) plus a ~₹66 cr Reliance contract.",
+  "pledge": "Not known (Sep 2026)",
+  "track": "Revenue rose from Rs 23.5 cr (FY25) to Rs 54.5 cr (FY26) and Rs 44.4 cr in H1 FY27, with PAT Rs 3.3 cr in FY26 and ~Rs 4.9 cr in H1 FY27. ROE is only ~8%. CFO was Rs -13.7 cr in FY25 and Rs +9.9 cr in FY26; almost no debt.",
+  "capital": "Equity keeps expanding: warrant conversions (27.3 lakh shares at Rs 31 in Dec 2026) and a Nov 2026 proposal for 2.1 crore more shares/warrants, more than the ~1.3 crore shares now outstanding. Cash is going into minority stakes: 33% of Mear Logistics LLP (Rs 10.2 cr) and 25% of Green Drive (Rs 15 cr).",
+  "walk_talk": "Sep 2024 NSE SME IPO; we could not verify the use of IPO money or check any numeric guidance. Recent growth is real in reported numbers, but plans now rest on MoUs and minority investments.",
   "walk": "partly",
-  "integrity": "No regulator action found, but the company keeps raising equity: warrant conversions and a proposed ₹262 cr preferential issue (Dec 2026), mostly to non-promoters, larger than its market value. Promoter holding fell about 9 points in a year and cash flow is negative.",
+  "integrity": "No regulatory action found and the audit is unmodified. But promoter holding fell from 89% pre-IPO to 53.5% now, three promoters sold shares in the market in Nov 2025-Jan 2026, and repeated warrant issues dilute holders. Only 3 of 7 directors clearly independent; an independent director resigned Jan 2026.",
+  "accounts": "Debtor days ~100 and receivables up to Rs 14.9 cr on Rs 54.5 cr sales; FY26 CFO turned positive after a negative FY25. Small local auditor (NG Rao & Associates); no audit trail in software; emphasis on Rs 9.6 cr CWIP reclassified to intangibles.",
   "flags": [
-   "₹262 cr preferential issue bigger than market cap",
-   "Promoter holding down ~9 points in one year",
-   "Negative cash flow: 5y CFO/profit −0.49",
-   "Growth targets based on non-binding MoUs",
-   "Listed at 27% below IPO price"
+   "Proposed issue of 2.1 crore shares/warrants, more than existing share count",
+   "Promoter holding down from 89% to 53.5%; promoters sold in market",
+   "Minority-stake investments (Rs 25 cr) vs Rs 67 cr net worth",
+   "Small auditor; software lacked audit trail",
+   "Independent director resigned Jan 2026"
   ],
   "other_cos": [
    {
-    "name": "Etrio Logistics",
+    "name": "Etrio Logistics Pvt Ltd",
     "listed": "unlisted",
-    "note": "EV logistics; Manideep is director"
+    "note": "EV logistics; Manideep is a director"
    },
    {
-    "name": "Mint Mobility",
+    "name": "Mint Mobility Pvt Ltd",
     "listed": "unlisted",
-    "note": "Mobility firm; Manideep is director"
+    "note": "Mobility firm; Manideep is a director"
    },
    {
-    "name": "Right Automobiles",
+    "name": "Right Automobiles Pvt Ltd",
     "listed": "unlisted",
-    "note": "Auto firm founded by Manideep"
+    "note": "Auto firm founded by Manideep (2015)"
    }
   ],
   "other_count": 3,
-  "date": "2026-12-15",
+  "brief": {
+   "track": "Revenue Rs 23.5 cr to Rs 54.5 cr in FY26; ROE ~8%; CFO swung",
+   "capital": "Repeated warrant dilution; 2.1 cr new securities proposed; minority deals",
+   "walk": "No checkable guidance verified; growth rests on MoUs",
+   "integrity": "Promoter stake 89% to 53.5%; promoter market sales; ID quit",
+   "accounts": "~100 debtor days; small auditor; no audit trail; FY26 CFO positive"
+  },
+  "facts": {
+   "pledge_pct": null,
+   "pledge_rising": null,
+   "promoter_bought": false,
+   "promoter_sold_pct": 1.2,
+   "cheap_warrants": null,
+   "dilution_count_3y": 2,
+   "rpt_pct_sales": 0,
+   "promoter_loans": false,
+   "pay_pct_profit": 1.8,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": 1,
+   "contingent_cr": 0,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "none",
+   "ipo_money_ok": null,
+   "acq_record": null,
+   "unrelated_diversify": false,
+   "team": "mixed",
+   "succession": null,
+   "indep_board": false,
+   "concalls": null,
+   "segment_data": null,
+   "walk_record": {
+    "kept": 0,
+    "partly": 0,
+    "missed": 0,
+    "items": []
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Chittorgarh – Bikewo Green Tech IPO",
-    "https://www.chittorgarh.com/ipo/bikewo-greentech-ipo/1857/"
+    "NSE - Bikewo annual report FY26",
+    "https://nsearchives.nseindia.com/corporate/BIKEWO2016_04092026191901_BikewoAR.pdf"
    ],
    [
-    "Business Standard – Bikewo stumbles in debut",
-    "https://business-standard.com/markets/capital-market-news/nse-sme-bikewo-green-tech-stumbles-in-market-debut-124092700819_1.html"
+    "IIFL - Bikewo auditor's report FY26",
+    "https://www.indiainfoline.com/company/bikewo-green-tech-ltd/reports/auditors-report"
    ],
    [
-    "NSE – Statement of deviation (Nov 2025)",
-    "https://nsearchives.nseindia.com/corporate/BIKEWO2016_11112025165723_StatementofDeviation_Signed.pdf"
+    "Trendlyne - Bikewo insider/SAST trades",
+    "https://trendlyne.com/equity/insider-trading-sast/all/BIKEWO/2640250/bikewo-green-tech-ltd/"
    ],
    [
-    "Multibagg – ₹262.48 cr preferential issue",
-    "https://www.multibagg.ai/market-pulse/articles/bikewo-green-tech-fundraise-cmxdtzuil000i2rqmjjncsj0k"
+    "Autocar Pro - 27.33 lakh shares on warrant conversion",
+    "https://www.autocarpro.in/news/bikewo-green-tech-allots-2733-lakh-shares-on-warrant-conversion-136464"
    ],
    [
-    "Multibagg – shares and warrants allottees",
+    "Multibagg - proposed 2.1 cr shares/warrants",
     "https://www.multibagg.ai/market-pulse/articles/bikewo-preferential-shares-warrants-issue-announcement-cmwunlvuf00282dmz2n54e1nt"
    ],
    [
-    "MarketScreener – Manideep Katepalli",
-    "https://uk.marketscreener.com/insider/MANIDEEP-KATEPALLI-A3DXRP"
+    "Multibagg - Green Drive 25% stake",
+    "https://www.multibagg.ai/market-pulse/articles/bikewo-filing-green-drive-acquisition-cmx4olido000z2rp7he62ggm6"
    ],
    [
-    "Multibagg – Bikewo H1 FY27",
-    "https://www.multibagg.ai/market-pulse/articles/bikewo-h1-fy27-results-cmvzbbz53003y2hlyerwq2zjb"
+    "NSE - Mear Logistics stake (Mar 2026)",
+    "https://nsearchives.nseindia.com/corporate/BIKEWO2016_27032026171919_BM_outcome_Final.pdf"
+   ],
+   [
+    "MarketScreener - Manideep Katepalli",
+    "https://uk.marketscreener.com/insider/MANIDEEP-KATEPALLI-A3DXRP/experience"
    ]
   ]
  },
@@ -11085,125 +11312,133 @@
   "date": "2026-12-28"
  },
  "AGARWALEYE": {
-  "score": 8,
-  "parts": {
-   "track": 2,
-   "walk": 3,
-   "integrity": 3
-  },
-  "verdict": "Steady 20-30% grower that kept its merger promise; ==promoters own only 30.85%, PE investors control big stakes==.",
-  "brief": {
-   "track": "Sales 5y +35%; FY26 revenue ₹2,080 cr; ROE only 6.4%",
-   "walk": "57 centres in FY26; listed sub merged ahead of 3-year plan",
-   "integrity": "No promoter pledge; ₹20.5 cr GST notice"
-  },
+  "verdict": "Large, steadily growing eye-care chain with Big-4-linked auditor and independent board; low ROE and small promoter stake.",
   "promoters": [
    {
     "name": "Dr. Amar Agarwal",
     "role": "Promoter, Chairman",
-    "note": "Founder family; ophthalmologist"
+    "note": "Ophthalmologist; founder family"
    },
    {
     "name": "Dr. Adil Agarwal",
-    "role": "CEO, promoter",
+    "role": "Whole-time Director & CEO",
     "note": "Runs the company day to day"
    },
    {
     "name": "Dr. Athiya Agarwal, Dr. Ashvin Agarwal, Dr. Anosh Agarwal, Dr. Ashar Agarwal",
     "role": "Promoter group",
-    "note": "Agarwal family; individuals hold 25.47% together"
+    "note": "Agarwal family; many inter-se gift transfers"
    }
   ],
-  "pledge": "0% of promoter shares (Nov 2026); 14.76% of company pledged by TPG's Hyperion, not promoters",
-  "track": "FY26 revenue rose 21.6% to ₹2,080 cr and PAT 52% to ₹168 cr; 5-year sales growth 35%, profit growth 34%. ROE is low at 6.4% (ROCE 10.9%) due to heavy goodwill and new-centre losses, but CFO/PAT is strong at 3.1. Growth is funded by capex (₹500 cr planned FY27) and bolt-on buys; Feb 2025 IPO was ₹300 cr fresh plus ₹2,727 cr OFS.",
-  "walk_talk": "The IPO prospectus planned to merge listed subsidiary Dr Agarwal's Eye Hospital within 3 years; it took effect on 1 Nov 2026. FY26 added 57 centres; FY27 target was raised from 60 to 65 and 39 were added in H1. Revenue and margin (~28-29% EBITDA) held steady.",
+  "pledge": "0% of promoter shares (Sep 2026); PE investor Hyperion (TPG) has pledged its own shares",
+  "track": "FY26 revenue rose ~22% to ~Rs 2,080 cr; H1 FY27 revenue Rs 1,269 cr (+29%), EBITDA margin ~28%, PAT Rs 112 cr (+50%). Strong cash flow but ROE only ~6% due to goodwill and new-centre costs.",
+  "capital": "Feb 2025 IPO: Rs 300 cr fresh plus large OFS by PE investors. Growth via ~60-65 new centres a year, capex raised to Rs 500 cr for FY27 and bolt-on buys (two Delhi NCR centres for ~Rs 55 cr). Listed subsidiary merged Nov 2026. No dividend.",
+  "walk_talk": "FY27 target raised from 60 to 65 new centres with 39 added in H1; capex raised from Rs 400 cr to Rs 500 cr. The planned merger of listed subsidiary Dr Agarwal's Eye Hospital was completed in Nov 2026. Margins held near 28%.",
   "walk": "kept",
-  "integrity": "No promoter pledge. In May 2026 the company got a ₹20.5 cr GST show-cause notice for FY24 filings. The subsidiary merger (23 shares for every 2) cut the subsidiary's stock 18% on announcement; the company cited PwC and Bansi Mehta valuations and parent shareholders approved it 99.96%.",
+  "integrity": "No promoter pledge; board has 5 of 9 independent directors; auditor S.R. Batliboi (EY network) with clean opinion. Promoters sold ~0.8% of the company (Dec 2026). Subsidiary merger swap ratio was criticised but approved by 99.96% of parent shareholders.",
+  "accounts": "Cash conversion strong; several GST notices (Rs 20.5 cr show-cause May 2026; another cut from Rs 15 cr to Rs 1.4 lakh). Contingent liability total not verified.",
   "flags": [
-   "₹20.5 cr GST show-cause notice (May 2026)",
-   "Subsidiary merger swap questioned; stock fell 18%",
-   "Promoter stake only 30.85%, falling"
+   "Promoter stake only ~31-32% and falling; promoters sold ~0.8% (Dec 2026)",
+   "Rs 20.5 cr GST show-cause notice (May 2026)",
+   "Subsidiary merger swap ratio questioned (sub stock fell 18%)",
+   "Low ROE (~6%) on heavy goodwill"
   ],
   "other_cos": [
    {
     "name": "Dr. Agarwal's Eye Hospital Ltd",
-    "listed": "BSE: 526783",
-    "note": "Eye hospitals; listed subsidiary, merged into company Nov 2026"
+    "listed": "BSE",
+    "note": "Listed subsidiary; merged into company Nov 2026"
    },
    {
     "name": "Dr. Agarwal's Eye Institute Pvt Ltd",
     "listed": "unlisted",
-    "note": "Promoter-group entity; holds 1.31% of company"
+    "note": "Promoter-group entity; holds shares in company"
    }
   ],
   "other_count": 2,
-  "date": "2026-12-16",
+  "brief": {
+   "track": "FY26 revenue ~Rs 2,080 cr (+22%); H1 FY27 +29%; ROE only ~6%",
+   "capital": "Rs 500 cr FY27 capex, bolt-on buys, listed sub merged; no dividend",
+   "walk": "Centre target raised 60 to 65; sub merger done Nov 2026",
+   "integrity": "No pledge, 5/9 independent, Big-4 network auditor; promoters sold 0.8%",
+   "accounts": "Strong cash flow; Rs 20.5 cr GST notice; contingent total not verified"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0.8,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": null,
+   "promoter_loans": null,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": true,
+   "kmp_exits_2y": 0,
+   "contingent_cr": null,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": null,
+   "ipo_money_ok": null,
+   "acq_record": "good",
+   "unrelated_diversify": false,
+   "team": "professional",
+   "succession": true,
+   "indep_board": true,
+   "concalls": "regular",
+   "segment_data": false,
+   "walk_record": {
+    "kept": 2,
+    "partly": 0,
+    "missed": 0,
+    "items": [
+     "IPO plan to merge listed subsidiary: done Nov 2026 (kept)",
+     "FY27: 60 new centres planned, raised to 65 with 39 added in H1 (kept, on track)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Trendlyne – shareholding Nov 2026",
-    "https://trendlyne.com/equity/share-holding/2949904/AGARWALEYE/latest/dr-agarwals-health-care-ltd"
+    "IIFL - Dr Agarwal's FY26 directors' report",
+    "https://www.indiainfoline.com/company/dr-agarwals-health-care-ltd/reports/directors-report"
    ],
    [
-    "Upstox – shareholding trend",
-    "https://upstox.com/stocks/dr-agarwals-health-care-l-shareholding/"
+    "Sovrenn - Q2 FY27 concall",
+    "https://www.sovrenn.com/knowledge/dr-agarwal-s-health-care-q2-fy27-concall-rs-500-cr-capex-outlook"
    ],
    [
-    "Investywise – encumbrance by Hyperion (Aug 2026)",
-    "https://www.investywise.com/dr-agarwals-health-care-limited-creation-of-encumbrance-on-shares/"
+    "Arthneeti - shareholding",
+    "https://www.arthneeti.com/stocks/dr-agarwals-health-care-ltd/shareholding"
    ],
    [
-    "Dealroom – TPG, Temasek sell 12.6%",
-    "https://dealroom.co/news/144713-tpg-temasek-book-rs-2-008-crore-selling-13-of-dr-agarwals/"
+    "Multibagg - 0.8% promoter sale",
+    "https://www.multibagg.ai/market-pulse/articles/dr-agarwals-promoter-share-sale-cmx60p7gf001k2tp8j4fhk0n2"
    ],
    [
-    "Indian Pharma Post – FY26 results",
-    "https://www.indianpharmapost.com/hospitals/dr-agarwals-crosses-rs-2000-crore-revenue-milestone-in-fy26-20309"
-   ],
-   [
-    "Upstox – IPO key points",
-    "https://upstox.com/news/market-news/ipo/dr-agarwal-s-health-care-ipo-10-key-points-to-consider-before-3-027-26-crore-offer-opening/article-142522"
-   ],
-   [
-    "Samco – merger swap ratio, stock falls 18%",
-    "https://www.samco.in/knowledge-center/articles/dr-agarwals-eye-hospital-stock-slides-18-after-merger-approval-with-parent-firm/"
-   ],
-   [
-    "TradingView/Moneycontrol – merger valuation response",
-    "https://www.tradingview.com/news/moneycontrol:0328ab0ca094b:0-dr-agarwal-s-says-merger-valuation-structured-through-fair-and-transparent-process"
-   ],
-   [
-    "NSE – merger voting results",
-    "https://nsearchives.nseindia.com/corporate/DRAGARWALS_02072026215045_C22_AHCL_VOTING_RESULTS_EQUITY.pdf"
-   ],
-   [
-    "Whalesbook – ₹20.5 cr GST notice",
+    "Whalesbook - Rs 20.5 cr GST notice",
     "https://www.whalesbook.com/corporate-news/English/sebiexchange/Dr-Agarwals-Health-Care-Faces-indian-rupee205-Cr-GST-Notice-Over-Tax-Filing-Discrepancies/6a0dca9081d22035d81dd4be"
+   ],
+   [
+    "StudyCafe - GST demand reduced",
+    "https://studycafe.in/dr-agarwal-s-health-care-gets-gst-assessment-order-demand-reduced-from-rs-15-08-crore-to-rs-1-39-lakh-428018.html"
    ]
   ]
  },
  "AHCL": {
-  "score": 4,
-  "parts": {
-   "track": 1,
-   "walk": 2,
-   "integrity": 1
-  },
-  "verdict": "Fast growth, but ==IPO capex money diverted to acquisitions, then promoter-linked firms bought via share swap==.",
-  "brief": {
-   "track": "Revenue volatile ₹113→67→120 cr (FY23-25); FY26 CFO -₹79 cr",
-   "walk": "FY27 ₹380-400 cr guidance on track; greenfield plant delayed",
-   "integrity": "Related-party share swap; IPO objects changed within 3 months"
-  },
+  "verdict": "Fast growth via acquisitions, but CARE 'D' for repayment delays, IPO money diverted, related-party share swap and negative cash flow.",
   "promoters": [
    {
-    "name": "Punitkumar R. Rasadia",
+    "name": "Punitkumar Rameshbhai Rasadia",
     "role": "Chairman & Managing Director",
-    "note": "Holds 34.98%; also shareholder in acquired Apiqo/Bizotic"
+    "note": "Largest promoter; common director/shareholder in swap targets"
    },
    {
     "name": "Meet Atulkumar Vachhani",
     "role": "Whole-time Director, promoter",
-    "note": "Holds 17.70%; also shareholder in acquired Apiqo/Bizotic"
+    "note": "Co-promoter; interested in swap targets"
    },
    {
     "name": "Mamata Punitkumar Rasadia",
@@ -11211,111 +11446,168 @@
     "note": "Wife of CMD"
    }
   ],
-  "pledge": "0%",
-  "track": "Pre-IPO revenue was volatile: ₹113 cr (FY23), ₹67 cr (FY24), ₹120 cr (FY25); PAT ₹5.8 cr to ₹20.5 cr. TTM sales +43%, ROCE 20.8%, but operating cash flow was -₹79 cr in FY26 and -₹8 cr in H1 FY27 (5y CFO/PAT -1.35). Sept 2025 IPO raised ₹121 cr fresh; growth now comes mostly from acquired subsidiaries (56% of H1 sales).",
-  "walk_talk": "FY27 guidance of ₹380-400 cr looks on track: H1 revenue was ₹193 cr (+126%). But the IPO promised a greenfield plant by March 2027; in Dec 2025 ₹23.3 cr of the ₹30.7 cr capex money was moved to buy Apiqo and Bizotic, and the new Rajkot plant is now due Q1 FY28. EBITDA margin aim was cut from 25-30% to 25-27%.",
+  "pledge": "0% (Sep 2026)",
+  "track": "Revenue was volatile pre-IPO (Rs 113 cr FY23, Rs 67 cr FY24, Rs 120 cr FY25), then Rs 172 cr in FY26 (PAT Rs 29 cr) and Rs 193 cr in H1 FY27 (+126%), much from acquired subsidiaries. Operating cash flow negative in FY26 and H1 FY27.",
+  "capital": "Sep 2025 IPO raised Rs 121 cr; within months an object was varied to fund acquisitions (Apiqo 67.5%, Bizotic 56.7% for Rs 3.8 cr cash). Aug 2026 swap to buy the rest for ~Rs 153 cr via up to 8.59 cr new shares; Rs 130 cr Rajkot expansion due Q1 FY28; Rs 250 cr raise planned in a biologics subsidiary.",
+  "walk_talk": "FY27 Rs 380-400 cr revenue guidance looks on track. But IPO capex objects were changed, the greenfield plant slipped to Q1 FY28, margin aim was trimmed to ~24-27%, and 'no near-term dilution' (Jun 2026) was followed by an 8.59 cr share swap (Aug 2026).",
   "walk": "partly",
-  "integrity": "Within 3 months of listing, the company varied IPO objects to buy Apiqo Organics (67.48% for ₹5.4 cr, Jan 2026) and Bizotic. In Aug 2026 it agreed to buy the remaining stakes (₹153 cr) by issuing up to 8.59 cr new shares; the filing says promoters and directors are common and have interest in both targets, so it is a related-party deal at a much higher valuation.",
+  "integrity": "CARE rated bank loans 'D, issuer not cooperating' (Feb-Mar 2026) citing repayment delays, then withdrew; company moved to Brickwork BBB. Bizotic was bought in Nov 2025 stated as not related party, yet the Aug 2026 swap filing says promoters/directors are common and interested. Small local auditor.",
+  "accounts": "Cash conversion very poor: operating cash flow negative in FY26 and H1 FY27 (-Rs 7.9 cr) as receivables (130-180+ days) and stuck distributor dues (~Rs 17 cr) pile up. Auditor RVD & Co. gave a clean opinion.",
   "flags": [
-   "Related-party share swap ₹153 cr with promoter-linked firms",
-   "Apiqo valuation jump: 67% for ₹5.4 cr, then ₹116 cr",
-   "IPO capex money diverted within 3 months",
-   "Negative operating cash flow (FY26 -₹79 cr)"
+   "CARE 'D' (issuer not cooperating) for debt repayment delays, early 2026",
+   "IPO objects varied within months to fund acquisitions",
+   "Rs 153 cr share swap with promoter-linked firms at much higher value than first stake",
+   "Negative operating cash flow; high receivables",
+   "'No dilution' promise broken by 8.59 cr share swap",
+   "Rating moved to another agency after D"
   ],
   "other_cos": [
    {
     "name": "Apiqo Organics Pvt Ltd",
     "listed": "unlisted",
-    "note": "Pharma intermediates; subsidiary; promoters hold shares; deals with company"
+    "note": "Pharma intermediates; 67.5% subsidiary; promoters hold shares; rest being bought via swap"
    },
    {
     "name": "Bizotic Lifescience Pvt Ltd",
     "listed": "unlisted",
-    "note": "APIs/CRAMS, same business; subsidiary; promoters hold shares"
+    "note": "APIs/CRAMS; 56.7% subsidiary; rest being bought via swap"
    },
    {
-    "name": "Anlon Biologics",
+    "name": "Remember India Health Links Pvt Ltd",
     "listed": "unlisted",
-    "note": "New 65% subsidiary (Jul 2026)"
+    "note": "67.5% subsidiary from May 2026"
+   },
+   {
+    "name": "Anlon Biologics Pvt Ltd",
+    "listed": "unlisted",
+    "note": "New subsidiary (Jul 2026); plans up to Rs 250 cr raise"
+   },
+   {
+    "name": "Anlon Medicare Pvt Ltd",
+    "listed": "unlisted",
+    "note": "New subsidiary (Jul 2026)"
+   },
+   {
+    "name": "Anlon Chemical Research Organization",
+    "listed": "unlisted",
+    "note": "Group entity named by CARE"
    }
   ],
-  "other_count": 3,
-  "date": "2026-12-16",
+  "other_count": 6,
+  "brief": {
+   "track": "Revenue Rs 120 cr FY25 to Rs 172 cr FY26; H1 FY27 Rs 193 cr; CFO negative",
+   "capital": "IPO money diverted to buys; Rs 153 cr related-party share swap",
+   "walk": "Revenue guide on track; plant slipped, dilution promise broken",
+   "integrity": "CARE 'D' for repayment delays; promoter-linked share swap",
+   "accounts": "Negative operating cash flow; receivables 130-180+ days"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 1,
+   "rpt_pct_sales": null,
+   "promoter_loans": null,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": null,
+   "contingent_cr": null,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "up",
+   "ipo_money_ok": false,
+   "acq_record": "mixed",
+   "unrelated_diversify": false,
+   "team": "mixed",
+   "succession": null,
+   "indep_board": null,
+   "concalls": "regular",
+   "segment_data": false,
+   "walk_record": {
+    "kept": 1,
+    "partly": 1,
+    "missed": 3,
+    "items": [
+     "FY27: guided Rs 380-400 cr revenue, H1 Rs 193 cr (kept, on track)",
+     "IPO: greenfield capex per objects, varied to acquisitions (missed)",
+     "New plant: slipped to Q1 FY28 (missed)",
+     "EBITDA margin aim 25-30% trimmed to ~24-27% (partly)",
+     "Jun 2026: no near-term equity dilution; Aug 2026 swap of 8.59 cr shares (missed)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Chittorgarh – Anlon Healthcare IPO details",
-    "https://www.chittorgarh.com/ipo/anlon-healthcare-ipo/2053/"
+    "CARE Ratings - Anlon Healthcare (Mar 2026)",
+    "https://www.careratings.com/upload/CompanyFiles/PR/202603120343_Anlon_Healthcare_Limited.pdf"
    ],
    [
-    "NSE – postal ballot to vary IPO objects (Dec 2025)",
-    "https://nsearchives.nseindia.com/corporate/ANLON2013_08122025194151_AHLIntimationPostalBallotNotice08122025Signed.pdf"
+    "NSE - Brickwork rating intimation (Sep 2026)",
+    "https://nsearchives.nseindia.com/corporate/ANLON2013_15092026121829_AHLIntimationCreditRatingSigned.pdf"
    ],
    [
-    "Bar & Bench – Apiqo 67.48% for ₹5.4 cr",
-    "https://www.barandbench.com/dealstreet/vidhigya-associates-advises-anlon-healthcare-on-majority-stake-acquisition-in-apiqo-organics"
+    "NSE - Bizotic SPA intimation (Nov 2025)",
+    "https://nsearchives.nseindia.com/corporate/ANLON2013_28112025172926_AHLIntimationforSPA28112025Signed.pdf"
    ],
    [
-    "NSE – share swap agreement (Aug 2026)",
-    "https://nsearchives.nseindia.com/corporate/ANLON2013_13082026131539_AHLIntimationSwapAgreementSigned.pdf"
-   ],
-   [
-    "Multibagg – share swap ₹153 cr",
+    "Multibagg - Rs 153 cr share swap",
     "https://www.multibagg.ai/market-pulse/articles/anlon-share-swap-apiqo-bizotic-cmskn1at7000u0zkya1k0n2tu"
    ],
    [
-    "Multibagg – Q2 FY27 concall, guidance reiterated",
-    "https://www.multibagg.ai/market-pulse/articles/anlon-fy27-revenue-target-concall-cmw4vqxmu0040xk2ristcmwgk"
+    "IIFL - Anlon FY26 directors' report",
+    "https://www.indiainfoline.com/company/anlon-healthcare-ltd/reports/directors-report"
    ],
    [
-    "Trendlyne – shareholding Sep 2026",
-    "https://trendlyne.com/equity/share-holding/3230211/AHCL/latest/anlon-healthcare-ltd"
+    "Sovrenn - Anlon FY26 concall",
+    "https://www.sovrenn.com/knowledge/anlon-healthcare-concall-summary-key-highlights-and-fy-26-results"
+   ],
+   [
+    "Sovrenn - Anlon Q2 FY27 concall",
+    "https://www.sovrenn.com/knowledge/anlon-healthcare-q2-fy27-concall-rs-400-cr-revenue-guidance-expansion-timeline-outlook"
    ]
   ]
  },
  "ARFIN": {
-  "score": 5,
-  "parts": {
-   "track": 1,
-   "walk": 1,
-   "integrity": 3
-  },
-  "verdict": "Family-run aluminium recycler riding one big conductor order; ==ROE only 8% and margins fell to ~4.5%==.",
-  "brief": {
-   "track": "Sales 5y +16%, ROE 8%; CFO/PAT 1.1",
-   "walk": "No guidance; margins below CRISIL's 6-7% expectation",
-   "integrity": "No pledge; equity dilution via warrants and private placement"
-  },
+  "verdict": "Family-run aluminium recycler with low ROE (8%) and thin margins; growth rides one big conductor order.",
   "promoters": [
    {
-    "name": "Mahendrakumar Rikhavchand Shah",
-    "role": "Promoter, Director",
-    "note": "Founder; holds 15.19%"
+    "name": "Mahendrakumar R Shah",
+    "role": "Chairman, Executive Director",
+    "note": "Founder; pay Rs 0.74 cr FY26"
    },
    {
-    "name": "Jatin Mahendrakumar Shah",
+    "name": "Jatin M Shah",
     "role": "Managing Director",
-    "note": "Son of founder; holds ~18.8%"
+    "note": "Founder's son; pay Rs 0.74 cr FY26"
    },
    {
-    "name": "Pushpaben Mahendrakumar Shah",
-    "role": "Director, promoter",
-    "note": "Wife of founder; holds 12.80%"
+    "name": "Pushpaben M Shah",
+    "role": "Executive Director",
+    "note": "Founder's wife; pay Rs 0.30 cr"
    },
    {
-    "name": "Rani Jatin Shah and other family",
-    "role": "Promoter group",
-    "note": "Shah family; total promoter stake 69.77%"
+    "name": "Rani Jatin Shah",
+    "role": "Promoter group, KMP",
+    "note": "Family; pay Rs 0.22 cr"
    }
   ],
-  "pledge": "0%",
-  "track": "5-year sales growth 16% and profit growth 35%, but ROE only about 8% and ROCE 14%; CFO/PAT 1.08 is healthy. H1 FY27 revenue more than doubled to ₹496 cr on the ₹321 cr Diamond Power conductor order, and H1 operating cash flow was ₹32 cr. Debt fell to about ₹111 cr; small interim dividend (₹0.11) paid in FY26.",
-  "walk_talk": "Management gives no numeric guidance. CRISIL (Nov 2025) expected margins of 6-7%, but Q2 FY27 operating margin fell to about 4.5% from 6.9%. Conductor capacity and the Diamond Power order were delivered on volume.",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "5-year sales growth 16% but ROE only about 8% and ROCE 14%; interest cover just 2.1x. FY26 revenue Rs 618 cr, PAT Rs 15 cr. Cash conversion is fine (5y CFO/PAT 1.1).",
+  "capital": "Raised Rs 52.5 cr in Apr 2024 by a preferential issue to JFE Shoji India at Rs 53.58, which cut debt. Small dividend. Rs 8 cr put into a titanium-alloy subsidiary.",
+  "walk_talk": "Management gives no numeric guidance, so there is little to check. CRISIL expected 6-7% margins but Q2 FY27 operating margin fell to about 4.5%.",
   "walk": "partly",
-  "integrity": "No promoter pledge and CRISIL BBB/Stable reaffirmed (Jul 2026). Equity has been raised through a ₹52.5 cr private placement and warrant conversions at ₹175 (allottees not found); promoter sales were tiny (29,626 shares, Dec 2025).",
+  "integrity": "No pledge and CRISIL BBB/Stable. Four family members draw Rs 2 cr, about 13% of profit. Small sales to family firms Krish Ferro and Mahendra Corporation (Rs 8 cr).",
+  "accounts": "Clean audit by small firm Raman M Jain & Co. But CARO notes stock statements to banks did not match the books every quarter (Rs 4.8 cr gap Mar 2026). Disputed tax Rs 3.2 cr.",
   "flags": [
-   "Repeated equity raises: ₹52.5 cr placement, warrants",
-   "Revenue dependent on one Diamond Power order",
-   "Operating margin fell to ~4.5% from 6.9%"
+   "Stock statements to banks differ from books every quarter",
+   "Family pay about 13% of net profit",
+   "Low ROE (~8%) and interest cover 2.1x",
+   "Revenue reliant on one Diamond Power conductor order"
   ],
   "other_cos": [
    {
@@ -11324,158 +11616,212 @@
     "note": "100% subsidiary; alloys"
    },
    {
-    "name": "Aluxtrusion India Ltd",
-    "listed": "unlisted",
-    "note": "Aluminium extrusion name, same metal; shares 2 directors"
-   },
-   {
     "name": "Krish Ferro Industries Pvt Ltd",
     "listed": "unlisted",
-    "note": "Ferro alloys name; shares 2 directors"
+    "note": "Family firm; bought Rs 7.6 cr from Arfin FY26"
    },
    {
-    "name": "Mahendra Aluminium Company Ltd",
+    "name": "Mahendra Corporation",
     "listed": "unlisted",
-    "note": "Amalgamated; Pushpaben Shah was director"
+    "note": "Family concern; small sales and purchases with Arfin"
+   },
+   {
+    "name": "Aluxtrusion India Ltd",
+    "listed": "unlisted",
+    "note": "Aluminium extrusion name; shares directors"
    }
   ],
   "other_count": 4,
-  "date": "2026-12-16",
+  "brief": {
+   "track": "Sales 5y +16%, ROE 8%, interest cover 2.1x",
+   "capital": "Rs 52.5 cr pref to JFE Shoji (2024) cut debt; small dividend",
+   "walk": "No guidance; margin fell to ~4.5% vs CRISIL's 6-7%",
+   "integrity": "No pledge; family pay ~13% of profit",
+   "accounts": "Bank stock statements don't match books; small auditor"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0.02,
+   "cheap_warrants": false,
+   "dilution_count_3y": 1,
+   "rpt_pct_sales": 1.4,
+   "promoter_loans": false,
+   "pay_pct_profit": 13.0,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": null,
+   "contingent_cr": 3.6,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "stable",
+   "ipo_money_ok": null,
+   "acq_record": "none",
+   "unrelated_diversify": false,
+   "team": "one-man",
+   "succession": true,
+   "indep_board": true,
+   "concalls": "none",
+   "segment_data": false,
+   "walk_record": {
+    "kept": 0,
+    "partly": 0,
+    "missed": 0,
+    "items": []
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Trendlyne – shareholding Sep 2026",
-    "https://trendlyne.com/equity/share-holding/4197/ARFIN/latest/arfin-india-ltd"
+    "NSE: Arfin AGM notice with FY26 annual report",
+    "https://nsearchives.nseindia.com/corporate/ARFIND_24082026185540_ArfinNoticeof34AGM.PDF"
    ],
    [
-    "Trendlyne – insider trading/SAST",
-    "https://trendlyne.com/equity/insider-trading-sast/all/ARFIN/4197/arfin-india-ltd/"
+    "IIFL: Arfin auditor's report FY26",
+    "https://www.indiainfoline.com/company/arfin-india-ltd/reports/auditors-report"
    ],
    [
-    "NSE – CRISIL rating update (Jul 2026)",
+    "IIFL: Arfin directors' report FY24 (JFE Shoji issue)",
+    "https://live-next.indiainfoline.com/company/arfin-india-ltd/reports/directors-report"
+   ],
+   [
+    "NSE: CRISIL rating Nov 2025",
+    "https://nsearchives.nseindia.com/corporate/ARFIND_13112025120338_ArfincreditRatingINTIMATION.PDF"
+   ],
+   [
+    "NSE: CRISIL rating update Jul 2026",
     "https://nsearchives.nseindia.com/corporate/ARFIND_31072026155126_ArfincreditRatingUpdates.PDF"
    ],
    [
-    "ScanX – CRISIL reaffirmed, ₹52.5 cr placement",
-    "https://scanx.trade/stock-market-news/corporate-actions/arfin-india-limited-s-credit-ratings-reaffirmed-by-crisil-reflecting-stable-financial-position/24564258"
-   ],
-   [
-    "Multibagg – Q2 FY27 results",
-    "https://www.multibagg.ai/market-pulse/articles/arfin-india-q2-profit-rises-announcement-cmw1i6m7l00ay31qlf2ovty68"
-   ],
-   [
-    "Trendlyne – warrant conversion allotment",
-    "https://trendlyne.com/latest-news/only-news/4197/ARFIN/arfin-india-ltd"
-   ],
-   [
-    "Qorpiq – Arfin India company record",
-    "https://qorpiq.com/company/arfin-india-limited/L65990GJ1992PLC017460"
-   ],
-   [
-    "Tofler – Pushpaben Shah directorships",
-    "https://www.tofler.in/pushpaben-mahendrakumar-shah/director/00182754"
+    "NSE: governance filing (board)",
+    "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_GOVERNANCE_157834_15052026102908_iXBRL_WEB.html"
    ]
   ]
  },
  "ASTRAMICRO": {
-  "score": 6,
-  "parts": {
-   "track": 2,
-   "walk": 1,
-   "integrity": 3
-  },
-  "verdict": "Professionally run defence electronics firm; ==missed FY26 revenue guidance (₹1,163 cr vs ₹1,200-1,300 cr)==.",
-  "brief": {
-   "track": "Profit 5y +46%, ROE 16%; 5y CFO/PAT only 0.36",
-   "walk": "FY26 revenue missed guidance; margin beat at 28.7%",
-   "integrity": "No pledge; warrants issued to board directors"
-  },
+  "verdict": "Board-run defence electronics firm with PwC audit and rating upgrade; slightly missed FY26 revenue guidance, weak cash flow.",
   "promoters": [
    {
-    "name": "Dr. M.V. Reddy",
+    "name": "Dr M V Reddy",
     "role": "Managing Director (from 1 Oct 2026)",
-    "note": "Was Joint MD"
+    "note": "Co-founder; was Joint MD"
    },
    {
-    "name": "S. Gurunatha Reddy",
-    "role": "Executive Director",
-    "note": "MD till 30 Sep 2026; now oversees space/meteorology demerger"
+    "name": "S Gurunatha Reddy",
+    "role": "Former MD (till 30 Sep 2026)",
+    "note": "Co-founder; FY26 pay Rs 3.4 cr"
    },
    {
-    "name": "Atim Kabra",
-    "role": "Director (Strategy & Business Development)",
-    "note": "Non-promoter; took ₹50 cr of warrants"
-   },
-   {
-    "name": "P.A. Chitrakar",
+    "name": "P A Chitrakar",
     "role": "Non-executive Director",
-    "note": "Renuka Chitrakar (promoter group) got warrants"
-   },
-   {
-    "name": "Dr. Avinash Chander",
-    "role": "Independent Chairman",
-    "note": "Independent director"
+    "note": "Co-founder; relative got warrants"
    }
   ],
-  "pledge": "0% (promoter group holds 6.54%, Jun 2026)",
-  "track": "5-year sales growth 13% and profit growth 46%; ROE 16%, ROCE 20%. Cash conversion is weak over 5 years (CFO/PAT 0.36): operating cash flow was -₹90 cr in FY25 but +₹387 cr in FY26. FY26 revenue ₹1,163 cr (+11%), PAT ₹193 cr, EBITDA margin 28.7%.",
-  "walk_talk": "In May 2025 management targeted FY26 revenue of ₹1,200-1,300 cr; actual was ₹1,163 cr, a miss, though margin beat. FY27 guidance is ₹1,300-1,350 cr (~15%); Q1 FY27 was weak but Q2 revenue rose 22%.",
-  "walk": "missed",
-  "integrity": "No promoter pledge; promoters hold only 6.54%, so the board runs the company. In 2025 it issued ₹174 cr of warrants at ₹864, mostly to non-promoter insiders (directors Atim Kabra and Suresh Somani's family) and investors like Gopikishan Damani; fully converted in Dec 2026 with ₹130.5 cr received. CFO moved to a subsidiary in Feb 2026.",
+  "pledge": "0% (promoter group holds about 6.5%, Sep 2026)",
+  "track": "5-year sales growth 13% and profit growth 46%; ROE 16%. FY26 revenue Rs 1,163 cr and PAT Rs 193 cr. Cash conversion weak over 5 years (CFO/PAT 0.36) with 216 debtor days.",
+  "capital": "Rs 174 cr of warrants at Rs 864 in 2025 for working capital, used with no deviation. Rs 20 cr in the Astra Rafael JV plus Rs 80 cr guarantee for its loans. Small dividend.",
+  "walk_talk": "Guided FY26 revenue of Rs 1,200-1,300 cr and got Rs 1,163 cr (97% of the low end), while margins were strong. Warrant money used as stated.",
+  "walk": "partly",
+  "integrity": "Founders own only about 6.5%; PwC audits; CRISIL upgraded to A+ (Aug 2026). But warrants went partly to insiders, and Rs 160 cr of sales go to the Rafael JV where directors hold shares.",
+  "accounts": "Unmodified PwC opinion; key audit matter on receivables provisioning. Receivables are large (Rs 693 cr), Rs 196 cr from the JV. Corporate guarantees of Rs 123 cr for JV and subsidiary.",
   "flags": [
-   "Missed FY26 revenue guidance",
    "Low 5y cash conversion (CFO/PAT 0.36)",
-   "Warrants to board directors (₹174 cr, ~2% dilution)"
+   "Rs 160 cr sales and Rs 196 cr receivable from JV in which directors hold shares",
+   "Rs 80 cr guarantee for JV borrowings",
+   "Warrants issued partly to board insiders"
   ],
   "other_cos": [
    {
-    "name": "Astra Space Technologies Pvt Ltd",
+    "name": "Astra Rafael Comsys Pvt Ltd",
     "listed": "unlisted",
-    "note": "Wholly owned subsidiary; space/meteorology demerger target"
+    "note": "Defence JV with Rafael; directors also hold shares; bought Rs 160 cr from Astra FY26"
    },
    {
-    "name": "Astra Rafael Comsys (AIS JV)",
+    "name": "Astra Defence Technologies Pvt Ltd",
     "listed": "unlisted",
-    "note": "Defence JV with Rafael; ~₹900 cr order book"
+    "note": "Subsidiary; Rs 43 cr guarantee from Astra"
+   },
+   {
+    "name": "Astra Space Technologies Pvt Ltd",
+    "listed": "unlisted",
+    "note": "Subsidiary; space/meteorology demerger target"
    }
   ],
-  "other_count": 2,
-  "date": "2026-12-16",
+  "other_count": 3,
+  "brief": {
+   "track": "Profit 5y +46%, ROE 16%; 5y CFO/PAT only 0.36",
+   "capital": "Rs 174 cr warrants used as stated; Rs 80 cr guarantee for JV",
+   "walk": "FY26 Rs 1,163 cr vs Rs 1,200-1,300 cr guidance",
+   "integrity": "PwC audit, A+ upgrade; big sales to insider-held JV",
+   "accounts": "Rs 693 cr receivables; Rs 196 cr due from JV"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 1,
+   "rpt_pct_sales": 13.8,
+   "promoter_loans": true,
+   "pay_pct_profit": 4.1,
+   "auditor_issue": false,
+   "auditor_big": true,
+   "kmp_exits_2y": 1,
+   "contingent_cr": 123.9,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "up",
+   "ipo_money_ok": true,
+   "acq_record": "none",
+   "unrelated_diversify": false,
+   "team": "professional",
+   "succession": true,
+   "indep_board": false,
+   "concalls": "regular",
+   "segment_data": true,
+   "walk_record": {
+    "kept": 1,
+    "partly": 1,
+    "missed": 0,
+    "items": [
+     "FY26: guided revenue Rs 1,200-1,300 cr, got Rs 1,163 cr (partly)",
+     "2025 warrants: Rs 174 cr for working capital/GCP, no deviation (kept)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Bajaj Broking – FY26 revenue target ₹1,200-1,300 cr",
+    "Astra Annual Report FY26",
+    "https://astramwp.com/wp-content/uploads/2026/08/Astra-21.8.26.pdf"
+   ],
+   [
+    "NSE: CRISIL monitoring report on warrants",
+    "https://nsearchives.nseindia.com/corporate/ASTRAMICRO_12022026145756_MonitoringAgencyReport.pdf"
+   ],
+   [
+    "Investywise: CRISIL upgrade to A+",
+    "https://www.investywise.com/astra-microwave-products-limited-credit-rating-upgrade/"
+   ],
+   [
+    "Bajaj Broking: FY26 revenue target",
     "https://www.bajajbroking.in/blog/astra-microwave-sets-fy26-revenue-target-at-rs1300-cr-on-strong-orders"
    ],
    [
-    "Multibagg – FY26 results and guidance",
-    "https://www.multibagg.ai/market-pulse/articles/astra-fy26-94989"
-   ],
-   [
-    "Bajaj Broking – ₹174 cr warrant issue",
+    "Bajaj Broking: Rs 174 cr warrant issue",
     "https://www.bajajbroking.in/blog/astra-microwave-to-raise-rs174-cr-via-convertible-warrants-issue"
    ],
    [
-    "Multibagg – warrant conversion ₹130.5 cr",
-    "https://www.multibagg.ai/market-pulse/articles/astra-microwave-products-limited-warrant-conversion-announcement-cmxh889pk000l28mg38zfv9vo"
-   ],
-   [
-    "NSE – MD change press release (Apr 2026)",
+    "NSE: MD change press release",
     "https://nsearchives.nseindia.com/corporate/ASTRAMICRO_03042026182957_PressReleasefull.pdf"
    ],
    [
-    "NSE – S. Gurunatha Reddy steps down as MD",
-    "https://nsearchives.nseindia.com/corporate/ASTRAMICRO_03042026182749_Resignation.pdf"
-   ],
-   [
-    "Astra – board composition (Aug 2025)",
-    "https://astramwp.com/wp-content/uploads/2025/08/Composition-of-Board-of-Directors-and-its-Committees-12.08.2025.pdf"
-   ],
-   [
-    "ScanX – CFO transition (Feb 2026)",
+    "ScanX: CFO transition",
     "https://scanx.trade/stock-market-news/earnings/astra-microwave-products-reports-q3fy26-results-announces-cfo-transition/32434066"
-   ],
-   [
-    "Astra – shareholding pattern Jun 2026",
-    "https://astramwp.com/wp-content/uploads/2026/07/SHP.pdf"
    ]
   ]
  },
@@ -12576,44 +12922,38 @@
   ]
  },
  "544765": {
-  "score": 7,
-  "parts": {
-   "track": 2,
-   "walk": 2,
-   "integrity": 3
-  },
-  "verdict": "High-ROE veg cloud-kitchen SME; ==Income Tax investigation summons to promoters== disclosed in IPO papers.",
-  "brief": {
-   "track": "Revenue 17→102 cr FY23-25; ROE 59%; CFO/PAT 0.54",
-   "walk": "Kitchens 19→27 since IPO; big targets untested",
-   "integrity": "IT summons to promoters; small promoter OFS in IPO"
-  },
+  "verdict": "Fast-growing, high-ROE veg cloud-kitchen SME; Income Tax investigation summons to promoters and weak FY26 cash conversion.",
   "promoters": [
    {
     "name": "Deepak Chadha",
     "role": "Founder, Chairman & MD",
-    "note": "Held 94.4% pre-IPO; started food business 2014"
+    "note": "B.Com; ran Chadha Batteries and Inverters from 2006; food business via his HUF from 2014; held 94.4% pre-IPO"
    },
    {
     "name": "Subash Chander Chadha",
     "role": "Executive Director",
-    "note": "Retired UGC Joint Secretary"
+    "note": "Aged 74; retired UGC Joint Secretary (2012)"
    },
    {
     "name": "Teenu Chadha",
     "role": "Executive Director",
-    "note": "Brand/digital; on board since 2024"
+    "note": "On board since 2024; brand and digital"
    }
   ],
-  "pledge": "not known",
-  "track": "Total income rose from ₹17 cr (FY23) to ₹102 cr (FY25), PAT ₹0.8 cr to ₹8.2 cr; H1 FY27 revenue ₹100 cr (+47%), PAT ₹10.4 cr. ROCE 66%, ROE 59%, CFO/PAT 0.54, almost no debt. ₹38 cr IPO in May 2026 (₹30.7 cr fresh, ₹7.7 cr OFS).",
-  "walk_talk": "Listed only in May 2026, so little history. Kitchens rose from 19 at IPO to 27; central kitchen targeted Q4 FY27; targets ₹1 cr/day revenue from FY28 and ₹1,000 cr in 3-4 years — untested.",
+  "pledge": "Not disclosed in sources found; promoter holding steady at 69.55% (Sep 2026)",
+  "track": "Revenue rose from Rs 17 cr (FY23) to Rs 141 cr (FY26); PAT from Rs 0.8 cr to Rs 12 cr. H1 FY27 revenue Rs 100 cr (+47%), PAT Rs 10.4 cr. Almost no debt, very high returns.",
+  "capital": "May 2026 SME IPO of Rs 38 cr (Rs 30.7 cr fresh, Rs 7.7 cr OFS by MD) for a banquet/fine-dine outlet, central kitchen and new cloud kitchens. No dividends yet; too early to judge returns on IPO capex.",
+  "walk_talk": "Listed only in May 2026, so no tested guidance yet. Central kitchen promised for Q4 FY27; targets of Rs 1 cr/day revenue from FY28 and Rs 1,000 cr in 3-4 years look very aggressive versus a ~Rs 200 cr run-rate.",
   "walk": "partly",
-  "integrity": "Offer document lists Income Tax investigation summons to promoters and Deepak Chadha HUF for FY21-FY25, plus 5 small tax cases (₹17 lakh). Promoters' cost ₹0.04/share after a 250:1 bonus; they sold ₹7.7 cr in the IPO. 92% of sales via food apps, mostly Delhi NCR.",
+  "integrity": "Offer document discloses Income Tax (Investigation) summons to the company, all three promoters and Deepak Chadha HUF for FY21-FY25. MD sold Rs 7.7 cr in the IPO OFS. Company Secretary has resigned since listing.",
+  "accounts": "FY26 operating cash flow was only Rs 1.4 cr on PAT of Rs 12 cr; H1 FY27 improved (Rs 12.1 cr vs PAT Rs 10.4 cr). Small auditor (Raj Gupta & Co.), unmodified opinion but noted audit-trail gap.",
   "flags": [
-   "IT investigation summons to promoters (FY21-25)",
-   "Promoters sold ₹7.7 cr via OFS in IPO",
-   "Very aggressive targets (₹1,000 cr in 3-4 yrs)"
+   "Income Tax investigation summons to company and promoters (FY21-25)",
+   "MD sold Rs 7.7 cr via IPO OFS",
+   "Weak FY26 cash conversion (CFO Rs 1.4 cr vs PAT Rs 12 cr)",
+   "~92% of sales via food apps, Delhi NCR concentration",
+   "Very aggressive targets (Rs 1,000 cr in 3-4 yrs)",
+   "Company Secretary resigned after listing"
   ],
   "other_cos": [
    {
@@ -12624,31 +12964,79 @@
    {
     "name": "Chadha Batteries and Inverters",
     "listed": "unlisted",
-    "note": "Proprietorship started 2006, unrelated"
+    "note": "Deepak Chadha's sole proprietorship from 2006; unrelated business"
    }
   ],
   "other_count": 2,
-  "date": "2026-12-16",
+  "brief": {
+   "track": "Revenue Rs 17 cr to Rs 141 cr FY23-26; H1 FY27 +47%; near debt-free",
+   "capital": "Rs 38 cr SME IPO May 2026 for kitchens/banquet; MD sold Rs 7.7 cr OFS",
+   "walk": "Too new to test; Rs 1,000 cr in 3-4 yrs target looks aggressive",
+   "integrity": "IT investigation summons to promoters; CS resigned after listing",
+   "accounts": "FY26 CFO Rs 1.4 cr vs PAT Rs 12 cr; H1 FY27 better; small auditor"
+  },
+  "facts": {
+   "pledge_pct": null,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 6.0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": null,
+   "promoter_loans": null,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": 1,
+   "contingent_cr": null,
+   "regulatory": [
+    "Income Tax (Investigation) summons to company, promoters and Deepak Chadha HUF for FY21-FY25"
+   ],
+   "past_bad_cos": [],
+   "rating_trend": "none",
+   "ipo_money_ok": null,
+   "acq_record": "none",
+   "unrelated_diversify": false,
+   "team": "one-man",
+   "succession": null,
+   "indep_board": null,
+   "concalls": "some",
+   "segment_data": true,
+   "walk_record": {
+    "kept": 0,
+    "partly": 0,
+    "missed": 0,
+    "items": [
+     "No guidance old enough to check (listed May 2026); central kitchen due Q4 FY27 pending"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "SEBI – Vegorama abridged prospectus",
+    "SEBI - Vegorama abridged prospectus",
     "https://www.sebi.gov.in/sebi_data/commondocs/may-2026/Vegorama%20Punjabi%20Angithi%20Limited-%20Abr_p.pdf"
    ],
    [
-    "Chittorgarh – Vegorama IPO review",
-    "https://www.chittorgarh.com/ipo_review/vegorama-punjabi-angithi-ipo/5066/"
-   ],
-   [
-    "Sovrenn – Vegorama Q2 FY27 concall",
+    "Sovrenn - Vegorama Q2 FY27 concall",
     "https://www.sovrenn.com/concall-summary/vegorama-punjabi-angithi/vegorama-punjabi-angithi-q2-fy27-concall-rs-1-cr-daily-revenue-mission-outlook"
    ],
    [
-    "Multibagg – Vegorama H1 FY27 cash flow",
+    "Multibagg - Vegorama H1 FY27 cash flow",
     "https://www.multibagg.ai/market-pulse/articles/vegorama-h1-fy27-cash-flow-ppt-cmwncdm59000m2hmkaaadr9ew"
    ],
    [
-    "Upstox – Vegorama shareholding",
+    "Multibagg - Vegorama FY24-FY26 financials",
+    "https://www.multibagg.ai/market-pulse/articles/vegorama-fy24-fy26-revenue-margins-ppt-cmwncdbue000j2hmktm84gfz3"
+   ],
+   [
+    "Upstox - Vegorama shareholding",
     "https://upstox.com/stocks/vegorama-punjabi-angithi-limit-shareholding/"
+   ],
+   [
+    "IIFL - Vegorama auditor's report FY25",
+    "https://www.indiainfoline.com/company/vegorama-punjabi-angithi-ltd/reports/auditors-report"
    ]
   ]
  },
@@ -13094,53 +13482,61 @@
   ]
  },
  "ARROWGREEN": {
-  "score": 7,
-  "parts": {
-   "track": 2,
-   "walk": 2,
-   "integrity": 3
-  },
-  "verdict": "High-margin Patel-family firm; ==revenue fell 18% in FY26 then doubled in Q1 FY27==; lumpy.",
-  "brief": {
-   "track": "ROCE 30%, debt-free; FY26 revenue down 18% to ₹200 cr",
-   "walk": "No numeric guidance; new products commercialised in FY27",
-   "integrity": "₹6.98 cr disputed tax demand and penalty"
-  },
+  "verdict": "High-margin, debt-free Patel family firm with lumpy revenue; buys Rs 42 cr of raw material from a family partnership.",
   "promoters": [
    {
-    "name": "Shilpan P. Patel",
-    "role": "Promoter, Chairman & MD",
-    "note": "Holds 34.73% plus 6.82% via HUF"
+    "name": "Shilpan P Patel",
+    "role": "Chairman & MD",
+    "note": "Main promoter; pay Rs 1.08 cr FY26"
    },
    {
-    "name": "Neil S. Patel",
-    "role": "Promoter, Joint MD",
-    "note": "Holds 2.72%"
+    "name": "Neil S Patel",
+    "role": "Joint MD",
+    "note": "Son; pay Rs 1.08 cr FY26"
    },
    {
-    "name": "Jigisha S. Patel",
-    "role": "Promoter, Director",
-    "note": "Holds 11.25%"
+    "name": "Jigisha S Patel",
+    "role": "Non-executive Director",
+    "note": "Promoter; partner in supplier Advance Business Solutions"
+   },
+   {
+    "name": "Rishil Patel",
+    "role": "Promoter group",
+    "note": "Bought Rs 5.5 cr of shares in market, Mar 2026"
    }
   ],
-  "pledge": "0%",
-  "track": "FY26 revenue ₹200.5 cr, down 18%, PAT ₹47 cr at 23% margin; 5y sales CAGR 31%, ROCE 30%, CFO/PAT 0.94. Dividend ₹5/share; promoter stake up 0.84% in a year. Q1 FY27 revenue ₹88 cr and Q2 ₹85 cr.",
-  "walk_talk": "No formal revenue targets found. Long-promised commercialisation of patents and film products showed up in Q1 FY27 (revenue +111% YoY) and Q2 (+40%); pharma subsidiary still slow.",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "5-year sales CAGR 31% and ROCE about 30% with no debt. But revenue fell 18% in FY26 to about Rs 200 cr before jumping in H1 FY27. CFO/PAT 0.94.",
+  "capital": "No equity raised; dividend Rs 5/share; no buyback. Spends on patents and pharma subsidiary Avery (Rs 6.4 cr loans given).",
+  "walk_talk": "No numeric guidance given. Long-promised commercialisation of films and IP showed up in Q1-Q2 FY27 revenue (+111% and +40%). Pharma arm still slow.",
   "walk": "partly",
-  "integrity": "Clean audit by Haribhakti & Co, no key audit matters. Income-tax demand ₹6.98 cr for AY 2017-18 plus ₹1.8 cr penalty (Mar 2026) under appeal.",
+  "integrity": "No pledge, promoters buying. But the company bought Rs 41.7 cr of raw material in FY26 from Advance Business Solutions, a partnership of promoter Jigisha Patel and family; FY27 limit raised to Rs 70 cr.",
+  "accounts": "Clean audit by Haribhakti & Co, no key audit matters; auditor being rotated to KNAV. Disputed income tax Rs 7.6 cr. Cash conversion is fair.",
   "flags": [
-   "₹6.98 cr disputed tax demand plus ₹1.8 cr penalty"
+   "Rs 41.7 cr purchases from promoter-family partnership (~27% of standalone revenue)",
+   "Income-tax disputes Rs 7.6 cr incl. Rs 1.8 cr penalty",
+   "Lumpy revenue (FY26 -18%)"
   ],
   "other_cos": [
    {
+    "name": "Advance Business Solutions",
+    "listed": "unlisted",
+    "note": "Partnership of Jigisha, Rishil Patel and relative; key raw-material supplier"
+   },
+   {
     "name": "Arrow Business Advisory Pvt Ltd",
     "listed": "unlisted",
-    "note": "Promoter firm, holds 6.60%"
+    "note": "Promoter firm; holds shares; rents premises to company"
+   },
+   {
+    "name": "Grace Paper Industries",
+    "listed": "unlisted",
+    "note": "Promoter-linked; rents premises to company"
    },
    {
     "name": "Avery Pharmaceuticals Pvt Ltd",
     "listed": "unlisted",
-    "note": "100% subsidiary; oral drug delivery CDMO"
+    "note": "Subsidiary; oral drug delivery; borrowing from parent"
    },
    {
     "name": "Arrow Secure Technology Pvt Ltd",
@@ -13148,53 +13544,79 @@
     "note": "Subsidiary; security products"
    },
    {
-    "name": "LQ Arrow Security Products (India) Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Security products JV"
-   },
-   {
-    "name": "SP Arrow Bio-polymer Products Pvt Ltd",
-    "listed": "unlisted",
-    "note": "Bio-polymer products"
-   },
-   {
-    "name": "Arrow Green Technologies (UK) Ltd",
-    "listed": "unlisted",
-    "note": "UK subsidiary"
-   },
-   {
     "name": "Advance IP Technologies Ltd (UK)",
     "listed": "unlisted",
     "note": "Holds IP/patents"
-   },
-   {
-    "name": "Advance Secure Products B.V.",
-    "listed": "unlisted",
-    "note": "Netherlands subsidiary"
    }
   ],
-  "other_count": 8,
-  "date": "2026-12-17",
+  "other_count": 6,
+  "brief": {
+   "track": "5y sales CAGR 31%, ROCE ~30%, debt-free; FY26 revenue -18%",
+   "capital": "No dilution; Rs 5 dividend; spends on IP and pharma arm",
+   "walk": "No guidance; new products started selling in FY27",
+   "integrity": "Rs 42 cr purchases from promoter-family partnership",
+   "accounts": "Clean Haribhakti audit; Rs 7.6 cr tax disputes"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": true,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": 27.1,
+   "promoter_loans": false,
+   "pay_pct_profit": 4.6,
+   "auditor_issue": false,
+   "auditor_big": true,
+   "kmp_exits_2y": 0,
+   "contingent_cr": 7.6,
+   "regulatory": [
+    "Income-tax demand Rs 7 cr plus Rs 1.8 cr penalty for AY 2017-18 (under appeal)"
+   ],
+   "past_bad_cos": [],
+   "rating_trend": "none",
+   "ipo_money_ok": null,
+   "acq_record": "none",
+   "unrelated_diversify": true,
+   "team": "one-man",
+   "succession": true,
+   "indep_board": true,
+   "concalls": "some",
+   "segment_data": true,
+   "walk_record": {
+    "kept": 0,
+    "partly": 0,
+    "missed": 0,
+    "items": []
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "NSE – Arrow Greentech presentation May 2026",
+    "NSE: Arrow Greentech Annual Report FY26",
+    "https://nsearchives.nseindia.com/annual_reports/AR_32171_ARROWGREEN_2025_2026_A_3323749_06102026154402.pdf"
+   ],
+   [
+    "Arthneeti: Arrow Greentech insider trades",
+    "https://www.arthneeti.com/stocks/arrow-greentech-ltd/insider-trades"
+   ],
+   [
+    "NSE: presentation May 2026",
     "https://nsearchives.nseindia.com/corporate/ARROWGREEN_25052026134259_PresentationOnBusinessPerformanceOfTheCoMay2026.pdf"
    ],
    [
-    "Trendlyne – Arrow Greentech shareholding",
-    "https://trendlyne.com/equity/share-holding/1726/ARROWGREEN/latest/arrow-greentech-ltd"
-   ],
-   [
-    "IIFL – Arrow Greentech auditor's report",
-    "https://www.indiainfoline.com/company/undefined-share-price/auditors-report/3809"
-   ],
-   [
-    "ScanX – Arrow Greentech tax penalty",
+    "ScanX: tax penalty",
     "https://scanx.trade/stock-market-news/companies/arrow-greentech-ltd-receives-rs-1-80-crore-penalty-demand-from-income-tax-department-for-ay-2017-18/35309988"
    ],
    [
-    "DSIJ – Arrow Greentech Q1 FY27",
+    "DSIJ: Q1 FY27",
     "https://insights.dsij.in/dsijarticledetail/largest-manufacturer-of-water-soluble-films-revenue-surges-110-qoq-as-commercialisation-drives-profit-growth-59137"
+   ],
+   [
+    "ScanX: no encumbrance FY26",
+    "https://scanx.trade/stock-market-news/companies/arrow-greentech-promoters-declare-no-share-encumbrance-in-fy26/44931391"
    ]
   ]
  },
@@ -13651,56 +14073,47 @@
   ]
  },
  "544735": {
-  "score": 8,
-  "parts": {
-   "track": 2,
-   "walk": 2,
-   "integrity": 4
-  },
-  "verdict": "Young-listed loyalty-tech firm with ==good cash conversion (CFO/PAT 1.65)== and growth ahead of guidance so far.",
-  "brief": {
-   "track": "FY26 revenue ₹127 cr +22%, PAT ₹9.3 cr; debt-free",
-   "walk": "Guided 20%+ growth FY27; H1 grew 37%",
-   "integrity": "No red flags found"
-  },
+  "verdict": "Debt-free loyalty-tech firm with good cash flow; now betting big on a Rs 97 cr AutoPe buy funded by IPO cash and new shares.",
   "promoters": [
    {
     "name": "Deepak Tomar",
-    "role": "Promoter, Director",
-    "note": "Director in 6 other private firms"
+    "role": "Promoter, Chairman & MD",
+    "note": "B.Tech; ex-Xicom Technologies; director in 5 other private firms"
    },
    {
     "name": "Sweta Singh",
-    "role": "Promoter",
-    "note": "Sold shares in IPO offer for sale"
+    "role": "Promoter, Whole-time Director",
+    "note": "Spouse of Deepak Tomar; ex-Sapient, CSC"
    }
   ],
-  "pledge": "not known",
-  "track": "Revenue grew from ₹60 cr (FY23) to ₹127 cr (FY26); PAT from ₹0.55 cr to ₹9.3 cr. FY26 operating cash flow ₹19.6 cr, above profit; no debt. Record is short: listed only in March 2026.",
-  "walk_talk": "Management guided FY27 growth above 20%; H1 FY27 revenue rose 37% to ₹98 cr and PAT 32%. IPO (₹60 cr) money is for product, marketing and acquisitions; no utilisation detail found.",
-  "walk": "kept",
-  "integrity": "No SEBI, auditor, pledge or related-party issues found. Promoters sold about ₹12 cr via offer for sale at IPO; profit jumped sharply in the years before listing.",
-  "flags": [],
+  "pledge": "Not found (promoters 70.05%, Sep 2026)",
+  "track": "Total income rose from Rs 60 cr (FY23) to Rs 127 cr (FY26) with PAT up to Rs 9.3 cr. No debt and cash flow above profit. Record is short: listed Mar 2026.",
+  "capital": "The Rs 60 cr IPO (Mar 2026) was mainly for product, marketing and unnamed acquisitions; Rs 43 cr was still in FDs at Mar 2026. It is buying 80.87% of AutoPe for Rs 96.5 cr (about 8.5x profit) from non-related sellers, partly via a share swap and a planned preferential issue.",
+  "walk_talk": "Too early to judge. Management says H2 FY27 will be at least H1, and targets Rs 500 cr revenue by FY29 (from Rs 127 cr), which is aggressive.",
+  "walk": "partly",
+  "integrity": "No regulatory, pledge or auditor issues found. Promoters sold about Rs 12 cr in the IPO offer for sale. An independent director (Rajesh Sureka) resigned in late 2026 and a new CS joined Aug 2026.",
+  "accounts": "Cash conversion is strong and receivables are low. Unbilled work and voucher inventory rose in H1 FY27.",
+  "flags": [
+   "Large Rs 97 cr acquisition vs Rs 69 cr net worth",
+   "Planned preferential issue to fund deal",
+   "Very aggressive FY29-FY30 revenue targets",
+   "Promoters sold ~5% via IPO OFS"
+  ],
   "other_cos": [
-   {
-    "name": "Novus Global Loyalty Card Services LLC",
-    "listed": "unlisted",
-    "note": "Dubai subsidiary; won Crayon Data merchant contract"
-   },
    {
     "name": "Crocky Technologies Pvt Ltd",
     "listed": "unlisted",
-    "note": "Computer services/real estate; Tomar director"
+    "note": "Computer services/real estate; both promoters directors"
    },
    {
     "name": "Ace Clavax Solutions Pvt Ltd",
     "listed": "unlisted",
-    "note": "Computer services; Tomar director"
+    "note": "Computer services"
    },
    {
     "name": "Atomiclaunch Solutions Pvt Ltd",
     "listed": "unlisted",
-    "note": "Business services; Tomar director"
+    "note": "Business services"
    },
    {
     "name": "JD Universal Infrastructures Pvt Ltd",
@@ -13714,138 +14127,226 @@
    }
   ],
   "other_count": 5,
-  "date": "2026-12-17",
+  "brief": {
+   "track": "Income Rs 60 cr to Rs 127 cr in 3 yrs; debt-free",
+   "capital": "Rs 97 cr AutoPe buy; preferential issue planned",
+   "walk": "Short record; aggressive FY29 target",
+   "integrity": "No red flags; one ID resigned late 2026",
+   "accounts": "Cash flow above profit; low receivables"
+  },
+  "facts": {
+   "pledge_pct": null,
+   "pledge_rising": null,
+   "promoter_bought": false,
+   "promoter_sold_pct": 5.3,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": null,
+   "promoter_loans": false,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": null,
+   "kmp_exits_2y": 1,
+   "contingent_cr": null,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "none",
+   "ipo_money_ok": null,
+   "acq_record": "none",
+   "unrelated_diversify": false,
+   "team": "mixed",
+   "succession": null,
+   "indep_board": null,
+   "concalls": "some",
+   "segment_data": null,
+   "walk_record": {
+    "kept": 0,
+    "partly": 0,
+    "missed": 0,
+    "items": [
+     "FY27: H2 to be at least H1 (pending)",
+     "FY29: Rs 500 cr revenue target (pending)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Chittorgarh – Novus Loyalty IPO",
+    "Chittorgarh - Novus IPO",
     "https://www.chittorgarh.com/ipo/novus-loyalty-ipo/2747/"
    ],
    [
-    "Multibagg – Novus FY26 review",
-    "https://www.multibagg.ai/market-pulse/articles/novus-fy26-94987"
+    "IPOGuru - promoters",
+    "https://www.ipoguru.in/ipo/novus-loyalty-sme-ipo/promoter-details"
    ],
    [
-    "Multibagg – Novus Middle East concall",
-    "https://www.multibagg.ai/market-pulse/articles/novus-loyalty-middle-east-revenue-concall-cmw1eplfl009g31qll8kvdupf"
+    "Multibagg - Q2 FY27 concall",
+    "https://www.multibagg.ai/deep-dive/concall-monitor/novus-loyalty-ltd-MBEQU6043/q2-fy27"
    ],
    [
-    "Arthneeti – Crayon Data contract",
-    "https://www.arthneeti.com/announcements/novus-loyalty-ltd-announcement-under-regulation-30-lodr-award_of_order_receipt_of_order-15-dec-2026"
+    "Multibagg - AutoPe deal terms",
+    "https://www.multibagg.ai/market-pulse/articles/novus-loyalty-limited-autope-acquisition-announcement-cmwz3ode300162sov01bct6og"
    ],
    [
-    "Tofler – Deepak Tomar",
+    "Whalesbook - IPO funds unused",
+    "https://www.whalesbook.com/corporate-news/English/bankingfinance/Novus-Loyalty-Ltd-Half-Year-Profit-Rs-39-Crore-IPO-Funds-Rs-43-Crore-Unused/6a17dd7c0c0232fe81a88ae2"
+   ],
+   [
+    "Tofler - Deepak Tomar",
     "https://tofler.in/deepak-tomar/director/02484965"
    ]
   ]
  },
  "ACCENTMIC": {
-  "score": 6,
-  "parts": {
-   "track": 3,
-   "walk": 1,
-   "integrity": 2
-  },
-  "verdict": "Strong debt-free MCC maker, but ==Unit 3 delayed over a year== and ==MD sold ₹48 cr shares in 2026==.",
-  "brief": {
-   "track": "5y sales +21%, profit +54%; ROCE 25%; debt-free",
-   "walk": "Unit 3 due late 2025, now about Mar 2027",
-   "integrity": "MD sold 9.76 lakh shares; group-firm purchases"
-  },
+  "verdict": "Debt-free, fast-growing MCC maker; MD sold ~4% of company in 2026, Unit 3 delayed and large group-firm trades.",
   "promoters": [
    {
     "name": "Ghanshyam Arjanbhai Patel",
-    "role": "Promoter, MD & CFO",
-    "note": "Sold 9.76 lakh shares Jun-Jul 2026"
+    "role": "Promoter, Whole-time Director & CFO",
+    "note": "Sold 9.76 lakh shares (~Rs 48 cr) in Jun-Jul 2026 bulk deals"
    },
    {
     "name": "Vasant Vadilal Patel",
-    "role": "Promoter, Chairman",
-    "note": "Subscribed in 2025 rights issue"
+    "role": "Promoter, Whole-time Director",
+    "note": "Patel family promoter; took up rights shares Jul 2025"
    },
    {
     "name": "Nitin Jasvantbhai Patel",
-    "role": "Promoter, Executive Director",
-    "note": "Subscribed in 2025 rights issue"
+    "role": "Promoter, Whole-time Director",
+    "note": "Largest individual holder (~15.7%)"
    },
    {
     "name": "Vinodbhai Manibhai Patel",
-    "role": "Promoter",
-    "note": "Patel family promoter group"
+    "role": "Promoter, Whole-time Director",
+    "note": "Holds ~15.5%"
    }
   ],
-  "pledge": "0% (Sep 2024 data)",
-  "track": "Sales and profit grew 21% and 54% a year over 5 years, ROCE 25%, almost debt-free; Q2 FY27 revenue ₹175 cr, PAT ₹31 cr. Raised ₹78 cr IPO (2023) and ₹39.8 cr rights issue (Jul 2025) for capacity; CFO/PAT 0.62.",
-  "walk_talk": "Unit 3 Phase 1 (2,400 MT) was promised for Oct-Nov 2025, then Jan 2026; company filed a delay and now sees go-live about March 2027. Phase 2 has no firm date.",
+  "pledge": "0% of promoter shares (no pledge filings in last 12m, Sep 2026)",
+  "track": "FY26 revenue rose 32% to Rs 349 cr and PAT 33% to Rs 43.9 cr; H1 FY27 grew further with higher margins. Near debt-free, ROCE around 25%, but cash conversion is weak.",
+  "capital": "Raised Rs 78 cr IPO (2023-24) and Rs 39.8 cr rights at Rs 135 (Jul 2025) for Unit 3 (Phase 1 ~Rs 70 cr); audit committee reports no deviation. Unit 3 is still not commercial. Small dividend (Rs 1/share FY26).",
+  "walk_talk": "Unit 3 was due per DRHP timelines; in May 2026 the company formally disclosed delay due to monsoons and pending environment/power approvals, now aiming for about March 2027. Rights money use matched objects.",
   "walk": "missed",
-  "integrity": "MD & CFO Ghanshyam Patel sold 9.76 lakh shares (about ₹48 cr at ₹477-521) in Jun-Jul 2026, a year after the ₹135 rights issue. Raw-material purchases from group firm Maccent Biocare (about ₹15-22 cr a year) are related-party deals.",
+  "integrity": "MD & CFO sold 9.76 lakh shares (~4% of company, ~Rs 48 cr) in Jun-Jul 2026, a year after a Rs 135 rights issue. Large purchases and sales with Patel-group firms (Maccent Bio Care, Jainishk, Accent Biosciences, Brohks) of ~Rs 70 cr in FY26. Each of four WTDs drew Rs 1.46 cr; AGM approved up to Rs 3 cr each a year.",
+  "accounts": "FY26 CFO Rs 18.6 cr vs PAT Rs 43.9 cr; receivables up 41% to Rs 91 cr. Contingent liabilities ~Rs 19.9 cr (mostly EPCG duty, pollution board); auditor T R Chadha, clean opinion.",
   "flags": [
-   "MD sold about ₹48 cr shares in 2026",
-   "Unit 3 commissioning delayed over a year",
-   "Related-party purchases from Maccent Biocare"
+   "MD/CFO sold ~4% of company (~Rs 48 cr) in Jun-Jul 2026",
+   "Unit 3 commissioning delayed beyond DRHP timeline",
+   "Group-firm RPTs ~Rs 70 cr (~20% of revenue) in FY26",
+   "Weak cash conversion; receivables up 41%",
+   "Contingent liabilities ~Rs 20 cr incl. Rs 4.1 cr pollution board dispute"
   ],
   "other_cos": [
    {
-    "name": "Maccent Biocare Industries",
+    "name": "Maccent Bio Care Industries",
     "listed": "unlisted",
-    "note": "Group firm; raw-material supplier to company"
+    "note": "Group firm; FY26 purchases Rs 16.5 cr, sales Rs 6.9 cr with company"
    },
    {
-    "name": "Jainishk Ind",
+    "name": "Jainishk Industries",
     "listed": "unlisted",
-    "note": "Related firm; both supplier and buyer"
+    "note": "Related firm; FY26 purchases Rs 11.5 cr, sales Rs 7.6 cr"
+   },
+   {
+    "name": "Accent Biosciences",
+    "listed": "unlisted",
+    "note": "Related party; FY26 purchases Rs 12.5 cr, sales Rs 2.0 cr"
+   },
+   {
+    "name": "Brohks Healthcare",
+    "listed": "unlisted",
+    "note": "Related party; FY26 purchases Rs 5.6 cr, sales Rs 4.6 cr"
+   },
+   {
+    "name": "Claroid Pharmaceuticals",
+    "listed": "unlisted",
+    "note": "Related party; FY26 sales Rs 2.7 cr"
+   },
+   {
+    "name": "Globe Star Engineers / Globe Star Valves",
+    "listed": "unlisted",
+    "note": "Related parties; supplied fixed assets"
    }
   ],
-  "other_count": 2,
-  "date": "2026-12-17",
+  "other_count": 7,
+  "brief": {
+   "track": "FY26 revenue +32% to Rs 349 cr, PAT Rs 43.9 cr; debt-free",
+   "capital": "IPO + Rs 40 cr rights for Unit 3; plant still not commercial",
+   "walk": "Unit 3 delayed past DRHP dates, now ~Mar 2027",
+   "integrity": "MD sold ~4% of co in 2026; ~Rs 70 cr group-firm trades",
+   "accounts": "FY26 CFO Rs 18.6 cr vs PAT Rs 43.9 cr; receivables +41%"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 4.1,
+   "cheap_warrants": false,
+   "dilution_count_3y": 1,
+   "rpt_pct_sales": 20.1,
+   "promoter_loans": false,
+   "pay_pct_profit": 13.3,
+   "auditor_issue": false,
+   "auditor_big": true,
+   "kmp_exits_2y": null,
+   "contingent_cr": 19.9,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "stable",
+   "ipo_money_ok": false,
+   "acq_record": "none",
+   "unrelated_diversify": false,
+   "team": "mixed",
+   "succession": null,
+   "indep_board": false,
+   "concalls": "some",
+   "segment_data": false,
+   "walk_record": {
+    "kept": 1,
+    "partly": 0,
+    "missed": 1,
+    "items": [
+     "Unit 3 trial/commercial run per DRHP timeline: delayed, now ~Mar 2027 (missed)",
+     "Jul 2025 rights issue Rs 39.8 cr: used per objects, no deviation (kept)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Trendlyne – Accent insider/SAST trades",
-    "https://trendlyne.com/equity/insider-trading-sast/all/ACCENTMIC/1818674/accent-microcell-ltd/"
+    "Accent Microcell FY26 annual report (NSE)",
+    "https://nsearchives.nseindia.com/annual_reports/SME_AR_29644_ACCENTMIC_2025_2026_A_5826821_08072026112035.pdf"
    ],
    [
-    "Arthneeti – Accent bulk deals",
+    "Arthneeti - Accent bulk deals 2026",
     "https://www.arthneeti.com/stocks/accent-microcell/bulk-block-deals"
    ],
    [
-    "Chittorgarh – Accent rights issue 2025",
-    "https://www.chittorgarh.com/rights-issue/accent-microcell-rights-issue-2025/417/"
+    "Arthneeti - Accent insider trades",
+    "https://www.arthneeti.com/stocks/accent-microcell/insider-trades"
    ],
    [
-    "Sovrenn – Accent FY26 concall",
-    "https://www.sovrenn.com/knowledge/accent-microcell-concall-summary-key-highlights-and-fy-26-results"
-   ],
-   [
-    "ValuePickr – Accent Microcell thread",
-    "https://forum.valuepickr.com/t/accent-microcell-limited-a-niche-microcap-with-some-puddles/135441"
-   ],
-   [
-    "Trendlyne – promoter holding/pledge",
-    "https://trendlyne.com/equity/holding-overtime/75289678/promoter/accent-microcell-ltd"
-   ],
-   [
-    "NSE – Unit III intimation",
+    "NSE - Unit III delay intimation",
     "https://nsearchives.nseindia.com/corporate/ACCENT_13052026192658_Intimation_For_Unit-III.pdf"
+   ],
+   [
+    "Arthneeti - Q4 FY26 call analysis",
+    "https://www.arthneeti.com/stocks/accent-microcell/concall/q4-fy26-earnings-call-analysis"
+   ],
+   [
+    "Trendlyne - Ghanshyam Patel holding",
+    "https://trendlyne.com/equity/holding-overtime/75289665/ghanshyam-arjanbhai-patel/accent-microcell-ltd"
    ]
   ]
  },
  "BPLPHARMA": {
-  "score": 5,
-  "parts": {
-   "track": 1,
-   "walk": 1,
-   "integrity": 3
-  },
-  "verdict": "Turnaround bet: ==two loss years (₹-44 cr, ₹-27 cr)== before a strong Q2; now diluting via ₹139 cr preferential.",
-  "brief": {
-   "track": "Profit ₹21 cr FY22 to losses FY25-26; debt ₹12→160 cr",
-   "walk": "FY26 standalone guided +12-14%, fell 23%",
-   "integrity": "₹139 cr preferential issue; promoter stake down 6.6%"
-  },
+  "verdict": "Turnaround bet: two loss years and missed FY26 guidance; Q2 FY27 profit is back but equity keeps being issued.",
   "promoters": [
    {
     "name": "Bharatkumar Rameshchandra Desai",
-    "role": "Promoter, Chairman & MD",
-    "note": "MD since 1992; also director of Innoxel and Varenyam"
+    "role": "Chairman & MD",
+    "note": "Runs the company; also director of subsidiaries Innoxel and Varenyam Biolifesciences"
    },
    {
     "name": "Hemang Jayendrabhai Shah",
@@ -13854,19 +14355,28 @@
    },
    {
     "name": "Desai Shares and Stock Pvt Ltd",
-    "role": "Promoter entity",
-    "note": "Holds 39.7%; small open-market buys Jun 2026"
+    "role": "Promoter holding company",
+    "note": "Holds about 39.7%; small market buys Jun-Jul 2026"
+   },
+   {
+    "name": "Himaben B Desai",
+    "role": "Promoter group",
+    "note": "About 14% holder; got shares in Nov 2024 swap allotment"
    }
   ],
-  "pledge": "not known",
-  "track": "Sales grew from ₹205 cr (FY21) to ₹345 cr (FY26), but profit went from ₹21 cr (FY22) to losses of ₹44 cr (FY25) and ₹27 cr (FY26) as Innoxel was built. Borrowings rose from ₹12 cr to ₹160 cr. Q2 FY27 turned around: revenue ₹136 cr, PAT ₹11.8 cr.",
-  "walk_talk": "For FY26 it guided standalone growth 12-14% and 15-17% EBITDA margin, but standalone revenue fell 23%; consolidated came in at ₹345 cr vs ₹350 cr+ target. Innoxel US approval and first US CMO export did happen.",
-  "walk": "partly",
-  "integrity": "Auditor gave clean opinion; dividend paid. Board approved ₹139 cr preferential issue to 15 investors (Dec 2026); promoter holding fell from 73.8% to about 67% over 3 years.",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "Sales rose from Rs 205 cr (FY21) to Rs 345 cr (FY26), but profit fell from Rs 21 cr (FY22) to losses of Rs 44 cr (FY25) and Rs 27 cr (FY26). Borrowings went from Rs 12 cr to Rs 160 cr. Q2 FY27 turned: revenue Rs 136 cr, PAT Rs 11.8 cr, led by subsidiary Innoxel.",
+  "capital": "Built Innoxel (US CMO/injectables) and raised its stake to about 56% for Rs 65 cr cash. Funded by repeated equity: Rs 98 cr preferential (Apr 2024), share-swap allotments to promoter family (Nov 2024) and Rs 139 cr preferential to WhiteOak-led investors (Dec 2026).",
+  "walk_talk": "For FY26 it guided 12-14% revenue growth and 15-17% EBITDA margin; consolidated revenue grew only about 1% and operating margin was about 5%. New FY27 guidance: Innoxel +35-40%, standalone +10-15%.",
+  "walk": "missed",
+  "integrity": "Zero pledge and no promoter selling; promoter entity bought small lots in 2026. Clean audit opinion. But acquisitions of promoter-linked firms were paid in shares, and the auditor is a small Vadodara firm.",
+  "accounts": "Cash flow was negative in FY24-25 (Rs -5 cr, -27 cr) and positive Rs 38 cr in FY26; debtor days high (~159). Contingent liabilities not found.",
   "flags": [
-   "₹139 cr preferential issue, equity dilution",
-   "Promoter holding down 6.6% in 3 years",
-   "Missed FY26 standalone growth guidance"
+   "Two straight loss years (FY25, FY26)",
+   "Missed FY26 revenue and margin guidance",
+   "Three equity issues in 3 years incl. Rs 139 cr preferential (Dec 2026)",
+   "Share-swap purchase of promoter-group firms (Nov 2024)",
+   "Borrowings up from Rs 12 cr to Rs 160 cr"
   ],
   "other_cos": [
    {
@@ -13877,98 +14387,138 @@
    {
     "name": "Innoxel Lifesciences Pvt Ltd",
     "listed": "unlisted",
-    "note": "Material subsidiary; US CMO/licensing; Desai whole-time director"
+    "note": "~56% subsidiary; US CMO/licensing; now main profit driver"
    },
    {
     "name": "Varenyam Biolifesciences Pvt Ltd",
     "listed": "unlisted",
-    "note": "Wholly owned subsidiary; Desai director"
+    "note": "Now wholly owned subsidiary; bought from holders via share swap"
    },
    {
     "name": "Varenyam Healthcare Pvt Ltd",
     "listed": "unlisted",
-    "note": "Wholly owned subsidiary"
+    "note": "Now wholly owned subsidiary; Q2 FY27 revenue Rs 19.7 cr"
    }
   ],
   "other_count": 4,
-  "date": "2026-12-17",
+  "brief": {
+   "track": "Sales Rs 205 cr to 345 cr, but losses FY25-26; debt Rs 12 cr to 160 cr",
+   "capital": "Innoxel build-out funded by 3 equity issues in 3 years",
+   "walk": "FY26: guided +12-14% revenue, 15-17% margin; got ~1%, ~5%",
+   "integrity": "No pledge or selling; promoter-linked firms bought via share swap",
+   "accounts": "CFO negative FY24-25, +Rs 38 cr FY26; debtor days ~159"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": true,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 3,
+   "rpt_pct_sales": null,
+   "promoter_loans": false,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": 1,
+   "contingent_cr": null,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": null,
+   "ipo_money_ok": null,
+   "acq_record": "mixed",
+   "unrelated_diversify": false,
+   "team": "mixed",
+   "succession": null,
+   "indep_board": null,
+   "concalls": "regular",
+   "segment_data": null,
+   "walk_record": {
+    "kept": 0,
+    "partly": 0,
+    "missed": 2,
+    "items": [
+     "FY26: guided revenue +12-14%, got about +1% consolidated (missed)",
+     "FY26: guided EBITDA margin 15-17%, got about 5% (missed)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Screener – Bharat Parenterals consolidated",
+    "Screener - Bharat Parenterals consolidated",
     "https://www.screener.in/company/BPLPHARMA/consolidated/"
    ],
    [
-    "IIFL – Bharat Parenterals directors report",
+    "Multibagg - Rs 139 cr preferential issue",
+    "https://www.multibagg.ai/market-pulse/articles/bharat-parenterals-139cr-preferential-issue-cmupk8r2v000d2smc9qc1xnyc"
+   ],
+   [
+    "Trendlyne - insider/SAST trades",
+    "https://trendlyne.com/equity/insider-trading-sast/all/541096/87748/bharat-parenterals-ltd"
+   ],
+   [
+    "Trendlyne - shareholding and pledge",
+    "https://trendlyne.com/equity/share-holding/87748/541096/31-03-2025/bharat-parenterals-ltd"
+   ],
+   [
+    "MarketScreener - Apr 2024 preferential Rs 98 cr",
+    "https://uk.marketscreener.com/quote/stock/EVERLON-FINANCIALS-LIMITE-46729256/news/Bharat-Parenterals-Limited-announced-that-it-expects-to-receive-INR-981-500535-million-in-funding-fr-46580270"
+   ],
+   [
+    "IIFL - FY26 directors report",
     "https://www.indiainfoline.com/company/bharat-parenter/directors-report/3882"
    ],
    [
-    "Sovrenn – BPL Q2 FY27 concall",
+    "Sovrenn - Q2 FY27 concall",
     "https://www.sovrenn.com/knowledge/bharat-parenterals-q2-fy27-concall-35-40-inoxel-revenue-growth-outlook"
    ],
    [
-    "ScanX – BPL Q2 FY26 and guidance",
+    "ScanX - FY26 guidance",
     "https://scanx.trade/stock-market-news/earnings/bharat-parenterals-q2-fy26-revenue-dips-35-amid-production-upgrades-maintains-growth-outlook/24907792"
-   ],
-   [
-    "Sahi – ₹139 cr preferential issue",
-    "https://www.sahi.com/news/bharat-parenterals-board-greenlights-139-crore-share-issue-for-15-investors-at-1-522-85-each"
-   ],
-   [
-    "ScanX – promoter entity buys shares",
-    "https://scanx.trade/stock-market-news/companies/promoter-entity-acquires-shares-in-bharat-parenterals/44021884"
-   ],
-   [
-    "Tofler – Bharatkumar Desai",
-    "https://www.tofler.in/bharatkumar-rameshchandra-desai/director/00552596"
    ]
   ]
  },
  "CNL": {
-  "score": 5,
-  "parts": {
-   "track": 2,
-   "walk": 1,
-   "integrity": 2
-  },
-  "verdict": "Growing distributor with thin margins and ==negative cash conversion (CFO/PAT -1.47)==; repeated equity issues.",
-  "brief": {
-   "track": "5y sales +39%, profit +45%; PAT margin about 3.4%",
-   "walk": "Few past targets; big new FY29 brand goal",
-   "integrity": "Negative cash flow; preferential issues; CFO quit 2026"
-  },
+  "verdict": "Fast-growing distributor moving into brands and projects; thin margins, past negative cash flow, one-customer risk, frequent equity deals.",
   "promoters": [
    {
     "name": "Ketan Chhaganlal Patel",
-    "role": "Promoter, Chairman & MD",
-    "note": "Founded 1992; 85.0 lakh shares, none encumbered"
+    "role": "Chairman & MD",
+    "note": "Founded the company in 1992; consumer electronics distribution veteran"
    },
    {
     "name": "Purvi Ketan Patel",
-    "role": "Promoter, Whole-time Director",
-    "note": "Director in 15 other private firms"
+    "role": "Whole-time Director",
+    "note": "Promoter; director in many family 'PG' firms"
    }
   ],
-  "pledge": "0% (no encumbrance in FY26 per promoter disclosure)",
-  "track": "Sales and profit grew 39% and 45% a year over 5 years; Q2 FY27 revenue ₹755 cr, PAT ₹26 cr. But 5y CFO/PAT is -1.47 and one overseas customer gave about 66% of FY24 revenue. Raised about ₹80 cr by preferential issue in FY24; CRISIL upgraded to BBB+ in Oct 2024.",
-  "walk_talk": "No measurable earlier targets found. New guidance: brand business about ₹2,400 cr by FY29 and BSNL project ₹100-150 cr this year; too early to judge.",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "Sales and profit grew ~39% and ~45% a year over 5 years; Q2 FY27 revenue Rs 755 cr, PAT Rs 26 cr. Margins thin (OPM ~3-5%). 5y CFO/profit is -1.47, though H1 FY27 operating cash flow was strong partly on longer supplier credit.",
+  "capital": "Aug 2023 preferential of Rs 106 cr (shares, warrants to promoter at Rs 450 and a swap for Secure Connection HK); Rs 50.5 cr Zicom SaaS buy (half in shares, Nov 2026). Diversifying into BSNL project, smart warehousing and own brands.",
+  "walk_talk": "No clear past numeric targets found to check. New goals: ~20% FY27 growth, brand revenue ~Rs 2,400 cr by FY29, BSNL billing Rs 150-200 cr this year.",
   "walk": "partly",
-  "integrity": "Auditor clean, small dividend paid. Concerns: profits not turning into cash, ~₹80 cr preferential issue (FY24) and a ₹25.5 cr share-swap for Zicom SaaS (2026); CFO resigned April 2026 citing health.",
+  "integrity": "Zero pledge, clean audit, no regulatory issues found. CFO resigned April 2026 (health/age), replaced by Ajit Thakur. Promoter took warrants in 2023; equity deals are frequent.",
+  "accounts": "Profits have not turned into cash over 5 years. Auditor (Gupta Raj & Co) noted stock in bank statements differed from books every quarter (up to Rs 7.5 cr); disputed dues ~Rs 6 cr.",
   "flags": [
-   "CFO/PAT -1.47 over 5 years",
-   "Repeated preferential/share-swap dilution",
+   "5y CFO/profit -1.47",
+   "About 66% of FY24 revenue from one overseas customer",
+   "Frequent equity issues/swaps (2023 preferential, 2026 Zicom swap)",
+   "Bank stock statements differ from books (FY26 CARO)",
    "CFO resigned April 2026",
-   "About 66% revenue from one customer (FY24)"
+   "Diversifying into unrelated projects (BSNL, SaaS, warehousing)"
   ],
   "other_cos": [
    {
     "name": "Secure Connection Ltd (Hong Kong)",
     "listed": "unlisted",
-    "note": "77.5% subsidiary; material related-party deals"
+    "note": "77.5% subsidiary, bought via 2023 share swap"
    },
    {
     "name": "Creative Ecommerce Ventures Pvt Ltd",
     "listed": "unlisted",
-    "note": "49% associate; trading; both promoters directors"
+    "note": "Trading; Ketan Patel director (two entities of this name)"
    },
    {
     "name": "Secure Connection Pvt Ltd",
@@ -13983,58 +14533,98 @@
    {
     "name": "Shilpa Global Pvt Ltd",
     "listed": "unlisted",
-    "note": "Textiles; both promoters directors"
+    "note": "Textiles; Ketan Patel director"
    },
    {
     "name": "Patel Growth Pvt Ltd",
     "listed": "unlisted",
-    "note": "Promoter family firm"
+    "note": "Family firm; business not known"
    },
    {
-    "name": "Click Retail Pvt Ltd",
+    "name": "PG Blooming / PG Goals / PG Upswing / PG Vision and 6 other 'PG' firms",
     "listed": "unlisted",
-    "note": "Business services; Purvi Patel director"
+    "note": "Family firms; business not known"
    },
    {
-    "name": "PG Blooming / PG Goals / PG Vision and 7 other 'PG' firms",
+    "name": "Cosdec Informatics Pvt Ltd",
     "listed": "unlisted",
-    "note": "Purvi Patel director; business not known"
+    "note": "Struck off"
    }
   ],
-  "other_count": 16,
-  "date": "2026-12-17",
+  "other_count": 17,
+  "brief": {
+   "track": "5y sales +39%/yr, profit +45%/yr; thin margins; CFO/PAT -1.47",
+   "capital": "2023 preferential + promoter warrants; 2026 Zicom share swap",
+   "walk": "No checkable past targets; big FY29 brand goal",
+   "integrity": "No pledge, clean audit; CFO quit Apr 2026; frequent equity deals",
+   "accounts": "Weak cash conversion; bank stock statements differ from books"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": null,
+   "dilution_count_3y": 1,
+   "rpt_pct_sales": null,
+   "promoter_loans": false,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": 1,
+   "contingent_cr": 6,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "up",
+   "ipo_money_ok": null,
+   "acq_record": null,
+   "unrelated_diversify": true,
+   "team": "mixed",
+   "succession": null,
+   "indep_board": null,
+   "concalls": "regular",
+   "segment_data": null,
+   "walk_record": {
+    "kept": 0,
+    "partly": 0,
+    "missed": 0,
+    "items": []
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "CRISIL – Creative Newtech rating Oct 2024",
-    "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/CreativeNewtechLimited_October 25_ 2024_RR_355000.html"
+    "NSE - Q2 FY27 concall transcript",
+    "https://nsearchives.nseindia.com/corporate/CREATIVE_03112026073058_Transcript_CreativeNewtech-Oct29-2026.pdf"
    ],
    [
-    "IIFL – Creative Newtech directors report",
-    "https://www.indiainfoline.com/company/creative-newtech-ltd/reports/directors-report"
+    "Crisil - rating rationale Oct 2024",
+    "https://crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/CreativeNewtechLimited_October 25_ 2024_RR_355000.html"
    ],
    [
-    "Sovrenn – CNL Q2 FY27 concall",
-    "https://www.sovrenn.com/knowledge/creative-newtech-q2-fy27-concall-usd-2-2-million-vozoyo-sales-outlook"
+    "NSE - monitoring agency report (2023 issue)",
+    "https://nsearchives.nseindia.com/corporate/CREATIVE_15022025004444_CRISILReportMA31122024.pdf"
    ],
    [
-    "Multibagg – Zicom SaaS share swap",
-    "https://www.multibagg.ai/market-pulse/articles/creative-newtech-limited-zicom-swap-announcement-cmw4orgg4000oxk2rap84s4ny"
+    "NSE - promoter warrant conversion",
+    "https://nsearchives.nseindia.com/corporate/CREATIVE_03012025154319_OutcomeConversionofWarrantsKCP.pdf"
    ],
    [
-    "ScanX – CFO resignation",
+    "Multibagg - Zicom SaaS deal",
+    "https://www.multibagg.ai/market-pulse/articles/creative-newtech-zicom-deal-approval-announcement-cmx07m5xt000e2rr0um8m64ta"
+   ],
+   [
+    "IIFL - FY26 auditor report",
+    "https://www.indiainfoline.com/company/creative-newtech-ltd/auditors-report/70232"
+   ],
+   [
+    "ScanX - CFO resignation",
     "https://scanx.trade/stock-market-news/companies/creative-newtech-cfo-abhijit-kanvinde-resigns-citing-health-and-age-concerns/37697459"
    ],
    [
-    "Kotak Neo – CNL Q2 FY27 results",
-    "https://www.kotakneo.com/financial-results/creative-newtech-share-price-q2fy2026-27-results/"
-   ],
-   [
-    "Tofler – Ketan Chhaganlal Patel",
+    "Tofler - Ketan Chhaganlal Patel",
     "https://tofler.in/ketan-chhaganlal-patel/director/00127633"
-   ],
-   [
-    "Tofler – Purvi Ketan Patel",
-    "https://www.tofler.in/purvi-ketan-patel/director/02663240"
    ]
   ]
  },
@@ -15412,18 +16002,7 @@
   "date": "2026-12-28"
  },
  "544607": {
-  "score": 5,
-  "parts": {
-   "track": 2,
-   "walk": 1,
-   "integrity": 2
-  },
-  "verdict": "Tiny Rajkot carbide-tools maker; H1 sales doubled but ==new subsidiary 45% owned by related parties==; BSE fine.",
-  "brief": {
-   "track": "Sales ₹10 cr FY23 to ₹18 cr FY26; ROE 23%",
-   "walk": "IPO capex partly spent; no numeric guidance",
-   "integrity": "Related-party co-owned subsidiary; BSE fine for late results"
-  },
+  "verdict": "Tiny carbide-tool maker growing fast, but 5 independent directors and the CFO quit within a year, plus a past illegal loan to promoters.",
   "promoters": [
    {
     "name": "Vipulbhai Laljibhai Ghonia",
@@ -15432,160 +16011,269 @@
    },
    {
     "name": "Kamalbhai Laljibhai Ghonia",
-    "role": "Promoter, Whole-Time Director",
+    "role": "Promoter, Whole-time Director",
     "note": "Holds 11.8%"
    },
    {
-    "name": "Priti, Jayaben, Kiranben Ghonia",
-    "role": "Promoters (family)",
-    "note": "Hold 18.8%, 16.6%, 11.8%"
+    "name": "Kiranben Vipulbhai Ghonia",
+    "role": "Promoter, Non-executive Director",
+    "note": "Holds 11.8%; received a loan breaching Section 185"
+   },
+   {
+    "name": "Priti and Jayaben Ghonia",
+    "role": "Promoter group",
+    "note": "Hold 18.8% and 16.6%"
    }
   ],
-  "pledge": "0% (Sep 2026 shareholding)",
-  "track": "Sales were flat at ~₹10 cr in FY21-FY24, then ₹14.7 cr (FY25) and ₹18.3 cr (FY26); PAT went from a loss in FY23 to ₹3.9 cr. H1 FY27 sales ₹18.4 cr (+129%), PAT ₹3.7 cr. CFO fell to ₹1.0 cr in FY26 vs PAT ₹3.9 cr; debtor days 135, inventory days 252.",
-  "walk_talk": "IPO (Nov 2025, ₹17 cr) was mainly for ₹9.07 cr of machinery; H1 FY27 capex was ₹2.71 cr, so it is partly done. No numeric guidance given.",
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "Small business (FY26 revenue Rs 18 cr, PAT Rs 3.9 cr) with fast recent growth and high margins. But operating cash flow fell to about Rs 1 cr in FY25-FY26 while profit rose; debtor and inventory days are very high.",
+  "capital": "Raised Rs 17 cr in a Nov 2025 SME IPO (all fresh). Use of IPO money not verified. It is now setting up non-wholly-owned subsidiaries (Shinvi Tools in India, one in Dubai for hand tools and mining machinery), away from its core.",
+  "walk_talk": "No numeric guidance found. Half-year consolidated results for Sep 2026 were filed late and BSE fined it Rs 1.47 lakh.",
   "walk": "partly",
-  "integrity": "New subsidiary Shinvi Tools (Sep 2026) is 55% owned by the company and 45% by unnamed related parties. BSE fined it ₹1.47 lakh for late H1 consolidated results; CS resigned Nov 2026. RHP noted machinery bought from related parties and possible Section 185 non-compliance.",
+  "integrity": "Five independent directors resigned in FY26 (two in May-Jun 2025, three in Feb 2026), the CFO quit in Aug 2026 and the CS changed in Dec 2026. Earlier, Rs 4.2 cr was lent to a promoter and a promoter firm in breach of Section 185; this was compounded with Rs 30 lakh fees.",
+  "accounts": "Profit is not turning into cash. Small auditor (VSSB & Associates) flagged irregular deposit of statutory dues incl. GST and missing audit trail.",
   "flags": [
-   "Related parties own 45% of new subsidiary",
-   "BSE fine for late results filing",
-   "Machinery bought from related parties (RHP)",
-   "Possible Section 185 issue noted in RHP",
-   "FY26 CFO ₹1 cr vs PAT ₹3.9 cr"
+   "5 independent directors resigned in FY26",
+   "CFO resigned Aug 2026; CS changed Dec 2026",
+   "Rs 4.2 cr loan to promoter/promoter firm breached Section 185 (compounded)",
+   "BSE fine for late results",
+   "Auditor: irregular statutory dues",
+   "Weak cash conversion; very high receivable/inventory days",
+   "Non-wholly-owned new subsidiaries"
   ],
   "other_cos": [
    {
+    "name": "Shine Engineering",
+    "listed": "unlisted",
+    "note": "Promoter-linked firm that got a loan breaching Section 185 (repaid by Mar 2024)"
+   },
+   {
     "name": "Shinvi Tools Ltd",
     "listed": "unlisted",
-    "note": "55% subsidiary; hand tools, hardware; 45% related parties"
+    "note": "New majority-owned subsidiary (Aug 2026); hand tools"
    }
   ],
   "other_count": 1,
-  "date": "2026-12-17",
+  "brief": {
+   "track": "Fast growth on tiny base; cash flow far below profit",
+   "capital": "Rs 17 cr IPO; new non-core part-owned subsidiaries",
+   "walk": "No guidance; late results drew BSE fine",
+   "integrity": "5 IDs + CFO quit; past Section 185 loan breach",
+   "accounts": "Poor cash conversion; auditor flags late statutory dues"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": null,
+   "promoter_loans": true,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": 7,
+   "contingent_cr": null,
+   "regulatory": [
+    "Section 185 breach (loans to promoter/promoter firm) compounded with Rs 30 lakh fees",
+    "BSE fine Rs 1.47 lakh for late results (Dec 2026)"
+   ],
+   "past_bad_cos": [],
+   "rating_trend": null,
+   "ipo_money_ok": null,
+   "acq_record": "none",
+   "unrelated_diversify": true,
+   "team": "one-man",
+   "succession": null,
+   "indep_board": null,
+   "concalls": "none",
+   "segment_data": false,
+   "walk_record": {
+    "kept": 0,
+    "partly": 0,
+    "missed": 0,
+    "items": []
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Chittorgarh – Shining Tools IPO",
-    "https://www.chittorgarh.com/ipo/shining-tools-ipo/2076/"
+    "IIFL - Directors report FY26",
+    "https://www.indiainfoline.com/company/shining-tools-ltd/reports/directors-report"
    ],
    [
-    "Chittorgarh – IPO review",
-    "https://www.chittorgarh.com/ipo_review/shining-tools-ipo/4831/"
-   ],
-   [
-    "Kotak – Shining Tools RHP",
-    "https://www.kotakneo.com/pdf/ipo/shining-tools.pdf"
-   ],
-   [
-    "Screener – Shining Tools",
+    "Screener - Shining Tools",
     "https://www.screener.in/company/544607/"
    ],
    [
-    "Investywise – Shinvi Tools subsidiary",
-    "https://www.investywise.com/shining-tools-limited-incorporates-subsidiary-shinvi-tools-limited/"
+    "VRO - IDs resign Feb 2026",
+    "https://www.valueresearchonline.com/stories/04C21285-318D-434F-9A7E-490BF520CC5E/news-announcement"
    ],
    [
-    "Multibagg – H1 FY27 presentation",
-    "https://www.multibagg.ai/market-pulse/articles/shining-tools-h1-revenue-fy26-ppt-cmw62u01t007t2bnxmkuu43c9"
+    "VRO - ID resigns Feb 2026",
+    "https://www.valueresearchonline.com/stories/B6948CCA-35F3-4946-9974-87749B1A02D3/news-announcement"
    ],
    [
-    "Trendlyne – Shining Tools shareholding",
+    "Trendlyne - shareholding",
     "https://trendlyne.com/equity/share-holding/3318396/13521265/latest/shining-tools-ltd"
    ]
   ]
  },
  "544740": {
-  "score": 5,
-  "parts": {
-   "track": 2,
-   "walk": 2,
-   "integrity": 1
-  },
-  "verdict": "Fast growth but ==two preferential issues within 8 months of IPO== plus buying promoter-group firms.",
-  "brief": {
-   "track": "Income ₹36→133 cr FY23-25; ROCE 36%; CFO/PAT -0.04",
-   "walk": "IPO money used by Sep 2026; H1 PAT +92%",
-   "integrity": "Repeat dilution, related-party buys, negative operating cash"
-  },
+  "verdict": "Fast-growing machinery maker, but two promoter-heavy warrant issues within 8 months of IPO and buys of promoter-group firms.",
   "promoters": [
    {
     "name": "Ritesh Sharma",
     "role": "Promoter, Chairman & MD",
-    "note": "Taking 36 lakh warrants; stake may rise 35.34%→39.91%"
+    "note": "~18 yrs in machinery; sold 13.55 lakh shares in IPO OFS; taking 36 lakh warrants; holds 35.3%"
    },
    {
     "name": "Sonia Sharma",
-    "role": "Promoter",
-    "note": "Co-promoter named in IPO papers"
+    "role": "Promoter, Whole-time Director",
+    "note": "Spouse; HR and operations; holds 15.2%"
+   },
+   {
+    "name": "Veena Rani Sharma",
+    "role": "Promoter group",
+    "note": "Holds 1.95%"
    }
   ],
-  "pledge": "0%",
-  "track": "Total income grew from ₹36 cr (FY23) to ₹133 cr (FY25); PAT from ₹2.6 cr to ₹15.6 cr. H1 FY27 income ₹74 cr (+47%), PAT ₹16.5 cr (+92%), EBITDA margin 31.7%. But 5-year CFO/PAT is -0.04, so profits are not turning into cash.",
-  "walk_talk": "IPO (Apr 2026, ₹48.5 cr fresh) planned ₹30 cr debt repayment and ₹7.7 cr working capital; proceeds reported fully used by Sep 2026. No numeric revenue guidance; new plan is ~₹60 cr capex (Pune, Sonipat).",
+  "pledge": "0% of promoter shares (Nov 2026)",
+  "track": "Total income rose from Rs 36 cr (FY23) to Rs 145 cr (FY26) and PAT to Rs 25 cr, with high ROCE. But operating cash flow was negative in FY23-FY24 and only Rs 3 cr in FY26; debtor days jumped to 169.",
+  "capital": "IPO (Apr 2026, Rs 61 cr incl. Rs 12 cr OFS) was for Rs 30 cr debt repayment; borrowings fell from Rs 41 cr to Rs 11 cr by Sep 2026. Then a Rs 117 cr issue at Rs 180 (Aug 2026, below market of ~Rs 215) and a Rs 170 cr issue at Rs 283 (Nov 2026), largely warrants to the promoter. Rs 59.5 cr goes to buy promoter-group Ranks Precision and Hanutech.",
+  "walk_talk": "IPO money appears used for debt repayment as promised. No numeric revenue guidance found; a ~Rs 60 cr capex plan (Satara, Sonipat) has no dates.",
   "walk": "kept",
-  "integrity": "Within 8 months of a ₹60.5 cr IPO, board approved a ₹117 cr preferential issue at ₹180 (Aug 2026) and a ₹169.5 cr issue at ₹283 (Nov 2026), largely warrants to the promoter. ₹59.5 cr is being paid to buy promoter-group firms Ranks and Hanutech (Hanutech sold ₹7.3 cr goods to Tipco in FY26). Pledge 0%.",
+  "integrity": "Auditor says Rs 2.7 cr of loans to directors' relatives and their firms are on terms prejudicial to the company. The previous auditor resigned before FY25, and an independent director resigned Apr 2026. Material related-party acquisitions were approved Dec 2026.",
+  "accounts": "Profit is not turning into cash and receivables are rising fast. Clean audit opinion, but CARO flags prejudicial related-party loans, late statutory dues and weak internal audit.",
   "flags": [
-   "Two preferential issues within 8 months of IPO",
-   "₹59.5 cr buy of promoter-group businesses",
-   "5-year CFO/PAT -0.04",
-   "Promoter holding 87%→52% via IPO and dilution"
+   "Two preferential/warrant issues within 8 months of IPO",
+   "Warrants to promoter at Rs 180 vs market ~Rs 215",
+   "Rs 59.5 cr buy of promoter-group firms",
+   "Loans to director relatives on prejudicial terms (auditor)",
+   "Previous auditor resigned",
+   "Negative/weak operating cash flow; debtor days 169",
+   "Promoter sold ~6.5% of company in IPO OFS"
   ],
   "other_cos": [
    {
     "name": "Ranks Precision Pvt Ltd",
     "listed": "unlisted",
-    "note": "Promoter-group firm being bought as 100% subsidiary"
+    "note": "Promoter-group firm being bought (FY26 income Rs 11 cr, PAT Rs 1.6 cr)"
    },
    {
-    "name": "Hanutech",
+    "name": "Hanutech Engineering Solutions",
     "listed": "unlisted",
-    "note": "Promoter-group supplier (₹7.3 cr FY26) being acquired"
+    "note": "Promoter firm; sold Rs 7.3 cr goods to Tipco FY26; business being bought"
    },
    {
-    "name": "TIPCO Defence Technologies & Robotics Pvt Ltd",
+    "name": "NR Alloys Pvt Ltd",
     "listed": "unlisted",
-    "note": "51% subsidiary for defence/robotics; Sharma director"
+    "note": "Chemicals; Ritesh Sharma director since 2025"
+   },
+   {
+    "name": "Tipco Engineering Works",
+    "listed": "unlisted",
+    "note": "Partnership of both promoters"
+   },
+   {
+    "name": "RGVY Enterprises",
+    "listed": "unlisted",
+    "note": "Partnership of both promoters"
+   },
+   {
+    "name": "Ritesh Engineers",
+    "listed": "unlisted",
+    "note": "Partnership; Sonia Sharma partner"
    },
    {
     "name": "Rover Commodities LLP",
     "listed": "unlisted",
-    "note": "Sharma is designated partner"
+    "note": "Ritesh Sharma designated partner"
    },
    {
-    "name": "B2B Care Pvt Ltd",
+    "name": "Polish Pro Pvt Ltd",
     "listed": "unlisted",
-    "note": "Former directorship, ceased Nov 2025"
+    "note": "Sonia Sharma director till Nov 2025"
    }
   ],
-  "other_count": 4,
-  "date": "2026-12-17",
+  "other_count": 8,
+  "brief": {
+   "track": "Income Rs 36 cr to Rs 145 cr in 3 yrs; cash flow weak",
+   "capital": "2 warrant issues post-IPO; buying promoter-group firms",
+   "walk": "IPO money used to repay debt as promised",
+   "integrity": "Prejudicial RPT loans; auditor change; heavy RPT deals",
+   "accounts": "CFO far below profit; debtor days 169"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 6.5,
+   "cheap_warrants": true,
+   "dilution_count_3y": 2,
+   "rpt_pct_sales": 5.0,
+   "promoter_loans": true,
+   "pay_pct_profit": null,
+   "auditor_issue": true,
+   "auditor_big": false,
+   "kmp_exits_2y": 1,
+   "contingent_cr": 0.7,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "none",
+   "ipo_money_ok": true,
+   "acq_record": "none",
+   "unrelated_diversify": false,
+   "team": "one-man",
+   "succession": null,
+   "indep_board": null,
+   "concalls": "some",
+   "segment_data": false,
+   "walk_record": {
+    "kept": 1,
+    "partly": 0,
+    "missed": 0,
+    "items": [
+     "IPO 2026: Rs 30 cr debt repayment; borrowings fell Rs 41 cr to Rs 11 cr by Sep 2026 (kept)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
   "sources": [
    [
-    "Chittorgarh – Tipco IPO details",
+    "Chittorgarh - Tipco IPO",
     "https://www.chittorgarh.com/ipo/tipco-engineering-ipo/2733/"
    ],
    [
-    "Choice – H1 FY27 results and consolidation",
-    "https://choiceindia.com/news/tipco-engineering-strong-h1-fy27-results-business-consolidation-expansion-plans"
+    "IIFL - Auditor report FY26",
+    "https://www.indiainfoline.com/company/tipco-engineering-india-ltd/reports/auditors-report"
    ],
    [
-    "Multibagg – ₹169 cr consolidation call",
-    "https://www.multibagg.ai/market-pulse/articles/tipco-engineering-india-limited-ranks-hanutech-concall-cmx05f92800012rr0uh1rumxe"
-   ],
-   [
-    "Multibagg – ₹117.33 cr preferential issue",
+    "Multibagg - Rs 117 cr issue",
     "https://www.multibagg.ai/market-pulse/articles/tipco-engineering-preferential-issue-2026-cmt8xftzq49ii0zms5dzn8t3t"
    ],
    [
-    "Multibagg – Nov 2026 preferential issue",
-    "https://www.multibagg.ai/market-pulse/articles/tipco-preferential-issue-117-crore-cmwmg0ruv00172ymue5vli6fh"
+    "Multibagg - MD stake / Rs 283 warrants",
+    "https://www.multibagg.ai/market-pulse/articles/tipco-engineering-india-md-stake-announcement-cmwp0hnb3001o2xp879vpder6"
    ],
    [
-    "Trendlyne – Tipco shareholding",
+    "Multibagg - Ranks/Hanutech call",
+    "https://www.multibagg.ai/market-pulse/articles/tipco-engineering-india-limited-ranks-hanutech-concall-cmx05f92800012rr0uh1rumxe"
+   ],
+   [
+    "Screener - Tipco",
+    "https://www.screener.in/company/544740/"
+   ],
+   [
+    "Trendlyne - shareholding",
     "https://trendlyne.com/equity/share-holding/3457157/13521285/latest/tipco-engineering-india-ltd/"
    ],
    [
-    "Qorpiq – Ritesh Sharma directorships",
-    "https://qorpiq.com/director/ritesh-sharma/08358943"
+    "IPOGuru - promoters",
+    "https://www.ipoguru.in/ipo/tipco-engineering-india-sme-ipo/promoter-details"
    ]
   ]
  },
@@ -46514,6 +47202,326 @@
    [
     "Screener",
     "https://www.screener.in/company/ZOTA/"
+   ]
+  ]
+ },
+ "BMWVENTLTD": {
+  "verdict": "Thin-margin Tata Steel distributor in Bihar; IPO cut debt, but weak cash flow and a Rs 28 cr guarantee for a related party.",
+  "promoters": [
+   {
+    "name": "Bijay Kumar Kishorepuria",
+    "role": "Promoter, Whole-time Director/Chairman",
+    "note": "Founder; director in 13 other group firms (steel, glass, paper, hospitals, realty)"
+   },
+   {
+    "name": "Nitin Kishorepuria",
+    "role": "Promoter, Managing Director",
+    "note": "Runs the business; director in 14 other group firms"
+   },
+   {
+    "name": "Sabita Devi Kishorepuria",
+    "role": "Promoter, Director",
+    "note": "Moved from non-executive to executive director (May 2026)"
+   },
+   {
+    "name": "Rachna Kishorepuria",
+    "role": "Promoter, Director",
+    "note": "Family member on board"
+   },
+   {
+    "name": "BMW Fin-Invest Pvt Ltd",
+    "role": "Promoter entity",
+    "note": "Absorbed Ridhisidhi Fincon's 55.35 lakh shares by amalgamation (Dec 2026)"
+   }
+  ],
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "Revenue has hovered around Rs 2,000-2,300 cr for years with profit of Rs 30-37 cr; margins are about 3-4%. Operating cash flow was negative in FY23-FY24 and only Rs 8 cr in FY26. IPO money cut borrowings from Rs 428 cr to Rs 258 cr, but debt rose again to Rs 307 cr by Sep 2026.",
+  "capital": "The Rs 232 cr IPO (Sep 2025, all fresh) went to working capital and debt repayment, with no deviation per the monitoring agency. It pays a Rs 1.5 interim dividend. It is now spreading into fabrication, an electrode plant, a 60% solar subsidiary and land plans (housing plots, industrial park) that are not finalised.",
+  "walk_talk": "The IPO money was used as promised. The first concall (Nov 2026) guided about 25% revenue growth and over 25% profit growth for FY27; Q2 revenue grew 46% but margins fell.",
+  "walk": "kept",
+  "integrity": "Family-run with 4 of 8 directors independent. The auditor's CARO note shows a Rs 28 cr corporate guarantee for a related party and Rs 6.4 cr of loans to outside parties. No SEBI or court action found.",
+  "accounts": "Cash conversion is poor (5-year CFO below profit). Small auditor (ADV & Associates) gave a clean opinion; contingent exposure at least Rs 28 cr from a related-party guarantee.",
+  "flags": [
+   "Rs 28 cr corporate guarantee for a related party",
+   "Rs 6.4 cr loans to outside parties",
+   "Weak operating cash flow vs profit",
+   "98% of revenue from one supplier (Tata Steel) in Bihar",
+   "Diversifying into land/housing plots"
+  ],
+  "other_cos": [
+   {
+    "name": "BMW Fin-Invest Pvt Ltd",
+    "listed": "unlisted",
+    "note": "Promoter holding company"
+   },
+   {
+    "name": "Ridhisidhi Fincon Pvt Ltd",
+    "listed": "unlisted",
+    "note": "Promoter entity, amalgamated into BMW Fin-Invest (2026)"
+   },
+   {
+    "name": "Jai Basukinath Traders Pvt Ltd",
+    "listed": "unlisted",
+    "note": "Proprietor of BMW Enterprises, a group steel distributor whose operations moved to BMW Ventures from Oct 2025"
+   },
+   {
+    "name": "Jagdamba Value Steels Pvt Ltd",
+    "listed": "unlisted",
+    "note": "Group steel company; Bijay Kishorepuria director"
+   },
+   {
+    "name": "AGL Glass Pvt Ltd",
+    "listed": "unlisted",
+    "note": "Group company; both promoters directors"
+   },
+   {
+    "name": "BMW Paper Product Ltd",
+    "listed": "unlisted",
+    "note": "Group company"
+   },
+   {
+    "name": "BMW Logistics / BMW Project Pvt Ltd",
+    "listed": "unlisted",
+    "note": "Group companies"
+   },
+   {
+    "name": "Mediversal Multi-Speciality Hospital / Mediversal Healthcare",
+    "listed": "unlisted",
+    "note": "Group hospital business in Patna"
+   },
+   {
+    "name": "Nupur Heights, Rachna Heights, Marigold Heights, Dhanrishi Housing",
+    "listed": "unlisted",
+    "note": "Real-estate firms"
+   }
+  ],
+  "other_count": 18,
+  "brief": {
+   "track": "Flat Rs 2,000+ cr sales, 3-4% margins, weak cash flow",
+   "capital": "IPO cut debt; now adding fabrication, solar, land plans",
+   "walk": "IPO used as stated; first guidance (FY27 +25%) given Nov 2026",
+   "integrity": "Family-run; Rs 28 cr guarantee for a related party",
+   "accounts": "Poor cash conversion; small auditor; clean opinion"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": null,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": null,
+   "promoter_loans": true,
+   "pay_pct_profit": null,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": 0,
+   "contingent_cr": 28,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "up",
+   "ipo_money_ok": true,
+   "acq_record": "none",
+   "unrelated_diversify": true,
+   "team": "mixed",
+   "succession": true,
+   "indep_board": true,
+   "concalls": "some",
+   "segment_data": null,
+   "walk_record": {
+    "kept": 1,
+    "partly": 0,
+    "missed": 0,
+    "items": [
+     "IPO 2025: Rs 232 cr for working capital/debt; fully used with no deviation (kept)",
+     "FY27: guided ~25% revenue and >25% profit growth (pending; Q2 revenue +46%)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
+  "sources": [
+   [
+    "Chittorgarh - BMW Ventures IPO",
+    "https://www.chittorgarh.com/ipo/bmw-ventures-ipo/2212/"
+   ],
+   [
+    "Crisil rating Nov 2025",
+    "https://www.crisil.com/mnt/winshare/Ratings/RatingList/RatingDocs/BMWVenturesLimited_November 27_ 2025_RR_374002.html"
+   ],
+   [
+    "IIFL - Directors report FY26",
+    "https://www.indiainfoline.com/company/bmw-ventures-ltd/reports/directors-report"
+   ],
+   [
+    "IIFL - Auditor report FY26",
+    "https://www.indiainfoline.com/company/bmw-ventures-ltd/reports/auditors-report"
+   ],
+   [
+    "Multibagg - Q2 FY27 concall",
+    "https://www.multibagg.ai/deep-dive/concall-monitor/bmw-ventures-ltd-MBEQU5869/q2-fy27"
+   ],
+   [
+    "Screener - BMW Ventures",
+    "https://www.screener.in/company/BMWVENTLTD/"
+   ],
+   [
+    "Arthneeti - shareholding",
+    "https://www.arthneeti.com/stocks/bmw-ventures-ltd/shareholding"
+   ],
+   [
+    "Tofler - Nitin Kishorepuria",
+    "https://tofler.in/nitin-kishorepuria/director/00626377"
+   ]
+  ]
+ },
+ "HARSHA": {
+  "verdict": "Clean, family-run bearing-cage leader with debt cut by IPO; Romania buy was a costly mistake (Rs 95 cr write-down).",
+  "promoters": [
+   {
+    "name": "Rajendra Shah",
+    "role": "Promoter, Chairman & Whole-time Director",
+    "note": "Co-founder; ex-chairman of AIA Engineering (left Apr 2026)"
+   },
+   {
+    "name": "Harish Rangwala",
+    "role": "Promoter, Managing Director",
+    "note": "Co-founder"
+   },
+   {
+    "name": "Vishal Rangwala",
+    "role": "Promoter, CEO & Whole-time Director",
+    "note": "Next generation; also director of Hues Hub Online, Daylight Solar"
+   },
+   {
+    "name": "Pilak Shah",
+    "role": "Promoter, COO & Whole-time Director",
+    "note": "Next generation"
+   },
+   {
+    "name": "Hetal Naik",
+    "role": "Promoter group, Whole-time Director",
+    "note": "Holds 3.7%"
+   }
+  ],
+  "pledge": "0% of promoter shares (Sep 2026)",
+  "track": "Sales grew about 13% a year over 5 years, but ROCE slipped from about 17% to 13% as Romania lost money. Cash conversion is good and debt is low (D/E about 0.3). Credit rating CARE AA-/Stable.",
+  "capital": "IPO money (Rs 429 cr net, 2022) went mostly to repay Rs 270 cr debt and buy machinery; all used by Mar 2026. The Romania subsidiary needed a Rs 95 cr write-down in FY25 and more money was put in during FY26. Big capex (about Rs 209 cr in FY25) into the Advantek plant; dividend is small (Rs 1.5/share).",
+  "walk_talk": "FY25 guidance of flat sales was met (+1%); FY26 guidance of high single-digit growth was beaten (about +15%). FY27 guidance is 10-12% growth; H1 grew about 21%. Romania still loses money; the new target is to stop losses by end FY27.",
+  "walk": "kept",
+  "integrity": "Half of the 10-member board is independent; no independent director left early. Promoters bought shares from the market in 2025 and hold the 75% maximum. No regulatory action found.",
+  "accounts": "Profit turns into cash; auditor gave no qualification. Contingent liabilities about Rs 58 cr (mostly tax), excluding guarantees for its own subsidiaries.",
+  "flags": [
+   "Rs 95 cr impairment on Romania subsidiary (FY25)",
+   "Romania still loss-making",
+   "Next-gen promoter pay Rs 2.3-2.4 cr each"
+  ],
+  "other_cos": [
+   {
+    "name": "Goldi Harsha Ventures LLP",
+    "listed": "unlisted",
+    "note": "Related party; bought Rs 1.4 cr goods from Harsha in FY26"
+   },
+   {
+    "name": "Daylight Solar Pvt Ltd",
+    "listed": "unlisted",
+    "note": "Solar firm; Rangwalas directors"
+   },
+   {
+    "name": "First Light Solar Pvt Ltd",
+    "listed": "unlisted",
+    "note": "Solar firm; Harish Rangwala director"
+   },
+   {
+    "name": "Hues Hub Online Pvt Ltd",
+    "listed": "unlisted",
+    "note": "Vishal Rangwala director"
+   },
+   {
+    "name": "Harsha Renewable Energy Pvt Ltd",
+    "listed": "unlisted",
+    "note": "Struck off"
+   }
+  ],
+  "other_count": 5,
+  "brief": {
+   "track": "5y sales ~13% CAGR; ROCE down to 13%; low debt",
+   "capital": "IPO repaid debt; Romania write-down Rs 95 cr",
+   "walk": "FY25 and FY26 guidance met or beaten",
+   "integrity": "Half board independent; no red flags found",
+   "accounts": "Good cash conversion; clean audit; Rs 58 cr contingent"
+  },
+  "facts": {
+   "pledge_pct": 0,
+   "pledge_rising": false,
+   "promoter_bought": false,
+   "promoter_sold_pct": 0,
+   "cheap_warrants": false,
+   "dilution_count_3y": 0,
+   "rpt_pct_sales": 0.1,
+   "promoter_loans": false,
+   "pay_pct_profit": 5.1,
+   "auditor_issue": false,
+   "auditor_big": false,
+   "kmp_exits_2y": 0,
+   "contingent_cr": 58,
+   "regulatory": [],
+   "past_bad_cos": [],
+   "rating_trend": "stable",
+   "ipo_money_ok": true,
+   "acq_record": "bad",
+   "unrelated_diversify": false,
+   "team": "mixed",
+   "succession": true,
+   "indep_board": true,
+   "concalls": "regular",
+   "segment_data": true,
+   "walk_record": {
+    "kept": 2,
+    "partly": 0,
+    "missed": 0,
+    "items": [
+     "FY25: guided flat sales, got +1% (kept)",
+     "FY26: guided high single-digit consolidated growth, got ~+15% (kept)",
+     "FY27: guided 10-12% growth (pending; H1 ~+21%)",
+     "Romania: stop operating losses by end FY27 (pending)"
+    ]
+   }
+  },
+  "results_upto": "Sep 2026",
+  "date": "2026-12-29",
+  "sources": [
+   [
+    "Harsha AR FY26 (NSE)",
+    "https://nsearchives.nseindia.com/corporate/Harsha_29062026141806_AGMNoticeAR_SE.pdf"
+   ],
+   [
+    "Multibagg - Q2 FY27 concall",
+    "https://www.multibagg.ai/market-pulse/articles/harsha-india-growth-romania-reset-concall-cmw4qkfhw003cu02rha8qteqt"
+   ],
+   [
+    "PL - Q4 FY25 update",
+    "https://www.plindia.com/ResReport/HARSHA-9-5-25-PL.pdf"
+   ],
+   [
+    "Arthneeti - Q3 FY25 call",
+    "https://www.arthneeti.com/stocks/harsha-engineers-international-ltd/concall/q3-fy25-earnings-call-analysis"
+   ],
+   [
+    "Trendlyne - shareholding",
+    "https://trendlyne.com/equity/share-holding/1037930/HARSHA/latest/harsha-engineers-international-ltd"
+   ],
+   [
+    "Trendlyne - SAST trades",
+    "https://trendlyne.com/equity/insider-trading-sast/all/HARSHA/1037930/harsha-engineers-international-ltd"
+   ],
+   [
+    "Tofler - Harish Rangwala",
+    "https://www.tofler.in/harish-ranjit-rangwala/director/00278062"
+   ],
+   [
+    "Tofler - Vishal Rangwala",
+    "https://tofler.in/vishal-harish-rangwala/director/02452416"
    ]
   ]
  }
