@@ -156,3 +156,5 @@ date,strategy,mode,action,symbol,name,qty,price,value,reason,pnl,pnl_pct,hold_da
 2026-12-28,RS · Balanced (A),paper,BUY,544563,Zelio E-Mobility,75,1319.5,98962.5,"Breakout above ₹1300 + 1.5% (stop ₹1240.33, target ₹1715.35)",,,,rs_switch-544563-2026-12-28
 2026-12-28,RS · Balanced (A),paper,SELL,544563,Zelio E-Mobility,75,1240.33,93024.75,Stop loss (6% max risk) — same day,-6321.72,-6.0,0,rs_switch-544563-2026-12-28
 2026-12-28,RS · Concentrated (B),paper,BUY,544563,Zelio E-Mobility,114,1313.0,149682.0,"Breakout above ₹1300 + 1% (stop ₹1234.22, target ₹1706.9)",,,,rs_concentrated-544563-2026-12-28
+2026-12-28,Smart Switch · Growth list,paper,SELL,GCSL,Gretex Corporate,100,748.65,74865.0,Stop loss (6% max risk),-5088.02,-6.0,53,growth_switch-GCSL-2026-11-05
+2026-12-28,Smart Switch · Growth list,paper,SELL,GCSL,Gretex Corporate,46,808.43,37187.78,Stop loss (1% below 5-candle base),-2281.43,-5.41,35,growth_switch-GCSL-2026-11-23-add1
