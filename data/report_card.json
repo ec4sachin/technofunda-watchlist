@@ -107,7 +107,7 @@
    ],
    [
     "2026-12-29",
-    1062533.62
+    1058021.88
    ]
   ],
   "positional": [
@@ -537,7 +537,7 @@
    ],
    [
     "2026-12-29",
-    1000000.0
+    993678.28
    ]
   ],
   "rs_concentrated": [
@@ -559,30 +559,30 @@
    "list": "SP",
    "live": {
     "since": "2026-11-05",
-    "return_pct": 6.25,
-    "equity": 1062534,
-    "closed": 16,
+    "return_pct": 5.8,
+    "equity": 1058022,
+    "closed": 17,
     "wins": 7,
-    "win_rate": 43.8,
+    "win_rate": 41.2,
     "avg_win_pct": 10.51,
-    "avg_loss_pct": -5.18,
-    "avg_return_pct": 1.69,
-    "profit_factor": 1.59,
-    "max_drawdown_pct": 0.7,
-    "open": 9,
-    "index_pct": 3.2
+    "avg_loss_pct": -5.0,
+    "avg_return_pct": 1.39,
+    "profit_factor": 1.48,
+    "max_drawdown_pct": 0.9,
+    "open": 8,
+    "index_pct": 2.8
    },
    "backtest": {
-    "win_rate": 41.6,
-    "profit_factor": 1.65,
-    "avg_return_pct": 1.94,
-    "trades": 267,
-    "per_year": 13.4,
+    "win_rate": 40.9,
+    "profit_factor": 1.61,
+    "avg_return_pct": 1.85,
+    "trades": 269,
+    "per_year": 15.0,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 66.9,
+   "unusual_pct": 61.1,
    "verdict": "early",
-   "why": "Too early – 16 of 20 closed trades needed for a fair verdict"
+   "why": "Too early – 17 of 20 closed trades needed for a fair verdict"
   },
   {
    "id": "positional",
@@ -601,17 +601,17 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 2.1,
     "open": 10,
-    "index_pct": 3.2
+    "index_pct": 2.8
    },
    "backtest": {
-    "win_rate": 32.9,
-    "profit_factor": 2.22,
-    "avg_return_pct": 4.68,
-    "trades": 210,
-    "per_year": 19.4,
+    "win_rate": 32.1,
+    "profit_factor": 2.16,
+    "avg_return_pct": 4.52,
+    "trades": 212,
+    "per_year": 20.2,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 2.8,
+   "unusual_pct": 3.1,
    "verdict": "early",
    "why": "Too early – 9 of 20 closed trades needed for a fair verdict"
   },
@@ -632,17 +632,17 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 2.1,
     "open": 10,
-    "index_pct": 3.2
+    "index_pct": 2.8
    },
    "backtest": {
-    "win_rate": 35.4,
-    "profit_factor": 2.21,
-    "avg_return_pct": 4.52,
-    "trades": 229,
-    "per_year": 24.0,
+    "win_rate": 34.6,
+    "profit_factor": 2.15,
+    "avg_return_pct": 4.37,
+    "trades": 231,
+    "per_year": 23.9,
     "source": "SP list, last 2 years"
    },
-   "unusual_pct": 2.0,
+   "unusual_pct": 2.2,
    "verdict": "early",
    "why": "Too early – 9 of 20 closed trades needed for a fair verdict"
   },
@@ -663,7 +663,7 @@
     "profit_factor": 0.0,
     "max_drawdown_pct": 2.9,
     "open": 14,
-    "index_pct": 3.2
+    "index_pct": 2.8
    },
    "backtest": {
     "win_rate": 32.8,
@@ -694,7 +694,7 @@
     "profit_factor": null,
     "max_drawdown_pct": 0.0,
     "open": 10,
-    "index_pct": -1.0
+    "index_pct": -1.4
    },
    "backtest": {
     "win_rate": 25.0,
@@ -714,23 +714,23 @@
    "list": "RS",
    "live": {
     "since": "2026-12-28",
-    "return_pct": 0.0,
-    "equity": 1000000,
-    "closed": 0,
+    "return_pct": -0.63,
+    "equity": 993678,
+    "closed": 1,
     "wins": 0,
-    "win_rate": null,
+    "win_rate": 0.0,
     "avg_win_pct": null,
-    "avg_loss_pct": null,
-    "avg_return_pct": null,
-    "profit_factor": null,
-    "max_drawdown_pct": 0.0,
+    "avg_loss_pct": -6.39,
+    "avg_return_pct": -6.39,
+    "profit_factor": 0.0,
+    "max_drawdown_pct": 0.6,
     "open": 0,
-    "index_pct": null
+    "index_pct": 0.0
    },
    "backtest": null,
    "unusual_pct": null,
    "verdict": "early",
-   "why": "Too early – 0 of 20 closed trades needed for a fair verdict"
+   "why": "Too early – 1 of 20 closed trades needed for a fair verdict"
   },
   {
    "id": "rs_concentrated",
@@ -748,8 +748,8 @@
     "avg_return_pct": null,
     "profit_factor": null,
     "max_drawdown_pct": 0.0,
-    "open": 0,
-    "index_pct": null
+    "open": 1,
+    "index_pct": 0.0
    },
    "backtest": null,
    "unusual_pct": null,

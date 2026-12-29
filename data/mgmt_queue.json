@@ -1,7 +1,21 @@
 {
  "as_of": "2026-12-29",
- "count": 118,
+ "count": 120,
  "queue": [
+  {
+   "symbol": "BMWVENTLTD",
+   "name": "BMW Ventures",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": false
+  },
+  {
+   "symbol": "HARSHA",
+   "name": "Harsha Engg Intl",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": true
+  },
   {
    "symbol": "544607",
    "name": "Shining Tools",
@@ -521,13 +535,6 @@
    "consolidated": false
   },
   {
-   "symbol": "SGFIN",
-   "name": "SG Finserve Ltd",
-   "list": "SP",
-   "why": "old format (v1)",
-   "consolidated": false
-  },
-  {
    "symbol": "SHAILY",
    "name": "Shaily Engineering Plastics Ltd",
    "list": "SP",
@@ -820,6 +827,13 @@
    "list": "DT",
    "why": "old format (v1)",
    "consolidated": true
+  },
+  {
+   "symbol": "SGFIN",
+   "name": "SG Finserve Ltd",
+   "list": "DT",
+   "why": "old format (v1)",
+   "consolidated": false
   },
   {
    "symbol": "TRANSPEK",

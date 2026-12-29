@@ -14,8 +14,8 @@
  "amfi_period": "30Jun2026",
  "smallcaps": 1598,
  "with_bse": 1510,
- "measured": 1465,
- "too_short": 45,
+ "measured": 1468,
+ "too_short": 42,
  "count": 92,
  "complete": true,
  "stocks": [
@@ -980,6 +980,54 @@
    "rank": 40
   },
   {
+   "code": "522163",
+   "nse": "DIACABS",
+   "bse_sym": "DIACABS",
+   "name": "Diamond Power Infrastructure Limited",
+   "mcap": 8154.7,
+   "amfi_rank": 622,
+   "value_cr": 7.08,
+   "since": "2026-12-28",
+   "close": 401.15,
+   "ema200": 298.74,
+   "above_ema_pct": 34.3,
+   "high52": 442.9,
+   "from_high_pct": 9.4,
+   "r12": 13.7,
+   "r52": 190.1,
+   "rs12": 10.7,
+   "rs52": 159.1,
+   "score": 93.0,
+   "date": "2026-12-28",
+   "p12": 88,
+   "p52": 98,
+   "rank": 41
+  },
+  {
+   "code": "530079",
+   "nse": "FAZE3Q",
+   "bse_sym": "FAZE3Q",
+   "name": "Faze Three Ltd.",
+   "mcap": 1146.0,
+   "amfi_rank": 1408,
+   "value_cr": 1.64,
+   "since": "2026-12-28",
+   "close": 636.75,
+   "ema200": 516.9,
+   "above_ema_pct": 23.2,
+   "high52": 714.7,
+   "from_high_pct": 10.9,
+   "r12": 49.1,
+   "r52": 52.6,
+   "rs12": 45.1,
+   "rs52": 36.3,
+   "score": 92.5,
+   "date": "2026-12-28",
+   "p12": 98,
+   "p52": 87,
+   "rank": 42
+  },
+  {
    "code": "532180",
    "nse": "DHANBANK",
    "bse_sym": "DHANBANK",
@@ -1001,7 +1049,7 @@
    "date": "2026-12-28",
    "p12": 98,
    "p52": 87,
-   "rank": 41
+   "rank": 43
   },
   {
    "code": "543235",
@@ -1025,31 +1073,7 @@
    "date": "2026-12-28",
    "p12": 97,
    "p52": 88,
-   "rank": 42
-  },
-  {
-   "code": "522163",
-   "nse": "DIACABS",
-   "bse_sym": "DIACABS",
-   "name": "Diamond Power Infrastructure Limited",
-   "mcap": 8154.7,
-   "amfi_rank": 622,
-   "value_cr": 7.08,
-   "since": "2026-12-28",
-   "close": 401.15,
-   "ema200": 298.74,
-   "above_ema_pct": 34.3,
-   "high52": 442.9,
-   "from_high_pct": 9.4,
-   "r12": 13.7,
-   "r52": 190.1,
-   "rs12": 10.7,
-   "rs52": 159.1,
-   "score": 92.5,
-   "date": "2026-12-28",
-   "p12": 87,
-   "p52": 98,
-   "rank": 43
+   "rank": 44
   },
   {
    "code": "506197",
@@ -1073,30 +1097,6 @@
    "date": "2026-12-28",
    "p12": 86,
    "p52": 99,
-   "rank": 44
-  },
-  {
-   "code": "530079",
-   "nse": "FAZE3Q",
-   "bse_sym": "FAZE3Q",
-   "name": "Faze Three Ltd.",
-   "mcap": 1146.0,
-   "amfi_rank": 1408,
-   "value_cr": 1.64,
-   "since": "2026-12-28",
-   "close": 636.75,
-   "ema200": 516.9,
-   "above_ema_pct": 23.2,
-   "high52": 714.7,
-   "from_high_pct": 10.9,
-   "r12": 49.1,
-   "r52": 52.6,
-   "rs12": 45.1,
-   "rs52": 36.3,
-   "score": 92.0,
-   "date": "2026-12-28",
-   "p12": 98,
-   "p52": 86,
    "rank": 45
   },
   {
@@ -1508,6 +1508,30 @@
    "rank": 62
   },
   {
+   "code": "543932",
+   "nse": "IDEAFORGE",
+   "bse_sym": "IDEAFORGE",
+   "name": "IDEAFORGE TECHNOLOGY LIMITED",
+   "mcap": 2491.2,
+   "amfi_rank": 1069,
+   "value_cr": 5.82,
+   "since": "2026-12-28",
+   "close": 822.45,
+   "ema200": 725.42,
+   "above_ema_pct": 13.4,
+   "high52": 997.0,
+   "from_high_pct": 17.5,
+   "r12": 17.3,
+   "r52": 74.8,
+   "rs12": 14.2,
+   "rs52": 56.1,
+   "score": 90.5,
+   "date": "2026-12-28",
+   "p12": 90,
+   "p52": 91,
+   "rank": 63
+  },
+  {
    "code": "532493",
    "nse": "ASTRAMICRO",
    "bse_sym": "ASTRAMICRO",
@@ -1529,7 +1553,7 @@
    "date": "2026-12-28",
    "p12": 88,
    "p52": 93,
-   "rank": 63
+   "rank": 64
   },
   {
    "code": "541967",
@@ -1553,7 +1577,7 @@
    "date": "2026-12-28",
    "p12": 84,
    "p52": 97,
-   "rank": 64
+   "rank": 65
   },
   {
    "code": "544664",
@@ -1577,7 +1601,7 @@
    "date": "2026-12-28",
    "p12": 83,
    "p52": 98,
-   "rank": 65
+   "rank": 66
   },
   {
    "code": "523301",
@@ -1601,7 +1625,7 @@
    "date": "2026-12-28",
    "p12": 93,
    "p52": 87,
-   "rank": 66
+   "rank": 67
   },
   {
    "code": "543299",
@@ -1625,30 +1649,6 @@
    "date": "2026-12-28",
    "p12": 93,
    "p52": 87,
-   "rank": 67
-  },
-  {
-   "code": "543932",
-   "nse": "IDEAFORGE",
-   "bse_sym": "IDEAFORGE",
-   "name": "IDEAFORGE TECHNOLOGY LIMITED",
-   "mcap": 2491.2,
-   "amfi_rank": 1069,
-   "value_cr": 5.82,
-   "since": "2026-12-28",
-   "close": 822.45,
-   "ema200": 725.42,
-   "above_ema_pct": 13.4,
-   "high52": 997.0,
-   "from_high_pct": 17.5,
-   "r12": 17.3,
-   "r52": 74.8,
-   "rs12": 14.2,
-   "rs52": 56.1,
-   "score": 90.0,
-   "date": "2026-12-28",
-   "p12": 90,
-   "p52": 90,
    "rank": 68
   },
   {
@@ -2180,6 +2180,30 @@
    "rank": 90
   },
   {
+   "code": "505160",
+   "nse": "TALBROAUTO",
+   "bse_sym": "TALBROAUTO",
+   "name": "Talbros Automotive Components Ltd.",
+   "mcap": 1802.6,
+   "amfi_rank": 1208,
+   "value_cr": 1.4,
+   "since": "2026-12-29",
+   "close": 440.1,
+   "ema200": 376.09,
+   "above_ema_pct": 17.0,
+   "high52": 485.4,
+   "from_high_pct": 9.3,
+   "r12": 5.7,
+   "r52": 60.0,
+   "rs12": 2.9,
+   "rs52": 42.9,
+   "score": 84.5,
+   "date": "2026-12-28",
+   "p12": 80,
+   "p52": 89,
+   "rank": 91
+  },
+  {
    "code": "524558",
    "nse": "NEULANDLAB",
    "bse_sym": "NEULANDLAB",
@@ -2201,30 +2225,6 @@
    "date": "2026-12-28",
    "p12": 81,
    "p52": 87,
-   "rank": 91
-  },
-  {
-   "code": "505160",
-   "nse": "TALBROAUTO",
-   "bse_sym": "TALBROAUTO",
-   "name": "Talbros Automotive Components Ltd.",
-   "mcap": 1802.6,
-   "amfi_rank": 1208,
-   "value_cr": 1.4,
-   "since": "2026-12-29",
-   "close": 440.1,
-   "ema200": 376.09,
-   "above_ema_pct": 17.0,
-   "high52": 485.4,
-   "from_high_pct": 9.3,
-   "r12": 5.7,
-   "r52": 60.0,
-   "rs12": 2.9,
-   "rs52": 42.9,
-   "score": 84.0,
-   "date": "2026-12-28",
-   "p12": 80,
-   "p52": 88,
    "rank": 92
   }
  ],
