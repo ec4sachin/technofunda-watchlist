@@ -2209,6 +2209,41 @@
    "robot": true,
    "stale": null
   },
+  "BETA": {
+   "parts": {
+    "capability": 1.0,
+    "capital": 0.0,
+    "walk": 0.0,
+    "integrity": 2.5,
+    "accounts": 0.5
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 29%/yr (5y)",
+     "+0.5 ROCE 19.2%",
+     "-0.5 ROCE falling (34% 3 years ago)"
+    ],
+    "capital": [
+     "0 return on new capital 8.3% (3y)",
+     "-0.5 2 share issues in 3 years with low return on new capital"
+    ],
+    "walk": [
+     "0: kept 0, partly 2, missed 4 of 6 promises (17%)"
+    ],
+    "integrity": [
+     "-0.5 2 equity issues in 3 years",
+     "-0.5 promoter / director pay 14.7% of profit",
+     "+0.5 promoter stake 58.91% and steady"
+    ],
+    "accounts": [
+     "-0.5 inventory days up 106→159"
+    ]
+   },
+   "total": 4.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
   "BHAGERIA": {
    "parts": {
     "capability": 0.0,
@@ -6438,41 +6473,6 @@
    "robot": true,
    "stale": "old format (v1)"
   },
-  "BETA": {
-   "parts": {
-    "capability": 1.0,
-    "capital": 0.0,
-    "walk": 0.0,
-    "integrity": 2.5,
-    "accounts": 0.5
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 29%/yr (5y)",
-     "+0.5 ROCE 19.2%",
-     "-0.5 ROCE falling (34% 3 years ago)"
-    ],
-    "capital": [
-     "0 return on new capital 8.3% (3y)",
-     "-0.5 2 share issues in 3 years with low return on new capital"
-    ],
-    "walk": [
-     "0: kept 0, partly 2, missed 4 of 6 promises (17%)"
-    ],
-    "integrity": [
-     "-0.5 2 equity issues in 3 years",
-     "-0.5 promoter / director pay 14.7% of profit",
-     "+0.5 promoter stake 58.91% and steady"
-    ],
-    "accounts": [
-     "-0.5 inventory days up 106→159"
-    ]
-   },
-   "total": 4.0,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
   "513502": {
    "parts": {
     "capability": 2.0,
@@ -7790,6 +7790,39 @@
    "robot": true,
    "stale": null
   },
+  "AJMERA": {
+   "parts": {
+    "capability": 1.5,
+    "capital": 1.5,
+    "walk": 2.0,
+    "integrity": 3.0,
+    "accounts": 1.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 38%/yr (5y)",
+     "+0.5 ROCE 14.3%"
+    ],
+    "capital": [
+     "+1 return on new capital 37.9% (3y)",
+     "+0.5 dividend payout 13.7% (3y avg)"
+    ],
+    "walk": [
+     "2: kept 2, partly 0, missed 0 of 2 promises (100%)"
+    ],
+    "integrity": [
+     "-0.5 promoter pledge 0.02%",
+     "+0.5 promoter stake 68.56% and steady"
+    ],
+    "accounts": [
+     "1: clean (cash conversion and other checks fine)"
+    ]
+   },
+   "total": 9.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
   "ALLCARGO": {
    "parts": {
     "capability": 0.0,
@@ -8170,6 +8203,42 @@
    "robot": true,
    "stale": "old format (v1)"
   },
+  "BHARATSE": {
+   "parts": {
+    "capability": 2.0,
+    "capital": 2.0,
+    "walk": 1.5,
+    "integrity": 1.0,
+    "accounts": 1.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 57%/yr (5y)",
+     "+1 ROCE 20.2%"
+    ],
+    "capital": [
+     "+1 return on new capital 77.3% (3y)",
+     "+0.5 dividend payout 21% (3y avg)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
+    ],
+    "walk": [
+     "1.5: only one checkable promise (kept)"
+    ],
+    "integrity": [
+     "-1 related-party deals 85% of sales",
+     "-1 regulatory / legal action: Income-tax search u/s 132 (May 2023); demands and Rs 5.2 cr penalty under appeal",
+     "-0.5 no segment break-up (low transparency)",
+     "+0.5 promoter stake 74.66% and steady"
+    ],
+    "accounts": [
+     "1: clean (cash conversion and other checks fine)"
+    ]
+   },
+   "total": 7.5,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
   "BRANDMAN": {
    "parts": {
     "capability": 2.0,
@@ -8340,6 +8409,39 @@
    "robot": true,
    "stale": null
   },
+  "DEEDEV": {
+   "parts": {
+    "capability": 1.0,
+    "capital": 0.5,
+    "walk": 1.0,
+    "integrity": 3.0,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 41%/yr (5y)",
+     "0 ROCE 10.7%"
+    ],
+    "capital": [
+     "+0.5 return on new capital 11.4% (3y)"
+    ],
+    "walk": [
+     "1: kept 1, partly 0, missed 1 of 2 promises (50%)"
+    ],
+    "integrity": [
+     "+0.5 promoters bought shares from the market",
+     "+0.5 promoter stake 65.13% and steady"
+    ],
+    "accounts": [
+     "-0.5 weak cash conversion (CFO/profit 0.51, 5y)",
+     "-1 auditor qualification / auditor resigned"
+    ]
+   },
+   "total": 5.5,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
   "DEEPAKFERT": {
    "parts": {
     "capability": 0.0,
@@ -8372,6 +8474,38 @@
    "provisional": true,
    "robot": true,
    "stale": "old format (v1)"
+  },
+  "DHABRIYA": {
+   "parts": {
+    "capability": 2.0,
+    "capital": 1.5,
+    "walk": 1.0,
+    "integrity": 3.0,
+    "accounts": 1.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 46%/yr (5y)",
+     "+1 ROCE 25.5%"
+    ],
+    "capital": [
+     "+1 return on new capital 27.2% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
+    ],
+    "walk": [
+     "1: kept 3, partly 1, missed 4 of 8 promises (44%)"
+    ],
+    "integrity": [
+     "+0.5 promoter stake 67.75% and steady"
+    ],
+    "accounts": [
+     "1: clean (cash conversion and other checks fine)"
+    ]
+   },
+   "total": 8.5,
+   "provisional": false,
+   "robot": true,
+   "stale": null
   },
   "DHARARAIL": {
    "parts": {
@@ -8609,6 +8743,38 @@
    "robot": true,
    "stale": null
   },
+  "FONEBOX": {
+   "parts": {
+    "capability": 1.5,
+    "capital": 1.0,
+    "walk": 1.5,
+    "integrity": 2.0,
+    "accounts": 0.5
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 98%/yr (5y)",
+     "+1 ROCE 44.4%",
+     "-0.5 ROCE falling (57% 3 years ago)"
+    ],
+    "capital": [
+     "+1 return on new capital 27.3% (3y)"
+    ],
+    "walk": [
+     "1.5: from the older note (walk 2/3) - provisional"
+    ],
+    "integrity": [
+     "2: from the older note (integrity 3/4) - provisional"
+    ],
+    "accounts": [
+     "-0.5 cash tax paid only 6% of the tax in the P&L (3y) - profit may be overstated"
+    ]
+   },
+   "total": 6.5,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
+  },
   "FRONTSP": {
    "parts": {
     "capability": 2.0,
@@ -8739,6 +8905,38 @@
    "provisional": false,
    "robot": true,
    "stale": null
+  },
+  "GNA": {
+   "parts": {
+    "capability": 1.0,
+    "capital": 0.5,
+    "walk": 0.5,
+    "integrity": 1.5,
+    "accounts": 1.0
+   },
+   "why": {
+    "capability": [
+     "+0.5 profit growth 11%/yr (5y)",
+     "+0.5 ROCE 14.3%"
+    ],
+    "capital": [
+     "0 return on new capital -5.7% (3y)",
+     "+0.5 dividend payout 10.7% (3y avg)"
+    ],
+    "walk": [
+     "0.5: from the older note (walk 1/3) - provisional"
+    ],
+    "integrity": [
+     "1.5: from the older note (integrity 2/4) - provisional"
+    ],
+    "accounts": [
+     "1: clean (cash conversion and other checks fine)"
+    ]
+   },
+   "total": 4.5,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
   },
   "GOLDIAM": {
    "parts": {
@@ -8915,6 +9113,37 @@
    "provisional": false,
    "robot": true,
    "stale": null
+  },
+  "INVPRECQ": {
+   "parts": {
+    "capability": 1.5,
+    "capital": 1.0,
+    "walk": 1.5,
+    "integrity": 3.0,
+    "accounts": 1.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 102%/yr (5y)",
+     "+0.5 ROCE 14.4%"
+    ],
+    "capital": [
+     "+1 return on new capital 23.5% (3y)"
+    ],
+    "walk": [
+     "1.5: from the older note (walk 2/3) - provisional"
+    ],
+    "integrity": [
+     "3: from the older note (integrity 4/4) - provisional"
+    ],
+    "accounts": [
+     "1: clean (cash conversion and other checks fine)"
+    ]
+   },
+   "total": 8.0,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
   },
   "JAYBARMARU": {
    "parts": {
@@ -9704,6 +9933,38 @@
    "provisional": false,
    "robot": true,
    "stale": null
+  },
+  "PRECOT": {
+   "parts": {
+    "capability": 0.0,
+    "capital": 1.5,
+    "walk": 1.5,
+    "integrity": 3.0,
+    "accounts": 0.5
+   },
+   "why": {
+    "capability": [
+     "0 profit growth 2%/yr (5y)",
+     "0 ROCE 11.1%"
+    ],
+    "capital": [
+     "+1 return on new capital 94.5% (3y)",
+     "+0.5 dividend payout 11.7% (3y avg)"
+    ],
+    "walk": [
+     "1.5: from the older note (walk 2/3) - provisional"
+    ],
+    "integrity": [
+     "3: from the older note (integrity 4/4) - provisional"
+    ],
+    "accounts": [
+     "-0.5 cash tax paid only 12% of the tax in the P&L (3y) - profit may be overstated"
+    ]
+   },
+   "total": 6.5,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
   },
   "PREMIERPOL": {
    "parts": {
@@ -10642,6 +10903,39 @@
    "robot": true,
    "stale": null
   },
+  "UDAYJEW": {
+   "parts": {
+    "capability": 1.5,
+    "capital": 0.5,
+    "walk": 0.5,
+    "integrity": 2.5,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 44%/yr (5y)",
+     "+0.5 ROCE 19.2%"
+    ],
+    "capital": [
+     "+0.5 return on new capital 14.1% (3y)"
+    ],
+    "walk": [
+     "0.5: no number guidance to check and no concalls"
+    ],
+    "integrity": [
+     "-0.5 3 CFO / CS / auditor / independent director exits in 2 years",
+     "-0.5 no concalls / presentations (low transparency)",
+     "+0.5 promoter stake 74.38% and steady"
+    ],
+    "accounts": [
+     "-1 operating cash flow negative (CFO/profit -1.62, 5y)"
+    ]
+   },
+   "total": 5.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
   "VENKEYS": {
    "parts": {
     "capability": 0.0,
@@ -10673,6 +10967,39 @@
     ]
    },
    "total": 6.5,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
+  "VENUSREM": {
+   "parts": {
+    "capability": 1.5,
+    "capital": 1.5,
+    "walk": 1.5,
+    "integrity": 1.5,
+    "accounts": 1.0
+   },
+   "why": {
+    "capability": [
+     "+0.5 profit growth 21%/yr (5y)",
+     "+1 ROCE 20.7%"
+    ],
+    "capital": [
+     "+1 return on new capital 51.1% (3y)",
+     "+0.5 growth paid from own cash (no new shares in 3 years)"
+    ],
+    "walk": [
+     "1.5: kept 2, partly 0, missed 1 of 3 promises (67%)"
+    ],
+    "integrity": [
+     "-1 promoter's past companies failed: Venus Remedies itself: failed CDR (FY15), bank NPAs settled by OTS in 2020",
+     "-0.5 no concalls / presentations (low transparency)"
+    ],
+    "accounts": [
+     "1: clean (cash conversion and other checks fine)"
+    ]
+   },
+   "total": 7.0,
    "provisional": false,
    "robot": true,
    "stale": null
@@ -10913,333 +11240,6 @@
     ]
    },
    "total": 5.0,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
-  "AJMERA": {
-   "parts": {
-    "capability": 1.5,
-    "capital": 1.5,
-    "walk": 2.0,
-    "integrity": 3.0,
-    "accounts": 1.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 38%/yr (5y)",
-     "+0.5 ROCE 14.3%"
-    ],
-    "capital": [
-     "+1 return on new capital 37.9% (3y)",
-     "+0.5 dividend payout 13.7% (3y avg)"
-    ],
-    "walk": [
-     "2: kept 2, partly 0, missed 0 of 2 promises (100%)"
-    ],
-    "integrity": [
-     "-0.5 promoter pledge 0.02%",
-     "+0.5 promoter stake 68.56% and steady"
-    ],
-    "accounts": [
-     "1: clean (cash conversion and other checks fine)"
-    ]
-   },
-   "total": 9.0,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
-  "BHARATSE": {
-   "parts": {
-    "capability": 2.0,
-    "capital": 2.0,
-    "walk": 1.5,
-    "integrity": 1.0,
-    "accounts": 1.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 57%/yr (5y)",
-     "+1 ROCE 20.2%"
-    ],
-    "capital": [
-     "+1 return on new capital 77.3% (3y)",
-     "+0.5 dividend payout 21% (3y avg)",
-     "+0.5 growth paid from own cash (no new shares in 3 years)"
-    ],
-    "walk": [
-     "1.5: only one checkable promise (kept)"
-    ],
-    "integrity": [
-     "-1 related-party deals 85% of sales",
-     "-1 regulatory / legal action: Income-tax search u/s 132 (May 2023); demands and Rs 5.2 cr penalty under appeal",
-     "-0.5 no segment break-up (low transparency)",
-     "+0.5 promoter stake 74.66% and steady"
-    ],
-    "accounts": [
-     "1: clean (cash conversion and other checks fine)"
-    ]
-   },
-   "total": 7.5,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
-  "DEEDEV": {
-   "parts": {
-    "capability": 1.0,
-    "capital": 0.5,
-    "walk": 1.0,
-    "integrity": 3.0,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 41%/yr (5y)",
-     "0 ROCE 10.7%"
-    ],
-    "capital": [
-     "+0.5 return on new capital 11.4% (3y)"
-    ],
-    "walk": [
-     "1: kept 1, partly 0, missed 1 of 2 promises (50%)"
-    ],
-    "integrity": [
-     "+0.5 promoters bought shares from the market",
-     "+0.5 promoter stake 65.13% and steady"
-    ],
-    "accounts": [
-     "-0.5 weak cash conversion (CFO/profit 0.51, 5y)",
-     "-1 auditor qualification / auditor resigned"
-    ]
-   },
-   "total": 5.5,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
-  "DHABRIYA": {
-   "parts": {
-    "capability": 2.0,
-    "capital": 1.5,
-    "walk": 1.0,
-    "integrity": 3.0,
-    "accounts": 1.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 46%/yr (5y)",
-     "+1 ROCE 25.5%"
-    ],
-    "capital": [
-     "+1 return on new capital 27.2% (3y)",
-     "+0.5 growth paid from own cash (no new shares in 3 years)"
-    ],
-    "walk": [
-     "1: kept 3, partly 1, missed 4 of 8 promises (44%)"
-    ],
-    "integrity": [
-     "+0.5 promoter stake 67.75% and steady"
-    ],
-    "accounts": [
-     "1: clean (cash conversion and other checks fine)"
-    ]
-   },
-   "total": 8.5,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
-  "FONEBOX": {
-   "parts": {
-    "capability": 1.5,
-    "capital": 1.0,
-    "walk": 1.5,
-    "integrity": 2.0,
-    "accounts": 0.5
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 98%/yr (5y)",
-     "+1 ROCE 44.4%",
-     "-0.5 ROCE falling (57% 3 years ago)"
-    ],
-    "capital": [
-     "+1 return on new capital 27.3% (3y)"
-    ],
-    "walk": [
-     "1.5: from the older note (walk 2/3) - provisional"
-    ],
-    "integrity": [
-     "2: from the older note (integrity 3/4) - provisional"
-    ],
-    "accounts": [
-     "-0.5 cash tax paid only 6% of the tax in the P&L (3y) - profit may be overstated"
-    ]
-   },
-   "total": 6.5,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
-  },
-  "GNA": {
-   "parts": {
-    "capability": 1.0,
-    "capital": 0.5,
-    "walk": 0.5,
-    "integrity": 1.5,
-    "accounts": 1.0
-   },
-   "why": {
-    "capability": [
-     "+0.5 profit growth 11%/yr (5y)",
-     "+0.5 ROCE 14.3%"
-    ],
-    "capital": [
-     "0 return on new capital -5.7% (3y)",
-     "+0.5 dividend payout 10.7% (3y avg)"
-    ],
-    "walk": [
-     "0.5: from the older note (walk 1/3) - provisional"
-    ],
-    "integrity": [
-     "1.5: from the older note (integrity 2/4) - provisional"
-    ],
-    "accounts": [
-     "1: clean (cash conversion and other checks fine)"
-    ]
-   },
-   "total": 4.5,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
-  },
-  "INVPRECQ": {
-   "parts": {
-    "capability": 1.5,
-    "capital": 1.0,
-    "walk": 1.5,
-    "integrity": 3.0,
-    "accounts": 1.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 102%/yr (5y)",
-     "+0.5 ROCE 14.4%"
-    ],
-    "capital": [
-     "+1 return on new capital 23.5% (3y)"
-    ],
-    "walk": [
-     "1.5: from the older note (walk 2/3) - provisional"
-    ],
-    "integrity": [
-     "3: from the older note (integrity 4/4) - provisional"
-    ],
-    "accounts": [
-     "1: clean (cash conversion and other checks fine)"
-    ]
-   },
-   "total": 8.0,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
-  },
-  "PRECOT": {
-   "parts": {
-    "capability": 0.0,
-    "capital": 1.5,
-    "walk": 1.5,
-    "integrity": 3.0,
-    "accounts": 0.5
-   },
-   "why": {
-    "capability": [
-     "0 profit growth 2%/yr (5y)",
-     "0 ROCE 11.1%"
-    ],
-    "capital": [
-     "+1 return on new capital 94.5% (3y)",
-     "+0.5 dividend payout 11.7% (3y avg)"
-    ],
-    "walk": [
-     "1.5: from the older note (walk 2/3) - provisional"
-    ],
-    "integrity": [
-     "3: from the older note (integrity 4/4) - provisional"
-    ],
-    "accounts": [
-     "-0.5 cash tax paid only 12% of the tax in the P&L (3y) - profit may be overstated"
-    ]
-   },
-   "total": 6.5,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
-  },
-  "UDAYJEW": {
-   "parts": {
-    "capability": 1.5,
-    "capital": 0.5,
-    "walk": 0.5,
-    "integrity": 2.5,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 44%/yr (5y)",
-     "+0.5 ROCE 19.2%"
-    ],
-    "capital": [
-     "+0.5 return on new capital 14.1% (3y)"
-    ],
-    "walk": [
-     "0.5: no number guidance to check and no concalls"
-    ],
-    "integrity": [
-     "-0.5 3 CFO / CS / auditor / independent director exits in 2 years",
-     "-0.5 no concalls / presentations (low transparency)",
-     "+0.5 promoter stake 74.38% and steady"
-    ],
-    "accounts": [
-     "-1 operating cash flow negative (CFO/profit -1.62, 5y)"
-    ]
-   },
-   "total": 5.0,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
-  "VENUSREM": {
-   "parts": {
-    "capability": 1.5,
-    "capital": 1.5,
-    "walk": 1.5,
-    "integrity": 1.5,
-    "accounts": 1.0
-   },
-   "why": {
-    "capability": [
-     "+0.5 profit growth 21%/yr (5y)",
-     "+1 ROCE 20.7%"
-    ],
-    "capital": [
-     "+1 return on new capital 51.1% (3y)",
-     "+0.5 growth paid from own cash (no new shares in 3 years)"
-    ],
-    "walk": [
-     "1.5: kept 2, partly 0, missed 1 of 3 promises (67%)"
-    ],
-    "integrity": [
-     "-1 promoter's past companies failed: Venus Remedies itself: failed CDR (FY15), bank NPAs settled by OTS in 2020",
-     "-0.5 no concalls / presentations (low transparency)"
-    ],
-    "accounts": [
-     "1: clean (cash conversion and other checks fine)"
-    ]
-   },
-   "total": 7.0,
    "provisional": false,
    "robot": true,
    "stale": null
