@@ -1,94 +1,42 @@
 {
  "added": [],
- "rejected": [
-  [
-   "PRUDENT",
-   "Prudent Corp.",
-   "11.1/13 · 3-month RS 55 (need above 70)"
-  ],
-  [
-   "STEAMHOUSE",
-   "Steamhouse India",
-   "5.2/13"
-  ],
-  [
-   "SAKAR",
-   "Sakar Healthcare",
-   "12.4/13 · cash tax only 0.51× the tax in the P&L (3 years, needs above 0.6)"
-  ]
- ],
- "to_dt": [
-  [
-   "513472",
-   "Simplex Castings",
-   "close 109.55 < 200 EMA 113.98"
-  ],
-  [
-   "524717",
-   "Titan Biotech Ltd",
-   "close 334.25 < 200 EMA 335.88"
-  ],
-  [
-   "544442",
-   "Chemkart India",
-   "close 188 < 200 EMA 190.75"
-  ],
-  [
-   "544675",
-   "Gabion Technol.",
-   "close 91 < 200 EMA 99.64"
-  ],
-  [
-   "544740",
-   "TIPCO Engineering",
-   "close 434 < 20 EMA 437.31"
-  ],
-  [
-   "544765",
-   "Vegorama Punjabi",
-   "close 344.45 < 20 EMA 349.58"
-  ],
-  [
-   "FCL",
-   "Fineotex Chemical Ltd",
-   "close 42.44 < 200 EMA 42.54"
-  ],
-  [
-   "PUSHPA",
-   "Pushpa Jewellers",
-   "close 115.1 < 200 EMA 115.99"
-  ]
- ],
+ "rejected": [],
+ "to_dt": [],
  "to_sp": [
   [
-   "514280",
-   "Sanrhea Tech.",
-   "close 154 > 200 EMA 148.64"
+   "FEDDERSHOL",
+   "Fedders Holding",
+   "close 50 > 200 EMA 49.82"
   ],
   [
-   "543916",
-   "Hemant Surgical",
-   "close 462.85 > 200 EMA 462.09"
+   "INVPRECQ",
+   "Inv.& Prec.Cast.",
+   "close 1474.4 > 200 EMA 1155.86"
   ],
   [
-   "544774",
-   "SMR Jewels",
-   "close 75 > 20 EMA 74.18"
+   "KMCSHIL",
+   "KMC Speciality",
+   "close 174.22 > 200 EMA 143.95"
   ],
   [
-   "ANAWIL",
-   "Anawil Wire and Engineering Ltd",
-   "close 384.1 > 20 EMA 380.28"
+   "KPL",
+   "Kwality Pharma",
+   "close 3819.9 > 200 EMA 3146.6"
   ],
   [
-   "DANISH",
-   "Danish Power",
-   "close 894.7 > 200 EMA 883.82"
+   "PERMAGN",
+   "Permanent Magnet",
+   "close 1060 > 200 EMA 968.63"
   ],
   [
-   "RSL",
-   "Rajputana Stain.",
-   "close 161.98 > 20 EMA 160.23"
+   "TIMEX",
+   "Timex Group",
+   "close 721.7 > 200 EMA 596.22"
+  ],
+  [
+   "TRANSPEK",
+   "Transpek Industry Ltd",
+   "close 1261.5 > 200 EMA 1240.58"
   ]
  ],
  "removed": [],
@@ -109,14 +57,9 @@
    "close 205.5 vs 20 EMA 204.96 → SP"
   ],
   [
-   "544740",
-   "TIPCO Engineering",
-   "close 434 vs 20 EMA 437.31 → DT"
-  ],
-  [
-   "544765",
-   "Vegorama Punjabi",
-   "close 344.45 vs 20 EMA 349.58 → DT"
+   "544774",
+   "SMR Jewels",
+   "close 75 vs 20 EMA 74.18 → SP"
   ],
   [
    "544844",
@@ -129,19 +72,14 @@
    "close 640.5 vs 20 EMA 619.52 → SP"
   ],
   [
+   "ANAWIL",
+   "Anawil Wire and Engineering Ltd",
+   "close 384.1 vs 20 EMA 380.28 → SP"
+  ],
+  [
    "APSISAERO",
    "Apsis Aerocom Ltd",
    "close 630.45 vs 20 EMA 564.48 → SP"
-  ],
-  [
-   "BPLPHARMA",
-   "Bharat Parenterals Ltd",
-   "close 2502.4 vs 20 EMA 2430.57 → SP"
-  ],
-  [
-   "HALDYNGL",
-   "Haldyn Glass",
-   "close 169.09 vs 20 EMA 160.04 → SP"
   ],
   [
    "INTEGRIS",
@@ -159,19 +97,14 @@
    "close 751.2 vs 20 EMA 745.96 → SP"
   ],
   [
-   "SHUKRAMED",
-   "Shukra Medtech",
-   "close 102.64 vs 20 EMA 101.14 → SP"
+   "RSL",
+   "Rajputana Stain.",
+   "close 161.98 vs 20 EMA 160.23 → SP"
   ],
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
    "close 666.65 vs 20 EMA 578.42 → SP"
-  ],
-  [
-   "TANFACIND",
-   "Tanfac Industries Ltd",
-   "close 3447.6 (too new for any EMA)"
   ],
   [
    "TEAMTECH",
@@ -189,6 +122,11 @@
    "close 161 vs 20 EMA 164.54"
   ],
   [
+   "544740",
+   "TIPCO Engineering",
+   "close 434 vs 20 EMA 437.31"
+  ],
+  [
    "544746",
    "Safety Controls & Devices Ltd",
    "close 65.97 vs 20 EMA 66.81"
@@ -199,14 +137,14 @@
    "close 268 vs 20 EMA 291.8"
   ],
   [
+   "544765",
+   "Vegorama Punjabi",
+   "close 344.45 vs 20 EMA 349.58"
+  ],
+  [
    "544773",
    "Merritronix",
    "close 352.4 vs 20 EMA 382.19"
-  ],
-  [
-   "544774",
-   "SMR Jewels",
-   "close 75 vs 20 EMA 74.18"
   ],
   [
    "544810",
@@ -239,11 +177,6 @@
    "close 236.54 vs 20 EMA 261.84"
   ],
   [
-   "ANAWIL",
-   "Anawil Wire and Engineering Ltd",
-   "close 384.1 vs 20 EMA 380.28"
-  ],
-  [
    "AONESTEELS",
    "A-One Steels",
    "close 482.15 vs 20 EMA 517.5"
@@ -259,16 +192,6 @@
    "close 1018 vs 20 EMA 1048.73"
   ],
   [
-   "FEDDERSHOL",
-   "Fedders Holding",
-   "close 50 vs 20 EMA 52.54"
-  ],
-  [
-   "FRONTSP",
-   "Frontier Springs",
-   "close 1380.2 vs 20 EMA 1433.63"
-  ],
-  [
    "GLASSWALL",
    "Glass Wall Syst.",
    "close 228.1 vs 20 EMA 246.63"
@@ -277,11 +200,6 @@
    "HEXAGON",
    "Hexagon Nutri.",
    "close 56.06 vs 20 EMA 58.55"
-  ],
-  [
-   "INVPRECQ",
-   "Inv.& Prec.Cast.",
-   "close 1474.4 vs 20 EMA 1482.94"
   ],
   [
    "JSIPL",
@@ -294,26 +212,6 @@
    "close 908.4 vs 20 EMA 949.96"
   ],
   [
-   "KHAZANCHI",
-   "Khazanchi Jewell",
-   "close 653.8 vs 20 EMA 688.47"
-  ],
-  [
-   "KMCSHIL",
-   "KMC Speciality",
-   "close 174.22 vs 20 EMA 180.07"
-  ],
-  [
-   "KPL",
-   "Kwality Pharma",
-   "close 3819.9 vs 20 EMA 4037.03"
-  ],
-  [
-   "MARSONS",
-   "Marsons",
-   "close 100.15 vs 20 EMA 156.59"
-  ],
-  [
    "MARUSHIKA",
    "Marushika Tech.",
    "close 103.8 vs 20 EMA 111.84"
@@ -324,24 +222,9 @@
    "close 276.35 vs 20 EMA 297.42"
   ],
   [
-   "ORIRAIL",
-   "Oriental Rail Infrastructure Ltd",
-   "close 109.86 vs 20 EMA 113.8"
-  ],
-  [
-   "PERMAGN",
-   "Permanent Magnet",
-   "close 1060 vs 20 EMA 1142.24"
-  ],
-  [
    "RAMBHAJO",
    "Advit Jewels",
    "close 268.25 vs 20 EMA 291.89"
-  ],
-  [
-   "RSL",
-   "Rajputana Stain.",
-   "close 161.98 vs 20 EMA 160.23"
   ],
   [
    "SIMCA",
@@ -374,16 +257,6 @@
    "close 494.1 vs 20 EMA 533.14"
   ],
   [
-   "TIMEX",
-   "Timex Group",
-   "close 721.7 vs 20 EMA 731.78"
-  ],
-  [
-   "TRANSPEK",
-   "Transpek Industry Ltd",
-   "close 1261.5 vs 20 EMA 1298.63"
-  ],
-  [
    "UDAYJEW",
    "Uday Jewellery",
    "close 200.78 vs 20 EMA 202.39"
@@ -395,20 +268,19 @@
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 2,
-  "52W High": 6,
+  "TTM Profit > 30%": 0,
+  "52W High": 0,
   "Daily Volume Scan": 0,
   "Weekly Volume Scan": 0,
   "Ready after 6 Months": 0,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 7,
- "already_listed": 4,
+ "email_total": 0,
+ "already_listed": 0,
  "price_date": "29 Dec 2026",
  "monthly_pass": 0,
- "mode": "auto",
+ "mode": "daily",
  "monthly_done": false,
- "run_at": "30 Dec 2026, 10:24 AM IST",
- "charts_at": "30 Dec 2026, 01:00 PM IST"
+ "run_at": "30 Dec 2026, 01:25 PM IST"
 }

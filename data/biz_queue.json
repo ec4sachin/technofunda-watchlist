@@ -3,6 +3,28 @@
  "count": 19,
  "queue": [
   {
+   "symbol": "TIMEX",
+   "name": "Timex Group",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Retail",
+   "sub_sector": "Watches (retail & brands)",
+   "sunrise_name": "Premium consumption & organised retail",
+   "sunrise_score": 7.2,
+   "consolidated": false
+  },
+  {
+   "symbol": "TRANSPEK",
+   "name": "Transpek Industry Ltd",
+   "list": "SP",
+   "why": "no note",
+   "sector": "Chemicals",
+   "sub_sector": "Specialty chemicals – others",
+   "sunrise_name": "Specialty chemicals (China+1)",
+   "sunrise_score": 6.6,
+   "consolidated": true
+  },
+  {
    "symbol": "TBI",
    "name": "TBI Corn Ltd",
    "list": "DT",
@@ -47,17 +69,6 @@
    "consolidated": true
   },
   {
-   "symbol": "TIMEX",
-   "name": "Timex Group",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Retail",
-   "sub_sector": "Watches (retail & brands)",
-   "sunrise_name": "Premium consumption & organised retail",
-   "sunrise_score": 7.2,
-   "consolidated": false
-  },
-  {
    "symbol": "TRACXN",
    "name": "Tracxn Technologies Ltd",
    "list": "MR",
@@ -67,17 +78,6 @@
    "sunrise_name": "Data centres, cloud & AI",
    "sunrise_score": 9.0,
    "consolidated": false
-  },
-  {
-   "symbol": "TRANSPEK",
-   "name": "Transpek Industry Ltd",
-   "list": "DT",
-   "why": "no note",
-   "sector": "Chemicals",
-   "sub_sector": "Specialty chemicals – others",
-   "sunrise_name": "Specialty chemicals (China+1)",
-   "sunrise_score": 6.6,
-   "consolidated": true
   },
   {
    "symbol": "TRUALT",

@@ -17,6 +17,20 @@
    "consolidated": false
   },
   {
+   "symbol": "INVPRECQ",
+   "name": "Inv.& Prec.Cast.",
+   "list": "SP",
+   "why": "old format (v1)",
+   "consolidated": true
+  },
+  {
+   "symbol": "KPL",
+   "name": "Kwality Pharma",
+   "list": "SP",
+   "why": "old format (v1)",
+   "consolidated": true
+  },
+  {
    "symbol": "MMP",
    "name": "MMP Industries",
    "list": "SP",
@@ -99,6 +113,13 @@
    "list": "SP",
    "why": "old format (v1)",
    "consolidated": false
+  },
+  {
+   "symbol": "PERMAGN",
+   "name": "Permanent Magnet",
+   "list": "SP",
+   "why": "old format (v1)",
+   "consolidated": true
   },
   {
    "symbol": "PRIZOR",
@@ -260,6 +281,13 @@
    "list": "SP",
    "why": "old format (v1)",
    "consolidated": false
+  },
+  {
+   "symbol": "TRANSPEK",
+   "name": "Transpek Industry Ltd",
+   "list": "SP",
+   "why": "old format (v1)",
+   "consolidated": true
   },
   {
    "symbol": "UNITEDPOLY",
@@ -430,25 +458,11 @@
    "consolidated": true
   },
   {
-   "symbol": "INVPRECQ",
-   "name": "Inv.& Prec.Cast.",
-   "list": "DT",
-   "why": "old format (v1)",
-   "consolidated": true
-  },
-  {
    "symbol": "KANPRPLA",
    "name": "Kanpur Plastipa.",
    "list": "DT",
    "why": "old format (v1)",
    "consolidated": false
-  },
-  {
-   "symbol": "KPL",
-   "name": "Kwality Pharma",
-   "list": "DT",
-   "why": "old format (v1)",
-   "consolidated": true
   },
   {
    "symbol": "MARSONS",
@@ -465,13 +479,6 @@
    "consolidated": false
   },
   {
-   "symbol": "PERMAGN",
-   "name": "Permanent Magnet",
-   "list": "DT",
-   "why": "old format (v1)",
-   "consolidated": true
-  },
-  {
    "symbol": "PRECOT",
    "name": "Precot",
    "list": "DT",
@@ -484,13 +491,6 @@
    "list": "DT",
    "why": "old format (v1)",
    "consolidated": false
-  },
-  {
-   "symbol": "TRANSPEK",
-   "name": "Transpek Industry Ltd",
-   "list": "DT",
-   "why": "old format (v1)",
-   "consolidated": true
   }
  ]
 }
