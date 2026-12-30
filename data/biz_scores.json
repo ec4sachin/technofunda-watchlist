@@ -4006,6 +4006,24 @@
    "total": 5.5,
    "stale": null
   },
+  "MBAPL": {
+   "parts": {
+    "pricing": 1.5
+   },
+   "why": {
+    "pricing": [
+     "+0.5 fairly steady margin (±5.7 pts)",
+     "0 margin fell -5 pts in the FY22-23 cost spike",
+     "+0.5 sales fell in only 1 of 10 years",
+     "+0.5 asset-light (₹2.24 sales per ₹1 of plant)"
+    ]
+   },
+   "sunrise": 2.8,
+   "exposure_pct": null,
+   "sunrise_eff": null,
+   "total": null,
+   "stale": "no note"
+  },
   "MEGAFLEX": {
    "parts": {
     "moat": 0.5,
@@ -5736,6 +5754,22 @@
    "total": 4.0,
    "stale": null
   },
+  "SKYGOLD": {
+   "parts": {
+    "pricing": 1.5
+   },
+   "why": {
+    "pricing": [
+     "+1 steady margin (OPM moves ±1.9 pts over 10 years)",
+     "+0.5 asset-light (₹16.17 sales per ₹1 of plant)"
+    ]
+   },
+   "sunrise": 1.7,
+   "exposure_pct": null,
+   "sunrise_eff": null,
+   "total": null,
+   "stale": "no note"
+  },
   "SMT": {
    "parts": {
     "moat": 1.5,
@@ -6461,6 +6495,44 @@
    "total": null,
    "stale": "no note"
   },
+  "UDAYJEW": {
+   "parts": {
+    "moat": 0.5,
+    "runway": 1.0,
+    "revenue": 1.0,
+    "risks": 0.0,
+    "pricing": 2.0
+   },
+   "why": {
+    "moat": [
+     "+0.5 entry barriers: technology / IP"
+    ],
+    "runway": [
+     "0 sunrise exposure score 1.7/10",
+     "+0.5 new capacity / products coming: Integration of Narbada Gems and Sanghi Jewellers business; spare capacity (1,500",
+     "+0.5 tailwind: Shift to organised jewellery chains; Retailers outsourcing manufacturing"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 big regulation / policy risk"
+    ],
+    "pricing": [
+     "+1 steady margin (OPM moves ±1.9 pts over 10 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (-1.7 pts)",
+     "+0.5 sales fell in only 1 of 10 years",
+     "+0.5 asset-light (₹55.85 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 1.7,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 1.7,
+   "total": 4.5,
+   "stale": null
+  },
   "UHTL": {
    "parts": {
     "moat": 1.5,
@@ -6968,78 +7040,6 @@
    "exposure_pct": 100.0,
    "sunrise_eff": 8.6,
    "total": 6.5,
-   "stale": null
-  },
-  "MBAPL": {
-   "parts": {
-    "pricing": 1.5
-   },
-   "why": {
-    "pricing": [
-     "+0.5 fairly steady margin (±5.7 pts)",
-     "0 margin fell -5 pts in the FY22-23 cost spike",
-     "+0.5 sales fell in only 1 of 10 years",
-     "+0.5 asset-light (₹2.24 sales per ₹1 of plant)"
-    ]
-   },
-   "sunrise": 2.8,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
-  },
-  "SKYGOLD": {
-   "parts": {
-    "pricing": 1.5
-   },
-   "why": {
-    "pricing": [
-     "+1 steady margin (OPM moves ±1.9 pts over 10 years)",
-     "+0.5 asset-light (₹16.17 sales per ₹1 of plant)"
-    ]
-   },
-   "sunrise": 1.7,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
-  },
-  "UDAYJEW": {
-   "parts": {
-    "moat": 0.5,
-    "runway": 1.0,
-    "revenue": 1.0,
-    "risks": 0.0,
-    "pricing": 2.0
-   },
-   "why": {
-    "moat": [
-     "+0.5 entry barriers: technology / IP"
-    ],
-    "runway": [
-     "0 sunrise exposure score 1.7/10",
-     "+0.5 new capacity / products coming: Integration of Narbada Gems and Sanghi Jewellers business; spare capacity (1,500",
-     "+0.5 tailwind: Shift to organised jewellery chains; Retailers outsourcing manufacturing"
-    ],
-    "revenue": [
-     "1: average (no visibility or concentration facts stand out)"
-    ],
-    "risks": [
-     "-0.5 depends on imported / China raw material",
-     "-0.5 big regulation / policy risk"
-    ],
-    "pricing": [
-     "+1 steady margin (OPM moves ±1.9 pts over 10 years)",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (-1.7 pts)",
-     "+0.5 sales fell in only 1 of 10 years",
-     "+0.5 asset-light (₹55.85 sales per ₹1 of plant)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 1.7,
-   "exposure_pct": 100.0,
-   "sunrise_eff": 1.7,
-   "total": 4.5,
    "stale": null
   },
   "513472": {
@@ -9764,6 +9764,43 @@
    "total": 5.5,
    "stale": null
   },
+  "HOACFOODS": {
+   "parts": {
+    "moat": 1.5,
+    "runway": 1.5,
+    "revenue": 1.0,
+    "risks": 0.5,
+    "pricing": 1.0
+   },
+   "why": {
+    "moat": [
+     "+1 entry barriers: brand, distribution network",
+     "+0.5 high returns kept up (ROCE 29.4%, 37.69% 3 years ago)"
+    ],
+    "runway": [
+     "+0.5 sunrise exposure score 4.1/10",
+     "+0.5 new capacity / products coming: Vidisha (MP) plant 50,000 MT phased, ~75% built May 2026; atta 40-50 t/day/shift",
+     "+0.5 tailwind: Shift from loose to packaged staples; New Vidisha plant capacity"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 big regulation / policy risk"
+    ],
+    "pricing": [
+     "+0.5 fairly steady margin (±4.6 pts)",
+     "+0.5 sales fell in only 0 of 6 years",
+     "+0.5 asset-light (₹5.23 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 4.1,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 4.1,
+   "total": 5.5,
+   "stale": null
+  },
   "HUHTAMAKI": {
    "parts": {
     "moat": 1.0,
@@ -10489,6 +10526,41 @@
    "total": 5.5,
    "stale": null
   },
+  "ONEPOINT": {
+   "parts": {
+    "moat": 0.5,
+    "runway": 1.5,
+    "revenue": 1.0,
+    "risks": 0.5,
+    "pricing": 0.5
+   },
+   "why": {
+    "moat": [
+     "+0.5 entry barriers: customer switching cost"
+    ],
+    "runway": [
+     "+0.5 sunrise exposure score 3.4/10",
+     "+0.5 new capacity / products coming: Netcom BCC (4 LatAm centres) integrated from Mar 2026; ITNITY Singapore; ResolX ",
+     "+0.5 tailwind: Outsourcing of CX by BFSI and utilities; Nearshore LatAm demand for US/regional clients"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 technology could disrupt it"
+    ],
+    "pricing": [
+     "+0.5 fairly steady margin (±5.4 pts)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+4.7 pts)",
+     "-0.5 asset-heavy (₹0.61 sales per ₹1 of plant)"
+    ]
+   },
+   "sunrise": 3.4,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 3.4,
+   "total": 4.0,
+   "stale": null
+  },
   "ORIRAIL": {
    "parts": {
     "moat": 0.5,
@@ -10597,6 +10669,44 @@
    "exposure_pct": 54.0,
    "sunrise_eff": 3.0,
    "total": 5.0,
+   "stale": null
+  },
+  "PRASOLCHEM": {
+   "parts": {
+    "moat": 1.5,
+    "runway": 1.5,
+    "revenue": 1.5,
+    "risks": 0.0,
+    "pricing": 2.0
+   },
+   "why": {
+    "moat": [
+     "+1.5 entry barriers: approvals / licences, technology / IP, scale / cost leader"
+    ],
+    "runway": [
+     "+0.5 sunrise exposure score 5.9/10",
+     "+0.5 new capacity / products coming: Phase 1 +~60,000 tpa at Khopoli/Mahad over 12-24 months (25% by mid-2027); Phase",
+     "+0.5 tailwind: China+1 sourcing; Import substitution (isophorone)"
+    ],
+    "revenue": [
+     "+0.5 spread customer base (top 5 = 15.4%)"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 big regulation / policy risk"
+    ],
+    "pricing": [
+     "+1 steady margin (OPM moves ±2.6 pts over 6 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+1 pts)",
+     "+0.5 sales fell in only 1 of 5 years",
+     "+0.5 asset-light (₹3.18 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 6.6,
+   "exposure_pct": 90.0,
+   "sunrise_eff": 5.9,
+   "total": 6.5,
    "stale": null
   },
   "PRECOT": {
@@ -11028,6 +11138,44 @@
    "exposure_pct": 100.0,
    "sunrise_eff": 5.2,
    "total": 4.5,
+   "stale": null
+  },
+  "SHREEPUSHK": {
+   "parts": {
+    "moat": 1.5,
+    "runway": 1.0,
+    "revenue": 1.0,
+    "risks": 0.0,
+    "pricing": 1.5
+   },
+   "why": {
+    "moat": [
+     "+1.5 entry barriers: approvals / licences, raw material access, scale / cost leader"
+    ],
+    "runway": [
+     "0 sunrise exposure score 0.5/10",
+     "+0.5 new capacity / products coming: Ratnagiri Units 5-6 (trials 2026) incl. dyes plant; Meghnagar Unit 8 greenfield ",
+     "+0.5 tailwind: China+1 demand for H-acid/K-acid/vinyl sulphone; New capacity coming online"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 big regulation / policy risk"
+    ],
+    "pricing": [
+     "+1 steady margin (OPM moves ±2.8 pts over 10 years)",
+     "0 margin fell -4 pts in the FY22-23 cost spike",
+     "+0.5 sales fell in only 1 of 10 years",
+     "+0.5 asset-light (₹2 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 1.0,
+   "exposure_pct": 54.0,
+   "sunrise_eff": 0.5,
+   "total": 5.0,
    "stale": null
   },
   "SHRINGARMS": {
@@ -11650,154 +11798,6 @@
    "sunrise_eff": null,
    "total": null,
    "stale": "no note"
-  },
-  "HOACFOODS": {
-   "parts": {
-    "moat": 1.5,
-    "runway": 1.5,
-    "revenue": 1.0,
-    "risks": 0.5,
-    "pricing": 1.0
-   },
-   "why": {
-    "moat": [
-     "+1 entry barriers: brand, distribution network",
-     "+0.5 high returns kept up (ROCE 29.4%, 37.69% 3 years ago)"
-    ],
-    "runway": [
-     "+0.5 sunrise exposure score 4.1/10",
-     "+0.5 new capacity / products coming: Vidisha (MP) plant 50,000 MT phased, ~75% built May 2026; atta 40-50 t/day/shift",
-     "+0.5 tailwind: Shift from loose to packaged staples; New Vidisha plant capacity"
-    ],
-    "revenue": [
-     "1: average (no visibility or concentration facts stand out)"
-    ],
-    "risks": [
-     "-0.5 big regulation / policy risk"
-    ],
-    "pricing": [
-     "+0.5 fairly steady margin (±4.6 pts)",
-     "+0.5 sales fell in only 0 of 6 years",
-     "+0.5 asset-light (₹5.23 sales per ₹1 of plant)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 4.1,
-   "exposure_pct": 100.0,
-   "sunrise_eff": 4.1,
-   "total": 5.5,
-   "stale": null
-  },
-  "ONEPOINT": {
-   "parts": {
-    "moat": 0.5,
-    "runway": 1.5,
-    "revenue": 1.0,
-    "risks": 0.5,
-    "pricing": 0.5
-   },
-   "why": {
-    "moat": [
-     "+0.5 entry barriers: customer switching cost"
-    ],
-    "runway": [
-     "+0.5 sunrise exposure score 3.4/10",
-     "+0.5 new capacity / products coming: Netcom BCC (4 LatAm centres) integrated from Mar 2026; ITNITY Singapore; ResolX ",
-     "+0.5 tailwind: Outsourcing of CX by BFSI and utilities; Nearshore LatAm demand for US/regional clients"
-    ],
-    "revenue": [
-     "1: average (no visibility or concentration facts stand out)"
-    ],
-    "risks": [
-     "-0.5 technology could disrupt it"
-    ],
-    "pricing": [
-     "+0.5 fairly steady margin (±5.4 pts)",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (+4.7 pts)",
-     "-0.5 asset-heavy (₹0.61 sales per ₹1 of plant)"
-    ]
-   },
-   "sunrise": 3.4,
-   "exposure_pct": 100.0,
-   "sunrise_eff": 3.4,
-   "total": 4.0,
-   "stale": null
-  },
-  "PRASOLCHEM": {
-   "parts": {
-    "moat": 1.5,
-    "runway": 1.5,
-    "revenue": 1.5,
-    "risks": 0.0,
-    "pricing": 2.0
-   },
-   "why": {
-    "moat": [
-     "+1.5 entry barriers: approvals / licences, technology / IP, scale / cost leader"
-    ],
-    "runway": [
-     "+0.5 sunrise exposure score 5.9/10",
-     "+0.5 new capacity / products coming: Phase 1 +~60,000 tpa at Khopoli/Mahad over 12-24 months (25% by mid-2027); Phase",
-     "+0.5 tailwind: China+1 sourcing; Import substitution (isophorone)"
-    ],
-    "revenue": [
-     "+0.5 spread customer base (top 5 = 15.4%)"
-    ],
-    "risks": [
-     "-0.5 depends on imported / China raw material",
-     "-0.5 big regulation / policy risk"
-    ],
-    "pricing": [
-     "+1 steady margin (OPM moves ±2.6 pts over 6 years)",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (+1 pts)",
-     "+0.5 sales fell in only 1 of 5 years",
-     "+0.5 asset-light (₹3.18 sales per ₹1 of plant)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 6.6,
-   "exposure_pct": 90.0,
-   "sunrise_eff": 5.9,
-   "total": 6.5,
-   "stale": null
-  },
-  "SHREEPUSHK": {
-   "parts": {
-    "moat": 1.5,
-    "runway": 1.0,
-    "revenue": 1.0,
-    "risks": 0.0,
-    "pricing": 1.5
-   },
-   "why": {
-    "moat": [
-     "+1.5 entry barriers: approvals / licences, raw material access, scale / cost leader"
-    ],
-    "runway": [
-     "0 sunrise exposure score 0.5/10",
-     "+0.5 new capacity / products coming: Ratnagiri Units 5-6 (trials 2026) incl. dyes plant; Meghnagar Unit 8 greenfield ",
-     "+0.5 tailwind: China+1 demand for H-acid/K-acid/vinyl sulphone; New capacity coming online"
-    ],
-    "revenue": [
-     "1: average (no visibility or concentration facts stand out)"
-    ],
-    "risks": [
-     "-0.5 depends on imported / China raw material",
-     "-0.5 big regulation / policy risk"
-    ],
-    "pricing": [
-     "+1 steady margin (OPM moves ±2.8 pts over 10 years)",
-     "0 margin fell -4 pts in the FY22-23 cost spike",
-     "+0.5 sales fell in only 1 of 10 years",
-     "+0.5 asset-light (₹2 sales per ₹1 of plant)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 1.0,
-   "exposure_pct": 54.0,
-   "sunrise_eff": 0.5,
-   "total": 5.0,
-   "stale": null
   },
   "500220": {
    "parts": {

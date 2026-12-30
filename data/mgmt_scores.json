@@ -3809,6 +3809,34 @@
    "robot": true,
    "stale": null
   },
+  "MBAPL": {
+   "parts": {
+    "capability": 1.0,
+    "capital": 0.0,
+    "walk": null,
+    "integrity": null,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 49%/yr (5y)",
+     "+0.5 ROCE 19.3%",
+     "-0.5 ROCE falling (38% 3 years ago)"
+    ],
+    "capital": [
+     "0 return on new capital 0.9% (3y)"
+    ],
+    "walk": [],
+    "integrity": [],
+    "accounts": [
+     "-1 operating cash flow negative (CFO/profit -0.06, 5y)"
+    ]
+   },
+   "total": null,
+   "provisional": false,
+   "robot": true,
+   "stale": "no note"
+  },
   "MEGAFLEX": {
    "parts": {
     "capability": 1.5,
@@ -5448,6 +5476,33 @@
    "robot": true,
    "stale": "old format (v1)"
   },
+  "SKYGOLD": {
+   "parts": {
+    "capability": 2.0,
+    "capital": 1.0,
+    "walk": null,
+    "integrity": null,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 144%/yr (3y)",
+     "+1 ROCE 26.9%"
+    ],
+    "capital": [
+     "+1 return on new capital 23.6% (3y)"
+    ],
+    "walk": [],
+    "integrity": [],
+    "accounts": [
+     "-1 operating cash flow negative (CFO/profit -0.99, 5y)"
+    ]
+   },
+   "total": null,
+   "provisional": false,
+   "robot": true,
+   "stale": "no note"
+  },
   "SMT": {
    "parts": {
     "capability": 1.0,
@@ -6158,6 +6213,39 @@
    "robot": true,
    "stale": "old format (v1)"
   },
+  "UDAYJEW": {
+   "parts": {
+    "capability": 1.5,
+    "capital": 0.5,
+    "walk": 0.5,
+    "integrity": 2.5,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 44%/yr (5y)",
+     "+0.5 ROCE 19.2%"
+    ],
+    "capital": [
+     "+0.5 return on new capital 14.1% (3y)"
+    ],
+    "walk": [
+     "0.5: no number guidance to check and no concalls"
+    ],
+    "integrity": [
+     "-0.5 3 CFO / CS / auditor / independent director exits in 2 years",
+     "-0.5 no concalls / presentations (low transparency)",
+     "+0.5 promoter stake 74.38% and steady"
+    ],
+    "accounts": [
+     "-1 operating cash flow negative (CFO/profit -1.62, 5y)"
+    ]
+   },
+   "total": 5.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
   "UHTL": {
    "parts": {
     "capability": 1.0,
@@ -6608,94 +6696,6 @@
    "provisional": true,
    "robot": true,
    "stale": "old format (v1)"
-  },
-  "MBAPL": {
-   "parts": {
-    "capability": 1.0,
-    "capital": 0.0,
-    "walk": null,
-    "integrity": null,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 49%/yr (5y)",
-     "+0.5 ROCE 19.3%",
-     "-0.5 ROCE falling (38% 3 years ago)"
-    ],
-    "capital": [
-     "0 return on new capital 0.9% (3y)"
-    ],
-    "walk": [],
-    "integrity": [],
-    "accounts": [
-     "-1 operating cash flow negative (CFO/profit -0.06, 5y)"
-    ]
-   },
-   "total": null,
-   "provisional": false,
-   "robot": true,
-   "stale": "no note"
-  },
-  "SKYGOLD": {
-   "parts": {
-    "capability": 2.0,
-    "capital": 1.0,
-    "walk": null,
-    "integrity": null,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 144%/yr (3y)",
-     "+1 ROCE 26.9%"
-    ],
-    "capital": [
-     "+1 return on new capital 23.6% (3y)"
-    ],
-    "walk": [],
-    "integrity": [],
-    "accounts": [
-     "-1 operating cash flow negative (CFO/profit -0.99, 5y)"
-    ]
-   },
-   "total": null,
-   "provisional": false,
-   "robot": true,
-   "stale": "no note"
-  },
-  "UDAYJEW": {
-   "parts": {
-    "capability": 1.5,
-    "capital": 0.5,
-    "walk": 0.5,
-    "integrity": 2.5,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 44%/yr (5y)",
-     "+0.5 ROCE 19.2%"
-    ],
-    "capital": [
-     "+0.5 return on new capital 14.1% (3y)"
-    ],
-    "walk": [
-     "0.5: no number guidance to check and no concalls"
-    ],
-    "integrity": [
-     "-0.5 3 CFO / CS / auditor / independent director exits in 2 years",
-     "-0.5 no concalls / presentations (low transparency)",
-     "+0.5 promoter stake 74.38% and steady"
-    ],
-    "accounts": [
-     "-1 operating cash flow negative (CFO/profit -1.62, 5y)"
-    ]
-   },
-   "total": 5.0,
-   "provisional": false,
-   "robot": true,
-   "stale": null
   },
   "513472": {
    "parts": {
@@ -9277,6 +9277,40 @@
    "robot": true,
    "stale": null
   },
+  "HOACFOODS": {
+   "parts": {
+    "capability": 0.5,
+    "capital": 0.5,
+    "walk": 1.0,
+    "integrity": 2.5,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 ROCE 29.4%",
+     "-0.5 ROCE falling (37.69% 3 years ago)"
+    ],
+    "capital": [
+     "+0.5 return on new capital 15.1% (3y)"
+    ],
+    "walk": [
+     "1: kept 1, partly 1, missed 1 of 3 promises (50%)"
+    ],
+    "integrity": [
+     "-0.5 one-man show, no successor",
+     "-0.5 board not independent enough",
+     "+0.5 promoter stake 62.08% and steady"
+    ],
+    "accounts": [
+     "-1 operating cash flow negative (CFO/profit -0.71, 5y)",
+     "-0.5 inventory days up 96.51→143.88"
+    ]
+   },
+   "total": 4.5,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
   "HUHTAMAKI": {
    "parts": {
     "capability": 0.5,
@@ -9980,6 +10014,42 @@
    "robot": true,
    "stale": null
   },
+  "ONEPOINT": {
+   "parts": {
+    "capability": 1.0,
+    "capital": 0.0,
+    "walk": 1.5,
+    "integrity": 1.5,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 35%/yr (5y)",
+     "0 ROCE 9.59%"
+    ],
+    "capital": [
+     "0 return on new capital 8% (3y)",
+     "-0.5 3 share issues in 3 years with low return on new capital"
+    ],
+    "walk": [
+     "1.5: kept 1, partly 1, missed 0 of 2 promises (75%)"
+    ],
+    "integrity": [
+     "-1 promoter pledge 39.44%",
+     "-0.5 pledge rising",
+     "-0.5 3 equity issues in 3 years",
+     "+0.5 promoter stake 52.28% and steady"
+    ],
+    "accounts": [
+     "-0.5 other income 30.8% of profit before tax",
+     "-0.5 contingent liabilities ₹146.6 cr = 31% of net worth"
+    ]
+   },
+   "total": 4.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
   "ORIRAIL": {
    "parts": {
     "capability": 1.5,
@@ -10074,6 +10144,39 @@
     ]
    },
    "total": 3.0,
+   "provisional": false,
+   "robot": true,
+   "stale": null
+  },
+  "PRASOLCHEM": {
+   "parts": {
+    "capability": 2.0,
+    "capital": 0.5,
+    "walk": 1.5,
+    "integrity": 1.5,
+    "accounts": 0.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 27%/yr (5y)",
+     "+1 ROCE 23.5%"
+    ],
+    "capital": [
+     "+0.5 return on new capital 18% (3y)"
+    ],
+    "walk": [
+     "1.5: only one checkable promise (kept)"
+    ],
+    "integrity": [
+     "-1 promoters sold 12% in a year",
+     "-1 regulatory / legal action: RHP: 6 criminal, 4 tax, 1 regulatory case against promoters (aggregate ~Rs 2.8 cr); Factories Act show-cause notices vs MD Gaurang Parikh",
+     "+0.5 promoter stake 75.25% and steady"
+    ],
+    "accounts": [
+     "-1 auditor qualification / auditor resigned"
+    ]
+   },
+   "total": 5.5,
    "provisional": false,
    "robot": true,
    "stale": null
@@ -10487,6 +10590,38 @@
     ]
    },
    "total": 5.5,
+   "provisional": true,
+   "robot": true,
+   "stale": "old format (v1)"
+  },
+  "SHREEPUSHK": {
+   "parts": {
+    "capability": 1.5,
+    "capital": 0.5,
+    "walk": 1.5,
+    "integrity": 3.0,
+    "accounts": 1.0
+   },
+   "why": {
+    "capability": [
+     "+1 profit growth 20%/yr (5y)",
+     "+0.5 ROCE 12.9%"
+    ],
+    "capital": [
+     "0 return on new capital 9.9% (3y)",
+     "+0.5 dividend payout 11.3% (3y avg)"
+    ],
+    "walk": [
+     "1.5: from the older note (walk 2/3) - provisional"
+    ],
+    "integrity": [
+     "3: from the older note (integrity 4/4) - provisional"
+    ],
+    "accounts": [
+     "1: clean (cash conversion and other checks fine)"
+    ]
+   },
+   "total": 7.5,
    "provisional": true,
    "robot": true,
    "stale": "old format (v1)"
@@ -11288,141 +11423,6 @@
    "provisional": false,
    "robot": true,
    "stale": null
-  },
-  "HOACFOODS": {
-   "parts": {
-    "capability": 0.5,
-    "capital": 0.5,
-    "walk": 1.0,
-    "integrity": 2.5,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 ROCE 29.4%",
-     "-0.5 ROCE falling (37.69% 3 years ago)"
-    ],
-    "capital": [
-     "+0.5 return on new capital 15.1% (3y)"
-    ],
-    "walk": [
-     "1: kept 1, partly 1, missed 1 of 3 promises (50%)"
-    ],
-    "integrity": [
-     "-0.5 one-man show, no successor",
-     "-0.5 board not independent enough",
-     "+0.5 promoter stake 62.08% and steady"
-    ],
-    "accounts": [
-     "-1 operating cash flow negative (CFO/profit -0.71, 5y)",
-     "-0.5 inventory days up 96.51→143.88"
-    ]
-   },
-   "total": 4.5,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
-  "ONEPOINT": {
-   "parts": {
-    "capability": 1.0,
-    "capital": 0.0,
-    "walk": 1.5,
-    "integrity": 1.5,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 35%/yr (5y)",
-     "0 ROCE 9.59%"
-    ],
-    "capital": [
-     "0 return on new capital 8% (3y)",
-     "-0.5 3 share issues in 3 years with low return on new capital"
-    ],
-    "walk": [
-     "1.5: kept 1, partly 1, missed 0 of 2 promises (75%)"
-    ],
-    "integrity": [
-     "-1 promoter pledge 39.44%",
-     "-0.5 pledge rising",
-     "-0.5 3 equity issues in 3 years",
-     "+0.5 promoter stake 52.28% and steady"
-    ],
-    "accounts": [
-     "-0.5 other income 30.8% of profit before tax",
-     "-0.5 contingent liabilities ₹146.6 cr = 31% of net worth"
-    ]
-   },
-   "total": 4.0,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
-  "PRASOLCHEM": {
-   "parts": {
-    "capability": 2.0,
-    "capital": 0.5,
-    "walk": 1.5,
-    "integrity": 1.5,
-    "accounts": 0.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 27%/yr (5y)",
-     "+1 ROCE 23.5%"
-    ],
-    "capital": [
-     "+0.5 return on new capital 18% (3y)"
-    ],
-    "walk": [
-     "1.5: only one checkable promise (kept)"
-    ],
-    "integrity": [
-     "-1 promoters sold 12% in a year",
-     "-1 regulatory / legal action: RHP: 6 criminal, 4 tax, 1 regulatory case against promoters (aggregate ~Rs 2.8 cr); Factories Act show-cause notices vs MD Gaurang Parikh",
-     "+0.5 promoter stake 75.25% and steady"
-    ],
-    "accounts": [
-     "-1 auditor qualification / auditor resigned"
-    ]
-   },
-   "total": 5.5,
-   "provisional": false,
-   "robot": true,
-   "stale": null
-  },
-  "SHREEPUSHK": {
-   "parts": {
-    "capability": 1.5,
-    "capital": 0.5,
-    "walk": 1.5,
-    "integrity": 3.0,
-    "accounts": 1.0
-   },
-   "why": {
-    "capability": [
-     "+1 profit growth 20%/yr (5y)",
-     "+0.5 ROCE 12.9%"
-    ],
-    "capital": [
-     "0 return on new capital 9.9% (3y)",
-     "+0.5 dividend payout 11.3% (3y avg)"
-    ],
-    "walk": [
-     "1.5: from the older note (walk 2/3) - provisional"
-    ],
-    "integrity": [
-     "3: from the older note (integrity 4/4) - provisional"
-    ],
-    "accounts": [
-     "1: clean (cash conversion and other checks fine)"
-    ]
-   },
-   "total": 7.5,
-   "provisional": true,
-   "robot": true,
-   "stale": "old format (v1)"
   },
   "500220": {
    "parts": {

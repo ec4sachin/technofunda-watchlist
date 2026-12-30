@@ -8,13 +8,13 @@
   },
   "nse": {
    "days": 1,
-   "rows": 0,
-   "last_error": "HTTP 403"
+   "rows": 178,
+   "last_error": ""
   },
   "matched": {
    "bse_codes": 80,
    "nse_only_codes": 253,
-   "new": 0
+   "new": 1
   }
  },
  "items": {
@@ -1639,6 +1639,14 @@
    }
   ],
   "UHTL": [
+   {
+    "d": "2026-12-30",
+    "t": "United Heat Transfer Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/UNITEDHEAT_30122026144334_UHTL_Reporting_of_Orders-_30122026.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-30"
+   },
    {
     "d": "2026-12-18",
     "t": "United Heat Transfer Limited has informed the Exchange about Bagging/Receiving of orders/contracts",

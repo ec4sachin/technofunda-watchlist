@@ -1,59 +1,19 @@
 {
- "added": [
+ "added": [],
+ "rejected": [
   [
-   "MBAPL",
-   "Madhya Bharat Agro Products",
-   "marks 12.4/13 · 3-month RS 91 (vs 3660 BSE stocks) · Asked by Sacheen"
-  ],
-  [
-   "SKYGOLD",
-   "Sky Gold & Diamonds",
-   "marks 11.7/13 · 3-month RS 84 (vs 3660 BSE stocks) · Asked by Sacheen"
-  ]
- ],
- "rejected": [],
- "to_dt": [
-  [
-   "HOACFOODS",
-   "Hoac Foods",
-   "close 657 < 200 EMA 718.65"
-  ],
-  [
-   "ONEPOINT",
-   "One Point One Solutions",
-   "close 61.52 < 200 EMA 66.45"
-  ],
-  [
-   "PRASOLCHEM",
-   "Prasol Chemicals",
-   "close 725.05 < 20 EMA 743.97"
-  ],
-  [
-   "SHREEPUSHK",
-   "Sh.Pushkar Chem.",
-   "close 443.3 < 200 EMA 443.74"
-  ]
- ],
- "to_sp": [
-  [
-   "UDAYJEW",
-   "Uday Jewellery",
-   "close 203 > 20 EMA 202.44"
-  ]
- ],
- "removed": [],
- "unchecked": [
-  [
-   "DMR",
+   "543410",
    "DMR Engineering",
-   "Screener page could not be read — will try again tomorrow"
+   "9.8/13 · TTM profit growth -36% (need 20% or more) and latest quarter profit growth 7.51% (need above 20%)"
   ]
  ],
+ "to_dt": [],
+ "to_sp": [],
+ "removed": [],
+ "unchecked": [],
  "investor_moves": [],
  "no_price": [],
- "warnings": [
-  "Exchange announcements could not be read today — will try again next run"
- ],
+ "warnings": [],
  "first_marked": [],
  "new_listing": [
   [
@@ -102,11 +62,6 @@
    "close 201.48 vs 20 EMA 169.86 → SP"
   ],
   [
-   "PRASOLCHEM",
-   "Prasol Chemicals",
-   "close 725.05 vs 20 EMA 743.97 → DT"
-  ],
-  [
    "RSL",
    "Rajputana Stain.",
    "close 161.98 vs 20 EMA 160.23 → SP"
@@ -114,12 +69,17 @@
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 666.65 vs 20 EMA 578.51 → SP"
+   "close 666.65 vs 20 EMA 578.42 → SP"
   ],
   [
    "TEAMTECH",
    "Teamtech Formwork",
    "close 188.3 vs 20 EMA 180.61 → SP"
+  ],
+  [
+   "UDAYJEW",
+   "Uday Jewellery",
+   "close 203 vs 20 EMA 202.44 → SP"
   ],
   [
    "544551",
@@ -189,7 +149,7 @@
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 482.15 vs 20 EMA 517.51"
+   "close 482.15 vs 20 EMA 517.5"
   ],
   [
    "DHABRIYA",
@@ -232,6 +192,11 @@
    "close 270.75 vs 20 EMA 294.87"
   ],
   [
+   "PRASOLCHEM",
+   "Prasol Chemicals",
+   "close 725.05 vs 20 EMA 743.97"
+  ],
+  [
    "RAMBHAJO",
    "Advit Jewels",
    "close 265.25 vs 20 EMA 289.35"
@@ -249,7 +214,7 @@
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 173.26 vs 20 EMA 186.98"
+   "close 173.26 vs 20 EMA 187"
   ],
   [
    "TAALTECH",
@@ -265,11 +230,6 @@
    "TECHNOCRAF",
    "Technocraft Ven.",
    "close 494.1 vs 20 EMA 533.14"
-  ],
-  [
-   "UDAYJEW",
-   "Uday Jewellery",
-   "close 203 vs 20 EMA 202.44"
   ],
   [
    "XTRANET",
@@ -292,5 +252,5 @@
  "monthly_pass": 0,
  "mode": "daily",
  "monthly_done": false,
- "run_at": "30 Dec 2026, 02:17 PM IST"
+ "run_at": "30 Dec 2026, 02:40 PM IST"
 }
