@@ -1,63 +1,94 @@
 {
  "added": [],
- "rejected": [],
+ "rejected": [
+  [
+   "PRUDENT",
+   "Prudent Corp.",
+   "11.1/13 · 3-month RS 55 (need above 70)"
+  ],
+  [
+   "STEAMHOUSE",
+   "Steamhouse India",
+   "5.2/13"
+  ],
+  [
+   "SAKAR",
+   "Sakar Healthcare",
+   "12.4/13 · cash tax only 0.51× the tax in the P&L (3 years, needs above 0.6)"
+  ]
+ ],
  "to_dt": [
   [
-   "AJMERA",
-   "Ajmera Realty & Infra India Ltd",
-   "close 135.27 < 200 EMA 135.86"
+   "513472",
+   "Simplex Castings",
+   "close 109.55 < 200 EMA 113.98"
   ],
   [
-   "BHARATSE",
-   "Bharat Seats",
-   "close 194.92 < 200 EMA 202.16"
+   "524717",
+   "Titan Biotech Ltd",
+   "close 334.25 < 200 EMA 335.88"
   ],
   [
-   "DEEDEV",
-   "DEE Development",
-   "close 509.1 < 200 EMA 526.44"
+   "544442",
+   "Chemkart India",
+   "close 188 < 200 EMA 190.75"
   ],
   [
-   "DHABRIYA",
-   "Dhabriya Poly.",
-   "close 489.9 < 20 EMA 491.24"
+   "544675",
+   "Gabion Technol.",
+   "close 91 < 200 EMA 99.64"
   ],
   [
-   "FONEBOX",
-   "Fonebox Retail",
-   "close 105 < 200 EMA 108.18"
+   "544740",
+   "TIPCO Engineering",
+   "close 434 < 20 EMA 437.31"
   ],
   [
-   "GNA",
-   "GNA Axles",
-   "close 486.6 < 200 EMA 491.22"
+   "544765",
+   "Vegorama Punjabi",
+   "close 344.45 < 20 EMA 349.58"
   ],
   [
-   "INVPRECQ",
-   "Inv.& Prec.Cast.",
-   "close 1474.4 < 20 EMA 1482.94"
+   "FCL",
+   "Fineotex Chemical Ltd",
+   "close 42.44 < 200 EMA 42.54"
   ],
   [
-   "PRECOT",
-   "Precot",
-   "close 634.95 < 200 EMA 644.29"
-  ],
-  [
-   "UDAYJEW",
-   "Uday Jewellery",
-   "close 200.78 < 20 EMA 202.39"
-  ],
-  [
-   "VENUSREM",
-   "Venus Remedies",
-   "close 1345.4 < 200 EMA 1359.72"
+   "PUSHPA",
+   "Pushpa Jewellers",
+   "close 115.1 < 200 EMA 115.99"
   ]
  ],
  "to_sp": [
   [
-   "BETA",
-   "Beta Drugs Ltd",
-   "close 1853.5 > 200 EMA 1832.63"
+   "514280",
+   "Sanrhea Tech.",
+   "close 154 > 200 EMA 148.64"
+  ],
+  [
+   "543916",
+   "Hemant Surgical",
+   "close 462.85 > 200 EMA 462.09"
+  ],
+  [
+   "544774",
+   "SMR Jewels",
+   "close 75 > 20 EMA 74.18"
+  ],
+  [
+   "ANAWIL",
+   "Anawil Wire and Engineering Ltd",
+   "close 384.1 > 20 EMA 380.28"
+  ],
+  [
+   "DANISH",
+   "Danish Power",
+   "close 894.7 > 200 EMA 883.82"
+  ],
+  [
+   "RSL",
+   "Rajputana Stain.",
+   "close 161.98 > 20 EMA 160.23"
   ]
  ],
  "removed": [],
@@ -70,47 +101,42 @@
   [
    "544694",
    "Accretion Nutraveda",
-   "close 376.7 vs 20 EMA 351.33 → SP"
+   "close 379.05 vs 20 EMA 353.97 → SP"
   ],
   [
    "544735",
    "Novus Loyalty",
-   "close 206.4 vs 20 EMA 204.9 → SP"
+   "close 205.5 vs 20 EMA 204.96 → SP"
   ],
   [
    "544740",
    "TIPCO Engineering",
-   "close 454.95 vs 20 EMA 437.66 → SP"
+   "close 434 vs 20 EMA 437.31 → DT"
   ],
   [
    "544765",
    "Vegorama Punjabi",
-   "close 363 vs 20 EMA 350.12 → SP"
+   "close 344.45 vs 20 EMA 349.58 → DT"
   ],
   [
    "544844",
    "Poojaa Precision Engg. Ltd",
-   "close 1223.45 vs 20 EMA 1151.07 → SP"
+   "close 1201.25 vs 20 EMA 1155.85 → SP"
   ],
   [
    "544971",
    "Vans Electroengineerings",
-   "close 632.2 vs 20 EMA 617.3 → SP"
+   "close 640.5 vs 20 EMA 619.52 → SP"
   ],
   [
    "APSISAERO",
    "Apsis Aerocom Ltd",
-   "close 618.1 vs 20 EMA 557.54 → SP"
+   "close 630.45 vs 20 EMA 564.48 → SP"
   ],
   [
    "BPLPHARMA",
    "Bharat Parenterals Ltd",
    "close 2502.4 vs 20 EMA 2430.57 → SP"
-  ],
-  [
-   "DHABRIYA",
-   "Dhabriya Poly.",
-   "close 489.9 vs 20 EMA 491.24 → DT"
   ],
   [
    "HALDYNGL",
@@ -120,12 +146,7 @@
   [
    "INTEGRIS",
    "Integris Medtech Ltd",
-   "close 579.5 (too new for any EMA)"
-  ],
-  [
-   "INVPRECQ",
-   "Inv.& Prec.Cast.",
-   "close 1474.4 vs 20 EMA 1482.94 → DT"
+   "close 584.95 (too new for any EMA)"
   ],
   [
    "MKJEWELS",
@@ -140,12 +161,12 @@
   [
    "SHUKRAMED",
    "Shukra Medtech",
-   "close 102.57 vs 20 EMA 100.98 → SP"
+   "close 102.64 vs 20 EMA 101.14 → SP"
   ],
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 660.25 vs 20 EMA 569.02 → SP"
+   "close 666.65 vs 20 EMA 578.42 → SP"
   ],
   [
    "TANFACIND",
@@ -155,17 +176,12 @@
   [
    "TEAMTECH",
    "Teamtech Formwork",
-   "close 187 vs 20 EMA 179.8 → SP"
-  ],
-  [
-   "UDAYJEW",
-   "Uday Jewellery",
-   "close 200.78 vs 20 EMA 202.39 → DT"
+   "close 188.3 vs 20 EMA 180.61 → SP"
   ],
   [
    "544551",
    "Bhavik Enterpris",
-   "close 141.75 vs 20 EMA 145.74"
+   "close 144.5 vs 20 EMA 145.62"
   ],
   [
    "544623",
@@ -175,22 +191,22 @@
   [
    "544746",
    "Safety Controls & Devices Ltd",
-   "close 65 vs 20 EMA 66.9"
+   "close 65.97 vs 20 EMA 66.81"
   ],
   [
    "544755",
    "Recode Studios",
-   "close 272 vs 20 EMA 294.3"
+   "close 268 vs 20 EMA 291.8"
   ],
   [
    "544773",
    "Merritronix",
-   "close 361.2 vs 20 EMA 385.33"
+   "close 352.4 vs 20 EMA 382.19"
   ],
   [
    "544774",
    "SMR Jewels",
-   "close 74 vs 20 EMA 74.1"
+   "close 75 vs 20 EMA 74.18"
   ],
   [
    "544810",
@@ -200,22 +216,22 @@
   [
    "544812",
    "Atharva Poly-Plast",
-   "close 124.95 vs 20 EMA 135.35"
+   "close 131.1 vs 20 EMA 134.94"
   ],
   [
    "544980",
    "SJP Ultrasonics",
-   "close 88 vs 20 EMA 91.64"
+   "close 87.45 vs 20 EMA 91.24"
   ],
   [
    "ACETEC",
    "Acetech E-Commerce",
-   "close 84.55 vs 20 EMA 125.75"
+   "close 90.9 vs 20 EMA 122.43"
   ],
   [
    "ADISOFT",
    "Adisoft Technol.",
-   "close 228.9 vs 20 EMA 248.65"
+   "close 236 vs 20 EMA 247.44"
   ],
   [
    "AEROPLANE",
@@ -225,12 +241,17 @@
   [
    "ANAWIL",
    "Anawil Wire and Engineering Ltd",
-   "close 379.45 vs 20 EMA 379.88"
+   "close 384.1 vs 20 EMA 380.28"
   ],
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 454 vs 20 EMA 521.23"
+   "close 482.15 vs 20 EMA 517.5"
+  ],
+  [
+   "DHABRIYA",
+   "Dhabriya Poly.",
+   "close 489.9 vs 20 EMA 491.24"
   ],
   [
    "ESDS",
@@ -240,7 +261,7 @@
   [
    "FEDDERSHOL",
    "Fedders Holding",
-   "close 50.47 vs 20 EMA 52.8"
+   "close 50 vs 20 EMA 52.54"
   ],
   [
    "FRONTSP",
@@ -250,12 +271,17 @@
   [
    "GLASSWALL",
    "Glass Wall Syst.",
-   "close 235 vs 20 EMA 248.59"
+   "close 228.1 vs 20 EMA 246.63"
   ],
   [
    "HEXAGON",
    "Hexagon Nutri.",
-   "close 56.28 vs 20 EMA 58.81"
+   "close 56.06 vs 20 EMA 58.55"
+  ],
+  [
+   "INVPRECQ",
+   "Inv.& Prec.Cast.",
+   "close 1474.4 vs 20 EMA 1482.94"
   ],
   [
    "JSIPL",
@@ -265,7 +291,7 @@
   [
    "KANOHAR",
    "Kanohar Elect.",
-   "close 930.4 vs 20 EMA 954.34"
+   "close 908.4 vs 20 EMA 949.96"
   ],
   [
    "KHAZANCHI",
@@ -285,12 +311,12 @@
   [
    "MARSONS",
    "Marsons",
-   "close 106.52 vs 20 EMA 162.53"
+   "close 100.15 vs 20 EMA 156.59"
   ],
   [
    "MARUSHIKA",
    "Marushika Tech.",
-   "close 98.9 vs 20 EMA 112.69"
+   "close 103.8 vs 20 EMA 111.84"
   ],
   [
    "MPIMANIPAL",
@@ -305,7 +331,7 @@
   [
    "PERMAGN",
    "Permanent Magnet",
-   "close 1048.1 vs 20 EMA 1150.9"
+   "close 1060 vs 20 EMA 1142.24"
   ],
   [
    "RAMBHAJO",
@@ -315,7 +341,7 @@
   [
    "RSL",
    "Rajputana Stain.",
-   "close 155.58 vs 20 EMA 160.05"
+   "close 161.98 vs 20 EMA 160.23"
   ],
   [
    "SIMCA",
@@ -345,7 +371,7 @@
   [
    "TECHNOCRAF",
    "Technocraft Ven.",
-   "close 502.2 vs 20 EMA 537.25"
+   "close 494.1 vs 20 EMA 533.14"
   ],
   [
    "TIMEX",
@@ -358,27 +384,30 @@
    "close 1261.5 vs 20 EMA 1298.63"
   ],
   [
+   "UDAYJEW",
+   "Uday Jewellery",
+   "close 200.78 vs 20 EMA 202.39"
+  ],
+  [
    "XTRANET",
    "Xtranet Techno.",
-   "close 214.35 vs 20 EMA 229.27"
+   "close 208.05 vs 20 EMA 227.25"
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 0,
-  "52W High": 0,
+  "TTM Profit > 30%": 2,
+  "52W High": 6,
   "Daily Volume Scan": 0,
   "Weekly Volume Scan": 0,
   "Ready after 6 Months": 0,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 0,
- "already_listed": 0,
+ "email_total": 7,
+ "already_listed": 4,
  "price_date": "29 Dec 2026",
  "monthly_pass": 0,
  "mode": "auto",
  "monthly_done": false,
- "run_at": "29 Dec 2026, 02:03 PM IST",
- "charts_at": "29 Dec 2026, 03:42 PM IST",
- "rs_at": "30 Dec 2026, 02:29 AM IST"
+ "run_at": "30 Dec 2026, 10:24 AM IST"
 }

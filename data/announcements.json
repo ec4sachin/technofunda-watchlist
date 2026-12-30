@@ -1,20 +1,20 @@
 {
- "last": "2026-12-29",
+ "last": "2026-12-30",
  "status": {
   "bse": {
-   "days": 1,
+   "days": 2,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 1,
-   "rows": 217,
+   "days": 2,
+   "rows": 821,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 80,
    "nse_only_codes": 251,
-   "new": 2
+   "new": 6
   }
  },
  "items": {
@@ -706,6 +706,14 @@
   ],
   "HOACFOODS": [
    {
+    "d": "2026-12-29",
+    "t": "General Updates for Achievement of 450 Metric Tonnes Monthly Production Run Rate and Strengthening of Manufacturing Capabilities to Support Pan-India Expansion.",
+    "k": "Capacity",
+    "url": "https://nsearchives.nseindia.in/corporate/HOAC_29122026160310_General_Update.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-30"
+   },
+   {
     "d": "2026-12-17",
     "t": "Hoac Foods India Limited has informed the Exchange about the Opening of a New Company-Owned Exclusive Retail Outlet at Rohini, Delhi, and Strategic Business Expansion Update",
     "k": "Capacity",
@@ -1238,6 +1246,14 @@
   ],
   "DANISH": [
    {
+    "d": "2026-12-29",
+    "t": "Danish Power Limited has informed the Exchange regarding a press release dated December 29, 2026, titled \"Commencement of Commercial Production at its Wholly Owned Subsidiary, Danish Transformer India Private Limited \".",
+    "k": "Capacity",
+    "url": "https://nsearchives.nseindia.in/corporate/DANISH_29122026141607_Press_Release_DANISH.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-30"
+   },
+   {
     "d": "2026-12-08",
     "t": "Danish Power Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
     "k": "Order",
@@ -1423,6 +1439,14 @@
    }
   ],
   "ASIANENE": [
+   {
+    "d": "2026-12-29",
+    "t": "Asian Energy Services Limited has informed the Exchange regarding a Press Release dated December 29, 2026, titled \"Asian Energy Starts Integration of Oilmax Assets After Merger Takes Effect; Moves Towards Unified Energy and Minerals Platform.\".",
+    "k": "Business update",
+    "url": "https://nsearchives.nseindia.in/corporate/ASIANENE_29122026143141_AESLPressRelease_PostMerger_29122026_signed.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-30"
+   },
    {
     "d": "2026-12-13",
     "t": "Asian Energy Services Limited has informed the Exchange about Receipt of Approval/ No objection of Ministry of Petroleum and Natural Gas, Exploration Division ('MoPNG') in the matter of Scheme of Merger by Absorption of Oilmax Energy Private Limited ('OEPL' or 'Transferor Compan…",
@@ -1816,6 +1840,34 @@
     "url": "https://nsearchives.nseindia.in/corporate/8910457293_29122026125400_PressRelease_krossLimited.pdf",
     "ex": "NSE",
     "seen": "2026-12-29"
+   }
+  ],
+  "RSL": [
+   {
+    "d": "2026-12-29",
+    "t": "Significant increase in volume has been observed in Rajputana Stainless Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarded, has written to…",
+    "k": "Order",
+    "url": "-",
+    "ex": "NSE",
+    "seen": "2026-12-30"
+   }
+  ],
+  "AIMTRON": [
+   {
+    "d": "2026-12-29",
+    "t": "Aimtron Electronics Limited has informed the Exchange regarding a press release dated December 29, 2026, titled \"Aimtron Electronics Secures INR 68.00 Crore in Orders Across Edge AI, Smart Energy and Intelligent Industrial Systems\".",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/AIMTRON_29122026144515_Intimation_Business_Update_29-12-2026.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-30"
+   },
+   {
+    "d": "2026-12-29",
+    "t": "Intimation under Regulation 30, SEBI (Listing obligation and Disclosures Requirements) Regulations, 2015 Aimtron Electronics Limited secures multiple orders worth INR 68.00 crores across Edge AI, Smart Energy and Intelligent Industrial Systems",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/AIMTRON_29122026144207_Intimation_Bagging_of_Orders_29-12-2026.pdf",
+    "ex": "NSE",
+    "seen": "2026-12-30"
    }
   ]
  }
