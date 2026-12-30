@@ -827,6 +827,24 @@
    "forecast": null,
    "stale": null
   },
+  "543410": {
+   "parts": {
+    "priced": 1.0
+   },
+   "why": {
+    "priced": [
+     "1: not priced in yet (6m +6.1%, PEG 0.89)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 6.1,
+    "peg": 0.89
+   },
+   "sales_annual": 14.78,
+   "total": null,
+   "forecast": null,
+   "stale": "no catalyst checklist"
+  },
   "543616": {
    "parts": {
     "size": 0.0,
@@ -8472,23 +8490,6 @@
    "forecast": null,
    "stale": null
   },
-  "543410": {
-   "parts": {
-    "priced": 1.0
-   },
-   "why": {
-    "priced": [
-     "1: not priced in yet"
-    ]
-   },
-   "priced": {
-    "peg": 0.89
-   },
-   "sales_annual": 14.78,
-   "total": null,
-   "forecast": null,
-   "stale": "no catalyst checklist"
-  },
   "513472": {
    "parts": {
     "size": 3.0,
@@ -13285,12 +13286,12 @@
      "-0.5 Merger may slip beyond FY27 (NCLT pending)"
     ],
     "priced": [
-     "1: not priced in yet (6m +1.1%)"
+     "1: not priced in yet (6m -3.1%)"
     ]
    },
    "priced": {
-    "ret_6m": 1.1,
-    "ret_since": 1.1,
+    "ret_6m": -3.1,
+    "ret_since": -3.1,
     "since": "2026-07",
     "since_what": "Semiconductor (memory/ATMP) ramp: H1 ₹31.7 cr vs ₹2.5 cr; FY"
    },
@@ -13501,12 +13502,12 @@
      "-0.5 Small SME with ~774 shareholders"
     ],
     "priced": [
-     "-0.5 already up 163.6% in 6 months"
+     "-0.5 already up 162.5% in 6 months"
     ]
    },
    "priced": {
-    "ret_6m": 163.6,
-    "ret_since": -1.6,
+    "ret_6m": 162.5,
+    "ret_since": -2.0,
     "since": "2026-11-20",
     "since_what": "₹41.30 cr 5-year Central Railway (Mumbai CST) advertising co",
     "peg": 0.25
@@ -13720,12 +13721,12 @@
      "-0.5 growth mostly from copper price, volume +11%"
     ],
     "priced": [
-     "1: not priced in yet (6m -10%, PEG 0.1)"
+     "1: not priced in yet (6m -10.5%, PEG 0.1)"
     ]
    },
    "priced": {
-    "ret_6m": -10.0,
-    "ret_since": -9.9,
+    "ret_6m": -10.5,
+    "ret_since": -10.3,
     "since": "2026-07-06",
     "since_what": "Copper capacity 25,000 t to 45,000 t (+20,000 t) for ~Rs 37 ",
     "peg": 0.1
@@ -14462,12 +14463,12 @@
      "-0.5 Petroleum-based RM volatility"
     ],
     "priced": [
-     "-0.5 up 59.4% since 'Unit-2 at Bhigan, Sonipat: land acquired, machinery imported' (2026-05-01)"
+     "-0.5 up 51.3% since 'Unit-2 at Bhigan, Sonipat: land acquired, machinery imported' (2026-05-01)"
     ]
    },
    "priced": {
-    "ret_6m": -5.6,
-    "ret_since": 59.4,
+    "ret_6m": -10.4,
+    "ret_since": 51.3,
     "since": "2026-05-01",
     "since_what": "Unit-2 at Bhigan, Sonipat: land acquired, machinery imported"
    },
@@ -14542,12 +14543,12 @@
      "-0.5 very lumpy trading/treasury income"
     ],
     "priced": [
-     "1: not priced in yet (6m -59.1%, PEG 0.02)"
+     "1: not priced in yet (6m -61.2%, PEG 0.02)"
     ]
    },
    "priced": {
-    "ret_6m": -59.1,
-    "ret_since": -75.6,
+    "ret_6m": -61.2,
+    "ret_since": -76.8,
     "since": "2026-11-04",
     "since_what": "Preferential issue at ₹602: ₹40.8 cr shares to 30 investors ",
     "peg": 0.02
@@ -14584,12 +14585,12 @@
      "-0.5 non-executive director resigned Oct 2026"
     ],
     "priced": [
-     "1: not priced in yet (6m -36.4%, PEG 0.4)"
+     "1: not priced in yet (6m -35%, PEG 0.4)"
     ]
    },
    "priced": {
-    "ret_6m": -36.4,
-    "ret_since": -22.1,
+    "ret_6m": -35.0,
+    "ret_since": -20.4,
     "since": "2026-04-01",
     "since_what": "Promoter Avani Mehta warrant conversion lifts promoter stake",
     "peg": 0.4
@@ -14625,12 +14626,12 @@
      "-0.5 revenue down YoY two quarters in a row"
     ],
     "priced": [
-     "1: not priced in yet (6m +19.9%, PEG 0.18)"
+     "1: not priced in yet (6m +17.6%, PEG 0.18)"
     ]
    },
    "priced": {
-    "ret_6m": 19.9,
-    "ret_since": -2.0,
+    "ret_6m": 17.6,
+    "ret_since": -3.8,
     "since": "2026-12-15",
     "since_what": "Binding offer to buy 20% of Belgian NDT firm Oserix (CY25 tu",
     "peg": 0.18
@@ -14670,12 +14671,12 @@
      "-0.5 thin 4–5% margins"
     ],
     "priced": [
-     "1: not priced in yet (6m +58.8%, PEG 0.6)"
+     "1: not priced in yet (6m +55.5%, PEG 0.6)"
     ]
    },
    "priced": {
-    "ret_6m": 58.8,
-    "ret_since": 34.3,
+    "ret_6m": 55.5,
+    "ret_since": 31.5,
     "since": "2026-08-21",
     "since_what": "Subsidiary Vaneera commissions Phase I alloy-steel forgeable",
     "peg": 0.6
@@ -14711,11 +14712,11 @@
      "-0.5 egg-price cycle drives margins"
     ],
     "priced": [
-     "1: not priced in yet (6m -1.1%)"
+     "1: not priced in yet (6m -3.6%)"
     ]
    },
    "priced": {
-    "ret_6m": -1.1
+    "ret_6m": -3.6
    },
    "sales_annual": 277.71,
    "total": 2.5,
@@ -14748,12 +14749,12 @@
      "-0.5 very volatile quarterly profit; thin margins"
     ],
     "priced": [
-     "1: not priced in yet (6m +0.1%, PEG 0.2)"
+     "1: not priced in yet (6m -9.4%, PEG 0.2)"
     ]
    },
    "priced": {
-    "ret_6m": 0.1,
-    "ret_since": 10.2,
+    "ret_6m": -9.4,
+    "ret_since": -0.3,
     "since": "2026-11-03",
     "since_what": "Q2 FY27 sales +140% to ₹27 cr, net profit ₹0.83 cr vs loss",
     "peg": 0.2
@@ -14877,8 +14878,8 @@
     ]
    },
    "priced": {
-    "ret_6m": -26.5,
-    "ret_since": -27.4,
+    "ret_6m": -25.8,
+    "ret_since": -26.8,
     "since": "2026-11-01",
     "since_what": "H1 FY27: income +21% to ₹92 cr, EBITDA +26%, PAT +8%",
     "peg": 2.84
@@ -14959,12 +14960,12 @@
      "-0.5 Growth slowed to 13% in H1 FY27"
     ],
     "priced": [
-     "1: not priced in yet (6m +8.7%, PEG 0.3)"
+     "1: not priced in yet (6m +4%, PEG 0.3)"
     ]
    },
    "priced": {
-    "ret_6m": 8.7,
-    "ret_since": -4.6,
+    "ret_6m": 4.0,
+    "ret_since": -8.8,
     "since": "2026-11-24",
     "since_what": "H1 FY27: revenue +13%, PBT ₹27.9 cr; hit by Middle East conf",
     "peg": 0.3
@@ -15001,12 +15002,12 @@
      "-0.5 Commodity price volatility and imported-scrap logistics"
     ],
     "priced": [
-     "1: not priced in yet (6m -19.4%)"
+     "1: not priced in yet (6m -19.8%)"
     ]
    },
    "priced": {
-    "ret_6m": -19.4,
-    "ret_since": -11.5,
+    "ret_6m": -19.8,
+    "ret_since": -11.8,
     "since": "2026-05-21",
     "since_what": "Shift to higher value-added brass components"
    },
@@ -15044,12 +15045,12 @@
      "-0.5 Gross margin nearly halved"
     ],
     "priced": [
-     "1: not priced in yet (6m -55.5%, PEG 0.07)"
+     "1: not priced in yet (6m -55.4%, PEG 0.07)"
     ]
    },
    "priced": {
-    "ret_6m": -55.5,
-    "ret_since": -45.1,
+    "ret_6m": -55.4,
+    "ret_since": -45.0,
     "since": "2026-04-01",
     "since_what": "₹188.5 cr 50 MW solar EPC sub-contract (MAHAGENCO project)",
     "peg": 0.07
@@ -15087,12 +15088,12 @@
      "-0.5 PAT growth lagging revenue growth"
     ],
     "priced": [
-     "1: not priced in yet (6m +14.4%, PEG 0.19)"
+     "1: not priced in yet (6m +17.2%, PEG 0.19)"
     ]
    },
    "priced": {
-    "ret_6m": 14.4,
-    "ret_since": -14.6,
+    "ret_6m": 17.2,
+    "ret_since": -12.5,
     "since": "2026-10-24",
     "since_what": "10-yr JSW Cement contract: 100 electric trucks, ~1.25 lakh t",
     "peg": 0.19
@@ -15132,11 +15133,11 @@
      "-0.5 H1 EBITDA margin 13.6% vs ~22% full-year guide (H2-heavy)"
     ],
     "priced": [
-     "1: not priced in yet (6m -28.7%, PEG 0.36)"
+     "1: not priced in yet (6m -30.3%, PEG 0.36)"
     ]
    },
    "priced": {
-    "ret_6m": -28.7,
+    "ret_6m": -30.3,
     "peg": 0.36
    },
    "sales_annual": 196.0,
@@ -15171,12 +15172,12 @@
      "-0.5 Negative OCF/FCF and rising working capital and debt (D/E 0.55)"
     ],
     "priced": [
-     "1: not priced in yet (6m +5.6%, PEG 0.01)"
+     "1: not priced in yet (6m +7.2%, PEG 0.01)"
     ]
    },
    "priced": {
-    "ret_6m": 5.6,
-    "ret_since": -17.7,
+    "ret_6m": 7.2,
+    "ret_since": -16.5,
     "since": "2026-11-03",
     "since_what": "H1 FY27 revenue ₹304 cr (+129% YoY from ₹133 cr), PAT ₹16.2 ",
     "peg": 0.01
@@ -15215,12 +15216,12 @@
      "-0.5 H1 operating cash flow −₹7.7 cr; receivables/vendor advances up"
     ],
     "priced": [
-     "1: not priced in yet (6m -22.3%, PEG 0.2)"
+     "1: not priced in yet (6m -23.9%, PEG 0.2)"
     ]
    },
    "priced": {
-    "ret_6m": -22.3,
-    "ret_since": -17.7,
+    "ret_6m": -23.9,
+    "ret_since": -19.4,
     "since": "2026-06-23",
     "since_what": "L&T (Construction) LOI revised up to ₹55–67 cr from ₹45–55 c",
     "peg": 0.2
@@ -15827,12 +15828,12 @@
      "-0.5 thin margins (~6% operating)"
     ],
     "priced": [
-     "1: not priced in yet (6m +20.9%, PEG 0.06)"
+     "1: not priced in yet (6m +24.2%, PEG 0.06)"
     ]
    },
    "priced": {
-    "ret_6m": 20.9,
-    "ret_since": -1.7,
+    "ret_6m": 24.2,
+    "ret_since": 1.0,
     "since": "2026-11-06",
     "since_what": "H1 FY27 revenue ₹119 cr (+82% YoY vs ₹65 cr), PAT ₹3.1 cr",
     "peg": 0.06
@@ -16258,12 +16259,12 @@
      "-0.5 promoters pledged shares (Jun & Aug 2026) to secure company borrowings"
     ],
     "priced": [
-     "1: not priced in yet (6m -10.8%, PEG 0.12)"
+     "1: not priced in yet (6m -13.8%, PEG 0.12)"
     ]
    },
    "priced": {
-    "ret_6m": -10.8,
-    "ret_since": -29.8,
+    "ret_6m": -13.8,
+    "ret_since": -32.3,
     "since": "2026-10-09",
     "since_what": "Bharat Connect (BBPS) integration approvals received; bill-p",
     "peg": 0.12
@@ -16389,12 +16390,12 @@
      "-0.5 receivables ~₹66 cr -> ~₹100 cr"
     ],
     "priced": [
-     "1: not priced in yet (6m -39.5%, PEG 0.18)"
+     "1: not priced in yet (6m -39.7%, PEG 0.18)"
     ]
    },
    "priced": {
-    "ret_6m": -39.5,
-    "ret_since": -24.4,
+    "ret_6m": -39.7,
+    "ret_since": -24.6,
     "since": "2026-11-16",
     "since_what": "Exports target ~₹50 cr in FY27 vs ₹23 cr FY26 (OEM supplies)",
     "peg": 0.18
@@ -16900,12 +16901,12 @@
      "-0.5 borrowings up from ~Rs 32 cr to ~Rs 39 cr"
     ],
     "priced": [
-     "1: not priced in yet (6m -34.3%)"
+     "1: not priced in yet (6m -35.3%)"
     ]
    },
    "priced": {
-    "ret_6m": -34.3,
-    "ret_since": 9.5,
+    "ret_6m": -35.3,
+    "ret_since": 7.7,
     "since": "2026-11-24",
     "since_what": "Rs 8.63 cr launch-vehicle ground-support structures order (p"
    },
