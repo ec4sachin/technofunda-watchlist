@@ -38723,6 +38723,10 @@
    [
     "Screener – Rajputana Stainless",
     "https://www.screener.in/company/RSL/consolidated/"
+   ],
+   [
+    "Rajputana Stainless begins FY27 second half with Rs 500 crore orders – Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/rajputana-stainless-order-book-fy27-concall-cmw4sswco002vxk2rjwexn3yn"
    ]
   ],
   "guide": {},
@@ -38821,6 +38825,16 @@
    "stage_quarters": 3,
    "results_upto": "Sep 2026",
    "date": "2026-12-28"
+  },
+  "nextq": {
+   "q": "Dec 2026",
+   "sales_g": 43,
+   "profit_g": 96,
+   "eps": 2.81,
+   "eps_g": 57,
+   "opm": 9.3,
+   "note": "Plant runs at ==100% utilisation== with an ==order book of ~₹500 cr (about 4 months)==, so Dec quarter sales stay near Q2's ₹360 cr; the ==48,000→60,000 t expansion comes only in Q4 FY27==; management expects margins to rise slowly (H1 EBITDA ==9.3%==) with ==solar power from 1 Jan 2027==.",
+   "date": "2026-12-30"
   }
  },
  "RBZJEWEL": {
@@ -51148,6 +51162,18 @@
    [
     "Screener – BLS E-Services (shareholding, announcements)",
     "https://www.screener.in/company/BLSE/"
+   ],
+   [
+    "BLS E-Services Q2 FY27 Concall (Sovrenn)",
+    "https://www.sovrenn.com/knowledge/bls-e-services-q2-fy27-concall-rs-428-cr-revenue-55-yoy-growth-outlook"
+   ],
+   [
+    "BLS E-Services Q2 FY27 concall monitor (Multibagg)",
+    "https://www.multibagg.ai/deep-dive/concall-monitor/bls-e-services-ltd-MBEQU4622/q2-fy27"
+   ],
+   [
+    "BLS E-Services Q2 FY27 earnings (Arthneeti)",
+    "https://www.arthneeti.com/insights/bls-e-services-ltd-q2-fy27-earnings"
    ]
   ],
   "guide": {},
@@ -51232,6 +51258,10 @@
    "stage_quarters": 1,
    "results_upto": "Sep 2026",
    "date": "2026-12-21"
+  },
+  "ob": {
+   "none": true,
+   "checked": "2026-12-30"
   }
  },
  "PRECOT": {
@@ -54174,6 +54204,361 @@
    "eps_g": 25,
    "opm": 16,
    "note": "FY27 guide ==10–12%== implies only ~3% H2 growth but H1 was ==+21%==; Q3 seasonally soft, resourcing project starts Q3, H2 engineering margin guided ==17–18%==",
+   "date": "2026-12-30"
+  },
+  "ob": {
+   "none": true,
+   "checked": "2026-12-30"
+  }
+ },
+ "MBAPL": {
+  "text": "Madhya Bharat Agro (Ostwal Group) makes phosphatic fertilisers – SSP, DAP/NPK – plus sulphuric and phosphoric acid in MP and Maharashtra. ==Q2 FY27 revenue ₹715 cr, +59% YoY==; ==profit ₹78 cr, +155%==; EBITDA margin 17.9%, which management says was subsidy-led, not the baseline. Guidance: ==FY27 revenue growth ~50–60%== (Q4 FY26 call), ==FY27 EBITDA margin ~12–13%==, ==FY28 revenue ~₹4,000 cr== (kept). New ==3.3 lakh MTPA Dhule DAP/NPK plant started commercial production on 2 Dec 2026==.\nWatch: H2 margins likely fall back toward 12–13%; Dhule SSP sales start; receivables ₹632 cr and raw-material costs (phosphoric acid, sulphur, ammonia).",
+  "date": "2026-12-30",
+  "sources": [
+   [
+    "MBAPL Q2 FY27 revenue ₹715 cr vs ₹450 cr – Sahi",
+    "https://www.sahi.com/news/madhya-bharat-agro-reports-q2-revenue-of-715-crore-vs-450-crore-yoy"
+   ],
+   [
+    "MBAPL says Q2's 18% EBITDA margin was subsidy-led – Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/mbapl-q2-margin-subsidy-led-concall-cmwttpg3i00322ypt0rd0eosb"
+   ],
+   [
+    "MBAPL Q2 & H1 FY27 results – Arthneeti",
+    "https://www.arthneeti.com/announcements/madhya-bharat-agro-products-ltd-analystsinstitutional-investor-meetcon-call-updates-15-nov-2026"
+   ],
+   [
+    "MBAPL Q4 FY26 concall summary – Sovrenn",
+    "https://www.sovrenn.com/knowledge/madhya-bharat-agro-products-concall-summary-key-highlights-and-q4-fy-26-results"
+   ],
+   [
+    "MBAPL starts 3.3 lakh TPY DAP/NPK at Dhule – Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/mbapl-dhule-dap-npk-production-cmx6owedu001p28mlixy5s422"
+   ],
+   [
+    "MBAPL raises ₹300.48 cr preferential issue – Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/madhya-bharat-agro-products-allotment-announcement-cmwj9vm2a00152ntkrsiqy83a"
+   ],
+   [
+    "Madhya Bharat Agro on Screener",
+    "https://www.screener.in/company/MBAPL/"
+   ]
+  ],
+  "guide": {
+   "rev": {
+    "fy": "FY27",
+    "pct": [
+     50,
+     60
+    ],
+    "text": "FY27 revenue growth ~50–60% as new capacity ramps (Q4 FY26 call); FY28 revenue ~₹4,000 cr maintained (Q2 FY27 call)"
+   },
+   "margin": {
+    "fy": "FY27",
+    "kind": "EBITDA",
+    "pct": [
+     12,
+     13
+    ]
+   },
+   "note": "Q2 FY27 margin of 18% called subsidy-led; no Q3/Q4 margin forecast given. Added-capacity utilisation ~50–60% FY27, 75–80% FY28."
+  },
+  "structural": "Capacity is nearly doubling: ==Dhule 3.3 lakh MTPA DAP/NPK started Dec 2026==, ==99,000 MTPA phosphoric acid commissioned==, and a ==next phase (another 3.3 lakh MTPA DAP/NPK + acids) targeted by Oct 2027==, taking total to ==~16 lakh MTPA by FY28==. Project cost incl. Sagar ==₹675 cr==. Backward integration into phosphoric and sulphuric acid cuts import dependence. ==₹300 cr preferential issue== (Sep 2026) strengthens the balance sheet.\nBenefit: FY28 revenue target ~₹4,000 cr, about 2x FY26.",
+  "nextq": {
+   "q": "Dec 2026",
+   "sales_g": 58,
+   "profit_g": 50,
+   "eps": 1.05,
+   "eps_g": 46,
+   "opm": 10,
+   "note": "Basis ==FY27 revenue +50–60%== and ==FY27 EBITDA margin 12–13%== (implies H2 margin ~9–10%); Q3 ~55% of H2 sales; more shares after preferential issue",
+   "date": "2026-12-30"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Dhule 3.3 lakh MTPA DAP/NPK plant – commercial production",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-12-02",
+     "expected": "2026-12",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Dhule 300 TPD phosphoric acid plant – commercial production (backward integration)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-09-28",
+     "expected": "2026-09",
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "Dhule SSP plant – sales start after compliance issues",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-17",
+     "expected": "2026-12",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Dhule next phase: +3.3 lakh MTPA DAP/NPK, 66,000 MTPA phosphoric acid, sulphuric acid (total ~16 lakh MTPA)",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-05-29",
+     "expected": "2027-10",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Rabi 2026-27 NBS subsidy outlay up 64% to ₹62,370 cr; sulphur cost support package",
+     "kind": "price",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-17",
+     "expected": "2027-03",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "₹300.48 cr preferential issue to non-promoters at ₹145/share",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-09-10",
+     "expected": "2026-09",
+     "status": "done",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-05",
+     "what": "FY27 revenue growth",
+     "from": 55,
+     "to": 55,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-11",
+     "what": "FY28 revenue (₹ cr)",
+     "from": 4000,
+     "to": 4000,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-11",
+     "what": "FY27 EBITDA margin",
+     "from": 12.5,
+     "to": 12.5,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": true,
+    "order_book_falling": false,
+    "rm_spike": true,
+    "customer_loss": false,
+    "plant_issue": true,
+    "policy_risk": true,
+    "other": [
+     "Q2 margin boosted by subsidy rates, not baseline",
+     "Receivables ₹632 cr; ~6-month cash cycle",
+     "H1 NPK/DAP volumes fell 21%",
+     "Shareholder approval for up to ₹1,000 cr fundraise (May 2026); ₹300 cr done"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": 0.21,
+    "shareholders_change_pct": 26.7,
+    "marquee_buy": []
+   },
+   "rerating": [
+    "Capacity ~9 → ~16 lakh MTPA by FY28",
+    "FY28 revenue target ~₹4,000 cr (~2x FY26)",
+    "Backward integration into phosphoric and sulphuric acid",
+    "Green ammonia supply (~1.3 lakh TPA) from Apr 2029 with no capex"
+   ],
+   "ob_quality": {},
+   "stage": "early",
+   "stage_quarters": 1,
+   "results_upto": "Sep 2026",
+   "date": "2026-12-30"
+  }
+ },
+ "SKYGOLD": {
+  "text": "Sky Gold & Diamonds is a B2B maker of light-weight gold jewellery for big retail chains in India and abroad. ==Q2 FY27 revenue ₹2,391 cr, +61% YoY==; ==profit ₹129 cr, +93%==; EBITDA margin 7.9%. Exports ==₹435 cr (~18%)==. In Aug 2026 it targeted ==FY27 revenue ₹8,100 cr+== (~29% growth), but after Q2 it ==stopped giving forward guidance== (SEBI rules); FY2030 aim ₹18,000 cr. Board approved a ==QIP of up to ₹1,800 cr==.\nWatch: QIP dilution and updated guidance after it; trade payables jump to ₹437 cr; related-party land sale; ₹7.35 cr fraud loss at subsidiary.",
+  "date": "2026-12-30",
+  "sources": [
+   [
+    "Sky Gold Q2 FY27 profit rises 93% as QIP plan advances – Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/sky-gold-q2-profit-qip-cmvqtsw7m001s2lpu4gisgxt0"
+   ],
+   [
+    "SKYGOLD Q2 FY27 earnings call – CompoundingAI",
+    "https://compoundingai.in/market-news/skygold-q2-fy27-earnings-call"
+   ],
+   [
+    "Sky Gold Q2 FY27 concall – Sovrenn",
+    "https://www.sovrenn.com/knowledge/sky-gold-and-diamonds-q2-fy27-concall-rs-2-391-cr-revenue-outlook"
+   ],
+   [
+    "Sky Gold advance-gold mix lifted Q2 gross margin – Multibagg",
+    "https://www.multibagg.ai/market-pulse/articles/sky-gold-advance-gold-model-concall-cmw3k44to0086jk2rgbl7wcjo"
+   ],
+   [
+    "Sky Gold targets ₹8,100 cr in FY27 – BW Retail World",
+    "https://bwretailworld.com/sector/fashion-lifestyle/sky-gold-targets-rs-8100-cr-in-fy27-after-78-q1-revenue-growth"
+   ],
+   [
+    "Sky Gold eyes ₹7,600 cr topline by FY27 – Newsdrum",
+    "https://www.newsdrum.in/business/sky-gold-and-diamonds-pat-up-105-eyes-rs-7600-crore-topline-by-fy27-9529676"
+   ],
+   [
+    "Sky Gold shareholding – Arthneeti",
+    "https://www.arthneeti.com/stocks/sky-gold-diamonds-ltd/shareholding"
+   ]
+  ],
+  "guide": {
+   "rev": {
+    "fy": "FY27",
+    "cr": [
+     8100,
+     8100
+    ],
+    "text": "₹8,100 cr+ given Aug 2026 (Q1 FY27); forward guidance withdrawn at Q2 FY27 call citing SEBI rules; FY2030 aim ₹18,000 cr revenue"
+   },
+   "profit": {
+    "fy": "FY30",
+    "kind": "PAT",
+    "cr": [
+     945,
+     945
+    ]
+   },
+   "margin": {
+    "fy": null,
+    "kind": "PAT",
+    "pct": [
+     5,
+     5.25
+    ]
+   },
+   "note": "Management no longer gives forward guidance; updated guidance promised after the QIP closes. PAT margin 5–5.25% reiterated without period."
+  },
+  "structural": "Mix is shifting to better-quality business: ==exports ~₹1,600 cr annualised (~18%)== via a Dubai office, and the ==advance gold model (customer-supplied gold) at 16% of business==, which lifted ==gross margin to 9.6%==. It ==acquired 100% of Purvi Gems & Jewellery (Oct 2026)== and runs a mangalsutra subsidiary. A ==QIP of up to ₹1,800 cr== is planned to fund growth.\nBenefit: higher margins, less working capital, room to scale toward ₹18,000 cr by FY2030.",
+  "cx": {
+   "items": [
+    {
+     "what": "QIP / fundraise of up to ₹1,800 cr (EGM 18 Nov 2026)",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-10-27",
+     "expected": "2027-03",
+     "status": "upcoming",
+     "source": "filing"
+    },
+    {
+     "what": "100% acquisition of Purvi Gems & Jewellery (India) Pvt Ltd",
+     "kind": "acquisition",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-10-07",
+     "expected": "2026-10",
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "Export growth – ₹435 cr in Q2 FY27, ~₹1,600 cr annualised (Singapore, Malaysia, UAE, UK)",
+     "kind": "export",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2025-09-01",
+     "expected": "2027-06",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Advance gold model raised to 16% of business, lifting gross margin to 9.6%",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-10-31",
+     "expected": "2027-03",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Land monetisation – promoters to buy if no third-party buyer",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-10-31",
+     "expected": "2026-12",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Deepfake fraud at subsidiary Starmangalsutra – ₹7.35 cr exceptional loss",
+     "kind": "other",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-10-27",
+     "expected": "2026-09",
+     "status": "done",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-08",
+     "what": "FY27 revenue (₹ cr)",
+     "from": 7600,
+     "to": 8100,
+     "dir": "raised"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": true,
+    "order_book_falling": false,
+    "rm_spike": false,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": false,
+    "other": [
+     "Forward guidance withdrawn at Q2 FY27 call",
+     "Trade payables ₹437 cr (Sep-26) vs ₹92 cr (Mar-26)",
+     "Related-party land sale risk",
+     "Subsidiary fraud ₹10.7 cr (₹3.35 cr recovered)",
+     "Net debt ₹531 cr"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": null,
+    "fii_change_qtr": 1.91,
+    "shareholders_change_pct": 29.5,
+    "marquee_buy": []
+   },
+   "rerating": [
+    "Exports and advance-gold model lifting margins",
+    "FY2030 aim ₹18,000 cr revenue / ₹945 cr PAT",
+    "Net debt-free target by 2030",
+    "Operating cash flow conversion 33% vs 20–25% guide"
+   ],
+   "ob_quality": {},
+   "stage": "middle",
+   "stage_quarters": 8,
+   "results_upto": "Sep 2026",
    "date": "2026-12-30"
   }
  }
