@@ -111,9 +111,10 @@ def score(row, rs3=None, pg=None, sun=None, ready=False, full=13):
 
 
 def build(sp, dt, snaps, cat, rs3=None, sunrise=None, ready=(), full=13):
-    """{CODE: {score, rank (within its list), of, parts, rs3, pg, sun}}"""
+    """{CODE: {score, rank, of, list, lrank, lof, parts, rs3, pg, sun}}
+    rank / of: ONE rank over all SP + DT stocks together (Sacheen 30 Dec 2026; was per list); lrank / lof: place in its own list."""
     out = {}
-    for items in (sp, dt):
+    for name, items in (("SP", sp), ("DT", dt)):
         rows = []
         for sym, row in items.items():
             pg = next_q_profit_growth((snaps or {}).get(sym), (cat or {}).get(sym))
@@ -124,7 +125,10 @@ def build(sp, dt, snaps, cat, rs3=None, sunrise=None, ready=(), full=13):
             rows.append(sym)
         rows.sort(key=lambda s: (-out[s]["score"], s))
         for i, s in enumerate(rows):
-            out[s]["rank"], out[s]["of"] = i + 1, len(rows)
+            out[s]["list"], out[s]["lrank"], out[s]["lof"] = name, i + 1, len(rows)
+    allr = sorted(out, key=lambda s: (-out[s]["score"], s))
+    for i, s in enumerate(allr):
+        out[s]["rank"], out[s]["of"] = i + 1, len(allr)
     return out
 
 

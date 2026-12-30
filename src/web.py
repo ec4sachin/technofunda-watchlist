@@ -412,11 +412,11 @@ table.rcmp th{position:sticky;top:0;background:var(--card,#fff);min-width:150px}
       <summary>📘 What do Overall rank, Marks and Sunrise sector score mean?</summary>
       <div class="ex-grid">
         <div><b>🏆 Overall rank (#12 · 85)</b>
-          <p>One score out of <b>100</b> that ranks each list from best (#1) to weakest. Tap the chip on a stock to see its points.</p>
+          <p>One score out of <b>100</b> that ranks all SP + DT stocks together from best (#1) to weakest. Tap the chip on a stock to see its points.</p>
           <ul><li>Fundamental marks – <b>25</b></li><li>3-month RS (strength vs all BSE stocks) – <b>20</b></li>
             <li>Next quarter expected profit growth – <b>20</b> (40%+ = full)</li><li>Sunrise sector score – <b>20</b></li>
             <li>Chart setup – <b>15</b> (ready to buy = full; 0–25% above 200 EMA = 10)</li></ul>
-          <p>When several buy signals come on the same day, the higher rank is bought first. SP and DT are ranked separately.</p></div>
+          <p>When several buy signals come on the same day, the higher rank is bought first. SP and DT are ranked together in one rank (the details also show the place in its own list).</p></div>
         <div><b>📊 Marks (out of 13)</b>
           <p>The TechnoFunda fundamental check of the business, read from Screener:</p>
           <ul><li>Business (ROE &amp; ROCE trend) – <b>2</b></li><li>P&amp;L statement (sales &amp; profit growth, margins) – <b>3</b></li>
@@ -987,12 +987,12 @@ const RANKS = (D.rank && D.rank.stocks) || {};
 const RANK_W = (D.rank && D.rank.weights) || {marks: 25, rs: 20, nextq: 20, sector: 20, setup: 15};
 function rankChip(r){ const o = RANKS[r.symbol]; if (!o) return "";
   const cls = o.score >= 70 ? "hi" : o.score >= 50 ? "mid" : "";
-  return `<button class="rk sun ${cls}" data-rank="${esc(r.symbol)}" title="Overall rank – tap for details">#${o.rank} · ${Math.round(o.score)}</button>`; }
+  return `<button class="rk sun ${cls}" data-rank="${esc(r.symbol)}" title="Overall rank of all SP + DT stocks${o.lrank ? " (#" + o.lrank + " in " + o.list + ")" : ""} – tap for details">#${o.rank} · ${Math.round(o.score)}</button>`; }
 function rankText(sym){ const o = RANKS[sym]; if (!o) return ""; const p = o.parts || {};
   const L = [["Fundamental marks", "marks"], ["3-month RS" + (o.rs3 != null ? " (" + o.rs3 + ")" : " (not known)"), "rs"],
     ["Next quarter profit growth" + (o.pg != null ? " (" + (o.pg > 0 ? "+" : "") + o.pg + "%)" : " (not known)"), "nextq"],
     ["Sunrise sector" + (o.sun != null ? " (" + o.sun + "/10)" : ""), "sector"], ["Chart setup", "setup"]];
-  return `<div style="display:block;text-align:left;line-height:1.55"><b>Overall rank #${o.rank} of ${o.of} · ${o.score}/100</b>` +
+  return `<div style="display:block;text-align:left;line-height:1.55"><b>Overall rank #${o.rank} of ${o.of} (all SP + DT) · ${o.score}/100</b>${o.lrank ? `<div class="mut">#${o.lrank} of ${o.lof} in ${esc(o.list)}</div>` : ""}` +
     L.map(([t, k]) => `<div>${esc(t)}: <b>${p[k] ?? 0}</b> / ${RANK_W[k]}</div>`).join("") + `</div>`; }
 document.addEventListener("click", e => { const b = e.target.closest("[data-rank]"); if (!b) return; e.stopPropagation(); showToast(rankText(b.dataset.rank), 9000); });
 // the explanation box remembers whether you closed it

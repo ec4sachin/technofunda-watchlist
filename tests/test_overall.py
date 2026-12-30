@@ -14,7 +14,8 @@ def test_score_and_rank():
     assert a["parts"] == {"marks": 25.0, "rs": 20.0, "nextq": 20.0, "sector": 20.0, "setup": 10.0} and a["score"] == 95.0
     assert b["parts"]["setup"] == 15 and b["parts"]["nextq"] == 0 and b["parts"]["marks"] == 12.5
     assert c["parts"]["setup"] == 0 and c["parts"]["rs"] == 10 and round(c["parts"]["nextq"], 1) == 6.7 and round(c["parts"]["sector"], 1) == 6.7
-    assert (a["rank"], b["rank"], c["rank"], c["of"]) == (1, 2, 1, 1)
+    assert (a["rank"], b["rank"], c["rank"], c["of"]) == (1, 2, 3, 3)          # one rank over SP + DT (30 Dec 2026)
+    assert (c["list"], c["lrank"], c["lof"], b["lrank"], b["lof"]) == ("DT", 1, 1, 2, 2)
 
 
 def test_next_quarter_from_screener_and_estimate():
