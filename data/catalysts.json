@@ -53726,6 +53726,34 @@
    [
     "BMW Ventures Ltd (Screener)",
     "https://www.screener.in/company/BMWVENTLTD/"
+   ],
+   [
+    "BMW Ventures guides 25% FY27 revenue growth, omits EBITDA target (Multibagg)",
+    "https://www.multibagg.ai/market-pulse/articles/bmw-ventures-fy27-growth-guidance-concall-cmw64c2d8009d2bnxqamcocxj"
+   ],
+   [
+    "BMW Ventures Q2 FY27 concall monitor (Multibagg)",
+    "https://www.multibagg.ai/deep-dive/concall-monitor/bmw-ventures-ltd-MBEQU5869/q2-fy27"
+   ],
+   [
+    "What did BMW Ventures' Q1 FY27 investor presentation reveal (Kalkine)",
+    "https://www.kalkine.co.in/article/announcements/bmw-ventures-nsebmwventltd-what-did-its-q1-fy27-investor-presentation-reveal"
+   ],
+   [
+    "BMW Ventures wins ₹72.94 cr Tata Projects steel supply orders for Adani Power project (DSIJ)",
+    "https://insights.dsij.in/dsijarticledetail/bmw-ventures-wins-rs-7294-crore-tata-projects-steel-supply-orders-for-adani-power-project-59541"
+   ],
+   [
+    "BMW Ventures secures ₹25 crore contract (Sahi)",
+    "https://www.sahi.com/news/bmw-ventures-secures-25-crore-contract-4720979-PE1_"
+   ],
+   [
+    "BMW Ventures secures ₹36 crore order for BHEL project (Devdiscourse)",
+    "https://www.devdiscourse.com/article/business/3819642-bmw-ventures-secures-landmark-36-crore-order-for-bhel-project"
+   ],
+   [
+    "BMW Ventures shareholding (Upstox)",
+    "https://upstox.com/stocks/bmw-ventures-limited-shareholding/"
    ]
   ],
   "guide": {
@@ -53778,14 +53806,44 @@
   "cx": {
    "items": [
     {
-     "what": "Q2 FY27 revenue +46% to ₹731 cr, PAT +48% to ₹10.5 cr; EBITDA margin down to 3.0%",
-     "kind": "results",
+     "what": "Tata Projects TMT supply orders for Adani 3x800 MW power plant: ₹25 cr (Aug) + ₹72.9 cr (Sep), 8-week delivery, 100% advance",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": 98,
+     "since": "2026-08-25",
+     "expected": "2026-11",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "₹36 cr fabricated steel order for BHEL project (part of ₹141 cr project)",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-02-27",
+     "expected": null,
+     "status": "running",
+     "source": "news"
+    },
+    {
+     "what": "Welding electrodes (Arcstron, Ferrovic) commercial production at Purnia from Nov 2026, 200–300 t/month ≈ ₹3 cr/month",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": 36,
+     "since": "2026-11",
+     "expected": "2026-12",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Fabrication (PEB, RDSO girders; 24,000 MT) only ~25% used; target 10% of revenue by FY28 at 9–12% EBITDA margin",
+     "kind": "capacity",
      "sign": "+",
      "impact_cr": null,
      "since": null,
-     "expected": null,
-     "status": "done",
-     "source": "presentation"
+     "expected": "2027-09",
+     "status": "running",
+     "source": "concall"
     },
     {
      "what": "Fabrication order book fell to ₹76.5 cr (Oct 2026) from ₹88.4 cr (Apr 2026)",
@@ -53798,43 +53856,44 @@
      "source": "presentation"
     },
     {
-     "what": "Fabrication (PEB, girders; 24,000 MT capacity) scaling to 5% of revenue / 10% of EBITDA by H1 FY28",
-     "kind": "capacity",
-     "sign": "+",
+     "what": "Q2 FY27 revenue +46% to ₹731 cr but EBITDA margin down to 3.0% from 4.0% (₹1.5–2 cr loss on machine sale, new depreciation)",
+     "kind": "results",
+     "sign": "-",
      "impact_cr": null,
-     "since": null,
-     "expected": "2027-09",
-     "status": "running",
-     "source": "concall"
-    },
-    {
-     "what": "Welding electrodes (Arcstron, Ferrovic) – target >16% EBITDA margin at maturity",
-     "kind": "product",
-     "sign": "+",
-     "impact_cr": null,
-     "since": null,
+     "since": "2026-11-04",
      "expected": null,
-     "status": "running",
-     "source": "presentation"
-    },
-    {
-     "what": "Capex on 43-acre and 17-acre Purnia land over 2–3 years",
-     "kind": "plant",
-     "sign": "+",
-     "impact_cr": null,
-     "since": null,
-     "expected": null,
-     "status": "upcoming",
+     "status": "done",
      "source": "concall"
     }
    ],
    "guide_hist": [
     {
-     "date": "2026-11",
-     "what": "FY27 revenue growth (>15%)",
+     "date": "2026-08",
+     "what": "FY27 revenue growth",
      "from": null,
      "to": 15,
      "dir": "kept"
+    },
+    {
+     "date": "2026-08",
+     "what": "FY27 PAT growth",
+     "from": null,
+     "to": 20,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-11",
+     "what": "FY27 revenue growth",
+     "from": 15,
+     "to": 25,
+     "dir": "raised"
+    },
+    {
+     "date": "2026-11",
+     "what": "FY27 PAT growth",
+     "from": 20,
+     "to": 25,
+     "dir": "raised"
     }
    ],
    "negatives": {
@@ -53846,29 +53905,33 @@
     "plant_issue": false,
     "policy_risk": false,
     "other": [
-     "EBITDA margin down ~95 bps YoY to 3.0%",
-     "Inventory days 175 vs 53 (FY26); operating cash flow −₹10.8 cr in H1 FY27",
-     "Listed 1 Oct 2025 (₹232 cr fresh issue); promoter lock-in expiry date not confirmed in sources",
-     "DII holding fell 1.17%→0.19% (Jun→Sep 2026)"
+     "25% revenue guide said only on Nov 4 concall (first ever call); presentation still says 15%+; no EBITDA target",
+     "EBITDA margin ~3%, down ~1 pt YoY",
+     "Inventory and receivables up; operating cash flow negative in H1 FY27",
+     "Depends on Tata Steel pricing and Bihar/North-East govt infra spend; bigger distributors entering",
+     "DII holding fell 1.17%→0.19% (Jun→Sep 2026); shareholders down 99k→60k since listing",
+     "Promoter lock-in date not confirmed (listed 1 Oct 2025)"
     ]
    },
    "smart_money": {
-    "mf_change_qtr": null,
+    "mf_change_qtr": 0,
     "fii_change_qtr": 0.01,
     "shareholders_change_pct": -5.17,
-    "marquee_buy": []
+    "marquee_buy": [
+     "Promoters raised stake 73.01%→73.62% (Jun→Sep 2026)"
+    ]
    },
    "rerating": [],
    "ob_quality": {
     "inflow_qtr_cr": null,
-    "book_to_bill": null,
-    "exec_years": null,
+    "book_to_bill": 2.2,
+    "exec_years": 2.2,
     "top_order_pct": null
    },
    "stage": "early",
    "stage_quarters": null,
    "results_upto": "Sep 2026",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
   }
  },
  "HARSHA": {
@@ -53898,6 +53961,34 @@
    [
     "Harsha Engineers Shareholding Pattern (Arthneeti)",
     "https://www.arthneeti.com/stocks/harsha-engineers-international-ltd/shareholding"
+   ],
+   [
+    "Harsha Transcript of Earning Call Q1FY2027 (NSE)",
+    "https://nsearchives.nseindia.com/corporate/Harsha_17082026140435_Transcript_of_Earning_Call_Q1FY2027.pdf"
+   ],
+   [
+    "Harsha Engineers Q1 FY27 concall: 25% YoY revenue growth (Sovrenn)",
+    "https://www.sovrenn.com/knowledge/harsha-engineers-international-concall-q1-fy27-results-25-yoy-revenue-growth-strong-order-book"
+   ],
+   [
+    "Harsha Engineers hits ₹1,444 cr revenue in FY26, forecasts double-digit growth (Whalesbook)",
+    "https://www.whalesbook.com/corporate-news/English/industrial-goodsservices/Harsha-Engineers-Hits-indian-rupee1444-Cr-Revenue-in-FY26-Forecasts-Double-Digit-Growth/6a0310618b07706dac5d4532"
+   ],
+   [
+    "PL Capital – Harsha Q4FY26 result update",
+    "https://www.plindia.com/pl-research/harsha-engineers-international-harsha-in-q4fy26-result-update-healthy-q4-romania-revival-remains-watchful-hold/"
+   ],
+   [
+    "PL Capital – Harsha Q1FY27 result update (upgrade to Accumulate)",
+    "https://www.plindia.com/pl-research/harsha-engineers-international-harsha-in-q1fy27-result-update-decent-q1-overseas-recovery-key-to-watch-upgrade-to-accumulate/"
+   ],
+   [
+    "Harsha Engineers shares jump 5% on ₹117 crore contract win (Business Standard)",
+    "https://www.business-standard.com/markets/news/harsha-engineers-shares-jump-5-per-cent-on-rs-117-crore-contract-win-details-here-125080400269_1.html"
+   ],
+   [
+    "Harsha Engineers shareholding (Trendlyne)",
+    "https://trendlyne.com/equity/share-holding/1037930/HARSHA/latest/harsha-engineers-international-ltd"
    ]
   ],
   "guide": {
@@ -53923,37 +54014,47 @@
   "cx": {
    "items": [
     {
-     "what": "Q2 FY27 revenue +16% to ₹440 cr, PAT +24% to ₹45 cr, EBITDA margin 18.6%",
+     "what": "Q2 FY27 revenue +16% to ₹440 cr, PAT +24% to ₹45 cr, EBITDA margin 18.6%; H1 exports ~₹280 cr",
      "kind": "results",
      "sign": "+",
      "impact_cr": null,
-     "since": null,
+     "since": "2026-11",
      "expected": null,
      "status": "done",
-     "source": "presentation"
+     "source": "concall"
     },
     {
-     "what": "Stampings (AC compressor accumulator) scaling to ₹150–200 cr in FY28, ~₹300 cr in 4 years",
+     "what": "₹117 cr/yr journal bearing & bushing supply contract with MNC, 3 years from Jul 2025",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": 117,
+     "since": "2025-08-04",
+     "expected": "2025-08",
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Cage resourcing project, peak ~₹70–75 cr/yr; sales start Q3 FY27, normal by Q4; more ₹75–100 cr projects in pipeline (Europe/N. America)",
+     "kind": "order",
+     "sign": "+",
+     "impact_cr": 72,
+     "since": null,
+     "expected": "2026-12",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Stampings (AC compressor accumulator): FY26 ~₹72 cr, >30% growth in FY27, ₹150–200 cr run-rate target may come early",
      "kind": "product",
      "sign": "+",
-     "impact_cr": 150,
+     "impact_cr": 100,
      "since": null,
      "expected": "2028-03",
      "status": "running",
      "source": "concall"
     },
     {
-     "what": "New outsourcing/resourcing projects, peak ~₹75 cr/yr, commercial sales from Q3/Q4 FY27",
-     "kind": "order",
-     "sign": "+",
-     "impact_cr": 75,
-     "since": null,
-     "expected": "2027-03",
-     "status": "upcoming",
-     "source": "concall"
-    },
-    {
-     "what": "India and China capacity capex (FY27 ₹50–80 cr) to complete by June 2027",
+     "what": "₹220 cr India (₹110 cr) + China (₹100 cr) expansion to finish ~Jun 2027; China steel-cage brownfield ~Q3 FY28",
      "kind": "capacity",
      "sign": "+",
      "impact_cr": null,
@@ -53963,61 +54064,117 @@
      "source": "concall"
     },
     {
-     "what": "Romania downsized to cut losses (FY26 loss ₹14 cr); breakeven targeted end FY27",
+     "what": "Romania downsizing to stop operating losses by end FY27; Advantek (~₹140 cr revenue) to turn profitable in H2 FY27",
      "kind": "other",
      "sign": "+",
      "impact_cr": null,
-     "since": null,
-     "expected": "2027-03",
-     "status": "running",
-     "source": "concall"
-    },
-    {
-     "what": "FY27 consolidated sales guidance only 10–12%",
-     "kind": "other",
-     "sign": "-",
-     "impact_cr": null,
      "since": "2026-11",
-     "expected": null,
+     "expected": "2027-03",
      "status": "running",
      "source": "concall"
     }
    ],
    "guide_hist": [
     {
-     "date": "2026-11",
+     "date": "2026-05",
      "what": "FY27 consolidated sales growth",
      "from": null,
-     "to": 11,
+     "to": 10,
      "dir": "kept"
+    },
+    {
+     "date": "2026-05",
+     "what": "FY27 India engineering growth",
+     "from": null,
+     "to": 15,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-08",
+     "what": "FY27 consolidated sales growth",
+     "from": 10,
+     "to": 13.5,
+     "dir": "raised"
+    },
+    {
+     "date": "2026-08",
+     "what": "FY27 India engineering growth",
+     "from": 15,
+     "to": 17,
+     "dir": "raised"
+    },
+    {
+     "date": "2026-08",
+     "what": "FY27 consolidated EBITDA margin",
+     "from": null,
+     "to": 18,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-11",
+     "what": "FY27 consolidated sales growth",
+     "from": 13.5,
+     "to": 11,
+     "dir": "cut"
+    },
+    {
+     "date": "2026-11",
+     "what": "FY27 India engineering growth",
+     "from": 17,
+     "to": 17,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-11",
+     "what": "H2 FY27 consolidated engineering EBITDA margin",
+     "from": 18,
+     "to": 17.5,
+     "dir": "cut"
     }
    ],
    "negatives": {
     "lockin_expiry": null,
     "dilution_planned": false,
     "order_book_falling": false,
-    "rm_spike": false,
+    "rm_spike": true,
     "customer_loss": false,
     "plant_issue": false,
     "policy_risk": true,
     "other": [
-     "Foreign subsidiaries Q2 loss ₹1.7 cr; Romania/China volumes down",
-     "Solar business cyclical, depends on government norms",
-     "FII holding fell 1.79%→1.11% (Jun→Sep 2026)"
+     "Q1 call said 12–15% consolidated growth, Q2 call said 10–12% (management called it 'reaffirmed')",
+     "Copper/zinc up sharply; not fully passed on",
+     "Q3 seasonally soft; one bushing contract ramp-up delayed",
+     "Romania loss-making, plan still unclear; China EBITDA margin single digit",
+     "Solar cyclical, depends on govt norms",
+     "Foreign subsidiaries Q2 loss ₹1.7 cr; FII holding fell 1.79%→1.11%"
     ]
    },
    "smart_money": {
-    "mf_change_qtr": null,
+    "mf_change_qtr": 0.76,
     "fii_change_qtr": -0.68,
     "shareholders_change_pct": -7.32,
-    "marquee_buy": []
+    "marquee_buy": [
+     "MF holding up 12.91%→13.67% (DSP Small Cap 7.68%, Nippon Small Cap 4.54%)"
+    ]
    },
-   "rerating": [],
+   "rerating": [
+    "PL Capital upgraded to Accumulate after Q1 FY27 (Aug 2026)"
+   ],
    "ob_quality": {},
    "stage": "middle",
    "stage_quarters": null,
    "results_upto": "Sep 2026",
-   "date": "2026-12-29"
+   "date": "2026-12-30"
+  },
+  "nextq": {
+   "q": "Dec 2026",
+   "sales_g": 10,
+   "profit_g": 24,
+   "eps": 4.61,
+   "eps_g": 25,
+   "opm": 16,
+   "note": "FY27 guide ==10–12%== implies only ~3% H2 growth but H1 was ==+21%==; Q3 seasonally soft, resourcing project starts Q3, H2 engineering margin guided ==17–18%==",
+   "date": "2026-12-30"
   }
  }
 }
