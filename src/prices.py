@@ -152,11 +152,31 @@ def _ema_result(df, period):
     return (last[0], round(float(ema.iloc[-1]), 2), last[1], hist)
 
 
+def _drop_bad_start(df_new, df_old):
+    """Yahoo sometimes gives an NSE history with wrong placeholder prices before the stock really started trading on
+    NSE (30 Dec 2026, Tanfac: a flat 14.45 for weeks, then the real ~3,500). On days both exchanges have a price, the
+    NSE close should be within a few % of the BSE close: NSE days before the first day that agrees (within 10%) are
+    dropped when they disagree by more than 30%, so the BSE history is used for them instead."""
+    common = df_old.index.intersection(df_new.index)
+    if not len(common):
+        return df_new
+    r = (df_new.loc[common, "Close"].astype(float) / df_old.loc[common, "Close"].astype(float)).replace([float("inf")], float("nan"))
+    good = r[(r > 0.9) & (r < 1.1)]
+    if good.empty:
+        return df_new
+    start = good.index[0]
+    bad = r[(r.index < start) & ((r < 0.7) | (r > 1 / 0.7))]
+    if bad.empty:
+        return df_new
+    return df_new[df_new.index >= start]
+
+
 def join_older(df_new, df_old):
     """Put the older part of a second price history (e.g. BSE, before the stock moved to NSE) in front of df_new.
     The older prices are scaled so both join smoothly on the first common day."""
     if df_old is None or df_old.empty or df_new is None or df_new.empty:
         return df_new
+    df_new = _drop_bad_start(df_new, df_old)
     first = df_new.index[0]
     older = df_old[df_old.index < first]
     if len(older) < 20:

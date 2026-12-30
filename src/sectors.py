@@ -76,7 +76,8 @@ def build(sp, dt, snaps, charts, index, override=None):
         series, v = [], 100.0
         for i in range(len(dates)):
             if i:
-                moves = [cl[i] / cl[i - 1] - 1 for cl in closes.values() if cl[i] and cl[i - 1]]
+                moves = [cl[i] / cl[i - 1] - 1 for cl in closes.values() if cl[i] and cl[i - 1]
+                         and 0.6 < cl[i] / cl[i - 1] < 1.6]   # a 60%+ one-day jump is a price-data error, not a move (30 Dec 2026)
                 if moves:
                     v *= 1 + sum(moves) / len(moves)
             series.append(round(v, 2))
