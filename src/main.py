@@ -271,6 +271,16 @@ def price_step(sp, dt, mr, settings, report, history, today, charts, mr_charts, 
         except Exception as e:
             report["warnings"].append(f"Yahoo BSE price download failed: {e}")
 
+    # Yahoo history wrong or short (30 Dec 2026, Tanfac: placeholder prices before its NSE listing, Yahoo BSE gone)
+    # -> the BSE daily price files the robot keeps fill the missing / wrong days
+    for sym, res in res_by.items():
+        row = sp.get(sym) or dt.get(sym) or mr.get(sym)
+        if res and row.get("bse"):
+            try:
+                res_by[sym] = prices.fix_with_bse(res, row["bse"], period)
+            except Exception as e:   # never stop the run for this
+                report["warnings"].append(f"BSE price check {sym}: {e}")
+
     # Not on Yahoo (common for BSE / SME stocks) -> use Screener.in's own price chart
     for sym, res in res_by.items():
         if res:

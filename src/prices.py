@@ -194,6 +194,65 @@ def join_older(df_new, df_old):
     return pd.concat([older[[c for c in df_new.columns if c in older]], df_new])
 
 
+def _bad_jumps(hist):
+    """Number of 60%+ one-day close jumps left in a chart history (price-data errors, e.g. placeholder prices)."""
+    c = [v for v in (hist or {}).get("c") or [] if v]
+    return sum(1 for a, b in zip(c, c[1:]) if not 1 / 1.6 < b / a < 1.6)
+
+
+def bse_day_frame(code, folders=("bse_days", "rs_days")):
+    """A stock's daily candles from the BSE daily price files the robot keeps (data/bse_days, data/rs_days),
+    split / bonus gaps adjusted. DataFrame (Open/High/Low/Close/Volume) or None."""
+    import csv
+    import glob
+    import os
+    import storage
+    import universe
+    rows = {}
+    for fo in folders:
+        for f in glob.glob(os.path.join(storage.DATA, fo, "????-??-??.csv")):
+            with open(f, newline="", encoding="utf-8") as fh:
+                for r in csv.DictReader(fh):
+                    if r.get("code") == str(code):
+                        try:
+                            rows[os.path.basename(f)[:10]] = [float(r["open"]), float(r["high"]), float(r["low"]),
+                                                              float(r["close"]), float(r["volume"] or 0)]
+                        except (KeyError, ValueError):
+                            pass
+                        break
+    if len(rows) < 20:
+        return None
+    ds = sorted(rows)
+    rr = [rows[d] for d in ds]
+    universe._raw_adjust(rr)
+    return pd.DataFrame(rr, columns=["Open", "High", "Low", "Close", "Volume"], index=pd.to_datetime(ds))
+
+
+def fix_with_bse(res, code, period=200):
+    """Price result (close, ema, date, history) checked against the BSE daily files (30 Dec 2026, Tanfac): when the
+    history still has a 60%+ one-day jump, or the BSE files go back 20+ trading days further, the BSE candles are
+    used for the days the Yahoo history is missing or wrong. Returns the (maybe) better result."""
+    hist = res[3] if res and len(res) > 3 else None
+    if not code or not hist or not hist.get("t"):
+        return res
+    b = bse_day_frame(code)
+    if b is None:
+        return res
+    first = pd.Timestamp(hist["t"][0])
+    if not _bad_jumps(hist) and (b.index < first).sum() < 20:
+        return res
+    df = pd.DataFrame({"Close": hist["c"]}, index=pd.to_datetime(hist["t"]))
+    for k, col in (("o", "Open"), ("h", "High"), ("l", "Low"), ("v", "Volume")):
+        if hist.get(k) and len(hist[k]) == len(hist["t"]):
+            df[col] = hist[k]
+    if _bad_jumps(hist):            # keep the Yahoo days only from the first day it agrees with BSE
+        df = _drop_bad_start(df, b)
+        if _bad_jumps(_payload(df)):
+            df = b                  # still wrong: BSE candles only
+    new = _ema_result(join_older(df, b) if df is not b else b, period)
+    return new or res
+
+
 def close_and_ema(tickers, period=200, older=None, span="max"):
     """Yahoo Finance, whole history. Returns {ticker: (close, ema, date, history) or None}.
     older: {nse_ticker: bse_ticker} - the BSE history is joined in front when it goes back further
