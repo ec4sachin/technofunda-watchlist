@@ -1110,6 +1110,9 @@ def main():
         dt.pop(sym)
         report["warnings"].append(f"{sym} was in both SP and DT — kept it in SP only")
 
+    if mode == "login":     # Screener login key test only (30 Dec 2026)
+        fx.login_check()
+        return
     if mode == "rs":        # 7:15 PM Mon-Fri (28 Dec 2026): RS scanner with today's close + the website, nothing else
         run_rs_only(sp, dt, rules_cfg, today, now)
         return

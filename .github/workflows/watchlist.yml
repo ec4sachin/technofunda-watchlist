@@ -18,6 +18,7 @@ on:
           - list       # just send me the full SP and DT list on Telegram
           - charts     # same-day chart update (3:50 PM): prices + charts only
           - rs         # RS scanner only (7:15 PM): today's close, then the website
+          - login      # Screener login key test only
 
 permissions:
   contents: write   # save the updated watchlists

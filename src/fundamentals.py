@@ -28,6 +28,25 @@ def logged_in():
     return "Cookie" in HEADERS
 
 
+def login_check(code="TCS"):
+    """Screener login key test (30 Dec 2026, mode "login"): prints only safe facts about the key (never the key itself)."""
+    raw = os.environ.get("SCREENER_SESSIONID", "")
+    v = raw.strip()
+    print("key set:", bool(v), "| length:", len(v), "| has quotes:", '"' in v or "'" in v,
+          "| starts with 'sessionid=':", v.lower().startswith("sessionid="), "| has spaces/newlines inside:", any(c.isspace() for c in v),
+          "| only letters+digits:", v.isalnum())
+    if v.lower().startswith("sessionid="):
+        HEADERS["Cookie"] = "sessionid=" + v.split("=", 1)[1].strip().strip('"').strip("'")
+    r = requests.get(BASE + f"/company/{code}/", headers=HEADERS, timeout=30)
+    t = r.text
+    print("status:", r.status_code, "| /logout on page:", "/logout" in t, "| login link on page:", "/login/" in t,
+          "| expected-quarterly ratios:", any(k.startswith("exq_") for k in parse_company_page(t)),
+          "| cookies Screener sent back:", sorted(r.cookies.keys()))
+    a = requests.get(BASE + "/dash/", headers=HEADERS, timeout=30, allow_redirects=False)
+    print("account page status:", a.status_code, "| redirect:", a.headers.get("Location", "")[:40])
+    return "/logout" in t
+
+
 def _expected(label):
     """Screener's expected quarterly ratios -> our key (None for other ratios). Screener's short names (seen 1 Dec 2026):
     Exp Qtr Sales, Exp Qtr Sales Var (%), Exp Qtr NP, Exp Qtr OP, Exp Qtr EPS (long names like "Expected quarterly
