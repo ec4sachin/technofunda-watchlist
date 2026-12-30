@@ -1,7 +1,21 @@
 {
  "as_of": "2026-12-30",
- "count": 45,
+ "count": 47,
  "queue": [
+  {
+   "symbol": "MBAPL",
+   "name": "Madhya Bharat Agro Products",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": false
+  },
+  {
+   "symbol": "SKYGOLD",
+   "name": "Sky Gold & Diamonds",
+   "list": "SP",
+   "why": "no note",
+   "consolidated": true
+  },
   {
    "symbol": "INVPRECQ",
    "name": "Inv.& Prec.Cast.",
@@ -29,13 +43,6 @@
    "list": "SP",
    "why": "old format (v1)",
    "consolidated": false
-  },
-  {
-   "symbol": "SHREEPUSHK",
-   "name": "Sh.Pushkar Chem.",
-   "list": "SP",
-   "why": "old format (v1)",
-   "consolidated": true
   },
   {
    "symbol": "SHUKRAMED",
@@ -316,6 +323,13 @@
    "list": "DT",
    "why": "old format (v1)",
    "consolidated": false
+  },
+  {
+   "symbol": "SHREEPUSHK",
+   "name": "Sh.Pushkar Chem.",
+   "list": "DT",
+   "why": "old format (v1)",
+   "consolidated": true
   }
  ]
 }

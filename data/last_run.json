@@ -1,13 +1,59 @@
 {
- "added": [],
+ "added": [
+  [
+   "MBAPL",
+   "Madhya Bharat Agro Products",
+   "marks 12.4/13 · 3-month RS 91 (vs 3660 BSE stocks) · Asked by Sacheen"
+  ],
+  [
+   "SKYGOLD",
+   "Sky Gold & Diamonds",
+   "marks 11.7/13 · 3-month RS 84 (vs 3660 BSE stocks) · Asked by Sacheen"
+  ]
+ ],
  "rejected": [],
- "to_dt": [],
- "to_sp": [],
+ "to_dt": [
+  [
+   "HOACFOODS",
+   "Hoac Foods",
+   "close 657 < 200 EMA 718.65"
+  ],
+  [
+   "ONEPOINT",
+   "One Point One Solutions",
+   "close 61.52 < 200 EMA 66.45"
+  ],
+  [
+   "PRASOLCHEM",
+   "Prasol Chemicals",
+   "close 725.05 < 20 EMA 743.97"
+  ],
+  [
+   "SHREEPUSHK",
+   "Sh.Pushkar Chem.",
+   "close 443.3 < 200 EMA 443.74"
+  ]
+ ],
+ "to_sp": [
+  [
+   "UDAYJEW",
+   "Uday Jewellery",
+   "close 203 > 20 EMA 202.44"
+  ]
+ ],
  "removed": [],
- "unchecked": [],
+ "unchecked": [
+  [
+   "DMR",
+   "DMR Engineering",
+   "Screener page could not be read — will try again tomorrow"
+  ]
+ ],
  "investor_moves": [],
  "no_price": [],
- "warnings": [],
+ "warnings": [
+  "Exchange announcements could not be read today — will try again next run"
+ ],
  "first_marked": [],
  "new_listing": [
   [
@@ -53,12 +99,12 @@
   [
    "MKJEWELS",
    "M. K. Sons Fine",
-   "close 197.74 vs 20 EMA 166.44 → SP"
+   "close 201.48 vs 20 EMA 169.86 → SP"
   ],
   [
    "PRASOLCHEM",
    "Prasol Chemicals",
-   "close 751.2 vs 20 EMA 745.96 → SP"
+   "close 725.05 vs 20 EMA 743.97 → DT"
   ],
   [
    "RSL",
@@ -138,7 +184,7 @@
   [
    "AEROPLANE",
    "A C J K Exports",
-   "close 236.54 vs 20 EMA 261.84"
+   "close 212.91 vs 20 EMA 257.18"
   ],
   [
    "AONESTEELS",
@@ -148,12 +194,12 @@
   [
    "DHABRIYA",
    "Dhabriya Poly.",
-   "close 489.9 vs 20 EMA 491.24"
+   "close 483.4 vs 20 EMA 490.49"
   ],
   [
    "ESDS",
    "ESDS Software Solution Ltd",
-   "close 1018 vs 20 EMA 1048.73"
+   "close 1012.4 vs 20 EMA 1045.26"
   ],
   [
    "GLASSWALL",
@@ -168,7 +214,7 @@
   [
    "JSIPL",
    "Jindal Supreme",
-   "close 141.75 vs 20 EMA 155.58"
+   "close 141.19 vs 20 EMA 154.21"
   ],
   [
    "KANOHAR",
@@ -183,12 +229,12 @@
   [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
-   "close 276.35 vs 20 EMA 297.42"
+   "close 270.75 vs 20 EMA 294.87"
   ],
   [
    "RAMBHAJO",
    "Advit Jewels",
-   "close 268.25 vs 20 EMA 291.89"
+   "close 265.25 vs 20 EMA 289.35"
   ],
   [
    "SIMCA",
@@ -198,7 +244,7 @@
   [
    "SONA",
    "Sonaselection India",
-   "close 114.29 vs 20 EMA 129.68"
+   "close 109.88 vs 20 EMA 127.79"
   ],
   [
    "SWASTIKAIN",
@@ -208,12 +254,12 @@
   [
    "TAALTECH",
    "TAAL Tech Ltd",
-   "close 801.4 vs 20 EMA 853.54"
+   "close 788.65 vs 20 EMA 847.36"
   ],
   [
    "TAMBOLIIN",
    "Tamboli Industri",
-   "close 307 vs 20 EMA 317.48"
+   "close 298.05 vs 20 EMA 315.63"
   ],
   [
    "TECHNOCRAF",
@@ -223,7 +269,7 @@
   [
    "UDAYJEW",
    "Uday Jewellery",
-   "close 200.78 vs 20 EMA 202.39"
+   "close 203 vs 20 EMA 202.44"
   ],
   [
    "XTRANET",
@@ -244,7 +290,7 @@
  "already_listed": 0,
  "price_date": "29 Dec 2026",
  "monthly_pass": 0,
- "mode": "auto",
+ "mode": "daily",
  "monthly_done": false,
- "run_at": "30 Dec 2026, 01:51 PM IST"
+ "run_at": "30 Dec 2026, 02:17 PM IST"
 }
