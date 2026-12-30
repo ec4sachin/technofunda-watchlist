@@ -140,6 +140,43 @@
    "total": 4.5,
    "stale": null
   },
+  "514280": {
+   "parts": {
+    "moat": 1.0,
+    "runway": 1.0,
+    "revenue": 0.5,
+    "risks": 0.5,
+    "pricing": 1.5
+   },
+   "why": {
+    "moat": [
+     "+0.5 entry barriers: approvals / licences",
+     "+0.5 high returns kept up (ROCE 23.2%, 19.09% 3 years ago)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 0.3/10",
+     "+0.5 new capacity / products coming: New plant >2x current capacity by end-2027; two extra leased sheds",
+     "+0.5 tailwind: Tyre industry capacity additions; Auto sector growth"
+    ],
+    "revenue": [
+     "-0.5 one commodity-linked product is ~all revenue"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material"
+    ],
+    "pricing": [
+     "+1 steady margin (OPM moves ±2.7 pts over 10 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+0.8 pts)",
+     "+0.5 asset-light (₹8.04 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 0.3,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 0.3,
+   "total": 4.5,
+   "stale": null
+  },
   "515008": {
    "parts": {
     "moat": 2.0,
@@ -714,6 +751,44 @@
    "exposure_pct": 100.0,
    "sunrise_eff": 7.2,
    "total": 6.5,
+   "stale": null
+  },
+  "543916": {
+   "parts": {
+    "moat": 1.0,
+    "runway": 2.0,
+    "revenue": 1.0,
+    "risks": 0.0,
+    "pricing": 2.0
+   },
+   "why": {
+    "moat": [
+     "+0.5 entry barriers: approvals / licences",
+     "+0.5 high returns kept up (ROCE 18.9%, 45% 3 years ago)"
+    ],
+    "runway": [
+     "+1 sunrise exposure score 8.6/10",
+     "+0.5 new capacity / products coming: AURIC plant near completion; planned 1 lakh sq ft Sambhajinagar factory",
+     "+0.5 tailwind: Govt health capex and tenders; Make-in-India push for devices"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 big regulation / policy risk"
+    ],
+    "pricing": [
+     "+1 steady margin (OPM moves ±2.4 pts over 9 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+1.2 pts)",
+     "+0.5 sales fell in only 1 of 8 years",
+     "+0.5 asset-light (₹4.28 sales per ₹1 of plant)"
+    ]
+   },
+   "sunrise": 8.6,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 8.6,
+   "total": 6.0,
    "stale": null
   },
   "543920": {
@@ -1442,6 +1517,42 @@
    "total": 4.5,
    "stale": null
   },
+  "544774": {
+   "parts": {
+    "moat": 0.5,
+    "runway": 1.0,
+    "revenue": 0.0,
+    "risks": 0.0,
+    "pricing": 0.5
+   },
+   "why": {
+    "moat": [
+     "+0.5 high returns kept up (ROCE 71.5%)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 1.7/10",
+     "+0.5 new capacity / products coming: Jewellery studio being built with Rs 6.4 crore of IPO money (listed June 2026)",
+     "+0.5 tailwind: Hallmarking pushing trade to organised players; Wedding and festive demand"
+    ],
+    "revenue": [
+     "-0.5 one customer = 26.4% of sales",
+     "-0.5 one commodity-linked product is ~all revenue"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 big regulation / policy risk"
+    ],
+    "pricing": [
+     "+1 steady margin (OPM moves ±1.8 pts over 4 years)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 1.7,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 1.7,
+   "total": 2.0,
+   "stale": null
+  },
   "544844": {
    "parts": {
     "moat": 2.0,
@@ -1811,6 +1922,41 @@
    "exposure_pct": 100.0,
    "sunrise_eff": 0.7,
    "total": 3.5,
+   "stale": null
+  },
+  "ANAWIL": {
+   "parts": {
+    "moat": 2.0,
+    "runway": 2.0,
+    "revenue": 1.5,
+    "risks": 0.5,
+    "pricing": 0.0
+   },
+   "why": {
+    "moat": [
+     "+1.5 entry barriers: approvals / licences, technology / IP, location",
+     "+0.5 high returns kept up (ROCE 32.3%)"
+    ],
+    "runway": [
+     "+1 sunrise exposure score 9.4/10",
+     "+0.5 new capacity / products coming: Kutch plant (192 towers/yr) ramping since Mar 2026; in-house tower internals; ta",
+     "+0.5 tailwind: India 100 GW wind target by 2030; Taller towers and bigger turbines"
+    ],
+    "revenue": [
+     "+0.5 revenue visibility (order book 2.8 years)"
+    ],
+    "risks": [
+     "-0.5 big regulation / policy risk"
+    ],
+    "pricing": [
+     "+0.5 fairly steady margin (±4.3 pts)",
+     "-0.5 asset-heavy (₹0.78 sales per ₹1 of plant)"
+    ]
+   },
+   "sunrise": 10.0,
+   "exposure_pct": 94.0,
+   "sunrise_eff": 9.4,
+   "total": 6.0,
    "stale": null
   },
   "APSISAERO": {
@@ -2473,6 +2619,44 @@
    "exposure_pct": 40.0,
    "sunrise_eff": 4.0,
    "total": 5.5,
+   "stale": null
+  },
+  "DANISH": {
+   "parts": {
+    "moat": 1.5,
+    "runway": 2.0,
+    "revenue": 1.0,
+    "risks": 1.0,
+    "pricing": 1.5
+   },
+   "why": {
+    "moat": [
+     "+1 entry barriers: approvals / licences, technology / IP",
+     "+0.5 high returns kept up (ROCE 22.5%, 25% 3 years ago)"
+    ],
+    "runway": [
+     "+1 sunrise exposure score 10/10",
+     "+0.5 new capacity / products coming: +~15,000 MVA (to ~26,000 MVA), ~Rs 200 cr capex, 18-24 months; radiator plant",
+     "+0.5 tailwind: Solar, wind and BESS buildout; Grid and T&D capex"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "1: no big business risk found"
+    ],
+    "pricing": [
+     "+0.5 fairly steady margin (±5.8 pts)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+2 pts)",
+     "+0.5 sales fell in only 1 of 7 years",
+     "+0.5 asset-light (₹2.55 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 10.0,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 10.0,
+   "total": 7.0,
    "stale": null
   },
   "DIFFNKG": {
@@ -5119,6 +5303,44 @@
    "total": 7.5,
    "stale": null
   },
+  "RSL": {
+   "parts": {
+    "moat": 1.5,
+    "runway": 1.0,
+    "revenue": 0.5,
+    "risks": 0.0,
+    "pricing": 1.5
+   },
+   "why": {
+    "moat": [
+     "+1 entry barriers: approvals / licences, technology / IP",
+     "+0.5 high returns kept up (ROCE 25.3%, 24% 3 years ago)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 0.7/10",
+     "+0.5 new capacity / products coming: Melting 48,000 to 60,000 t by Q4 FY27; seamless pipe unit at Panchmahal; captive",
+     "+0.5 tailwind: Stainless demand from engineering, fasteners, wire, infra; Aerospace and defence orders"
+    ],
+    "revenue": [
+     "-0.5 one commodity-linked product is ~all revenue"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 export market slowdown hurts it"
+    ],
+    "pricing": [
+     "+1 steady margin (OPM moves ±1.8 pts over 7 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (-1 pts)",
+     "+0.5 asset-light (₹12.13 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 0.7,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 0.7,
+   "total": 4.5,
+   "stale": null
+  },
   "SAAKSHI": {
    "parts": {
     "moat": 1.0,
@@ -6683,169 +6905,23 @@
    "total": 6.5,
    "stale": null
   },
-  "514280": {
+  "513472": {
    "parts": {
-    "moat": 1.0,
+    "moat": 2.0,
     "runway": 1.0,
-    "revenue": 0.5,
-    "risks": 0.5,
-    "pricing": 1.5
-   },
-   "why": {
-    "moat": [
-     "+0.5 entry barriers: approvals / licences",
-     "+0.5 high returns kept up (ROCE 23.2%, 19.09% 3 years ago)"
-    ],
-    "runway": [
-     "0 sunrise exposure score 0.3/10",
-     "+0.5 new capacity / products coming: New plant >2x current capacity by end-2027; two extra leased sheds",
-     "+0.5 tailwind: Tyre industry capacity additions; Auto sector growth"
-    ],
-    "revenue": [
-     "-0.5 one commodity-linked product is ~all revenue"
-    ],
-    "risks": [
-     "-0.5 depends on imported / China raw material"
-    ],
-    "pricing": [
-     "+1 steady margin (OPM moves ±2.7 pts over 10 years)",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (+0.8 pts)",
-     "+0.5 asset-light (₹8.04 sales per ₹1 of plant)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 0.3,
-   "exposure_pct": 100.0,
-   "sunrise_eff": 0.3,
-   "total": 4.5,
-   "stale": null
-  },
-  "543916": {
-   "parts": {
-    "moat": 1.0,
-    "runway": 2.0,
     "revenue": 1.0,
-    "risks": 0.0,
-    "pricing": 2.0
-   },
-   "why": {
-    "moat": [
-     "+0.5 entry barriers: approvals / licences",
-     "+0.5 high returns kept up (ROCE 18.9%, 45% 3 years ago)"
-    ],
-    "runway": [
-     "+1 sunrise exposure score 8.6/10",
-     "+0.5 new capacity / products coming: AURIC plant near completion; planned 1 lakh sq ft Sambhajinagar factory",
-     "+0.5 tailwind: Govt health capex and tenders; Make-in-India push for devices"
-    ],
-    "revenue": [
-     "1: average (no visibility or concentration facts stand out)"
-    ],
-    "risks": [
-     "-0.5 depends on imported / China raw material",
-     "-0.5 big regulation / policy risk"
-    ],
-    "pricing": [
-     "+1 steady margin (OPM moves ±2.4 pts over 9 years)",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (+1.2 pts)",
-     "+0.5 sales fell in only 1 of 8 years",
-     "+0.5 asset-light (₹4.28 sales per ₹1 of plant)"
-    ]
-   },
-   "sunrise": 8.6,
-   "exposure_pct": 100.0,
-   "sunrise_eff": 8.6,
-   "total": 6.0,
-   "stale": null
-  },
-  "544774": {
-   "parts": {
-    "moat": 0.5,
-    "runway": 1.0,
-    "revenue": 0.0,
-    "risks": 0.0,
+    "risks": 1.0,
     "pricing": 0.5
    },
    "why": {
     "moat": [
-     "+0.5 high returns kept up (ROCE 71.5%)"
+     "+1 entry barriers: approvals / licences, location",
+     "+1 market leader (#1)"
     ],
     "runway": [
-     "0 sunrise exposure score 1.7/10",
-     "+0.5 new capacity / products coming: Jewellery studio being built with Rs 6.4 crore of IPO money (listed June 2026)",
-     "+0.5 tailwind: Hallmarking pushing trade to organised players; Wedding and festive demand"
-    ],
-    "revenue": [
-     "-0.5 one customer = 26.4% of sales",
-     "-0.5 one commodity-linked product is ~all revenue"
-    ],
-    "risks": [
-     "-0.5 depends on imported / China raw material",
-     "-0.5 big regulation / policy risk"
-    ],
-    "pricing": [
-     "+1 steady margin (OPM moves ±1.8 pts over 4 years)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 1.7,
-   "exposure_pct": 100.0,
-   "sunrise_eff": 1.7,
-   "total": 2.0,
-   "stale": null
-  },
-  "ANAWIL": {
-   "parts": {
-    "moat": 2.0,
-    "runway": 2.0,
-    "revenue": 1.5,
-    "risks": 0.5,
-    "pricing": 0.0
-   },
-   "why": {
-    "moat": [
-     "+1.5 entry barriers: approvals / licences, technology / IP, location",
-     "+0.5 high returns kept up (ROCE 32.3%)"
-    ],
-    "runway": [
-     "+1 sunrise exposure score 9.4/10",
-     "+0.5 new capacity / products coming: Kutch plant (192 towers/yr) ramping since Mar 2026; in-house tower internals; ta",
-     "+0.5 tailwind: India 100 GW wind target by 2030; Taller towers and bigger turbines"
-    ],
-    "revenue": [
-     "+0.5 revenue visibility (order book 2.8 years)"
-    ],
-    "risks": [
-     "-0.5 big regulation / policy risk"
-    ],
-    "pricing": [
-     "+0.5 fairly steady margin (±4.3 pts)",
-     "-0.5 asset-heavy (₹0.78 sales per ₹1 of plant)"
-    ]
-   },
-   "sunrise": 10.0,
-   "exposure_pct": 94.0,
-   "sunrise_eff": 9.4,
-   "total": 6.0,
-   "stale": null
-  },
-  "DANISH": {
-   "parts": {
-    "moat": 1.5,
-    "runway": 2.0,
-    "revenue": 1.0,
-    "risks": 1.0,
-    "pricing": 1.5
-   },
-   "why": {
-    "moat": [
-     "+1 entry barriers: approvals / licences, technology / IP",
-     "+0.5 high returns kept up (ROCE 22.5%, 25% 3 years ago)"
-    ],
-    "runway": [
-     "+1 sunrise exposure score 10/10",
-     "+0.5 new capacity / products coming: +~15,000 MVA (to ~26,000 MVA), ~Rs 200 cr capex, 18-24 months; radiator plant",
-     "+0.5 tailwind: Solar, wind and BESS buildout; Grid and T&D capex"
+     "0 sunrise exposure score 0.2/10",
+     "+0.5 new capacity / products coming: Cast wagon bogie line, 200-250/month, RDSO approved; 5th arc furnace",
+     "+0.5 tailwind: Steel capacity build-out (coke ovens); Railway wagon demand"
     ],
     "revenue": [
      "1: average (no visibility or concentration facts stand out)"
@@ -6854,35 +6930,17 @@
      "1: no big business risk found"
     ],
     "pricing": [
-     "+0.5 fairly steady margin (±5.8 pts)",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (+2 pts)",
-     "+0.5 sales fell in only 1 of 7 years",
-     "+0.5 asset-light (₹2.55 sales per ₹1 of plant)",
+     "0 margin swings a lot (±26.9 pts) - cyclical",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+32.2 pts)",
+     "+0.5 asset-light (₹2.73 sales per ₹1 of plant)",
      "-0.5 prices follow a commodity"
     ]
    },
-   "sunrise": 10.0,
-   "exposure_pct": 100.0,
-   "sunrise_eff": 10.0,
-   "total": 7.0,
-   "stale": null
-  },
-  "RSL": {
-   "parts": {
-    "pricing": 2.0
-   },
-   "why": {
-    "pricing": [
-     "+1 steady margin (OPM moves ±1.8 pts over 7 years)",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (-1 pts)",
-     "+0.5 asset-light (₹12.13 sales per ₹1 of plant)"
-    ]
-   },
    "sunrise": 0.7,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 27.0,
+   "sunrise_eff": 0.2,
+   "total": 5.5,
+   "stale": null
   },
   "513502": {
    "parts": {
@@ -6952,6 +7010,42 @@
    "sunrise": 1.0,
    "exposure_pct": 96.0,
    "sunrise_eff": 1.0,
+   "total": 3.0,
+   "stale": null
+  },
+  "524717": {
+   "parts": {
+    "moat": 0.5,
+    "runway": 1.0,
+    "revenue": 0.5,
+    "risks": 0.5,
+    "pricing": 0.5
+   },
+   "why": {
+    "moat": [
+     "+0.5 high returns kept up (ROCE 22.8%, 27% 3 years ago)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 2.6/10",
+     "+0.5 new capacity / products coming: FY26 investing outflow ~Rs 34 crore for capacity and capabilities; no plant figu",
+     "+0.5 tailwind: Growth in diagnostics, pharma QC and food testing; Nutraceutical demand for collagen and bio ingredients"
+    ],
+    "revenue": [
+     "-0.5 one commodity-linked product is ~all revenue"
+    ],
+    "risks": [
+     "-0.5 export market slowdown hurts it"
+    ],
+    "pricing": [
+     "0 margin swings a lot (±6.2 pts) - cyclical",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+0 pts)",
+     "+0.5 asset-light (₹3.07 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 8.6,
+   "exposure_pct": 30.0,
+   "sunrise_eff": 2.6,
    "total": 3.0,
    "stale": null
   },
@@ -7354,6 +7448,42 @@
    "total": 4.0,
    "stale": null
   },
+  "544442": {
+   "parts": {
+    "moat": 0.5,
+    "runway": 1.5,
+    "revenue": 0.5,
+    "risks": 0.0,
+    "pricing": 0.5
+   },
+   "why": {
+    "moat": [
+     "+0.5 high returns kept up (ROCE 27.7%, 58% 3 years ago)"
+    ],
+    "runway": [
+     "+0.5 sunrise exposure score 5.9/10",
+     "+0.5 new capacity / products coming: Manufacturing unit via subsidiary Easy Raw Materials (Rs 34.7 cr IPO funds); Bhi",
+     "+0.5 tailwind: Rising health-supplement and sports-nutrition demand; Shift toward own processing/manufacturing"
+    ],
+    "revenue": [
+     "-0.5 one commodity-linked product is ~all revenue"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 big regulation / policy risk"
+    ],
+    "pricing": [
+     "+0.5 fairly steady margin (±3.6 pts)",
+     "+0.5 asset-light (₹11.94 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 5.9,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 5.9,
+   "total": 3.0,
+   "stale": null
+  },
   "544463": {
    "parts": {
     "moat": 0.5,
@@ -7645,6 +7775,43 @@
    "total": 3.5,
    "stale": null
   },
+  "544675": {
+   "parts": {
+    "moat": 0.5,
+    "runway": 1.5,
+    "revenue": 1.0,
+    "risks": 1.0,
+    "pricing": 1.5
+   },
+   "why": {
+    "moat": [
+     "+0.5 high returns kept up (ROCE 20.1%, 22% 3 years ago)"
+    ],
+    "runway": [
+     "+0.5 sunrise exposure score 5.5/10",
+     "+0.5 new capacity / products coming: Group capacity to 18,000 tpa (Paonta Sahib, Assam, Nepal)",
+     "+0.5 tailwind: Highway build-out in hills and northeast; Landslide and flood protection spending"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "1: no big business risk found"
+    ],
+    "pricing": [
+     "+0.5 fairly steady margin (±3.6 pts)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (-0.5 pts)",
+     "+0.5 sales fell in only 1 of 6 years",
+     "+0.5 asset-light (₹3.86 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 5.5,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 5.5,
+   "total": 5.5,
+   "stale": null
+  },
   "544682": {
    "parts": {
     "moat": 0.0,
@@ -7720,6 +7887,41 @@
    "total": 6.0,
    "stale": null
   },
+  "544740": {
+   "parts": {
+    "moat": 1.0,
+    "runway": 2.0,
+    "revenue": 1.0,
+    "risks": 1.0,
+    "pricing": 0.5
+   },
+   "why": {
+    "moat": [
+     "+0.5 entry barriers: technology / IP",
+     "+0.5 high returns kept up (ROCE 36.3%, 61% 3 years ago)"
+    ],
+    "runway": [
+     "+1 sunrise exposure score 6.2/10",
+     "+0.5 new capacity / products coming: New Pune plant plus Sonipat expansion (~Rs 60 cr capex), Satara land bought",
+     "+0.5 tailwind: Paint and coatings capacity expansion; Make-in-India capex cycle"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "1: no big business risk found"
+    ],
+    "pricing": [
+     "0 margin swings a lot (±6.2 pts) - cyclical",
+     "+0.5 asset-light (₹6.04 sales per ₹1 of plant)"
+    ]
+   },
+   "sunrise": 6.2,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 6.2,
+   "total": 5.5,
+   "stale": null
+  },
   "544746": {
    "parts": {
     "moat": 1.0,
@@ -7790,6 +7992,41 @@
    "exposure_pct": 100.0,
    "sunrise_eff": 7.2,
    "total": 6.0,
+   "stale": null
+  },
+  "544765": {
+   "parts": {
+    "moat": 0.5,
+    "runway": 1.0,
+    "revenue": 1.0,
+    "risks": 0.0,
+    "pricing": 1.5
+   },
+   "why": {
+    "moat": [
+     "+0.5 high returns kept up (ROCE 65.9%)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 2.2/10",
+     "+0.5 new capacity / products coming: 15-18 new cloud kitchens, central kitchen (Q4 FY27), banquet and fine-dine outle",
+     "+0.5 tailwind: Online food delivery growth; Vegetarian food demand in North India"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 technology could disrupt it",
+     "-0.5 big regulation / policy risk"
+    ],
+    "pricing": [
+     "+1 steady margin (OPM moves ±1.9 pts over 4 years)",
+     "+0.5 asset-light (₹10.07 sales per ₹1 of plant)"
+    ]
+   },
+   "sunrise": 7.2,
+   "exposure_pct": 30.0,
+   "sunrise_eff": 2.2,
+   "total": 4.0,
    "stale": null
   },
   "544773": {
@@ -9054,6 +9291,44 @@
    "exposure_pct": 100.0,
    "sunrise_eff": 9.0,
    "total": 5.5,
+   "stale": null
+  },
+  "FCL": {
+   "parts": {
+    "moat": 1.5,
+    "runway": 1.0,
+    "revenue": 1.0,
+    "risks": 0.5,
+    "pricing": 2.0
+   },
+   "why": {
+    "moat": [
+     "+1 entry barriers: technology / IP, customer switching cost",
+     "+0.5 high returns kept up (ROCE 18.3%, 36% 3 years ago)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 2.6/10",
+     "+0.5 new capacity / products coming: US plants (Brookshire, Midland, Texas) ~1.48 lakh MTPA; Texas capacity expansion",
+     "+0.5 tailwind: US oilfield expansion via CrudeChem; Water treatment for data centres/semiconductors"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 export market slowdown hurts it"
+    ],
+    "pricing": [
+     "+1 steady margin (OPM moves ±2.7 pts over 10 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+0.3 pts)",
+     "+0.5 sales fell in only 1 of 10 years",
+     "+0.5 asset-light (₹2.61 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 6.6,
+   "exposure_pct": 40.0,
+   "sunrise_eff": 2.6,
+   "total": 6.0,
    "stale": null
   },
   "FEDDERSHOL": {
@@ -10477,22 +10752,81 @@
    "total": 6.0,
    "stale": null
   },
-  "RAMBHAJO": {
+  "PUSHPA": {
    "parts": {
-    "pricing": 1.0
+    "moat": 0.5,
+    "runway": 1.0,
+    "revenue": 0.5,
+    "risks": 0.0,
+    "pricing": 2.0
    },
    "why": {
+    "moat": [
+     "+0.5 high returns kept up (ROCE 30.4%, 45% 3 years ago)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 1.7/10",
+     "+0.5 new capacity / products coming: Mumbai trade fulfilment centre (Aug 2026); proposed Ahmedabad and Kozhikode cent",
+     "+0.5 tailwind: Shift to organised hallmarked jewellery; Retail chains outsourcing manufacturing"
+    ],
+    "revenue": [
+     "-0.5 one commodity-linked product is ~all revenue"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 big regulation / policy risk"
+    ],
     "pricing": [
-     "+1 steady margin (OPM moves ±1.5 pts over 4 years)",
-     "+0.5 asset-light (₹7.59 sales per ₹1 of plant)",
-     "-0.5 heavy working capital (181 days)"
+     "+1 steady margin (OPM moves ±1.5 pts over 6 years)",
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+2 pts)",
+     "+0.5 sales fell in only 0 of 5 years",
+     "+0.5 asset-light (₹16.08 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
     ]
    },
    "sunrise": 1.7,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 1.7,
+   "total": 4.0,
+   "stale": null
+  },
+  "RAMBHAJO": {
+   "parts": {
+    "moat": 1.0,
+    "runway": 1.0,
+    "revenue": 0.5,
+    "risks": 0.0,
+    "pricing": 0.5
+   },
+   "why": {
+    "moat": [
+     "+0.5 entry barriers: brand",
+     "+0.5 high returns kept up (ROCE 32.2%)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 1.7/10",
+     "+0.5 new capacity / products coming: 27,790 sq ft Jaipur flagship store; franchise stores (min 3 in FY27)",
+     "+0.5 tailwind: Bridal and wedding demand; Shift to organised, hallmarked jewellery"
+    ],
+    "revenue": [
+     "-0.5 one commodity-linked product is ~all revenue"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 big regulation / policy risk"
+    ],
+    "pricing": [
+     "+1 steady margin (OPM moves ±1.5 pts over 4 years)",
+     "+0.5 asset-light (₹7.59 sales per ₹1 of plant)",
+     "-0.5 heavy working capital (181 days)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 1.7,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 1.7,
+   "total": 3.0,
+   "stale": null
   },
   "RATNAVEER": {
    "parts": {
@@ -10532,40 +10866,95 @@
   },
   "RAYMONDLSL": {
    "parts": {
+    "moat": 2.5,
+    "runway": 1.0,
+    "revenue": 1.0,
+    "risks": 0.5,
     "pricing": 0.0
    },
    "why": {
+    "moat": [
+     "+1.5 entry barriers: brand, distribution network, scale / cost leader",
+     "+1 market leader (#1)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 0.3/10",
+     "+0.5 new capacity / products coming: Hindupur garmenting 3 to 10 lines (~10 mn units peak); 100+ gross EBO openings i",
+     "+0.5 tailwind: Wedding and festive demand; India-EU and UK FTAs for garment exports"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 export market slowdown hurts it"
+    ],
     "pricing": [
      "0 margin swings a lot (±9 pts) - cyclical"
     ]
    },
    "sunrise": 0.3,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 0.3,
+   "total": 5.0,
+   "stale": null
   },
   "RAYMONDREL": {
    "parts": {
+    "moat": 1.5,
+    "runway": 1.5,
+    "revenue": 1.0,
+    "risks": 0.5,
     "pricing": 0.0
    },
    "why": {
+    "moat": [
+     "+1.5 entry barriers: brand, location, approvals / licences"
+    ],
+    "runway": [
+     "+0.5 sunrise exposure score 3.1/10",
+     "+0.5 new capacity / products coming: Mahim launches (~Rs 4,100 crore GDV) in Q3/Q4 FY27; Kandivali (Rs 3,000 crore GD",
+     "+0.5 tailwind: Mumbai housing demand and redevelopment; Asset-light JDAs"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 big regulation / policy risk"
+    ],
     "pricing": [
      "+0.5 asset-light (₹29.32 sales per ₹1 of plant)",
      "-0.5 heavy working capital (225 days)"
     ]
    },
    "sunrise": 3.1,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 3.1,
+   "total": 4.5,
+   "stale": null
   },
   "ROCKINGDCE": {
    "parts": {
+    "moat": 0.5,
+    "runway": 2.0,
+    "revenue": 1.0,
+    "risks": 0.5,
     "pricing": 1.0
    },
    "why": {
+    "moat": [
+     "+0.5 high returns kept up (ROCE 20.6%)"
+    ],
+    "runway": [
+     "+1 sunrise exposure score 6.2/10",
+     "+0.5 new capacity / products coming: Quick-commerce subsidiary Sustainquest, Dubai trading arm, first grocery mart (R",
+     "+0.5 tailwind: Shift from unorganised to organised recommerce; Value-conscious consumption"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 big regulation / policy risk"
+    ],
     "pricing": [
      "+0.5 fairly steady margin (±5.9 pts)",
      "+0.5 sales fell in only 0 of 5 years",
@@ -10574,42 +10963,79 @@
     ]
    },
    "sunrise": 6.9,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 90.0,
+   "sunrise_eff": 6.2,
+   "total": 5.0,
+   "stale": null
   },
   "SAHASRA": {
    "parts": {
+    "moat": 1.0,
+    "runway": 2.0,
+    "revenue": 1.0,
+    "risks": 0.0,
     "pricing": 0.0
    },
    "why": {
+    "moat": [
+     "+1 entry barriers: technology / IP, approvals / licences"
+    ],
+    "runway": [
+     "+1 sunrise exposure score 9.7/10",
+     "+0.5 new capacity / products coming: 2 new SMT lines at Bhiwadi (Apr/May 2026); semiconductor ATMP ramp (~Rs 250 cr c",
+     "+0.5 tailwind: India Semiconductor Mission (ISM 2.0); PLI and China+1 in electronics"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 export market slowdown hurts it"
+    ],
     "pricing": [
      "0 margin swings a lot (±10.8 pts) - cyclical",
      "-0.5 heavy working capital (264 days)"
     ]
    },
    "sunrise": 9.7,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 9.7,
+   "total": 4.0,
+   "stale": null
   },
   "SEAMECLTD": {
    "parts": {
+    "moat": 1.5,
+    "runway": 1.0,
+    "revenue": 1.0,
+    "risks": 1.0,
     "pricing": 0.0
    },
    "why": {
+    "moat": [
+     "+1.5 entry barriers: approvals / licences, scale / cost leader, customer switching cost"
+    ],
+    "runway": [
+     "0 sunrise exposure score 1.4/10",
+     "+0.5 new capacity / products coming: SEAMEC Anant (~$70m DSV/MSV) to start with ONGC in FY27; fleet focused on offsho",
+     "+0.5 tailwind: ONGC offshore & deepwater capex; Tight global DSV/MSV vessel supply"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "1: no big business risk found"
+    ],
     "pricing": [
      "0 margin swings a lot (±27.1 pts) - cyclical",
      "0 margin fell -6.3 pts in the FY22-23 cost spike"
     ]
    },
    "sunrise": 1.4,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 1.4,
+   "total": 4.5,
+   "stale": null
   },
   "SGFIN": {
    "parts": {
@@ -10648,21 +11074,43 @@
   },
   "SHRINGARMS": {
    "parts": {
+    "moat": 2.0,
+    "runway": 1.5,
+    "revenue": 0.5,
+    "risks": 0.0,
     "pricing": 2.0
    },
    "why": {
+    "moat": [
+     "+1.5 entry barriers: scale / cost leader, customer switching cost, approvals / licences",
+     "+0.5 high returns kept up (ROCE 26.9%, 20% 3 years ago)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 1.7/10",
+     "+0.5 room to grow (market share 6%)",
+     "+0.5 new capacity / products coming: Capacity raised to 4,000 kg/yr (from 2,500 kg) in Q4 FY26; bridal jewellery line",
+     "+0.5 tailwind: Organised retailers outsourcing manufacturing; Shift to organised jewellery"
+    ],
+    "revenue": [
+     "-0.5 one commodity-linked product is ~all revenue"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 big regulation / policy risk"
+    ],
     "pricing": [
      "+1 steady margin (OPM moves ±1.2 pts over 6 years)",
      "+0.5 pricing power: margin held in the FY22-23 cost spike (-0.3 pts)",
      "+0.5 sales fell in only 0 of 5 years",
-     "+0.5 asset-light (₹29.95 sales per ₹1 of plant)"
+     "+0.5 asset-light (₹29.95 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
     ]
    },
    "sunrise": 1.7,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 1.7,
+   "total": 6.0,
+   "stale": null
   },
   "SIMCA": {
    "parts": {
@@ -10700,58 +11148,136 @@
   },
   "SONA": {
    "parts": {
-    "pricing": 1.5
+    "moat": 1.0,
+    "runway": 1.0,
+    "revenue": 1.0,
+    "risks": 1.0,
+    "pricing": 1.0
    },
    "why": {
+    "moat": [
+     "+0.5 entry barriers: scale / cost leader",
+     "+0.5 high returns kept up (ROCE 20.8%)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 0.3/10",
+     "+0.5 new capacity / products coming: Rs 50.6 crore IPO-funded plant & machinery at Bhilwara facility",
+     "+0.5 tailwind: Domestic apparel demand growth; China+1 sourcing shift"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "1: no big business risk found"
+    ],
     "pricing": [
      "+1 steady margin (OPM moves ±2.3 pts over 4 years)",
-     "+0.5 asset-light (₹2.67 sales per ₹1 of plant)"
+     "+0.5 asset-light (₹2.67 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
     ]
    },
    "sunrise": 0.3,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 0.3,
+   "total": 5.0,
+   "stale": null
   },
   "SOTL": {
    "parts": {
-    "pricing": 1.5
+    "moat": 2.0,
+    "runway": 1.0,
+    "revenue": 1.0,
+    "risks": 0.0,
+    "pricing": 1.0
    },
    "why": {
+    "moat": [
+     "+1 entry barriers: approvals / licences, scale / cost leader",
+     "+1 market leader (#1)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 1.4/10",
+     "+0.5 new capacity / products coming: Lubricant capacity +50%; diesel exhaust fluid capacity doubled",
+     "+0.5 tailwind: Power T&D and renewable capex; Data centre and BESS transformer demand"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 technology could disrupt it"
+    ],
     "pricing": [
      "+0.5 fairly steady margin (±3.1 pts)",
      "+0.5 pricing power: margin held in the FY22-23 cost spike (-2 pts)",
-     "+0.5 asset-light (₹19.21 sales per ₹1 of plant)"
+     "+0.5 asset-light (₹19.21 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
     ]
    },
    "sunrise": 1.4,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 1.4,
+   "total": 5.0,
+   "stale": null
   },
   "STAR": {
    "parts": {
+    "moat": 1.5,
+    "runway": 1.5,
+    "revenue": 1.0,
+    "risks": 0.0,
     "pricing": 0.0
    },
    "why": {
+    "moat": [
+     "+1.5 entry barriers: approvals / licences, technology / IP, distribution network"
+    ],
+    "runway": [
+     "+0.5 sunrise exposure score 5.9/10",
+     "+0.5 new capacity / products coming: New niche US launches (nasal sprays, patches, films, controlled substances); 3 l",
+     "+0.5 tailwind: US drug shortages and niche generics; Ex-US regulated market growth"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 big regulation / policy risk",
+     "-0.5 export market slowdown hurts it"
+    ],
     "pricing": [
      "0 margin swings a lot (±7.1 pts) - cyclical",
      "0 margin fell -17.6 pts in the FY22-23 cost spike"
     ]
    },
    "sunrise": 5.9,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 5.9,
+   "total": 4.0,
+   "stale": null
   },
   "STOVEKRAFT": {
    "parts": {
+    "moat": 1.5,
+    "runway": 1.5,
+    "revenue": 1.0,
+    "risks": 1.0,
     "pricing": 2.0
    },
    "why": {
+    "moat": [
+     "+1.5 entry barriers: brand, distribution network, scale / cost leader"
+    ],
+    "runway": [
+     "+0.5 sunrise exposure score 3.8/10",
+     "+0.5 new capacity / products coming: Induction lines to 4-5m units (Baddi, Bengaluru); Baddi cooker/appliance expansi",
+     "+0.5 tailwind: Shift to induction cooking; Premiumisation via Gilma"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "1: no big business risk found"
+    ],
     "pricing": [
      "+0.5 fairly steady margin (±3.6 pts)",
      "+0.5 pricing power: margin held in the FY22-23 cost spike (+0.4 pts)",
@@ -10760,32 +11286,70 @@
     ]
    },
    "sunrise": 3.8,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 3.8,
+   "total": 7.0,
+   "stale": null
   },
   "SUNLITE": {
    "parts": {
-    "pricing": 1.5
-   },
-   "why": {
-    "pricing": [
-     "+1 steady margin (OPM moves ±0.3 pts over 4 years)",
-     "+0.5 asset-light (₹92.17 sales per ₹1 of plant)"
-    ]
-   },
-   "sunrise": 6.9,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
-  },
-  "SURYODAY": {
-   "parts": {
+    "moat": 1.0,
+    "runway": 2.0,
+    "revenue": 0.5,
+    "risks": 0.5,
     "pricing": 1.0
    },
    "why": {
+    "moat": [
+     "+0.5 entry barriers: raw material access",
+     "+0.5 high returns kept up (ROCE 46.5%)"
+    ],
+    "runway": [
+     "+1 sunrise exposure score 6.9/10",
+     "+0.5 new capacity / products coming: Copper wire rod 25k to 45k MTPA and value-added to 3,540 MTPA by Q1 FY28 (Rs 37 ",
+     "+0.5 tailwind: Cable and transformer demand from power capex; Circular economy push for recycled metal"
+    ],
+    "revenue": [
+     "-0.5 one commodity-linked product is ~all revenue"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material"
+    ],
+    "pricing": [
+     "+1 steady margin (OPM moves ±0.3 pts over 4 years)",
+     "+0.5 asset-light (₹92.17 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
+    ]
+   },
+   "sunrise": 6.9,
+   "exposure_pct": 100.0,
+   "sunrise_eff": 6.9,
+   "total": 5.0,
+   "stale": null
+  },
+  "SURYODAY": {
+   "parts": {
+    "moat": 1.0,
+    "runway": 1.5,
+    "revenue": 1.0,
+    "risks": 0.5,
+    "pricing": 1.0
+   },
+   "why": {
+    "moat": [
+     "+1 entry barriers: approvals / licences, network effect"
+    ],
+    "runway": [
+     "+0.5 sunrise exposure score 5.2/10",
+     "+0.5 new capacity / products coming: About 50 new branches in next few months; CLOU digital card scale-up; Tier 2 cap",
+     "+0.5 tailwind: Financial inclusion and credit penetration; Shift to secured retail loans"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 big regulation / policy risk"
+    ],
     "pricing": [
      "0 margin swings a lot (±9.8 pts) - cyclical",
      "0 margin fell -27.3 pts in the FY22-23 cost spike",
@@ -10794,32 +11358,70 @@
     ]
    },
    "sunrise": 5.2,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 5.2,
+   "total": 5.0,
+   "stale": null
   },
   "SWASTIKAIN": {
    "parts": {
+    "moat": 1.0,
+    "runway": 2.0,
+    "revenue": 1.0,
+    "risks": 0.5,
     "pricing": 1.5
    },
    "why": {
+    "moat": [
+     "+0.5 entry barriers: approvals / licences",
+     "+0.5 high returns kept up (ROCE 31.4%, 33% 3 years ago)"
+    ],
+    "runway": [
+     "+1 sunrise exposure score 9.7/10",
+     "+0.5 new capacity / products coming: Rs 616 cr MSEDCL Bhandup distribution order (to Oct 2028); order book target ~Rs",
+     "+0.5 tailwind: RDSS discom capex; Underground cabling in cities"
+    ],
+    "revenue": [
+     "+0.5 revenue visibility (order book 2.8 years)",
+     "-0.5 top 5 customers = 90% of sales"
+    ],
+    "risks": [
+     "-0.5 big regulation / policy risk"
+    ],
     "pricing": [
      "+1 steady margin (OPM moves ±1 pts over 5 years)",
      "+0.5 asset-light (₹71.86 sales per ₹1 of plant)"
     ]
    },
    "sunrise": 10.0,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 97.0,
+   "sunrise_eff": 9.7,
+   "total": 6.0,
+   "stale": null
   },
   "TAALTECH": {
    "parts": {
+    "moat": 1.5,
+    "runway": 0.5,
+    "revenue": 1.0,
+    "risks": 0.0,
     "pricing": 1.0
    },
    "why": {
+    "moat": [
+     "+1 entry barriers: customer switching cost, technology / IP",
+     "+0.5 high returns kept up (ROCE 27.5%, 37% 3 years ago)"
+    ],
+    "runway": [
+     "+0.5 tailwind: Global ER&D outsourcing to India; Aerospace engineering demand"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 technology could disrupt it",
+     "-0.5 export market slowdown hurts it"
+    ],
     "pricing": [
      "0 margin swings a lot (±6.9 pts) - cyclical",
      "+0.5 pricing power: margin held in the FY22-23 cost spike (+5 pts)",
@@ -10829,24 +11431,41 @@
    "sunrise": 9.3,
    "exposure_pct": null,
    "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "total": 4.0,
+   "stale": null
   },
   "TAMBOLIIN": {
    "parts": {
+    "moat": 1.0,
+    "runway": 0.5,
+    "revenue": 1.0,
+    "risks": 0.5,
     "pricing": 1.0
    },
    "why": {
+    "moat": [
+     "+1 entry barriers: approvals / licences, customer switching cost"
+    ],
+    "runway": [
+     "0 sunrise exposure score 0.7/10",
+     "+0.5 tailwind: India-EU FTA and India-US trade deal; China plus one sourcing of castings"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 export market slowdown hurts it"
+    ],
     "pricing": [
      "+0.5 fairly steady margin (±4 pts)",
      "+0.5 pricing power: margin held in the FY22-23 cost spike (+1.7 pts)"
     ]
    },
    "sunrise": 0.7,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 0.7,
+   "total": 4.0,
+   "stale": null
   },
   "TBI": {
    "parts": {
@@ -11145,298 +11764,6 @@
    "sunrise_eff": null,
    "total": null,
    "stale": "no note"
-  },
-  "513472": {
-   "parts": {
-    "moat": 2.0,
-    "runway": 1.0,
-    "revenue": 1.0,
-    "risks": 1.0,
-    "pricing": 0.5
-   },
-   "why": {
-    "moat": [
-     "+1 entry barriers: approvals / licences, location",
-     "+1 market leader (#1)"
-    ],
-    "runway": [
-     "0 sunrise exposure score 0.2/10",
-     "+0.5 new capacity / products coming: Cast wagon bogie line, 200-250/month, RDSO approved; 5th arc furnace",
-     "+0.5 tailwind: Steel capacity build-out (coke ovens); Railway wagon demand"
-    ],
-    "revenue": [
-     "1: average (no visibility or concentration facts stand out)"
-    ],
-    "risks": [
-     "1: no big business risk found"
-    ],
-    "pricing": [
-     "0 margin swings a lot (±26.9 pts) - cyclical",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (+32.2 pts)",
-     "+0.5 asset-light (₹2.73 sales per ₹1 of plant)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 0.7,
-   "exposure_pct": 27.0,
-   "sunrise_eff": 0.2,
-   "total": 5.5,
-   "stale": null
-  },
-  "524717": {
-   "parts": {
-    "moat": 0.5,
-    "runway": 1.0,
-    "revenue": 0.5,
-    "risks": 0.5,
-    "pricing": 0.5
-   },
-   "why": {
-    "moat": [
-     "+0.5 high returns kept up (ROCE 22.8%, 27% 3 years ago)"
-    ],
-    "runway": [
-     "0 sunrise exposure score 2.6/10",
-     "+0.5 new capacity / products coming: FY26 investing outflow ~Rs 34 crore for capacity and capabilities; no plant figu",
-     "+0.5 tailwind: Growth in diagnostics, pharma QC and food testing; Nutraceutical demand for collagen and bio ingredients"
-    ],
-    "revenue": [
-     "-0.5 one commodity-linked product is ~all revenue"
-    ],
-    "risks": [
-     "-0.5 export market slowdown hurts it"
-    ],
-    "pricing": [
-     "0 margin swings a lot (±6.2 pts) - cyclical",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (+0 pts)",
-     "+0.5 asset-light (₹3.07 sales per ₹1 of plant)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 8.6,
-   "exposure_pct": 30.0,
-   "sunrise_eff": 2.6,
-   "total": 3.0,
-   "stale": null
-  },
-  "544442": {
-   "parts": {
-    "moat": 0.5,
-    "runway": 1.5,
-    "revenue": 0.5,
-    "risks": 0.0,
-    "pricing": 0.5
-   },
-   "why": {
-    "moat": [
-     "+0.5 high returns kept up (ROCE 27.7%, 58% 3 years ago)"
-    ],
-    "runway": [
-     "+0.5 sunrise exposure score 5.9/10",
-     "+0.5 new capacity / products coming: Manufacturing unit via subsidiary Easy Raw Materials (Rs 34.7 cr IPO funds); Bhi",
-     "+0.5 tailwind: Rising health-supplement and sports-nutrition demand; Shift toward own processing/manufacturing"
-    ],
-    "revenue": [
-     "-0.5 one commodity-linked product is ~all revenue"
-    ],
-    "risks": [
-     "-0.5 depends on imported / China raw material",
-     "-0.5 big regulation / policy risk"
-    ],
-    "pricing": [
-     "+0.5 fairly steady margin (±3.6 pts)",
-     "+0.5 asset-light (₹11.94 sales per ₹1 of plant)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 5.9,
-   "exposure_pct": 100.0,
-   "sunrise_eff": 5.9,
-   "total": 3.0,
-   "stale": null
-  },
-  "544675": {
-   "parts": {
-    "moat": 0.5,
-    "runway": 1.5,
-    "revenue": 1.0,
-    "risks": 1.0,
-    "pricing": 1.5
-   },
-   "why": {
-    "moat": [
-     "+0.5 high returns kept up (ROCE 20.1%, 22% 3 years ago)"
-    ],
-    "runway": [
-     "+0.5 sunrise exposure score 5.5/10",
-     "+0.5 new capacity / products coming: Group capacity to 18,000 tpa (Paonta Sahib, Assam, Nepal)",
-     "+0.5 tailwind: Highway build-out in hills and northeast; Landslide and flood protection spending"
-    ],
-    "revenue": [
-     "1: average (no visibility or concentration facts stand out)"
-    ],
-    "risks": [
-     "1: no big business risk found"
-    ],
-    "pricing": [
-     "+0.5 fairly steady margin (±3.6 pts)",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (-0.5 pts)",
-     "+0.5 sales fell in only 1 of 6 years",
-     "+0.5 asset-light (₹3.86 sales per ₹1 of plant)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 5.5,
-   "exposure_pct": 100.0,
-   "sunrise_eff": 5.5,
-   "total": 5.5,
-   "stale": null
-  },
-  "544740": {
-   "parts": {
-    "moat": 1.0,
-    "runway": 2.0,
-    "revenue": 1.0,
-    "risks": 1.0,
-    "pricing": 0.5
-   },
-   "why": {
-    "moat": [
-     "+0.5 entry barriers: technology / IP",
-     "+0.5 high returns kept up (ROCE 36.3%, 61% 3 years ago)"
-    ],
-    "runway": [
-     "+1 sunrise exposure score 6.2/10",
-     "+0.5 new capacity / products coming: New Pune plant plus Sonipat expansion (~Rs 60 cr capex), Satara land bought",
-     "+0.5 tailwind: Paint and coatings capacity expansion; Make-in-India capex cycle"
-    ],
-    "revenue": [
-     "1: average (no visibility or concentration facts stand out)"
-    ],
-    "risks": [
-     "1: no big business risk found"
-    ],
-    "pricing": [
-     "0 margin swings a lot (±6.2 pts) - cyclical",
-     "+0.5 asset-light (₹6.04 sales per ₹1 of plant)"
-    ]
-   },
-   "sunrise": 6.2,
-   "exposure_pct": 100.0,
-   "sunrise_eff": 6.2,
-   "total": 5.5,
-   "stale": null
-  },
-  "544765": {
-   "parts": {
-    "moat": 0.5,
-    "runway": 1.0,
-    "revenue": 1.0,
-    "risks": 0.0,
-    "pricing": 1.5
-   },
-   "why": {
-    "moat": [
-     "+0.5 high returns kept up (ROCE 65.9%)"
-    ],
-    "runway": [
-     "0 sunrise exposure score 2.2/10",
-     "+0.5 new capacity / products coming: 15-18 new cloud kitchens, central kitchen (Q4 FY27), banquet and fine-dine outle",
-     "+0.5 tailwind: Online food delivery growth; Vegetarian food demand in North India"
-    ],
-    "revenue": [
-     "1: average (no visibility or concentration facts stand out)"
-    ],
-    "risks": [
-     "-0.5 technology could disrupt it",
-     "-0.5 big regulation / policy risk"
-    ],
-    "pricing": [
-     "+1 steady margin (OPM moves ±1.9 pts over 4 years)",
-     "+0.5 asset-light (₹10.07 sales per ₹1 of plant)"
-    ]
-   },
-   "sunrise": 7.2,
-   "exposure_pct": 30.0,
-   "sunrise_eff": 2.2,
-   "total": 4.0,
-   "stale": null
-  },
-  "FCL": {
-   "parts": {
-    "moat": 1.5,
-    "runway": 1.0,
-    "revenue": 1.0,
-    "risks": 0.5,
-    "pricing": 2.0
-   },
-   "why": {
-    "moat": [
-     "+1 entry barriers: technology / IP, customer switching cost",
-     "+0.5 high returns kept up (ROCE 18.3%, 36% 3 years ago)"
-    ],
-    "runway": [
-     "0 sunrise exposure score 2.6/10",
-     "+0.5 new capacity / products coming: US plants (Brookshire, Midland, Texas) ~1.48 lakh MTPA; Texas capacity expansion",
-     "+0.5 tailwind: US oilfield expansion via CrudeChem; Water treatment for data centres/semiconductors"
-    ],
-    "revenue": [
-     "1: average (no visibility or concentration facts stand out)"
-    ],
-    "risks": [
-     "-0.5 export market slowdown hurts it"
-    ],
-    "pricing": [
-     "+1 steady margin (OPM moves ±2.7 pts over 10 years)",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (+0.3 pts)",
-     "+0.5 sales fell in only 1 of 10 years",
-     "+0.5 asset-light (₹2.61 sales per ₹1 of plant)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 6.6,
-   "exposure_pct": 40.0,
-   "sunrise_eff": 2.6,
-   "total": 6.0,
-   "stale": null
-  },
-  "PUSHPA": {
-   "parts": {
-    "moat": 0.5,
-    "runway": 1.0,
-    "revenue": 0.5,
-    "risks": 0.0,
-    "pricing": 2.0
-   },
-   "why": {
-    "moat": [
-     "+0.5 high returns kept up (ROCE 30.4%, 45% 3 years ago)"
-    ],
-    "runway": [
-     "0 sunrise exposure score 1.7/10",
-     "+0.5 new capacity / products coming: Mumbai trade fulfilment centre (Aug 2026); proposed Ahmedabad and Kozhikode cent",
-     "+0.5 tailwind: Shift to organised hallmarked jewellery; Retail chains outsourcing manufacturing"
-    ],
-    "revenue": [
-     "-0.5 one commodity-linked product is ~all revenue"
-    ],
-    "risks": [
-     "-0.5 depends on imported / China raw material",
-     "-0.5 big regulation / policy risk"
-    ],
-    "pricing": [
-     "+1 steady margin (OPM moves ±1.5 pts over 6 years)",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (+2 pts)",
-     "+0.5 sales fell in only 0 of 5 years",
-     "+0.5 asset-light (₹16.08 sales per ₹1 of plant)",
-     "-0.5 prices follow a commodity"
-    ]
-   },
-   "sunrise": 1.7,
-   "exposure_pct": 100.0,
-   "sunrise_eff": 1.7,
-   "total": 4.0,
-   "stale": null
   },
   "500220": {
    "parts": {
@@ -13232,28 +13559,67 @@
   },
   "RBZJEWEL": {
    "parts": {
-    "pricing": 1.5
+    "moat": 1.5,
+    "runway": 1.0,
+    "revenue": 1.0,
+    "risks": 0.0,
+    "pricing": 1.0
    },
    "why": {
+    "moat": [
+     "+1 entry barriers: brand, distribution network",
+     "+0.5 high returns kept up (ROCE 22%, 24% 3 years ago)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 1.7/10",
+     "+0.5 new capacity / products coming: Surat (Sep 2026) and Rajkot (Nov 2026) showrooms; more Gujarat stores incl. mid-",
+     "+0.5 tailwind: Shift to organised, hallmarked jewellery; Wedding demand in Gujarat"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 big regulation / policy risk"
+    ],
     "pricing": [
      "+0.5 fairly steady margin (±3.7 pts)",
      "+0.5 pricing power: margin held in the FY22-23 cost spike (-1.5 pts)",
      "+0.5 sales fell in only 1 of 6 years",
      "+0.5 asset-light (₹5.39 sales per ₹1 of plant)",
-     "-0.5 heavy working capital (150 days)"
+     "-0.5 heavy working capital (150 days)",
+     "-0.5 prices follow a commodity"
     ]
    },
    "sunrise": 1.7,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 1.7,
+   "total": 4.5,
+   "stale": null
   },
   "RELTD": {
    "parts": {
+    "moat": 1.0,
+    "runway": 2.0,
+    "revenue": 1.0,
+    "risks": 0.5,
     "pricing": 0.0
    },
    "why": {
+    "moat": [
+     "+1 entry barriers: approvals / licences, location"
+    ],
+    "runway": [
+     "+1 sunrise exposure score 10/10",
+     "+0.5 new capacity / products coming: 31 MWp under construction; MSKVY Ph III 156 MWp (Sept 2027), HESCOM 71 MWp (earl",
+     "+0.5 tailwind: PM-KUSUM / MSKVY feeder solarisation; Open-access solar growth"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 big regulation / policy risk"
+    ],
     "pricing": [
      "0 margin swings a lot (±17.2 pts) - cyclical",
      "+0.5 pricing power: margin held in the FY22-23 cost spike (+9.4 pts)",
@@ -13261,16 +13627,37 @@
     ]
    },
    "sunrise": 10.0,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 10.0,
+   "total": 4.5,
+   "stale": null
   },
   "SAFARI": {
    "parts": {
+    "moat": 3.0,
+    "runway": 2.0,
+    "revenue": 1.0,
+    "risks": 1.0,
     "pricing": 2.0
    },
    "why": {
+    "moat": [
+     "+1.5 entry barriers: brand, distribution network, scale / cost leader",
+     "+1 market leader (#1)",
+     "+0.5 high returns kept up (ROCE 19.3%, 37% 3 years ago)"
+    ],
+    "runway": [
+     "+0.5 sunrise exposure score 4.3/10",
+     "+0.5 its market grows 16% a year",
+     "+0.5 new capacity / products coming: Up to Rs 230 crore capex at Halol and Jaipur to reach ~18 lakh pieces/month; new",
+     "+0.5 tailwind: Travel and tourism growth; Shift from unbranded to branded luggage"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "1: no big business risk found"
+    ],
     "pricing": [
      "+0.5 fairly steady margin (±5.2 pts)",
      "+0.5 pricing power: margin held in the FY22-23 cost spike (+1.9 pts)",
@@ -13279,67 +13666,146 @@
     ]
    },
    "sunrise": 7.2,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 60.0,
+   "sunrise_eff": 4.3,
+   "total": 9.0,
+   "stale": null
   },
   "SARDAEN": {
    "parts": {
-    "pricing": 1.0
+    "moat": 1.5,
+    "runway": 1.0,
+    "revenue": 1.0,
+    "risks": 0.5,
+    "pricing": 0.5
    },
    "why": {
+    "moat": [
+     "+1.5 entry barriers: raw material access, scale / cost leader, approvals / licences"
+    ],
+    "runway": [
+     "0 sunrise exposure score 0.4/10",
+     "+0.5 new capacity / products coming: SKS thermal 600 to 1,200 MW (EC this FY), 50 MW captive solar, Shahpur West and ",
+     "+0.5 tailwind: India power demand growth; Infrastructure-led steel demand"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 big regulation / policy risk"
+    ],
     "pricing": [
      "+0.5 fairly steady margin (±5.9 pts)",
-     "+0.5 pricing power: margin held in the FY22-23 cost spike (+4 pts)"
+     "+0.5 pricing power: margin held in the FY22-23 cost spike (+4 pts)",
+     "-0.5 prices follow a commodity"
     ]
    },
    "sunrise": 0.7,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 56.0,
+   "sunrise_eff": 0.4,
+   "total": 4.5,
+   "stale": null
   },
   "SHANTIGOLD": {
    "parts": {
+    "moat": 1.5,
+    "runway": 1.0,
+    "revenue": 0.5,
+    "risks": 0.0,
     "pricing": 2.0
    },
    "why": {
+    "moat": [
+     "+1 entry barriers: scale / cost leader, customer switching cost",
+     "+0.5 high returns kept up (ROCE 33.9%, 20% 3 years ago)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 1.7/10",
+     "+0.5 new capacity / products coming: Capacity to ~7,900 kg/yr from 2,700 kg (4,000 kg new Mumbai unit, 1,200 kg Jaipu",
+     "+0.5 tailwind: Organised retail chains outsourcing manufacturing; Shift to organised jewellery"
+    ],
+    "revenue": [
+     "-0.5 one commodity-linked product is ~all revenue"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 big regulation / policy risk"
+    ],
     "pricing": [
      "+1 steady margin (OPM moves ±1.9 pts over 6 years)",
      "+0.5 pricing power: margin held in the FY22-23 cost spike (-0.6 pts)",
      "+0.5 sales fell in only 0 of 5 years",
-     "+0.5 asset-light (₹22.43 sales per ₹1 of plant)"
+     "+0.5 asset-light (₹22.43 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
     ]
    },
    "sunrise": 1.7,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 100.0,
+   "sunrise_eff": 1.7,
+   "total": 5.0,
+   "stale": null
   },
   "SHEETAL": {
    "parts": {
-    "pricing": 1.5
+    "moat": 0.5,
+    "runway": 1.0,
+    "revenue": 1.0,
+    "risks": 0.0,
+    "pricing": 1.0
    },
    "why": {
+    "moat": [
+     "+0.5 high returns kept up (ROCE 23.3%, 22% 3 years ago)"
+    ],
+    "runway": [
+     "0 sunrise exposure score 0.2/10",
+     "+0.5 new capacity / products coming: Flavoured nuts range; Helios Global LLC (Russia) subsidiary formed Mar-2026",
+     "+0.5 tailwind: Global demand for Indian peanuts/sesame; New markets via Russia subsidiary"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 big regulation / policy risk",
+     "-0.5 export market slowdown hurts it"
+    ],
     "pricing": [
      "+0.5 fairly steady margin (±5.2 pts)",
      "+0.5 pricing power: margin held in the FY22-23 cost spike (+0.3 pts)",
-     "+0.5 asset-light (₹11.6 sales per ₹1 of plant)"
+     "+0.5 asset-light (₹11.6 sales per ₹1 of plant)",
+     "-0.5 prices follow a commodity"
     ]
    },
    "sunrise": 4.1,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 5.0,
+   "sunrise_eff": 0.2,
+   "total": 3.5,
+   "stale": null
   },
   "SHREEOSFM": {
    "parts": {
+    "moat": 0.0,
+    "runway": 1.0,
+    "revenue": 1.0,
+    "risks": 0.0,
     "pricing": 2.0
    },
    "why": {
+    "moat": [
+     "0: no clear moat found"
+    ],
+    "runway": [
+     "0 sunrise exposure score 0.8/10",
+     "+0.5 new capacity / products coming: Added ~70 cars and buses in H1 FY26; Uber fleet in Mumbai; FlixBus routes; EV/CN",
+     "+0.5 tailwind: Return-to-office at IT/BFSI firms; EV adoption mandates for corporate fleets"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 technology could disrupt it",
+     "-0.5 big regulation / policy risk"
+    ],
     "pricing": [
      "+1 steady margin (OPM moves ±1.6 pts over 6 years)",
      "+0.5 pricing power: margin held in the FY22-23 cost spike (+1 pts)",
@@ -13348,16 +13814,36 @@
     ]
    },
    "sunrise": 7.6,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 10.0,
+   "sunrise_eff": 0.8,
+   "total": 4.0,
+   "stale": null
   },
   "SIDDHIKA": {
    "parts": {
+    "moat": 1.0,
+    "runway": 1.5,
+    "revenue": 1.0,
+    "risks": 0.0,
     "pricing": 1.0
    },
    "why": {
+    "moat": [
+     "+0.5 entry barriers: distribution network",
+     "+0.5 high returns kept up (ROCE 31.9%, 18.99% 3 years ago)"
+    ],
+    "runway": [
+     "+0.5 sunrise exposure score 5/10",
+     "+0.5 new capacity / products coming: No plants; expanding contract services via subsidiaries and own-brand outsourced",
+     "+0.5 tailwind: Commercial and residential construction; Demand for premium/textured finishes"
+    ],
+    "revenue": [
+     "1: average (no visibility or concentration facts stand out)"
+    ],
+    "risks": [
+     "-0.5 depends on imported / China raw material",
+     "-0.5 depends on one supplier / licence"
+    ],
     "pricing": [
      "+0.5 fairly steady margin (±4.2 pts)",
      "0 margin fell -2.7 pts in the FY22-23 cost spike",
@@ -13365,10 +13851,10 @@
     ]
    },
    "sunrise": 5.5,
-   "exposure_pct": null,
-   "sunrise_eff": null,
-   "total": null,
-   "stale": "no note"
+   "exposure_pct": 90.0,
+   "sunrise_eff": 5.0,
+   "total": 4.5,
+   "stale": null
   },
   "TECHERA": {
    "parts": {
