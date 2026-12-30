@@ -985,7 +985,7 @@
      "-0.5 promoter group gifted 13.26% to Gautam Makker (2 Dec 2026, intra-promoter)"
     ],
     "priced": [
-     "1: not priced in yet (6m +51.5%, PEG 0.98)"
+     "1: not priced in yet (6m +51.5%, PEG 0.99)"
     ]
    },
    "priced": {
@@ -993,7 +993,7 @@
     "ret_since": 26.5,
     "since": "2026-11-06",
     "since_what": "51:49 JV with TKMS Atlas Elektronik for sonar/anti-submarine",
-    "peg": 0.98
+    "peg": 0.99
    },
    "sales_annual": null,
    "total": 3.0,
@@ -1912,7 +1912,7 @@
     "ret_since": 42.5,
     "since": "2026-10-23",
     "since_what": "Order book ~₹1,180 cr (48% non-auto) to execute over 2 years",
-    "peg": 1.62
+    "peg": 1.63
    },
    "sales_annual": 379.0,
    "total": 5.5,
@@ -3495,6 +3495,48 @@
    "forecast": null,
    "stale": null
   },
+  "FEDDERSHOL": {
+   "parts": {
+    "size": 0.0,
+    "timing": 0.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
+    "priced": 1.0
+   },
+   "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "0: no dated catalyst in the next 12 months"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Repeated audit qualifications on consolidated accounts",
+     "-0.5 Lumpy, treasury-type earnings; very high P/E"
+    ],
+    "priced": [
+     "1: not priced in yet (6m +22.3%, PEG 0.19)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 22.3,
+    "ret_since": 18.1,
+    "since": "2026-03-02",
+    "since_what": "Subsidiary Fedders Electric and Engineering delisted after N",
+    "peg": 0.19
+   },
+   "sales_annual": 387.0,
+   "total": 2.0,
+   "forecast": null,
+   "stale": null
+  },
   "FORCAS": {
    "parts": {
     "size": 0.5,
@@ -4050,7 +4092,7 @@
      "-0.5 Muted listing (+1.5%), IPO subscribed only 1.95x"
     ],
     "priced": [
-     "1: not priced in yet (6m +16.2%, PEG 1.96)"
+     "1: not priced in yet (6m +16.2%, PEG 1.99)"
     ]
    },
    "priced": {
@@ -4058,10 +4100,54 @@
     "ret_since": 6.1,
     "since": "2026-12-23",
     "since_what": "Q2 FY27: revenue +15% to ₹776 cr, EBITDA +30%, margin 18.1%,",
-    "peg": 1.96
+    "peg": 1.99
    },
    "sales_annual": 2669.0,
    "total": 5.5,
+   "forecast": null,
+   "stale": null
+  },
+  "INVPRECQ": {
+   "parts": {
+    "size": 0.5,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.5,
+    "priced": 0.0
+   },
+   "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Auto still ~62% of sales"
+    ],
+    "priced": [
+     "-0.5 already up 76.8% in 6 months",
+     "-0.5 expensive for its growth (PEG 2.85)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 76.8,
+    "ret_since": 13.5,
+    "since": "2026-09-05",
+    "since_what": "Aerospace purchase order from HAL (value undisclosed)",
+    "peg": 2.85
+   },
+   "sales_annual": 209.47,
+   "total": 4.0,
    "forecast": null,
    "stale": null
   },
@@ -4149,6 +4235,50 @@
    },
    "sales_annual": 1161.0,
    "total": 3.0,
+   "forecast": null,
+   "stale": null
+  },
+  "KMCSHIL": {
+   "parts": {
+    "size": 0.5,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
+    "priced": 0.5
+   },
+   "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "1: no guidance change or results check yet"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Expansion funded partly by term debt (amount not disclosed)",
+     "-0.5 New-bed start-up costs may weigh on margins from FY28"
+    ],
+    "priced": [
+     "-0.5 expensive for its growth (PEG 2.34)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 23.7,
+    "ret_since": 31.0,
+    "since": "2026-08-14",
+    "since_what": "Board approves ₹519 cr expansion adding ~591 beds (Trichy + ",
+    "peg": 2.34
+   },
+   "sales_annual": 349.0,
+   "total": 4.0,
    "forecast": null,
    "stale": null
   },
@@ -4279,6 +4409,49 @@
    },
    "sales_annual": 1725.0,
    "total": 4.0,
+   "forecast": null,
+   "stale": null
+  },
+  "KPL": {
+   "parts": {
+    "size": 3.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.0,
+    "negatives": 0.0,
+    "priced": 1.0
+   },
+   "why": {
+    "size": [
+     "3: catalysts worth ₹460 cr = 74% of yearly sales (₹623 cr)"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 Hormone plant timeline slipped (Nov 2026 → Q3 FY28)",
+     "-0.5 Debtor days ~208 (target 165–170 by FY27 end)"
+    ],
+    "priced": [
+     "1: not priced in yet (6m +41.1%, PEG 1.48)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 41.1,
+    "ret_since": -0.1,
+    "since": "2026-11-13",
+    "since_what": "Unit 7 capacity (~₹300 cr revenue by FY29)",
+    "peg": 1.48
+   },
+   "sales_annual": 623.0,
+   "total": 7.0,
    "forecast": null,
    "stale": null
   },
@@ -5922,6 +6095,50 @@
    "forecast": null,
    "stale": null
   },
+  "PERMAGN": {
+   "parts": {
+    "size": 0.5,
+    "timing": 2.0,
+    "guidance": 0.0,
+    "money": 0.0,
+    "negatives": 0.0,
+    "priced": 1.0
+   },
+   "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1.5 2 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "-1 guidance cut (2026-10: Relay commercial sales start (FY))"
+    ],
+    "money": [
+     "0: no smart-money buying or re-rating trigger"
+    ],
+    "negatives": [
+     "-0.5 plant shutdown / fire / strike",
+     "-0.5 alloy furnace teething issues",
+     "-0.5 export growth depends on 2-3 customers"
+    ],
+    "priced": [
+     "1: not priced in yet (6m +11.5%)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 11.5,
+    "ret_since": 3.1,
+    "since": "2026-10-24",
+    "since_what": "Quantum Magnetics Phase 2 (NdFeB, Vasai) commissioned; custo"
+   },
+   "sales_annual": 259.25,
+   "total": 3.5,
+   "forecast": null,
+   "stale": null
+  },
   "PRASOLCHEM": {
    "parts": {
     "size": 3.0,
@@ -5952,7 +6169,7 @@
      "-0.5 Growth mostly price-led; domestic volume single-digit"
     ],
     "priced": [
-     "1: not priced in yet (6m +12%, PEG 2)"
+     "1: not priced in yet (6m +12%, PEG 1.99)"
     ]
    },
    "priced": {
@@ -5960,7 +6177,7 @@
     "ret_since": 12.0,
     "since": "2026-09",
     "since_what": "₹500 cr IPO (Sep 2026) with anchors incl. Kotak MF, Tata MF,",
-    "peg": 2.0
+    "peg": 1.99
    },
    "sales_annual": 1480.0,
    "total": 7.5,
@@ -7441,7 +7658,7 @@
     "ret_since": 29.0,
     "since": "2026-10-01",
     "since_what": "₹9.44 cr formwork order from Lloyds",
-    "peg": 0.51
+    "peg": 0.53
    },
    "sales_annual": null,
    "total": 3.5,
@@ -7578,6 +7795,50 @@
    "forecast": null,
    "stale": null
   },
+  "TIMEX": {
+   "parts": {
+    "size": 0.0,
+    "timing": 2.0,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
+    "priced": 0.5
+   },
+   "why": {
+    "size": [
+     "0: no ₹-sized positive catalyst"
+    ],
+    "timing": [
+     "+1.5 3 catalyst(s) due within 6 months",
+     "+0.5 structural change middle stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-11)"
+    ],
+    "money": [
+     "+0.5 smart money buying (DIIs raised stake 1.37% -> 2.35% (Screener))"
+    ],
+    "negatives": [
+     "-0.5 raw material price spike",
+     "-0.5 Movement shortage / higher import costs",
+     "-0.5 Q3 is more offline-heavy"
+    ],
+    "priced": [
+     "-0.5 expensive for its growth (PEG 3.5)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 39.0,
+    "ret_since": 7.2,
+    "since": "2026-11-03",
+    "since_what": "Q2 FY27 record quarter: revenue Rs 358 cr +47%, PAT Rs 47 cr",
+    "peg": 3.5
+   },
+   "sales_annual": 963.0,
+   "total": 4.0,
+   "forecast": null,
+   "stale": null
+  },
   "TIPSMUSIC": {
    "parts": {
     "size": 0.0,
@@ -7661,6 +7922,49 @@
    },
    "sales_annual": 498.19,
    "total": 5.5,
+   "forecast": null,
+   "stale": null
+  },
+  "TRANSPEK": {
+   "parts": {
+    "size": 2.5,
+    "timing": 1.5,
+    "guidance": 1.0,
+    "money": 0.5,
+    "negatives": 0.0,
+    "priced": 1.0
+   },
+   "why": {
+    "size": [
+     "2: catalysts worth ₹100 cr = 15% of yearly sales (₹651 cr)",
+     "+0.5 structural change at an early stage"
+    ],
+    "timing": [
+     "+1 1 catalyst(s) due within 6 months",
+     "+0.5 structural change early stage"
+    ],
+    "guidance": [
+     "0 guidance kept (2026-08)"
+    ],
+    "money": [
+     "+0.5 smart money buying (FII +1.21, FII stake jumped 0.02% -> 1.23% in Sep 2026 qtr (Screener); )"
+    ],
+    "negatives": [
+     "-0.5 Ekalbara site capacity-constrained (70-75% utilisation)",
+     "-0.5 Odisha plant gives revenue only after FY28; final investment not fully approved"
+    ],
+    "priced": [
+     "1: not priced in yet (6m +24%)"
+    ]
+   },
+   "priced": {
+    "ret_6m": 24.0,
+    "ret_since": -8.6,
+    "since": "2026-08-26",
+    "since_what": "High-end polymers for medical implants/aerospace passed test"
+   },
+   "sales_annual": 651.0,
+   "total": 6.5,
    "forecast": null,
    "stale": null
   },
@@ -8259,310 +8563,6 @@
    },
    "sales_annual": 1486.0,
    "total": 4.5,
-   "forecast": null,
-   "stale": null
-  },
-  "FEDDERSHOL": {
-   "parts": {
-    "size": 0.0,
-    "timing": 0.0,
-    "guidance": 1.0,
-    "money": 0.0,
-    "negatives": 0.0,
-    "priced": 1.0
-   },
-   "why": {
-    "size": [
-     "0: no ₹-sized positive catalyst"
-    ],
-    "timing": [
-     "0: no dated catalyst in the next 12 months"
-    ],
-    "guidance": [
-     "1: no guidance change or results check yet"
-    ],
-    "money": [
-     "0: no smart-money buying or re-rating trigger"
-    ],
-    "negatives": [
-     "-0.5 Repeated audit qualifications on consolidated accounts",
-     "-0.5 Lumpy, treasury-type earnings; very high P/E"
-    ],
-    "priced": [
-     "1: not priced in yet (6m +22.3%, PEG 0.19)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 22.3,
-    "ret_since": 18.1,
-    "since": "2026-03-02",
-    "since_what": "Subsidiary Fedders Electric and Engineering delisted after N",
-    "peg": 0.19
-   },
-   "sales_annual": 387.0,
-   "total": 2.0,
-   "forecast": null,
-   "stale": null
-  },
-  "INVPRECQ": {
-   "parts": {
-    "size": 0.5,
-    "timing": 2.0,
-    "guidance": 1.0,
-    "money": 0.0,
-    "negatives": 0.5,
-    "priced": 0.0
-   },
-   "why": {
-    "size": [
-     "0: no ₹-sized positive catalyst",
-     "+0.5 structural change at an early stage"
-    ],
-    "timing": [
-     "+1.5 2 catalyst(s) due within 6 months",
-     "+0.5 structural change early stage"
-    ],
-    "guidance": [
-     "1: no guidance change or results check yet"
-    ],
-    "money": [
-     "0: no smart-money buying or re-rating trigger"
-    ],
-    "negatives": [
-     "-0.5 Auto still ~62% of sales"
-    ],
-    "priced": [
-     "-0.5 already up 76.8% in 6 months",
-     "-0.5 expensive for its growth (PEG 2.85)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 76.8,
-    "ret_since": 13.5,
-    "since": "2026-09-05",
-    "since_what": "Aerospace purchase order from HAL (value undisclosed)",
-    "peg": 2.85
-   },
-   "sales_annual": 209.47,
-   "total": 4.0,
-   "forecast": null,
-   "stale": null
-  },
-  "KMCSHIL": {
-   "parts": {
-    "size": 0.5,
-    "timing": 2.0,
-    "guidance": 1.0,
-    "money": 0.0,
-    "negatives": 0.0,
-    "priced": 0.5
-   },
-   "why": {
-    "size": [
-     "0: no ₹-sized positive catalyst",
-     "+0.5 structural change at an early stage"
-    ],
-    "timing": [
-     "+1.5 2 catalyst(s) due within 6 months",
-     "+0.5 structural change early stage"
-    ],
-    "guidance": [
-     "1: no guidance change or results check yet"
-    ],
-    "money": [
-     "0: no smart-money buying or re-rating trigger"
-    ],
-    "negatives": [
-     "-0.5 Expansion funded partly by term debt (amount not disclosed)",
-     "-0.5 New-bed start-up costs may weigh on margins from FY28"
-    ],
-    "priced": [
-     "-0.5 expensive for its growth (PEG 2.34)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 23.7,
-    "ret_since": 31.0,
-    "since": "2026-08-14",
-    "since_what": "Board approves ₹519 cr expansion adding ~591 beds (Trichy + ",
-    "peg": 2.34
-   },
-   "sales_annual": 349.0,
-   "total": 4.0,
-   "forecast": null,
-   "stale": null
-  },
-  "KPL": {
-   "parts": {
-    "size": 3.0,
-    "timing": 2.0,
-    "guidance": 1.0,
-    "money": 0.0,
-    "negatives": 0.0,
-    "priced": 1.0
-   },
-   "why": {
-    "size": [
-     "3: catalysts worth ₹460 cr = 74% of yearly sales (₹623 cr)"
-    ],
-    "timing": [
-     "+1.5 2 catalyst(s) due within 6 months",
-     "+0.5 structural change early stage"
-    ],
-    "guidance": [
-     "0 guidance kept (2026-11)"
-    ],
-    "money": [
-     "0: no smart-money buying or re-rating trigger"
-    ],
-    "negatives": [
-     "-0.5 Hormone plant timeline slipped (Nov 2026 → Q3 FY28)",
-     "-0.5 Debtor days ~208 (target 165–170 by FY27 end)"
-    ],
-    "priced": [
-     "1: not priced in yet (6m +41.1%, PEG 1.48)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 41.1,
-    "ret_since": -0.1,
-    "since": "2026-11-13",
-    "since_what": "Unit 7 capacity (~₹300 cr revenue by FY29)",
-    "peg": 1.48
-   },
-   "sales_annual": 623.0,
-   "total": 7.0,
-   "forecast": null,
-   "stale": null
-  },
-  "PERMAGN": {
-   "parts": {
-    "size": 0.5,
-    "timing": 2.0,
-    "guidance": 0.0,
-    "money": 0.0,
-    "negatives": 0.0,
-    "priced": 1.0
-   },
-   "why": {
-    "size": [
-     "0: no ₹-sized positive catalyst",
-     "+0.5 structural change at an early stage"
-    ],
-    "timing": [
-     "+1.5 2 catalyst(s) due within 6 months",
-     "+0.5 structural change early stage"
-    ],
-    "guidance": [
-     "-1 guidance cut (2026-10: Relay commercial sales start (FY))"
-    ],
-    "money": [
-     "0: no smart-money buying or re-rating trigger"
-    ],
-    "negatives": [
-     "-0.5 plant shutdown / fire / strike",
-     "-0.5 alloy furnace teething issues",
-     "-0.5 export growth depends on 2-3 customers"
-    ],
-    "priced": [
-     "1: not priced in yet (6m +11.5%)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 11.5,
-    "ret_since": 3.1,
-    "since": "2026-10-24",
-    "since_what": "Quantum Magnetics Phase 2 (NdFeB, Vasai) commissioned; custo"
-   },
-   "sales_annual": 259.25,
-   "total": 3.5,
-   "forecast": null,
-   "stale": null
-  },
-  "TIMEX": {
-   "parts": {
-    "size": 0.0,
-    "timing": 2.0,
-    "guidance": 1.0,
-    "money": 0.5,
-    "negatives": 0.0,
-    "priced": 0.5
-   },
-   "why": {
-    "size": [
-     "0: no ₹-sized positive catalyst"
-    ],
-    "timing": [
-     "+1.5 3 catalyst(s) due within 6 months",
-     "+0.5 structural change middle stage"
-    ],
-    "guidance": [
-     "0 guidance kept (2026-11)"
-    ],
-    "money": [
-     "+0.5 smart money buying (DIIs raised stake 1.37% -> 2.35% (Screener))"
-    ],
-    "negatives": [
-     "-0.5 raw material price spike",
-     "-0.5 Movement shortage / higher import costs",
-     "-0.5 Q3 is more offline-heavy"
-    ],
-    "priced": [
-     "-0.5 expensive for its growth (PEG 3.5)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 39.0,
-    "ret_since": 7.2,
-    "since": "2026-11-03",
-    "since_what": "Q2 FY27 record quarter: revenue Rs 358 cr +47%, PAT Rs 47 cr",
-    "peg": 3.5
-   },
-   "sales_annual": 963.0,
-   "total": 4.0,
-   "forecast": null,
-   "stale": null
-  },
-  "TRANSPEK": {
-   "parts": {
-    "size": 2.5,
-    "timing": 1.5,
-    "guidance": 1.0,
-    "money": 0.5,
-    "negatives": 0.0,
-    "priced": 1.0
-   },
-   "why": {
-    "size": [
-     "2: catalysts worth ₹100 cr = 15% of yearly sales (₹651 cr)",
-     "+0.5 structural change at an early stage"
-    ],
-    "timing": [
-     "+1 1 catalyst(s) due within 6 months",
-     "+0.5 structural change early stage"
-    ],
-    "guidance": [
-     "0 guidance kept (2026-08)"
-    ],
-    "money": [
-     "+0.5 smart money buying (FII +1.21, FII stake jumped 0.02% -> 1.23% in Sep 2026 qtr (Screener); )"
-    ],
-    "negatives": [
-     "-0.5 Ekalbara site capacity-constrained (70-75% utilisation)",
-     "-0.5 Odisha plant gives revenue only after FY28; final investment not fully approved"
-    ],
-    "priced": [
-     "1: not priced in yet (6m +24%)"
-    ]
-   },
-   "priced": {
-    "ret_6m": 24.0,
-    "ret_since": -8.6,
-    "since": "2026-08-26",
-    "since_what": "High-end polymers for medical implants/aerospace passed test"
-   },
-   "sales_annual": 651.0,
-   "total": 6.5,
    "forecast": null,
    "stale": null
   },
@@ -13895,7 +13895,7 @@
     "ret_since": 58.8,
     "since": "2026-06-18",
     "since_what": "Bihar AMRUT 2.0 sewerage projects (Motihari, Jehanabad, Siwa",
-    "peg": 0.61
+    "peg": 0.58
    },
    "sales_annual": 393.0,
    "total": 4.5,
