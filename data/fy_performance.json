@@ -92,6 +92,10 @@
    [
     "2026-12-30",
     1088382.78
+   ],
+   [
+    "2026-12-31",
+    1081092.18
    ]
   ],
   "positional": [
@@ -186,6 +190,10 @@
    [
     "2026-12-30",
     1076529.34
+   ],
+   [
+    "2026-12-31",
+    1056998.42
    ]
   ],
   "switch": [
@@ -280,6 +288,10 @@
    [
     "2026-12-30",
     1076529.34
+   ],
+   [
+    "2026-12-31",
+    1056998.42
    ]
   ],
   "growth_switch": [
@@ -374,6 +386,10 @@
    [
     "2026-12-30",
     1015745.23
+   ],
+   [
+    "2026-12-31",
+    1000761.53
    ]
   ],
   "weekly": [
@@ -468,6 +484,10 @@
    [
     "2026-12-30",
     1009589.51
+   ],
+   [
+    "2026-12-31",
+    1003033.01
    ]
   ],
   "rs_switch": [
@@ -481,6 +501,10 @@
    ],
    [
     "2026-12-30",
+    993678.28
+   ],
+   [
+    "2026-12-31",
     993678.28
    ]
   ],
@@ -496,6 +520,10 @@
    [
     "2026-12-30",
     989986.64
+   ],
+   [
+    "2026-12-31",
+    989986.64
    ]
   ]
  },
@@ -505,23 +533,23 @@
     "2026-27": {
      "fy": "2026-27",
      "from": "2026-11-05",
-     "to": "2026-12-30",
+     "to": "2026-12-31",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1015745,
-     "return_pct": 1.57,
-     "booked_pnl": -40911,
-     "closed": 13,
+     "end_equity": 1000762,
+     "return_pct": 0.08,
+     "booked_pnl": -50483,
+     "closed": 15,
      "wins": 0,
      "win_rate": 0.0,
      "avg_win_pct": null,
-     "avg_loss_pct": -5.67,
+     "avg_loss_pct": -5.74,
      "profit_factor": 0.0,
      "best_pct": -3.08,
      "worst_pct": -6.39,
-     "max_drawdown_pct": 2.9,
-     "open_at_end": 14,
-     "index_pct": 2.7,
+     "max_drawdown_pct": 4.4,
+     "open_at_end": 12,
+     "index_pct": 0.7,
      "beat_index": false
     }
    },
@@ -534,23 +562,23 @@
     "2026-27": {
      "fy": "2026-27",
      "from": "2026-11-05",
-     "to": "2026-12-30",
+     "to": "2026-12-31",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1076529,
-     "return_pct": 7.65,
-     "booked_pnl": -6974,
-     "closed": 9,
+     "end_equity": 1056998,
+     "return_pct": 5.7,
+     "booked_pnl": -14678,
+     "closed": 10,
      "wins": 0,
      "win_rate": 0.0,
      "avg_win_pct": null,
-     "avg_loss_pct": -5.96,
+     "avg_loss_pct": -6.0,
      "profit_factor": 0.0,
      "best_pct": -3.9,
      "worst_pct": -8.67,
      "max_drawdown_pct": 1.9,
      "open_at_end": 10,
-     "index_pct": 2.7,
+     "index_pct": 0.7,
      "beat_index": true
     }
    },
@@ -563,11 +591,11 @@
     "2026-27": {
      "fy": "2026-27",
      "from": "2026-11-05",
-     "to": "2026-12-30",
+     "to": "2026-12-31",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1088383,
-     "return_pct": 8.84,
+     "end_equity": 1081092,
+     "return_pct": 8.11,
      "booked_pnl": 62845,
      "closed": 18,
      "wins": 8,
@@ -577,9 +605,9 @@
      "profit_factor": 1.76,
      "best_pct": 23.86,
      "worst_pct": -8.67,
-     "max_drawdown_pct": 1.9,
+     "max_drawdown_pct": 2.6,
      "open_at_end": 8,
-     "index_pct": 2.7,
+     "index_pct": 0.7,
      "beat_index": true
     }
    },
@@ -592,23 +620,23 @@
     "2026-27": {
      "fy": "2026-27",
      "from": "2026-11-05",
-     "to": "2026-12-30",
+     "to": "2026-12-31",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1076529,
-     "return_pct": 7.65,
-     "booked_pnl": -6974,
-     "closed": 9,
+     "end_equity": 1056998,
+     "return_pct": 5.7,
+     "booked_pnl": -14678,
+     "closed": 10,
      "wins": 0,
      "win_rate": 0.0,
      "avg_win_pct": null,
-     "avg_loss_pct": -5.96,
+     "avg_loss_pct": -6.0,
      "profit_factor": 0.0,
      "best_pct": -3.9,
      "worst_pct": -8.67,
      "max_drawdown_pct": 1.9,
      "open_at_end": 10,
-     "index_pct": 2.7,
+     "index_pct": 0.7,
      "beat_index": true
     }
    },
@@ -621,11 +649,11 @@
     "2026-27": {
      "fy": "2026-27",
      "from": "2026-12-10",
-     "to": "2026-12-30",
+     "to": "2026-12-31",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1009590,
-     "return_pct": 0.96,
+     "end_equity": 1003033,
+     "return_pct": 0.3,
      "booked_pnl": 0,
      "closed": 0,
      "wins": 0,
@@ -635,9 +663,9 @@
      "profit_factor": null,
      "best_pct": null,
      "worst_pct": null,
-     "max_drawdown_pct": 2.1,
+     "max_drawdown_pct": 2.7,
      "open_at_end": 10,
-     "index_pct": -1.4,
+     "index_pct": -3.3,
      "beat_index": true
     }
    },
@@ -650,7 +678,7 @@
     "2026-27": {
      "fy": "2026-27",
      "from": "2026-12-28",
-     "to": "2026-12-30",
+     "to": "2026-12-31",
      "final": false,
      "start_equity": 1000000,
      "end_equity": 993678,
@@ -666,8 +694,8 @@
      "worst_pct": -6.39,
      "max_drawdown_pct": 0.6,
      "open_at_end": 0,
-     "index_pct": -0.1,
-     "beat_index": false
+     "index_pct": -2.1,
+     "beat_index": true
     }
    },
    "name": "RS · Balanced (A)",
@@ -679,7 +707,7 @@
     "2026-27": {
      "fy": "2026-27",
      "from": "2026-12-28",
-     "to": "2026-12-30",
+     "to": "2026-12-31",
      "final": false,
      "start_equity": 1000000,
      "end_equity": 989987,
@@ -695,8 +723,8 @@
      "worst_pct": -6.69,
      "max_drawdown_pct": 1.0,
      "open_at_end": 0,
-     "index_pct": -0.1,
-     "beat_index": false
+     "index_pct": -2.1,
+     "beat_index": true
     }
    },
    "name": "RS · Concentrated (B)",
@@ -704,5 +732,5 @@
    "on": true
   }
  },
- "as_of": "2026-12-30"
+ "as_of": "2026-12-31"
 }

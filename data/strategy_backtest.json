@@ -2,32 +2,32 @@
  "swing": {
   "entry_test": {
    "old": {
-    "return_pct": 26.6,
-    "trades": 201,
-    "win_rate": 38.8,
+    "return_pct": 24.1,
+    "trades": 202,
+    "win_rate": 37.6,
     "max_drawdown_pct": 14.9,
     "skipped": 79
    },
    "new": {
-    "return_pct": 21.5,
-    "trades": 203,
-    "win_rate": 38.4,
+    "return_pct": 19.1,
+    "trades": 204,
+    "win_rate": 37.3,
     "max_drawdown_pct": 18.3,
     "skipped": 78
    },
    "gap3": {
-    "return_pct": 18.1,
-    "trades": 203,
-    "win_rate": 38.4,
+    "return_pct": 15.7,
+    "trades": 204,
+    "win_rate": 37.3,
     "max_drawdown_pct": 18.3,
     "skipped": 72
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 25.2,
+    "return_pct": 23.0,
     "trades": 180,
-    "win_rate": 40.0,
+    "win_rate": 38.9,
     "max_drawdown_pct": 16.8,
     "skipped": 70,
     "addons": 0,
@@ -36,12 +36,12 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 21.5,
-    "trades": 203,
-    "win_rate": 38.4,
+    "return_pct": 19.1,
+    "trades": 204,
+    "win_rate": 37.3,
     "max_drawdown_pct": 18.3,
     "skipped": 78,
-    "addons": 43,
+    "addons": 44,
     "addon_closed": 40,
     "addon_win_rate": 32.5,
     "addon_avg_return_pct": 0.45
@@ -49,40 +49,40 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 21.5,
-    "trades": 203,
-    "win_rate": 38.4,
+    "return_pct": 19.1,
+    "trades": 204,
+    "win_rate": 37.3,
     "max_drawdown_pct": 18.3,
     "skipped": 78
    },
    "old_high_abc": {
-    "return_pct": 15.3,
-    "trades": 212,
-    "win_rate": 39.6,
+    "return_pct": 14.6,
+    "trades": 213,
+    "win_rate": 39.0,
     "max_drawdown_pct": 19.7,
     "skipped": 74
    },
    "below_old_high": 267
   },
   "report": {
-   "trades": 274,
+   "trades": 275,
    "open": 19,
    "wins": 110,
-   "losses": 164,
-   "win_rate": 40.1,
-   "total_pnl": 384586.63,
-   "open_pnl": 73324.87,
+   "losses": 165,
+   "win_rate": 40.0,
+   "total_pnl": 378204.66,
+   "open_pnl": 61510.67,
    "avg_win": 10883.39,
-   "avg_loss": -4954.79,
-   "profit_factor": 1.47,
-   "expectancy": 1403.6,
-   "avg_return_pct": 1.45,
+   "avg_loss": -4963.44,
+   "profit_factor": 1.46,
+   "expectancy": 1375.29,
+   "avg_return_pct": 1.42,
    "best": 42721.71,
    "worst": -10974.46,
    "max_drawdown": 167540.94,
    "avg_hold_days": 16.5,
    "first": "2025-01-03",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "curve": [
     [
      "2025-01-10",
@@ -1179,6 +1179,10 @@
     [
      "2026-12-29",
      384586.63
+    ],
+    [
+     "2026-12-30",
+     378204.66
     ]
    ],
    "months": {
@@ -1204,12 +1208,28 @@
     "2026-09": 155637.47,
     "2026-10": 138037.02,
     "2026-11": 8898.28,
-    "2026-12": -10594.19
+    "2026-12": -16976.16
    },
-   "without_best": 341864.92,
+   "without_best": 335482.95,
    "best_trade": "Gandhar Oil Ref. 2026-06-15"
   },
   "trades": [
+   {
+    "symbol": "544567",
+    "name": "Infinity Infoway",
+    "entry_date": "2026-12-30",
+    "entry": 929.2,
+    "qty": 53,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": -1207.27,
+    "type": "swing",
+    "regime": ""
+   },
    {
     "symbol": "544567",
     "name": "Infinity Infoway",
@@ -1222,7 +1242,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 362.09,
+    "open_pnl": -497.28,
     "type": "swing",
     "regime": ""
    },
@@ -1254,7 +1274,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -740.21,
+    "open_pnl": -2303.32,
     "type": "swing",
     "regime": ""
    },
@@ -1318,7 +1338,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 8711.34,
+    "open_pnl": 7881.0,
     "type": "swing",
     "regime": ""
    },
@@ -1359,7 +1379,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 1781.25,
+    "open_pnl": 651.61,
     "type": "swing",
     "regime": ""
    },
@@ -1441,7 +1461,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -2773.67,
+    "open_pnl": -3409.4,
     "type": "swing",
     "regime": ""
    },
@@ -1491,7 +1511,7 @@
       "charges": 218.93
      }
     ],
-    "open_pnl": 10431.22,
+    "open_pnl": 11118.84,
     "type": "swing",
     "regime": ""
    },
@@ -1583,13 +1603,22 @@
     "entry_date": "2026-12-08",
     "entry": 55.55,
     "qty": 1800,
-    "status": "open",
-    "pnl": 0.0,
-    "pnl_pct": null,
-    "hold_days": null,
-    "closed_on": null,
-    "exits": [],
-    "open_pnl": 3767.69,
+    "status": "closed",
+    "pnl": -6381.97,
+    "pnl_pct": -6.38,
+    "hold_days": 22,
+    "closed_on": "2026-12-30",
+    "exits": [
+     {
+      "date": "2026-12-30",
+      "qty": 1800,
+      "price": 52.22,
+      "reason": "Stop loss (6% max risk)",
+      "pnl": -6381.97,
+      "charges": 387.97
+     }
+    ],
+    "open_pnl": null,
     "type": "swing",
     "regime": ""
    },
@@ -2035,7 +2064,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 14027.24,
+    "open_pnl": 11518.57,
     "type": "swing",
     "regime": ""
    },
@@ -8822,21 +8851,21 @@
     "regime": ""
    }
   ],
-  "as_of": "2026-12-30",
-  "stocks": 197,
+  "as_of": "2026-12-31",
+  "stocks": 186,
   "last2y": {
-   "start": "2024-12-30",
+   "start": "2024-12-31",
    "capital": 1000000.0,
    "pct": 13.0,
-   "final": 1215354.88,
-   "profit": 215354.88,
+   "final": 1190870.88,
+   "profit": 190870.88,
    "open_trades": 11,
-   "return_pct": 21.5,
-   "trades": 203,
+   "return_pct": 19.1,
+   "trades": 204,
    "skipped": 78,
-   "wins": 78,
+   "wins": 76,
    "pauses": 0,
-   "win_rate": 38.4,
+   "win_rate": 37.3,
    "max_drawdown_pct": 18.3,
    "months": {
     "2025-01": -18937.3,
@@ -8861,7 +8890,7 @@
     "2026-09": 9345.1,
     "2026-10": 2166.21,
     "2026-11": 36979.82,
-    "2026-12": 91739.21
+    "2026-12": 67255.22
    },
    "curve": [
     [
@@ -8954,11 +8983,21 @@
     ],
     [
      "2026-12",
-     1215354.86
+     1190870.87
     ]
    ],
    "first_trade": "2025-01-02",
    "trades_list": [
+    {
+     "name": "Infinity Infoway",
+     "symbol": "544567",
+     "entry_date": "2026-12-30",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 76270,
+     "pnl": -1869.7,
+     "pnl_pct": -2.45
+    },
     {
      "name": "Dr. Agarwal's Health Care",
      "symbol": "AGARWALEYE",
@@ -8973,21 +9012,61 @@
      "name": "Madhya Bharat Agro Products",
      "symbol": "MBAPL",
      "entry_date": "2026-12-29",
-     "closed_on": "2026-12-29",
+     "closed_on": "2026-12-30",
      "open": true,
-     "money": 158272,
-     "pnl": -1172.92,
-     "pnl_pct": -0.74
+     "money": 152539,
+     "pnl": -3517.59,
+     "pnl_pct": -2.31
     },
     {
      "name": "Infinity Infoway",
      "symbol": "544567",
      "entry_date": "2026-12-29",
-     "closed_on": "2026-12-29",
+     "closed_on": "2026-12-30",
      "open": true,
-     "money": 158197,
-     "pnl": 576.85,
-     "pnl_pct": 0.36
+     "money": 152539,
+     "pnl": -763.89,
+     "pnl_pct": -0.5
+    },
+    {
+     "name": "Metropolis Healt",
+     "symbol": "METROPOLIS",
+     "entry_date": "2026-12-21",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 70478,
+     "pnl": 929.95,
+     "pnl_pct": 1.32
+    },
+    {
+     "name": "Sheetal Cool",
+     "symbol": "SCPL",
+     "entry_date": "2026-12-17",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 149177,
+     "pnl": 31257.91,
+     "pnl_pct": 20.95
+    },
+    {
+     "name": "United Polyfab",
+     "symbol": "UNITEDPOLY",
+     "entry_date": "2026-12-08",
+     "closed_on": "2026-12-30",
+     "open": false,
+     "money": 145782,
+     "pnl": -9304.7,
+     "pnl_pct": -6.38
+    },
+    {
+     "name": "Metropolis Healt",
+     "symbol": "METROPOLIS",
+     "entry_date": "2026-11-25",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 140957,
+     "pnl": 16298.23,
+     "pnl_pct": 11.56
     },
     {
      "name": "Astra Microwave Products Ltd",
@@ -9000,26 +9079,6 @@
      "pnl_pct": -1.77
     },
     {
-     "name": "Metropolis Healt",
-     "symbol": "METROPOLIS",
-     "entry_date": "2026-12-21",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 70478,
-     "pnl": 2542.11,
-     "pnl_pct": 3.61
-    },
-    {
-     "name": "Sheetal Cool",
-     "symbol": "SCPL",
-     "entry_date": "2026-12-17",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 149177,
-     "pnl": 30227.12,
-     "pnl_pct": 20.26
-    },
-    {
      "name": "Dr. Agarwal's Health Care",
      "symbol": "AGARWALEYE",
      "entry_date": "2026-12-15",
@@ -9028,16 +9087,6 @@
      "money": 150426,
      "pnl": 5352.32,
      "pnl_pct": 3.56
-    },
-    {
-     "name": "United Polyfab",
-     "symbol": "UNITEDPOLY",
-     "entry_date": "2026-12-08",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 145782,
-     "pnl": 5493.17,
-     "pnl_pct": 3.77
     },
     {
      "name": "Kovai Medical",
@@ -9068,16 +9117,6 @@
      "money": 140957,
      "pnl": 14614.09,
      "pnl_pct": 10.37
-    },
-    {
-     "name": "Metropolis Healt",
-     "symbol": "METROPOLIS",
-     "entry_date": "2026-11-25",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 140957,
-     "pnl": 19847.88,
-     "pnl_pct": 14.08
     },
     {
      "name": "KDDL Ltd",
@@ -10948,21 +10987,11 @@
      "money": 130000,
      "pnl": 19302.27,
      "pnl_pct": 14.85
-    },
-    {
-     "name": "Krishna Defence",
-     "symbol": "KRISHNADEF",
-     "entry_date": "2025-01-07",
-     "closed_on": "2025-01-13",
-     "open": false,
-     "money": 65000,
-     "pnl": -4152.38,
-     "pnl_pct": -6.39
     }
    ]
   },
   "year2": {
-   "start": "2024-12-30",
+   "start": "2024-12-31",
    "capital": 1000000.0,
    "pct": 13.0,
    "final": 851739.84,
@@ -11849,18 +11878,18 @@
    ]
   },
   "year1": {
-   "start": "2025-12-30",
+   "start": "2025-12-31",
    "capital": 1000000.0,
    "pct": 13.0,
-   "final": 1427042.54,
-   "profit": 427042.54,
+   "final": 1398293.99,
+   "profit": 398293.99,
    "open_trades": 11,
-   "return_pct": 42.7,
-   "trades": 123,
+   "return_pct": 39.8,
+   "trades": 124,
    "skipped": 77,
-   "wins": 53,
+   "wins": 51,
    "pauses": 0,
-   "win_rate": 43.1,
+   "win_rate": 41.1,
    "max_drawdown_pct": 4.1,
    "months": {
     "2026-01": -17392.09,
@@ -11873,7 +11902,7 @@
     "2026-09": 10972.81,
     "2026-10": 2543.52,
     "2026-11": 43420.86,
-    "2026-12": 107718.13
+    "2026-12": 78969.57
    },
    "curve": [
     [
@@ -11918,11 +11947,21 @@
     ],
     [
      "2026-12",
-     1427042.54
+     1398293.98
     ]
    ],
    "first_trade": "2025-12-31",
    "trades_list": [
+    {
+     "name": "Infinity Infoway",
+     "symbol": "544567",
+     "entry_date": "2026-12-30",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 89554,
+     "pnl": -2195.36,
+     "pnl_pct": -2.45
+    },
     {
      "name": "Dr. Agarwal's Health Care",
      "symbol": "AGARWALEYE",
@@ -11937,21 +11976,61 @@
      "name": "Madhya Bharat Agro Products",
      "symbol": "MBAPL",
      "entry_date": "2026-12-29",
-     "closed_on": "2026-12-29",
+     "closed_on": "2026-12-30",
      "open": true,
-     "money": 185840,
-     "pnl": -1377.22,
-     "pnl_pct": -0.74
+     "money": 179108,
+     "pnl": -4130.28,
+     "pnl_pct": -2.31
     },
     {
      "name": "Infinity Infoway",
      "symbol": "544567",
      "entry_date": "2026-12-29",
-     "closed_on": "2026-12-29",
+     "closed_on": "2026-12-30",
      "open": true,
-     "money": 185752,
-     "pnl": 677.32,
-     "pnl_pct": 0.36
+     "money": 179108,
+     "pnl": -896.94,
+     "pnl_pct": -0.5
+    },
+    {
+     "name": "Metropolis Healt",
+     "symbol": "METROPOLIS",
+     "entry_date": "2026-12-21",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 82754,
+     "pnl": 1091.92,
+     "pnl_pct": 1.32
+    },
+    {
+     "name": "Sheetal Cool",
+     "symbol": "SCPL",
+     "entry_date": "2026-12-17",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 175160,
+     "pnl": 36702.34,
+     "pnl_pct": 20.95
+    },
+    {
+     "name": "United Polyfab",
+     "symbol": "UNITEDPOLY",
+     "entry_date": "2026-12-08",
+     "closed_on": "2026-12-30",
+     "open": false,
+     "money": 171174,
+     "pnl": -10925.37,
+     "pnl_pct": -6.38
+    },
+    {
+     "name": "Metropolis Healt",
+     "symbol": "METROPOLIS",
+     "entry_date": "2026-11-25",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 165508,
+     "pnl": 19137.01,
+     "pnl_pct": 11.56
     },
     {
      "name": "Astra Microwave Products Ltd",
@@ -11964,26 +12043,6 @@
      "pnl_pct": -1.77
     },
     {
-     "name": "Metropolis Healt",
-     "symbol": "METROPOLIS",
-     "entry_date": "2026-12-21",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 82754,
-     "pnl": 2984.89,
-     "pnl_pct": 3.61
-    },
-    {
-     "name": "Sheetal Cool",
-     "symbol": "SCPL",
-     "entry_date": "2026-12-17",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 175160,
-     "pnl": 35492.01,
-     "pnl_pct": 20.26
-    },
-    {
      "name": "Dr. Agarwal's Health Care",
      "symbol": "AGARWALEYE",
      "entry_date": "2026-12-15",
@@ -11992,16 +12051,6 @@
      "money": 176627,
      "pnl": 6284.57,
      "pnl_pct": 3.56
-    },
-    {
-     "name": "United Polyfab",
-     "symbol": "UNITEDPOLY",
-     "entry_date": "2026-12-08",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 171174,
-     "pnl": 6449.96,
-     "pnl_pct": 3.77
     },
     {
      "name": "Kovai Medical",
@@ -12032,16 +12081,6 @@
      "money": 165508,
      "pnl": 17159.54,
      "pnl_pct": 10.37
-    },
-    {
-     "name": "Metropolis Healt",
-     "symbol": "METROPOLIS",
-     "entry_date": "2026-11-25",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 165508,
-     "pnl": 23304.93,
-     "pnl_pct": 14.08
     },
     {
      "name": "KDDL Ltd",
@@ -13230,11 +13269,11 @@
     "max_drawdown_pct": 15.4
    },
    "2026": {
-    "final": 1440241.38,
+    "final": 1411226.93,
     "open_trades": 11,
-    "return_pct": 44.0,
-    "trades": 120,
-    "win_rate": 43.3,
+    "return_pct": 41.1,
+    "trades": 121,
+    "win_rate": 41.3,
     "max_drawdown_pct": 3.2
    }
   },
@@ -13254,32 +13293,32 @@
  "positional": {
   "entry_test": {
    "old": {
-    "return_pct": 39.7,
-    "trades": 136,
-    "win_rate": 29.4,
+    "return_pct": 39.4,
+    "trades": 137,
+    "win_rate": 28.5,
     "max_drawdown_pct": 10.7,
     "skipped": 88
    },
    "new": {
-    "return_pct": 36.3,
-    "trades": 136,
-    "win_rate": 28.7,
+    "return_pct": 36.0,
+    "trades": 137,
+    "win_rate": 27.7,
     "max_drawdown_pct": 10.7,
     "skipped": 87
    },
    "gap3": {
-    "return_pct": 36.1,
-    "trades": 136,
-    "win_rate": 28.7,
+    "return_pct": 35.7,
+    "trades": 137,
+    "win_rate": 27.7,
     "max_drawdown_pct": 10.7,
     "skipped": 85
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 41.9,
+    "return_pct": 41.7,
     "trades": 115,
-    "win_rate": 33.9,
+    "win_rate": 33.0,
     "max_drawdown_pct": 9.7,
     "skipped": 78,
     "addons": 0,
@@ -13288,12 +13327,12 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 36.3,
-    "trades": 136,
-    "win_rate": 28.7,
+    "return_pct": 36.0,
+    "trades": 137,
+    "win_rate": 27.7,
     "max_drawdown_pct": 10.7,
     "skipped": 87,
-    "addons": 56,
+    "addons": 57,
     "addon_closed": 48,
     "addon_win_rate": 25.0,
     "addon_avg_return_pct": -0.42
@@ -13301,40 +13340,40 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 36.3,
-    "trades": 136,
-    "win_rate": 28.7,
+    "return_pct": 36.0,
+    "trades": 137,
+    "win_rate": 27.7,
     "max_drawdown_pct": 10.7,
     "skipped": 87
    },
    "old_high_abc": {
-    "return_pct": 51.5,
-    "trades": 145,
-    "win_rate": 35.2,
+    "return_pct": 50.6,
+    "trades": 146,
+    "win_rate": 34.2,
     "max_drawdown_pct": 10.9,
     "skipped": 87
    },
    "below_old_high": 228
   },
   "report": {
-   "trades": 214,
+   "trades": 215,
    "open": 33,
    "wins": 65,
-   "losses": 149,
-   "win_rate": 30.4,
-   "total_pnl": 752264.59,
-   "open_pnl": 286528.73,
+   "losses": 150,
+   "win_rate": 30.2,
+   "total_pnl": 745882.62,
+   "open_pnl": 264823.83,
    "avg_win": 24255.08,
-   "avg_loss": -5532.32,
-   "profit_factor": 1.91,
-   "expectancy": 3515.26,
-   "avg_return_pct": 3.47,
+   "avg_loss": -5537.98,
+   "profit_factor": 1.9,
+   "expectancy": 3469.22,
+   "avg_return_pct": 3.43,
    "best": 121351.25,
    "worst": -10974.46,
    "max_drawdown": 187530.29,
-   "avg_hold_days": 36.6,
+   "avg_hold_days": 36.5,
    "first": "2025-01-03",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "curve": [
     [
      "2025-01-10",
@@ -14191,6 +14230,10 @@
     [
      "2026-12-29",
      752264.59
+    ],
+    [
+     "2026-12-30",
+     745882.62
     ]
    ],
    "months": {
@@ -14216,12 +14259,28 @@
     "2026-09": 24950.97,
     "2026-10": 593227.31,
     "2026-11": 36268.69,
-    "2026-12": -16169.74
+    "2026-12": -22551.71
    },
-   "without_best": 630913.34,
+   "without_best": 624531.37,
    "best_trade": "MTAR Technologies 2025-10-03"
   },
   "trades": [
+   {
+    "symbol": "544567",
+    "name": "Infinity Infoway",
+    "entry_date": "2026-12-30",
+    "entry": 929.2,
+    "qty": 53,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": -1207.27,
+    "type": "positional",
+    "regime": ""
+   },
    {
     "symbol": "544567",
     "name": "Infinity Infoway",
@@ -14234,7 +14293,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 362.09,
+    "open_pnl": -497.28,
     "type": "positional",
     "regime": ""
    },
@@ -14266,7 +14325,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -740.21,
+    "open_pnl": -2303.32,
     "type": "positional",
     "regime": ""
    },
@@ -14330,7 +14389,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 8711.34,
+    "open_pnl": 7881.0,
     "type": "positional",
     "regime": ""
    },
@@ -14371,7 +14430,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 1781.25,
+    "open_pnl": 651.61,
     "type": "positional",
     "regime": ""
    },
@@ -14437,7 +14496,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -2773.67,
+    "open_pnl": -3409.4,
     "type": "positional",
     "regime": ""
    },
@@ -14473,12 +14532,21 @@
     "entry": 765.48,
     "qty": 130,
     "status": "open",
-    "pnl": 0.0,
+    "pnl": 14697.72,
     "pnl_pct": null,
     "hold_days": null,
     "closed_on": null,
-    "exits": [],
-    "open_pnl": 20862.44,
+    "exits": [
+     {
+      "date": "2026-12-30",
+      "qty": 65,
+      "price": 995.12,
+      "reason": "Target +30% (50% booked)",
+      "pnl": 14697.72,
+      "charges": 228.88
+     }
+    ],
+    "open_pnl": 11118.84,
     "type": "positional",
     "regime": ""
    },
@@ -14554,13 +14622,22 @@
     "entry_date": "2026-12-08",
     "entry": 55.55,
     "qty": 1800,
-    "status": "open",
-    "pnl": 0.0,
-    "pnl_pct": null,
-    "hold_days": null,
-    "closed_on": null,
-    "exits": [],
-    "open_pnl": 3767.69,
+    "status": "closed",
+    "pnl": -6381.97,
+    "pnl_pct": -6.38,
+    "hold_days": 22,
+    "closed_on": "2026-12-30",
+    "exits": [
+     {
+      "date": "2026-12-30",
+      "qty": 1800,
+      "price": 52.22,
+      "reason": "Stop loss (6% max risk)",
+      "pnl": -6381.97,
+      "charges": 387.97
+     }
+    ],
+    "open_pnl": null,
     "type": "positional",
     "regime": ""
    },
@@ -14902,7 +14979,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 14027.24,
+    "open_pnl": 11518.57,
     "type": "positional",
     "regime": ""
    },
@@ -15932,7 +16009,7 @@
       "charges": 114.82
      }
     ],
-    "open_pnl": 17210.58,
+    "open_pnl": 17376.65,
     "type": "positional",
     "regime": ""
    },
@@ -16504,7 +16581,7 @@
       "charges": 229.96
      }
     ],
-    "open_pnl": 45113.12,
+    "open_pnl": 45487.57,
     "type": "positional",
     "regime": ""
    },
@@ -20532,21 +20609,21 @@
     "regime": ""
    }
   ],
-  "as_of": "2026-12-30",
-  "stocks": 197,
+  "as_of": "2026-12-31",
+  "stocks": 186,
   "last2y": {
-   "start": "2024-12-30",
+   "start": "2024-12-31",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1363056.24,
-   "profit": 363056.24,
-   "open_trades": 10,
-   "return_pct": 36.3,
-   "trades": 136,
+   "final": 1359745.68,
+   "profit": 359745.68,
+   "open_trades": 11,
+   "return_pct": 36.0,
+   "trades": 137,
    "skipped": 87,
-   "wins": 39,
+   "wins": 38,
    "pauses": 0,
-   "win_rate": 28.7,
+   "win_rate": 27.7,
    "max_drawdown_pct": 10.7,
    "months": {
     "2025-01": -34512.61,
@@ -20570,7 +20647,7 @@
     "2026-09": -1085.82,
     "2026-10": 143114.5,
     "2026-11": -33253.66,
-    "2026-12": -7303.63
+    "2026-12": -10614.19
    },
    "curve": [
     [
@@ -20659,11 +20736,21 @@
     ],
     [
      "2026-12",
-     1363056.26
+     1359745.7
     ]
    ],
    "first_trade": "2025-01-02",
    "trades_list": [
+    {
+     "name": "Infinity Infoway",
+     "symbol": "544567",
+     "entry_date": "2026-12-30",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 77666,
+     "pnl": -1903.92,
+     "pnl_pct": -2.45
+    },
     {
      "name": "Dr. Agarwal's Health Care",
      "symbol": "AGARWALEYE",
@@ -20678,21 +20765,51 @@
      "name": "Madhya Bharat Agro Products",
      "symbol": "MBAPL",
      "entry_date": "2026-12-29",
-     "closed_on": "2026-12-29",
+     "closed_on": "2026-12-30",
      "open": true,
-     "money": 163838,
-     "pnl": -1214.17,
-     "pnl_pct": -0.74
+     "money": 155331,
+     "pnl": -3581.97,
+     "pnl_pct": -2.31
     },
     {
      "name": "Infinity Infoway",
      "symbol": "544567",
      "entry_date": "2026-12-29",
-     "closed_on": "2026-12-29",
+     "closed_on": "2026-12-30",
      "open": true,
-     "money": 163767,
-     "pnl": 597.16,
-     "pnl_pct": 0.36
+     "money": 155331,
+     "pnl": -777.87,
+     "pnl_pct": -0.5
+    },
+    {
+     "name": "Vadilal Inds.",
+     "symbol": "VADILALIND",
+     "entry_date": "2026-12-22",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 155104,
+     "pnl": 12568.9,
+     "pnl_pct": 8.1
+    },
+    {
+     "name": "Sheetal Cool",
+     "symbol": "SCPL",
+     "entry_date": "2026-12-17",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 157511,
+     "pnl": 40863.11,
+     "pnl_pct": 25.94
+    },
+    {
+     "name": "Metropolis Healt",
+     "symbol": "METROPOLIS",
+     "entry_date": "2026-11-25",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 166030,
+     "pnl": 19197.35,
+     "pnl_pct": 11.56
     },
     {
      "name": "NGL Fine Chem",
@@ -20705,26 +20822,6 @@
      "pnl_pct": -0.29
     },
     {
-     "name": "Vadilal Inds.",
-     "symbol": "VADILALIND",
-     "entry_date": "2026-12-22",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 155104,
-     "pnl": 13893.16,
-     "pnl_pct": 8.96
-    },
-    {
-     "name": "Sheetal Cool",
-     "symbol": "SCPL",
-     "entry_date": "2026-12-17",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 157511,
-     "pnl": 33021.61,
-     "pnl_pct": 20.96
-    },
-    {
      "name": "Mega Flex Plast.",
      "symbol": "MEGAFLEX",
      "entry_date": "2026-11-27",
@@ -20733,16 +20830,6 @@
      "money": 164443,
      "pnl": 12446.56,
      "pnl_pct": 7.57
-    },
-    {
-     "name": "Metropolis Healt",
-     "symbol": "METROPOLIS",
-     "entry_date": "2026-11-25",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 166030,
-     "pnl": 23378.41,
-     "pnl_pct": 14.08
     },
     {
      "name": "Dr. Agarwal's Health Care",
@@ -22027,7 +22114,7 @@
    ]
   },
   "year2": {
-   "start": "2024-12-30",
+   "start": "2024-12-31",
    "capital": 1000000.0,
    "pct": 12.0,
    "final": 1065763.46,
@@ -22704,18 +22791,18 @@
    ]
   },
   "year1": {
-   "start": "2025-12-30",
+   "start": "2025-12-31",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1281246.13,
-   "profit": 281246.13,
-   "open_trades": 10,
-   "return_pct": 28.1,
-   "trades": 78,
+   "final": 1277562.89,
+   "profit": 277562.89,
+   "open_trades": 11,
+   "return_pct": 27.8,
+   "trades": 79,
    "skipped": 74,
-   "wins": 27,
+   "wins": 26,
    "pauses": 0,
-   "win_rate": 34.6,
+   "win_rate": 32.9,
    "max_drawdown_pct": 3.0,
    "months": {
     "2026-01": -19162.99,
@@ -22728,7 +22815,7 @@
     "2026-09": 20912.08,
     "2026-10": 104148.51,
     "2026-11": -9304.58,
-    "2026-12": -16645.71
+    "2026-12": -20328.95
    },
    "curve": [
     [
@@ -22773,11 +22860,21 @@
     ],
     [
      "2026-12",
-     1281246.14
+     1277562.9
     ]
    ],
    "first_trade": "2025-12-31",
    "trades_list": [
+    {
+     "name": "Infinity Infoway",
+     "symbol": "544567",
+     "entry_date": "2026-12-30",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 73593,
+     "pnl": -1804.07,
+     "pnl_pct": -2.45
+    },
     {
      "name": "Dr. Agarwal's Health Care",
      "symbol": "AGARWALEYE",
@@ -22792,21 +22889,51 @@
      "name": "Madhya Bharat Agro Products",
      "symbol": "MBAPL",
      "entry_date": "2026-12-29",
-     "closed_on": "2026-12-29",
+     "closed_on": "2026-12-30",
      "open": true,
-     "money": 154004,
-     "pnl": -1141.29,
-     "pnl_pct": -0.74
+     "money": 147185,
+     "pnl": -3394.12,
+     "pnl_pct": -2.31
     },
     {
      "name": "Infinity Infoway",
      "symbol": "544567",
      "entry_date": "2026-12-29",
-     "closed_on": "2026-12-29",
+     "closed_on": "2026-12-30",
      "open": true,
-     "money": 153936,
-     "pnl": 561.31,
-     "pnl_pct": 0.36
+     "money": 147185,
+     "pnl": -737.07,
+     "pnl_pct": -0.5
+    },
+    {
+     "name": "Metropolis Healt",
+     "symbol": "METROPOLIS",
+     "entry_date": "2026-12-21",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 78608,
+     "pnl": 1037.22,
+     "pnl_pct": 1.32
+    },
+    {
+     "name": "Sheetal Cool",
+     "symbol": "SCPL",
+     "entry_date": "2026-12-17",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 149230,
+     "pnl": 38714.95,
+     "pnl_pct": 25.94
+    },
+    {
+     "name": "Metropolis Healt",
+     "symbol": "METROPOLIS",
+     "entry_date": "2026-11-25",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 157216,
+     "pnl": 18178.23,
+     "pnl_pct": 11.56
     },
     {
      "name": "NGL Fine Chem",
@@ -22819,26 +22946,6 @@
      "pnl_pct": -0.29
     },
     {
-     "name": "Metropolis Healt",
-     "symbol": "METROPOLIS",
-     "entry_date": "2026-12-21",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 78608,
-     "pnl": 2835.35,
-     "pnl_pct": 3.61
-    },
-    {
-     "name": "Sheetal Cool",
-     "symbol": "SCPL",
-     "entry_date": "2026-12-17",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 149230,
-     "pnl": 31285.67,
-     "pnl_pct": 20.96
-    },
-    {
      "name": "Mega Flex Plast.",
      "symbol": "MEGAFLEX",
      "entry_date": "2026-11-27",
@@ -22847,16 +22954,6 @@
      "money": 155747,
      "pnl": 11788.36,
      "pnl_pct": 7.57
-    },
-    {
-     "name": "Metropolis Healt",
-     "symbol": "METROPOLIS",
-     "entry_date": "2026-11-25",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 157216,
-     "pnl": 22137.34,
-     "pnl_pct": 14.08
     },
     {
      "name": "Dr. Agarwal's Health Care",
@@ -23635,12 +23732,12 @@
     "max_drawdown_pct": 10.7
    },
    "2026": {
-    "final": 1289145.61,
-    "open_trades": 10,
-    "return_pct": 28.9,
-    "trades": 75,
-    "win_rate": 34.7,
-    "max_drawdown_pct": 2.0
+    "final": 1285439.66,
+    "open_trades": 11,
+    "return_pct": 28.5,
+    "trades": 76,
+    "win_rate": 32.9,
+    "max_drawdown_pct": 2.3
    }
   },
   "stocks_with_history": {
@@ -23659,32 +23756,32 @@
  "switch": {
   "entry_test": {
    "old": {
-    "return_pct": 48.2,
-    "trades": 149,
-    "win_rate": 34.2,
+    "return_pct": 48.0,
+    "trades": 150,
+    "win_rate": 33.3,
     "max_drawdown_pct": 8.5,
     "skipped": 91
    },
    "new": {
-    "return_pct": 42.0,
-    "trades": 151,
-    "win_rate": 33.1,
+    "return_pct": 41.9,
+    "trades": 152,
+    "win_rate": 32.2,
     "max_drawdown_pct": 9.1,
     "skipped": 90
    },
    "gap3": {
-    "return_pct": 42.3,
-    "trades": 150,
-    "win_rate": 33.3,
+    "return_pct": 42.2,
+    "trades": 151,
+    "win_rate": 32.5,
     "max_drawdown_pct": 9.1,
     "skipped": 87
    }
   },
   "pyramid_test": {
    "none": {
-    "return_pct": 57.3,
+    "return_pct": 57.4,
     "trades": 131,
-    "win_rate": 35.9,
+    "win_rate": 35.1,
     "max_drawdown_pct": 8.5,
     "skipped": 79,
     "addons": 0,
@@ -23693,12 +23790,12 @@
     "addon_avg_return_pct": null
    },
    "add1": {
-    "return_pct": 42.0,
-    "trades": 151,
-    "win_rate": 33.1,
+    "return_pct": 41.9,
+    "trades": 152,
+    "win_rate": 32.2,
     "max_drawdown_pct": 9.1,
     "skipped": 90,
-    "addons": 52,
+    "addons": 53,
     "addon_closed": 46,
     "addon_win_rate": 32.6,
     "addon_avg_return_pct": 2.3
@@ -23706,40 +23803,40 @@
   },
   "oldhigh_test": {
    "current": {
-    "return_pct": 42.0,
-    "trades": 151,
-    "win_rate": 33.1,
+    "return_pct": 41.9,
+    "trades": 152,
+    "win_rate": 32.2,
     "max_drawdown_pct": 9.1,
     "skipped": 90
    },
    "old_high_abc": {
-    "return_pct": 31.0,
-    "trades": 168,
-    "win_rate": 37.5,
+    "return_pct": 30.2,
+    "trades": 169,
+    "win_rate": 36.7,
     "max_drawdown_pct": 10.8,
     "skipped": 84
    },
    "below_old_high": 240
   },
   "report": {
-   "trades": 233,
+   "trades": 234,
    "open": 29,
    "wins": 77,
-   "losses": 156,
-   "win_rate": 33.0,
-   "total_pnl": 748196.63,
-   "open_pnl": 146525.63,
+   "losses": 157,
+   "win_rate": 32.9,
+   "total_pnl": 741814.66,
+   "open_pnl": 124399.18,
    "avg_win": 20514.15,
-   "avg_loss": -5329.44,
-   "profit_factor": 1.9,
-   "expectancy": 3211.14,
-   "avg_return_pct": 3.46,
+   "avg_loss": -5336.15,
+   "profit_factor": 1.89,
+   "expectancy": 3170.15,
+   "avg_return_pct": 3.42,
    "best": 70949.98,
    "worst": -10974.46,
    "max_drawdown": 154919.93,
-   "avg_hold_days": 28.6,
+   "avg_hold_days": 28.5,
    "first": "2025-01-03",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "curve": [
     [
      "2025-01-10",
@@ -24672,6 +24769,10 @@
     [
      "2026-12-29",
      748196.63
+    ],
+    [
+     "2026-12-30",
+     741814.66
     ]
    ],
    "months": {
@@ -24697,12 +24798,28 @@
     "2026-09": 212004.0,
     "2026-10": 633858.52,
     "2026-11": -35495.66,
-    "2026-12": -103769.36
+    "2026-12": -110151.33
    },
-   "without_best": 677246.65,
+   "without_best": 670864.68,
    "best_trade": "Univastu India 2026-06-12"
   },
   "trades": [
+   {
+    "symbol": "544567",
+    "name": "Infinity Infoway",
+    "entry_date": "2026-12-30",
+    "entry": 929.2,
+    "qty": 53,
+    "status": "open",
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "hold_days": null,
+    "closed_on": null,
+    "exits": [],
+    "open_pnl": -1207.27,
+    "type": "positional",
+    "regime": "Smallcap 100 19,640 above EMA 50 19,552 → Positional exits"
+   },
    {
     "symbol": "544567",
     "name": "Infinity Infoway",
@@ -24715,7 +24832,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 362.09,
+    "open_pnl": -497.28,
     "type": "positional",
     "regime": "Smallcap 100 19,668 above EMA 50 19,549 → Positional exits"
    },
@@ -24747,7 +24864,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -740.21,
+    "open_pnl": -2303.32,
     "type": "positional",
     "regime": "Smallcap 100 19,668 above EMA 50 19,549 → Positional exits"
    },
@@ -24836,7 +24953,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 1781.25,
+    "open_pnl": 651.61,
     "type": "positional",
     "regime": "Smallcap 100 20,004 above EMA 50 19,508 → Positional exits"
    },
@@ -24927,7 +25044,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": -2773.67,
+    "open_pnl": -3409.4,
     "type": "positional",
     "regime": "Smallcap 100 19,839 above EMA 50 19,488 → Positional exits"
    },
@@ -24963,12 +25080,21 @@
     "entry": 765.48,
     "qty": 130,
     "status": "open",
-    "pnl": 0.0,
+    "pnl": 14697.72,
     "pnl_pct": null,
     "hold_days": null,
     "closed_on": null,
-    "exits": [],
-    "open_pnl": 20862.44,
+    "exits": [
+     {
+      "date": "2026-12-30",
+      "qty": 65,
+      "price": 995.12,
+      "reason": "Target +30% (50% booked)",
+      "pnl": 14697.72,
+      "charges": 228.88
+     }
+    ],
+    "open_pnl": 11118.84,
     "type": "positional",
     "regime": "Smallcap 100 19,659 above EMA 50 19,474 → Positional exits"
    },
@@ -25044,13 +25170,22 @@
     "entry_date": "2026-12-08",
     "entry": 55.55,
     "qty": 1800,
-    "status": "open",
-    "pnl": 0.0,
-    "pnl_pct": null,
-    "hold_days": null,
-    "closed_on": null,
-    "exits": [],
-    "open_pnl": 3767.69,
+    "status": "closed",
+    "pnl": -6381.97,
+    "pnl_pct": -6.38,
+    "hold_days": 22,
+    "closed_on": "2026-12-30",
+    "exits": [
+     {
+      "date": "2026-12-30",
+      "qty": 1800,
+      "price": 52.22,
+      "reason": "Stop loss (6% max risk)",
+      "pnl": -6381.97,
+      "charges": 387.97
+     }
+    ],
+    "open_pnl": null,
     "type": "positional",
     "regime": "Smallcap 100 19,918 above EMA 50 19,347 → Positional exits"
    },
@@ -25408,7 +25543,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 14027.24,
+    "open_pnl": 11518.57,
     "type": "positional",
     "regime": "Smallcap 100 19,314 above EMA 50 19,215 → Positional exits"
    },
@@ -25740,7 +25875,7 @@
       "charges": 229.7
      }
     ],
-    "open_pnl": 12690.63,
+    "open_pnl": 12937.34,
     "type": "positional",
     "regime": "Smallcap 100 18,464 below EMA 50 19,152 → Swing exits"
    },
@@ -27541,7 +27676,7 @@
     "hold_days": null,
     "closed_on": null,
     "exits": [],
-    "open_pnl": 23440.57,
+    "open_pnl": 22482.49,
     "type": "positional",
     "regime": "Smallcap 100 19,423 above EMA 50 18,407 → Positional exits"
    },
@@ -31467,21 +31602,21 @@
     "regime": "Smallcap 100 18,960 above EMA 50 18,815 → Positional exits"
    }
   ],
-  "as_of": "2026-12-30",
-  "stocks": 197,
+  "as_of": "2026-12-31",
+  "stocks": 186,
   "last2y": {
-   "start": "2024-12-30",
+   "start": "2024-12-31",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1420452.8,
-   "profit": 420452.8,
-   "open_trades": 12,
-   "return_pct": 42.0,
-   "trades": 151,
+   "final": 1419019.98,
+   "profit": 419019.98,
+   "open_trades": 13,
+   "return_pct": 41.9,
+   "trades": 152,
    "skipped": 90,
-   "wins": 50,
+   "wins": 49,
    "pauses": 0,
-   "win_rate": 33.1,
+   "win_rate": 32.2,
    "max_drawdown_pct": 9.1,
    "months": {
     "2025-01": -15638.05,
@@ -31506,7 +31641,7 @@
     "2026-09": 58463.07,
     "2026-10": 166292.2,
     "2026-11": -48244.15,
-    "2026-12": 87105.17
+    "2026-12": 85672.34
    },
    "curve": [
     [
@@ -31599,11 +31734,21 @@
     ],
     [
      "2026-12",
-     1420452.87
+     1419020.04
     ]
    ],
    "first_trade": "2025-01-02",
    "trades_list": [
+    {
+     "name": "Infinity Infoway",
+     "symbol": "544567",
+     "entry_date": "2026-12-30",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 80675,
+     "pnl": -1977.69,
+     "pnl_pct": -2.45
+    },
     {
      "name": "Dr. Agarwal's Health Care",
      "symbol": "AGARWALEYE",
@@ -31618,21 +31763,51 @@
      "name": "Madhya Bharat Agro Products",
      "symbol": "MBAPL",
      "entry_date": "2026-12-29",
-     "closed_on": "2026-12-29",
+     "closed_on": "2026-12-30",
      "open": true,
-     "money": 170728,
-     "pnl": -1265.23,
-     "pnl_pct": -0.74
+     "money": 161350,
+     "pnl": -3720.76,
+     "pnl_pct": -2.31
     },
     {
      "name": "Infinity Infoway",
      "symbol": "544567",
      "entry_date": "2026-12-29",
-     "closed_on": "2026-12-29",
+     "closed_on": "2026-12-30",
      "open": true,
-     "money": 170654,
-     "pnl": 622.27,
-     "pnl_pct": 0.36
+     "money": 161350,
+     "pnl": -808.01,
+     "pnl_pct": -0.5
+    },
+    {
+     "name": "Sheetal Cool",
+     "symbol": "SCPL",
+     "entry_date": "2026-12-17",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 161692,
+     "pnl": 41947.83,
+     "pnl_pct": 25.94
+    },
+    {
+     "name": "Metropolis Healt",
+     "symbol": "METROPOLIS",
+     "entry_date": "2026-11-25",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 160002,
+     "pnl": 18500.31,
+     "pnl_pct": 11.56
+    },
+    {
+     "name": "Nupur Recyclers",
+     "symbol": "NRL",
+     "entry_date": "2026-11-02",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 166076,
+     "pnl": 46043.57,
+     "pnl_pct": 27.72
     },
     {
      "name": "NGL Fine Chem",
@@ -31655,16 +31830,6 @@
      "pnl_pct": -4.28
     },
     {
-     "name": "Sheetal Cool",
-     "symbol": "SCPL",
-     "entry_date": "2026-12-17",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 161692,
-     "pnl": 33898.17,
-     "pnl_pct": 20.96
-    },
-    {
      "name": "Panache Digilife",
      "symbol": "PANACHE",
      "entry_date": "2026-11-30",
@@ -31673,16 +31838,6 @@
      "money": 83038,
      "pnl": 5591.11,
      "pnl_pct": 6.73
-    },
-    {
-     "name": "Metropolis Healt",
-     "symbol": "METROPOLIS",
-     "entry_date": "2026-11-25",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 160002,
-     "pnl": 22529.56,
-     "pnl_pct": 14.08
     },
     {
      "name": "Dr. Agarwal's Health Care",
@@ -31713,16 +31868,6 @@
      "money": 166076,
      "pnl": 55292.24,
      "pnl_pct": 33.29
-    },
-    {
-     "name": "Nupur Recyclers",
-     "symbol": "NRL",
-     "entry_date": "2026-11-02",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 166076,
-     "pnl": 45633.31,
-     "pnl_pct": 27.48
     },
     {
      "name": "KDDL Ltd",
@@ -33117,7 +33262,7 @@
    ]
   },
   "year2": {
-   "start": "2024-12-30",
+   "start": "2024-12-31",
    "capital": 1000000.0,
    "pct": 12.0,
    "final": 949441.27,
@@ -33934,18 +34079,18 @@
    ]
   },
   "year1": {
-   "start": "2025-12-30",
+   "start": "2025-12-31",
    "capital": 1000000.0,
    "pct": 12.0,
-   "final": 1496419.14,
-   "profit": 496419.14,
-   "open_trades": 12,
-   "return_pct": 49.6,
-   "trades": 78,
+   "final": 1494909.7,
+   "profit": 494909.7,
+   "open_trades": 13,
+   "return_pct": 49.5,
+   "trades": 79,
    "skipped": 83,
-   "wins": 30,
+   "wins": 29,
    "pauses": 0,
-   "win_rate": 38.5,
+   "win_rate": 36.7,
    "max_drawdown_pct": 3.5,
    "months": {
     "2026-01": -16054.25,
@@ -33958,7 +34103,7 @@
     "2026-09": 61589.69,
     "2026-10": 175185.55,
     "2026-11": -50824.26,
-    "2026-12": 91763.55
+    "2026-12": 90254.09
    },
    "curve": [
     [
@@ -34003,11 +34148,21 @@
     ],
     [
      "2026-12",
-     1496419.12
+     1494909.66
     ]
    ],
    "first_trade": "2025-12-31",
    "trades_list": [
+    {
+     "name": "Infinity Infoway",
+     "symbol": "544567",
+     "entry_date": "2026-12-30",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 84990,
+     "pnl": -2083.46,
+     "pnl_pct": -2.45
+    },
     {
      "name": "Dr. Agarwal's Health Care",
      "symbol": "AGARWALEYE",
@@ -34022,21 +34177,51 @@
      "name": "Madhya Bharat Agro Products",
      "symbol": "MBAPL",
      "entry_date": "2026-12-29",
-     "closed_on": "2026-12-29",
+     "closed_on": "2026-12-30",
      "open": true,
-     "money": 179859,
-     "pnl": -1332.9,
-     "pnl_pct": -0.74
+     "money": 169979,
+     "pnl": -3919.75,
+     "pnl_pct": -2.31
     },
     {
      "name": "Infinity Infoway",
      "symbol": "544567",
      "entry_date": "2026-12-29",
-     "closed_on": "2026-12-29",
+     "closed_on": "2026-12-30",
      "open": true,
-     "money": 179780,
-     "pnl": 655.55,
-     "pnl_pct": 0.36
+     "money": 169979,
+     "pnl": -851.22,
+     "pnl_pct": -0.5
+    },
+    {
+     "name": "Sheetal Cool",
+     "symbol": "SCPL",
+     "entry_date": "2026-12-17",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 170339,
+     "pnl": 44191.22,
+     "pnl_pct": 25.94
+    },
+    {
+     "name": "Metropolis Healt",
+     "symbol": "METROPOLIS",
+     "entry_date": "2026-11-25",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 168559,
+     "pnl": 19489.71,
+     "pnl_pct": 11.56
+    },
+    {
+     "name": "Nupur Recyclers",
+     "symbol": "NRL",
+     "entry_date": "2026-11-02",
+     "closed_on": "2026-12-30",
+     "open": true,
+     "money": 174958,
+     "pnl": 48506.0,
+     "pnl_pct": 27.72
     },
     {
      "name": "NGL Fine Chem",
@@ -34059,16 +34244,6 @@
      "pnl_pct": -4.28
     },
     {
-     "name": "Sheetal Cool",
-     "symbol": "SCPL",
-     "entry_date": "2026-12-17",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 170339,
-     "pnl": 35711.06,
-     "pnl_pct": 20.96
-    },
-    {
      "name": "Panache Digilife",
      "symbol": "PANACHE",
      "entry_date": "2026-11-30",
@@ -34077,16 +34252,6 @@
      "money": 87479,
      "pnl": 5890.12,
      "pnl_pct": 6.73
-    },
-    {
-     "name": "Metropolis Healt",
-     "symbol": "METROPOLIS",
-     "entry_date": "2026-11-25",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 168559,
-     "pnl": 23734.45,
-     "pnl_pct": 14.08
     },
     {
      "name": "Dr. Agarwal's Health Care",
@@ -34117,16 +34282,6 @@
      "money": 174958,
      "pnl": 58249.29,
      "pnl_pct": 33.29
-    },
-    {
-     "name": "Nupur Recyclers",
-     "symbol": "NRL",
-     "entry_date": "2026-11-02",
-     "closed_on": "2026-12-29",
-     "open": true,
-     "money": 174958,
-     "pnl": 48073.79,
-     "pnl_pct": 27.48
     },
     {
      "name": "KDDL Ltd",
@@ -34865,11 +35020,11 @@
     "max_drawdown_pct": 9.1
    },
    "2026": {
-    "final": 1509177.63,
-    "open_trades": 12,
-    "return_pct": 50.9,
-    "trades": 75,
-    "win_rate": 38.7,
+    "final": 1507655.31,
+    "open_trades": 13,
+    "return_pct": 50.8,
+    "trades": 76,
+    "win_rate": 36.8,
     "max_drawdown_pct": 3.5
    }
   },
@@ -39046,10 +39201,10 @@
     "regime": ""
    }
   ],
-  "as_of": "2026-12-30",
-  "stocks": 197,
+  "as_of": "2026-12-31",
+  "stocks": 186,
   "last2y": {
-   "start": "2024-12-30",
+   "start": "2024-12-31",
    "capital": 1000000.0,
    "pct": 10.0,
    "final": 1254126.12,
@@ -40071,7 +40226,7 @@
    ]
   },
   "year2": {
-   "start": "2024-12-30",
+   "start": "2024-12-31",
    "capital": 1000000.0,
    "pct": 10.0,
    "final": 906734.12,
@@ -40588,7 +40743,7 @@
    ]
   },
   "year1": {
-   "start": "2025-12-30",
+   "start": "2025-12-31",
    "capital": 1000000.0,
    "pct": 10.0,
    "final": 1443831.45,
@@ -41275,7 +41430,7 @@
     "partial": false
    },
    "2026": {
-    "change": 10.9,
+    "change": 8.7,
     "above_ema50_days_pct": 65,
     "phase": "sideways",
     "partial": true
