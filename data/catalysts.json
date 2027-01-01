@@ -55056,5 +55056,295 @@
    "results_upto": "Sep 2026",
    "date": "2026-12-31"
   }
+ },
+ "BECTORFOOD": {
+  "text": "⚠ Slow growth. Mrs Bectors makes Cremica biscuits, English Oven bread and buns, and supplies QSR chains, with exports about 35% of sales. Q2 FY27 was its ==highest-ever quarterly revenue at ₹630.5 cr (+14.3% YoY)==, with ==PAT of ₹45.7 cr (+25.3%)== and EBITDA margin of 13.1%. In H1 FY27, revenue grew ==+15.1%== and PAT ==+25.4%==. Management guides ==mid-teens FY27 revenue growth== and a ==14% EBITDA margin by Q4 FY27==, helped by price hikes of 5-6% for the year.\nWatch: guidance is below your 20% rule – removal at the monthly review (unless actual sales growth is 20%+).",
+  "date": "2027-01-01",
+  "sources": [
+   [
+    "Mrs Bectors Food reports 14.3% revenue growth and 25.3% PAT growth in Q2 FY27 (Equitybulls)",
+    "https://www.equitybulls.com/news/378535/mrs-bectors-food-reports-14-3-revenue-growth-and-25-3-pat-growth-in-q2-fy27"
+   ],
+   [
+    "Mrs. Bectors Food Specialities Q2 FY27 Concall: 40,000 New Outlets & Outlook (Sovrenn)",
+    "https://www.sovrenn.com/knowledge/mrs-bectors-food-specialities-q2-fy27-concall-40-000-new-outlets-outlook"
+   ],
+   [
+    "Mrs Bectors Q1 FY27 concall monitor (Multibagg)",
+    "https://www.multibagg.ai/deep-dive/concall-monitor/mrs-bectors-food-specialities-ltd-MBEQU2200/q1-fy27"
+   ],
+   [
+    "Mrs. Bectors Concall Summary Q4 & FY26 (Sovrenn)",
+    "https://www.sovrenn.com/knowledge/mrs-bectors-food-specialities-concall-summary-key-highlights-and-q4-and-fy-26-results"
+   ],
+   [
+    "Mrs Bectors shareholding pattern (Trendlyne)",
+    "https://trendlyne.com/equity/share-holding/369403/BECTORFOOD/latest/mrs-bectors-food-specialities-ltd"
+   ],
+   [
+    "Mrs. Bector's reports 14.3% Q2 FY27 net revenue growth (Investywise)",
+    "https://www.investywise.com/mrs-bector-s-investor-presentation-for-q2-h1-fy27/"
+   ]
+  ],
+  "guide": {
+   "rev": {
+    "fy": "FY27",
+    "pct": [
+     14,
+     16
+    ],
+    "text": "Mid-teens revenue growth for FY27 (Q1 call, Aug 2026). Repeated in the Q2 call: domestic and exports both mid-teens."
+   },
+   "margin": {
+    "fy": "FY27",
+    "kind": "EBITDA",
+    "pct": [
+     13.5,
+     14
+    ],
+    "text": "13.5-14% EBITDA margin targeted for Q4 FY27 (exit rate), then about 14%. Long term 15-16% by FY30."
+   },
+   "note": "Price hikes of about 3% in Q2 and 5-6% for FY27. FY27 capex about ₹200 cr, funded about 60% internally and 40% by debt. Next milestone is ₹4,000 cr revenue in about 4 years."
+  },
+  "structural": "New bakery plants at ==Kolkata (commissioned Jan 2026, about ₹20 cr)== and ==Khopoli/Mumbai (commissioned Mar 2026)== are ramping up and take English Oven into East and West India. ==FY27 capex of about ₹200 cr== is planned, and a ==Bengaluru site== has been shortlisted. Distribution is expanding fast, with ==about 30,000 outlets added in Q2== and a target of about 1 million outlets by 2030. Quick commerce is now about 22% of B2C sales. Benefit: national bakery reach and more capacity to support mid-teens growth.",
+  "nextq": {
+   "q": "Dec 2026",
+   "sales_g": 15,
+   "profit_g": 22,
+   "eps": 1.32,
+   "eps_g": 22,
+   "opm": 13,
+   "note": "Basis: ==mid-teens revenue guidance==, most cost inflation covered by price hikes in Q3, and ==14% EBITDA by Q4==. Reported H1 PAT grew 25%.",
+   "date": "2027-01-01"
+  },
+  "cx": {
+   "items": [
+    {
+     "what": "Khopoli (Mumbai) bakery plant ramp-up",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-03-01",
+     "expected": "2027-03",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Kolkata bakery plant (East India entry)",
+     "kind": "plant",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-01-01",
+     "expected": "2027-03",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "FY27 capex about ₹200 cr incl. Bengaluru site",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-08-07",
+     "expected": "2027-12",
+     "status": "upcoming",
+     "source": "concall"
+    },
+    {
+     "what": "Price hikes of 5-6% in FY27 to offset inflation",
+     "kind": "price",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-07-01",
+     "expected": "2027-03",
+     "status": "running",
+     "source": "concall"
+    },
+    {
+     "what": "Record Q2 FY27 results: revenue +14.3%, PAT +25.3%",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-04",
+     "expected": "2026-11",
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "Exports slowed by Middle East crisis and shipping delays",
+     "kind": "export",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-07-01",
+     "expected": "2027-03",
+     "status": "running",
+     "source": "concall"
+    }
+   ],
+   "guide_hist": [
+    {
+     "date": "2026-08",
+     "what": "FY27 revenue growth",
+     "from": 15,
+     "to": 15,
+     "dir": "kept"
+    },
+    {
+     "date": "2026-11",
+     "what": "FY27 revenue growth",
+     "from": 15,
+     "to": 15,
+     "dir": "kept"
+    }
+   ],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": true,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": true,
+    "other": [
+     "Middle East shipping and freight disruption hurting exports",
+     "US tariff risk",
+     "Export incentives not yet received",
+     "FII and MF holdings cut in Sep 2026 quarter"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": -1.35,
+    "fii_change_qtr": -2.04,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": null,
+   "stage_quarters": null,
+   "results_upto": "Sep 2026",
+   "date": "2027-01-01"
+  }
+ },
+ "HAWKINCOOK": {
+  "text": "Hawkins Cookers makes pressure cookers, cookware and now small kitchen electricals (induction cooktops, kettles, gas stoves). Q2 FY27 (results 12 Nov 2026): revenue ==₹423 cr, +34% YoY==, PAT ==₹41.5 cr, +30% YoY==. H1 FY27: revenue ==₹741 cr, +34%==, PAT ==₹72 cr, +24%==. Management gives no numerical guidance; the FY26 annual report says the outlook is 'excellent' and the ==GST cut on major products substantially improved demand==. Aluminium costs are rising, and exports fell ==10.5%== in FY26.\nWatch: whether sales growth holds above 20% once the GST-cut boost fades, and whether aluminium costs squeeze the ~14% OPM.",
+  "date": "2027-01-01",
+  "sources": [
+   [
+    "Hawkins Cookers Q2 results FY27: PAT ₹42 crore (Univest)",
+    "https://univest.in/blogs/hawkins-cookers-q2-results-fy27-pat-42-crore"
+   ],
+   [
+    "Hawkins Cookers reports Q2 revenue of 4.23B vs 3.16B YoY (Sahi)",
+    "https://www.sahi.com/news/hawkins-cookers-reports-q2-revenue-of-4-23b-vs-3-16b-yoy"
+   ],
+   [
+    "Hawkins Cooker Q1 26/27 earnings summary (Quartr)",
+    "https://quartr.com/events/hawkins-cooker-ltd-508486-q1-26-27_FMqD6pT9"
+   ],
+   [
+    "Hawkins Cookers Directors Report FY2025-26 (IIFL)",
+    "https://www.indiainfoline.com/company/hawkins-cookers-ltd/reports/directors-report"
+   ],
+   [
+    "Hawkins Cookers Management Discussion FY2024-25 (IIFL)",
+    "https://www.indiainfoline.com/company/hawkins-cookers-ltd/management-discussions"
+   ],
+   [
+    "Hawkins Cookers shareholding (Trendlyne)",
+    "https://trendlyne.com/equity/share-holding/2364/HAWKINCOOK/latest/hawkins-cookers-ltd/"
+   ]
+  ],
+  "guide": {},
+  "structural": "The ==GST cut on major products== (Sept 2025) has 'substantially improved demand', according to the FY26 annual report. Hawkins is moving into electricals: after its first electric kettle in FY25, it launched ==44 new products in FY26==, including ==induction cooktops== and an energy-efficient gas stove. It is also shifting towards ==stainless steel== to offset aluminium costs. A ==4th factory at Jaunpur, UP== started in June 2025, and more capacity is planned (no ₹ cr figure given). Benefit: wider product range and GST-driven volume growth.",
+  "cx": {
+   "items": [
+    {
+     "what": "GST rate cut on pressure cookers/kitchenware boosting demand",
+     "kind": "other",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2025-09-22",
+     "expected": null,
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Q2 FY27 revenue +34%, PAT +30% YoY",
+     "kind": "results",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-11-12",
+     "expected": null,
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "Induction cooktops and other new products (44 launches in FY26)",
+     "kind": "product",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-06-23",
+     "expected": null,
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Price hikes in Mar/Apr 2026 to pass on aluminium costs",
+     "kind": "price",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-04-01",
+     "expected": null,
+     "status": "done",
+     "source": "filing"
+    },
+    {
+     "what": "Exports down 10.5% in FY26 (US tariffs, Middle East conflict)",
+     "kind": "export",
+     "sign": "-",
+     "impact_cr": null,
+     "since": "2026-06-23",
+     "expected": null,
+     "status": "running",
+     "source": "filing"
+    },
+    {
+     "what": "Planned production capacity expansion (amount not disclosed)",
+     "kind": "capacity",
+     "sign": "+",
+     "impact_cr": null,
+     "since": "2026-06-23",
+     "expected": null,
+     "status": "upcoming",
+     "source": "filing"
+    }
+   ],
+   "guide_hist": [],
+   "negatives": {
+    "lockin_expiry": null,
+    "dilution_planned": false,
+    "order_book_falling": false,
+    "rm_spike": true,
+    "customer_loss": false,
+    "plant_issue": false,
+    "policy_risk": true,
+    "other": [
+     "Aluminium costs expected to keep rising",
+     "Exports fell 10.5% in FY26 on US tariffs"
+    ]
+   },
+   "smart_money": {
+    "mf_change_qtr": -0.04,
+    "fii_change_qtr": -0.09,
+    "shareholders_change_pct": null,
+    "marquee_buy": []
+   },
+   "rerating": [],
+   "ob_quality": {},
+   "stage": null,
+   "stage_quarters": null,
+   "results_upto": "Sep 2026",
+   "date": "2027-01-01"
+  }
  }
 }
