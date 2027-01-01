@@ -1,395 +1,73 @@
 {
- "added": [
-  [
-   "HAWKINCOOK",
-   "Hawkins Cookers",
-   "marks 13/13 · 3-month RS 77 (vs 3888 BSE stocks) · Daily Volume Scan, 52W High"
-  ],
-  [
-   "BECTORFOOD",
-   "Mrs Bectors",
-   "marks 11.1/13 · 3-month RS 77 (vs 3638 BSE stocks) · 52W High"
-  ]
- ],
- "rejected": [
-  [
-   "HNDFDS",
-   "Hindustan Foods",
-   "13/13 · 3-month RS 65 (need above 70)"
-  ],
-  [
-   "KODYTECH",
-   "Kody Technolab",
-   "5.2/13"
-  ]
- ],
+ "added": [],
+ "rejected": [],
  "to_dt": [
   [
-   "AEROENTER",
-   "Aeroflex Enter.",
-   "close 116.61 < 200 EMA 118.17"
+   "ARIES",
+   "Aries Agro",
+   "close 431 < 200 EMA 434.82"
   ],
   [
-   "DURLAX",
-   "Durlax Top",
-   "close 57.35 < 200 EMA 57.7"
-  ],
-  [
-   "GANDHAR",
-   "Gandhar Oil Ref.",
-   "close 224.05 < 200 EMA 225.03"
-  ],
-  [
-   "OMAXAUTO",
-   "Omax Autos",
-   "close 181.78 < 200 EMA 186.32"
-  ],
-  [
-   "PANAMAPET",
-   "Panama Petrochem",
-   "close 408.95 < 200 EMA 417.74"
-  ],
-  [
-   "UDAYJEW",
-   "Uday Jewellery",
-   "close 198.98 < 20 EMA 202.11"
-  ],
-  [
-   "UNIVASTU",
-   "Univastu India",
-   "close 116.46 < 200 EMA 119.47"
+   "PATELRMART",
+   "Patel Retail",
+   "close 219.4 < 200 EMA 223.12"
   ]
  ],
  "to_sp": [
   [
-   "513472",
-   "Simplex Castings",
-   "close 115.85 > 200 EMA 114"
+   "AEROENTER",
+   "Aeroflex Enter.",
+   "close 120.62 > 200 EMA 118.2"
   ],
   [
-   "544501",
-   "Sugs Lloyd",
-   "close 200.25 > 200 EMA 197.62"
+   "DOLPHIN",
+   "Dolphin Offshore",
+   "close 548.6 > 200 EMA 530.44"
   ],
   [
-   "544735",
-   "Novus Loyalty",
-   "close 205.85 > 20 EMA 204.87"
+   "DURLAX",
+   "Durlax Top",
+   "close 59.4 > 200 EMA 57.72"
   ],
   [
-   "544740",
-   "TIPCO Engineering",
-   "close 443.45 > 20 EMA 436.61"
+   "GANDHAR",
+   "Gandhar Oil Ref.",
+   "close 229.63 > 200 EMA 225.08"
   ],
   [
-   "544774",
-   "SMR Jewels",
-   "close 75.89 > 20 EMA 73.92"
-  ],
-  [
-   "544844",
-   "Poojaa Precision Engg. Ltd",
-   "close 1165.4 > 20 EMA 1150.34"
-  ],
-  [
-   "ANAWIL",
-   "Anawil Wire and Engineering Ltd",
-   "close 382.1 > 20 EMA 380.45"
-  ],
-  [
-   "AYMSYNTEX",
-   "AYM Syntex Ltd",
-   "close 252.55 > 200 EMA 243.98"
-  ],
-  [
-   "DANISH",
-   "Danish Power",
-   "close 884.8 > 200 EMA 884.13"
-  ],
-  [
-   "DEEPAKFERT",
-   "Deepak Fertilisers & Petrochemicals Corp Ltd",
-   "close 1368.8 > 200 EMA 1361.08"
-  ],
-  [
-   "PUSHPA",
-   "Pushpa Jewellers",
-   "close 116.6 > 200 EMA 116.01"
-  ],
-  [
-   "RAPIDFLEET",
-   "Rapid Fleet",
-   "close 200 > 200 EMA 199.32"
+   "UDAYJEW",
+   "Uday Jewellery",
+   "close 202.19 > 20 EMA 202.12"
   ]
  ],
  "removed": [
   [
-   "504240",
-   "Delton Cables",
-   "SP: marks 10.3/13 OK, but cash tax only 0.3× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "509597",
-   "Hardcast.& Waud",
-   "SP: marks 9.2/13 OK, but cash tax only 0.58× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "524336",
-   "Sh. Hari Chem.",
-   "SP: marks 9.2/13 OK, but cash tax only 0.07× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "526433",
-   "ASM Technologies Ltd",
-   "SP: marks 12.5/13 OK, but cash tax only 0.55× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "531279",
-   "Trishakti Industries Ltd",
-   "SP: marks 9.8/13 OK, but cash tax only 0.46× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "532329",
-   "Danlaw Tech.",
-   "SP: marks 11.9/13 OK, but cash tax only 0.19× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "543410",
-   "DMR Engineering",
-   "SP: marks 9.2/13 OK, but TTM profit growth -36% (need 20% or more) and latest quarter profit growth 7.51% (need above 20%)"
-  ],
-  [
-   "544391",
-   "Retaggio Indust.",
-   "SP: marks 6/13 OK, but cash tax only -0.02× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "544468",
-   "B. D. Industries",
-   "SP: marks 8.7/13 OK, but cash tax only 0.59× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "AHCL",
-   "Anlon Healthcare",
-   "SP: marks 9.2/13 OK, but cash tax only 0× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "AMCL",
-   "ANB Metal",
-   "SP: marks 7/13 OK, but cash tax only 0.58× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "ARFIN",
-   "Arfin India",
-   "SP: marks 8.7/13 OK, but cash tax only 0.55× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "ASTRAMICRO",
-   "Astra Microwave Products Ltd",
-   "SP: marks 9.8/13 OK, but revenue guidance +15.0% a year (need 20% or more)"
-  ],
-  [
-   "BLSE",
-   "BLS E-Services",
-   "SP: marks 10.8/13 OK, but TTM profit growth 7% (need 20% or more) and latest quarter profit growth 16.67% (need above 20%)"
-  ],
-  [
-   "HALDYNGL",
-   "Haldyn Glass",
-   "SP: marks 10.3/13 OK, but cash tax only 0.27× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "INVPRECQ",
-   "Inv.& Prec.Cast.",
-   "SP: marks 9.8/13 OK, but cash tax only 0.6× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "MKJEWELS",
-   "M. K. Sons Fine",
-   "SP: marks 7.6/13 OK, but cash tax only 0.48× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "MMP",
-   "MMP Industries",
-   "SP: marks 9.2/13 OK, but cash tax only 0.6× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "NRAIL",
-   "N R Agarwal Industries Ltd",
-   "SP: marks 10.8/13 OK, but cash tax only 0.6× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "OMFREIGHT",
-   "Om Freight Forwa",
-   "SP: marks 11.9/13 OK, but cash tax only 0.31× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "OPTIEMUS",
-   "Optiemus Infracom",
-   "SP: marks 10.3/13 OK, but cash tax only 0.41× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "PANACHE",
-   "Panache Digilife",
-   "SP: marks 10/13 OK, but cash tax only 0.26× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "PRIZOR",
-   "Prizor Viztech",
-   "SP: marks 12.5/13 OK, but cash tax only 0.42× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "PROV",
-   "Proventus Agro.",
-   "SP: marks 10.8/13 OK, but cash tax only 0.47× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "SAHANA",
-   "Sahana System",
-   "SP: marks 8.1/13 OK, but cash tax only 0.31× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "SHUKRAMED",
-   "Shukra Medtech",
-   "SP: marks 10.8/13 OK, but cash tax only 0.52× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "SWARAJ",
-   "Swaraj Suiting",
-   "SP: marks 8.7/13 OK, but cash tax only 0.44× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "TAURIAN",
-   "Taurian MPS",
-   "SP: marks 6.5/13 OK, but cash tax only 0.39× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "513472",
-   "Simplex Castings",
-   "SP: marks 8.7/13 OK, but cash tax only 0.02× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "544735",
-   "Novus Loyalty",
-   "SP: marks 9.2/13 OK, but cash tax only 0.07× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "544774",
-   "SMR Jewels",
-   "SP: marks 6.5/13 OK, but cash tax only 0.48× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "AYMSYNTEX",
-   "AYM Syntex Ltd",
-   "SP: marks 10.8/13 OK, but cash tax only 0.39× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "513502",
-   "Baroda Extrusion",
-   "DT: marks 7/13 OK, but cash tax only 0.02× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "543542",
-   "Kesar India",
-   "DT: marks 7.6/13 OK, but cash tax only 0.6× the tax in the P&L (3 years, needs above 0.6)"
-  ]
- ],
- "unchecked": [
-  [
-   "544435",
-   "Adcounty Media India Ltd",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544442",
-   "Chemkart India",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544463",
-   "Repono",
-   "DT: Screener page not found — kept"
+   "DURLAX",
+   "Durlax Top",
+   "SP: marks 10.3/13 OK, but cash tax only 0.52× the tax in the P&L (3 years, needs above 0.6)"
   ],
   [
    "544516",
    "Airfloa Rail",
-   "DT: Screener page not found — kept"
+   "DT: marks 9.2/13 OK, but cash tax only 0.54× the tax in the P&L (3 years, needs above 0.6)"
   ],
   [
    "544518",
    "L. T. Elevator",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544531",
-   "True Colors Ltd",
-   "DT: Screener page not found — kept"
+   "DT: marks 8.1/13 OK, but cash tax only 0.56× the tax in the P&L (3 years, needs above 0.6)"
   ],
   [
    "544538",
    "Praruh Tech",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544551",
-   "Bhavik Enterpris",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544623",
-   "Mother Nutri",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544675",
-   "Gabion Technol.",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544682",
-   "GRE Renew",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544695",
-   "Msafe Equipments",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544746",
-   "Safety Controls & Devices Ltd",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544755",
-   "Recode Studios",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544765",
-   "Vegorama Punjabi",
-   "DT: Screener page not found — kept"
+   "DT: marks 10.3/13 OK, but cash tax only 0.53× the tax in the P&L (3 years, needs above 0.6)"
   ],
   [
    "544773",
    "Merritronix",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544810",
-   "Sampark India",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544812",
-   "Atharva Poly-Plast",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "544971",
-   "Vans Electroengineerings",
-   "DT: Screener page not found — kept"
-  ],
+   "DT: marks 6.5/13 OK, but cash tax only 0.45× the tax in the P&L (3 years, needs above 0.6)"
+  ]
+ ],
+ "unchecked": [
   [
    "544980",
    "SJP Ultrasonics",
@@ -518,11 +196,6 @@
   [
    "DMCC",
    "DMCC Speciality",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "DOLPHIN",
-   "Dolphin Offshore",
    "DT: Screener page not found — kept"
   ],
   [
@@ -696,6 +369,11 @@
    "DT: Screener page not found — kept"
   ],
   [
+   "OMAXAUTO",
+   "Omax Autos",
+   "DT: Screener page not found — kept"
+  ],
+  [
    "ONEPOINT",
    "One Point One Solutions",
    "DT: Screener page not found — kept"
@@ -703,6 +381,11 @@
   [
    "ORIRAIL",
    "Oriental Rail Infrastructure Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "PANAMAPET",
+   "Panama Petrochem",
    "DT: Screener page not found — kept"
   ],
   [
@@ -851,6 +534,11 @@
    "DT: Screener page not found — kept"
   ],
   [
+   "UNIVASTU",
+   "Univastu India",
+   "DT: Screener page not found — kept"
+  ],
+  [
    "UTSSAV",
    "Utssav CZ Gold",
    "DT: Screener page not found — kept"
@@ -901,38 +589,13 @@
    "DT: Screener page not found — kept"
   ],
   [
-   "AEROENTER",
-   "Aeroflex Enter.",
+   "ARIES",
+   "Aries Agro",
    "DT: Screener page not found — kept"
   ],
   [
-   "DURLAX",
-   "Durlax Top",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "GANDHAR",
-   "Gandhar Oil Ref.",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "OMAXAUTO",
-   "Omax Autos",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "PANAMAPET",
-   "Panama Petrochem",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "UDAYJEW",
-   "Uday Jewellery",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "UNIVASTU",
-   "Univastu India",
+   "PATELRMART",
+   "Patel Retail",
    "DT: Screener page not found — kept"
   ],
   [
@@ -946,8 +609,38 @@
    "MR: Screener page not found — kept"
   ],
   [
+   "504240",
+   "Delton Cables",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "509597",
+   "Hardcast.& Waud",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "513472",
+   "Simplex Castings",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "513502",
+   "Baroda Extrusion",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "524336",
+   "Sh. Hari Chem.",
+   "MR: Screener page not found — kept"
+  ],
+  [
    "526071",
    "Stellant Secu.",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "526433",
+   "ASM Technologies Ltd",
    "MR: Screener page not found — kept"
   ],
   [
@@ -968,6 +661,16 @@
   [
    "530741",
    "Ovobel Foods",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "531279",
+   "Trishakti Industries Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "532329",
+   "Danlaw Tech.",
    "MR: Screener page not found — kept"
   ],
   [
@@ -996,6 +699,16 @@
    "MR: Screener page not found — kept"
   ],
   [
+   "543410",
+   "DMR Engineering",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "543542",
+   "Kesar India",
+   "MR: Screener page not found — kept"
+  ],
+  [
    "543895",
    "Exhicon Events",
    "MR: Screener page not found — kept"
@@ -1016,8 +729,28 @@
    "MR: Screener page not found — kept"
   ],
   [
+   "544391",
+   "Retaggio Indust.",
+   "MR: Screener page not found — kept"
+  ],
+  [
    "544458",
    "Shree Refrigerations Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "544468",
+   "B. D. Industries",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "544735",
+   "Novus Loyalty",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "544774",
+   "SMR Jewels",
    "MR: Screener page not found — kept"
   ],
   [
@@ -1026,8 +759,33 @@
    "MR: Screener page not found — kept"
   ],
   [
+   "AHCL",
+   "Anlon Healthcare",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "AMCL",
+   "ANB Metal",
+   "MR: Screener page not found — kept"
+  ],
+  [
    "APEXECO",
    "Apex Ecotech",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "ARFIN",
+   "Arfin India",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "ASTRAMICRO",
+   "Astra Microwave Products Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "AYMSYNTEX",
+   "AYM Syntex Ltd",
    "MR: Screener page not found — kept"
   ],
   [
@@ -1038,6 +796,11 @@
   [
    "BELLACASA",
    "Bella Casa Fashion & Retail Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "BLSE",
+   "BLS E-Services",
    "MR: Screener page not found — kept"
   ],
   [
@@ -1076,6 +839,11 @@
    "MR: Screener page not found — kept"
   ],
   [
+   "HALDYNGL",
+   "Haldyn Glass",
+   "MR: Screener page not found — kept"
+  ],
+  [
    "HIRECT",
    "Hirect Ltd",
    "MR: Screener page not found — kept"
@@ -1098,6 +866,11 @@
   [
    "INTEGRITY",
    "Integrity Infra.",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "INVPRECQ",
+   "Inv.& Prec.Cast.",
    "MR: Screener page not found — kept"
   ],
   [
@@ -1136,6 +909,16 @@
    "MR: Screener page not found — kept"
   ],
   [
+   "MKJEWELS",
+   "M. K. Sons Fine",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "MMP",
+   "MMP Industries",
+   "MR: Screener page not found — kept"
+  ],
+  [
    "MPSLTD",
    "MPS Ltd",
    "MR: Screener page not found — kept"
@@ -1156,13 +939,33 @@
    "MR: Screener page not found — kept"
   ],
   [
+   "NRAIL",
+   "N R Agarwal Industries Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
    "NUVAMA",
    "Nuvama Wealth Management Ltd",
    "MR: Screener page not found — kept"
   ],
   [
+   "OMFREIGHT",
+   "Om Freight Forwa",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "OPTIEMUS",
+   "Optiemus Infracom",
+   "MR: Screener page not found — kept"
+  ],
+  [
    "OSELDEVICE",
    "OSEL Devices Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "PANACHE",
+   "Panache Digilife",
    "MR: Screener page not found — kept"
   ],
   [
@@ -1176,8 +979,18 @@
    "MR: Screener page not found — kept"
   ],
   [
+   "PRIZOR",
+   "Prizor Viztech",
+   "MR: Screener page not found — kept"
+  ],
+  [
    "PROTEAN",
    "Protean eGov Technologies Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "PROV",
+   "Proventus Agro.",
    "MR: Screener page not found — kept"
   ],
   [
@@ -1193,6 +1006,11 @@
   [
    "SAFARI",
    "Safari Industries (India) Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "SAHANA",
+   "Sahana System",
    "MR: Screener page not found — kept"
   ],
   [
@@ -1216,8 +1034,23 @@
    "MR: Screener page not found — kept"
   ],
   [
+   "SHUKRAMED",
+   "Shukra Medtech",
+   "MR: Screener page not found — kept"
+  ],
+  [
    "SIDDHIKA",
    "Siddhika Coatins",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "SWARAJ",
+   "Swaraj Suiting",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "TAURIAN",
+   "Taurian MPS",
    "MR: Screener page not found — kept"
   ],
   [
@@ -1264,6 +1097,21 @@
    "close 404 vs 20 EMA 358.74 → SP"
   ],
   [
+   "544740",
+   "TIPCO Engineering",
+   "close 443.45 vs 20 EMA 436.61 → SP"
+  ],
+  [
+   "544844",
+   "Poojaa Precision Engg. Ltd",
+   "close 1165.4 vs 20 EMA 1150.34 → SP"
+  ],
+  [
+   "ANAWIL",
+   "Anawil Wire and Engineering Ltd",
+   "close 382.1 vs 20 EMA 380.45 → SP"
+  ],
+  [
    "APSISAERO",
    "Apsis Aerocom Ltd",
    "close 625.05 vs 20 EMA 575.98 → SP"
@@ -1274,11 +1122,6 @@
    "close 567.35 (too new for any EMA)"
   ],
   [
-   "MKJEWELS",
-   "M. K. Sons Fine",
-   "close 206.83 vs 20 EMA 175.83 → SP"
-  ],
-  [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
    "close 321.25 vs 20 EMA 297.77 → SP"
@@ -1286,22 +1129,17 @@
   [
    "RSL",
    "Rajputana Stain.",
-   "close 163.92 vs 20 EMA 160.58 → SP"
+   "close 165.77 vs 20 EMA 161.08 → SP"
   ],
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 638.85 vs 20 EMA 584.24 → SP"
+   "close 645.2 vs 20 EMA 590.16 → SP"
   ],
   [
    "TEAMTECH",
    "Teamtech Formwork",
    "close 185 vs 20 EMA 181.75 → SP"
-  ],
-  [
-   "UDAYJEW",
-   "Uday Jewellery",
-   "close 198.98 vs 20 EMA 202.11 → DT"
   ],
   [
    "544551",
@@ -1312,16 +1150,6 @@
    "544623",
    "Mother Nutri",
    "close 162 vs 20 EMA 163.58"
-  ],
-  [
-   "544735",
-   "Novus Loyalty",
-   "close 205.85 vs 20 EMA 204.87"
-  ],
-  [
-   "544740",
-   "TIPCO Engineering",
-   "close 443.45 vs 20 EMA 436.61"
   ],
   [
    "544746",
@@ -1344,11 +1172,6 @@
    "close 359.4 vs 20 EMA 376.92"
   ],
   [
-   "544774",
-   "SMR Jewels",
-   "close 75.89 vs 20 EMA 73.92"
-  ],
-  [
    "544810",
    "Sampark India",
    "close 114 vs 20 EMA 117.31"
@@ -1357,11 +1180,6 @@
    "544812",
    "Atharva Poly-Plast",
    "close 130.4 vs 20 EMA 133.92"
-  ],
-  [
-   "544844",
-   "Poojaa Precision Engg. Ltd",
-   "close 1165.4 vs 20 EMA 1150.34"
   ],
   [
    "544971",
@@ -1386,22 +1204,17 @@
   [
    "AEROPLANE",
    "A C J K Exports",
-   "close 202.27 vs 20 EMA 251.95"
-  ],
-  [
-   "ANAWIL",
-   "Anawil Wire and Engineering Ltd",
-   "close 382.1 vs 20 EMA 380.45"
+   "close 192.16 vs 20 EMA 246.25"
   ],
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 403.05 vs 20 EMA 495.2"
+   "close 403.05 vs 20 EMA 495.21"
   ],
   [
    "DHABRIYA",
    "Dhabriya Poly.",
-   "close 466.35 vs 20 EMA 488.19"
+   "close 470.65 vs 20 EMA 486.52"
   ],
   [
    "ESDS",
@@ -1416,12 +1229,12 @@
   [
    "HEXAGON",
    "Hexagon Nutri.",
-   "close 55.02 vs 20 EMA 58.22"
+   "close 55.85 vs 20 EMA 57.99"
   ],
   [
    "JSIPL",
    "Jindal Supreme",
-   "close 135.1 vs 20 EMA 152.39"
+   "close 141.85 vs 20 EMA 151.38"
   ],
   [
    "KANOHAR",
@@ -1441,7 +1254,7 @@
   [
    "RAMBHAJO",
    "Advit Jewels",
-   "close 261.9 vs 20 EMA 286.74"
+   "close 272.9 vs 20 EMA 285.42"
   ],
   [
    "SIMCA",
@@ -1451,48 +1264,53 @@
   [
    "SONA",
    "Sonaselection India",
-   "close 115.37 vs 20 EMA 126.61"
+   "close 121 vs 20 EMA 126.07"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 172.35 vs 20 EMA 185.6"
+   "close 173.12 vs 20 EMA 184.4"
   ],
   [
    "TAALTECH",
    "TAAL Tech Ltd",
-   "close 759 vs 20 EMA 838.94"
+   "close 771.7 vs 20 EMA 832.54"
   ],
   [
    "TAMBOLIIN",
    "Tamboli Industri",
-   "close 289.7 vs 20 EMA 313.16"
+   "close 294.75 vs 20 EMA 311.41"
   ],
   [
    "TECHNOCRAF",
    "Technocraft Ven.",
-   "close 397.7 vs 20 EMA 520.24"
+   "close 420.95 vs 20 EMA 510.78"
+  ],
+  [
+   "UDAYJEW",
+   "Uday Jewellery",
+   "close 202.19 vs 20 EMA 202.12"
   ],
   [
    "XTRANET",
    "Xtranet Techno.",
-   "close 203.75 vs 20 EMA 225.01"
+   "close 206.9 vs 20 EMA 223.28"
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 9,
-  "52W High": 16,
-  "Daily Volume Scan": 5,
-  "Weekly Volume Scan": 5,
-  "Ready after 6 Months": 2,
+  "TTM Profit > 30%": 0,
+  "52W High": 0,
+  "Daily Volume Scan": 0,
+  "Weekly Volume Scan": 0,
+  "Ready after 6 Months": 0,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 24,
- "already_listed": 20,
+ "email_total": 0,
+ "already_listed": 0,
  "price_date": "31 Dec 2026",
- "monthly_pass": 174,
+ "monthly_pass": 191,
  "mode": "auto",
  "monthly_done": true,
- "run_at": "01 Jan 2027, 10:24 AM IST"
+ "run_at": "01 Jan 2027, 02:08 PM IST"
 }

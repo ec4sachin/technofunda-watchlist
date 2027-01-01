@@ -2,19 +2,19 @@
  "last": "2027-01-01",
  "status": {
   "bse": {
-   "days": 2,
+   "days": 1,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 2,
-   "rows": 689,
+   "days": 1,
+   "rows": 144,
    "last_error": ""
   },
   "matched": {
-   "bse_codes": 81,
-   "nse_only_codes": 255,
-   "new": 14
+   "bse_codes": 67,
+   "nse_only_codes": 235,
+   "new": 4
   }
  },
  "items": {
@@ -1996,30 +1996,18 @@
   ],
   "DOLPHIN": [
    {
+    "d": "2027-01-01",
+    "t": "Significant increase in volume has been observed in Dolphin Offshore Enterprises (India) Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarde…",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/DOLPHINOFFSHORE_01012027105450_Clarification_NSE.pdf",
+    "ex": "NSE",
+    "seen": "2027-01-01"
+   },
+   {
     "d": "2026-12-31",
     "t": "Significant increase in volume has been observed in Dolphin Offshore Enterprises (India) Limited. The Exchange, in order to ensure that investors have latest relevant information about the company and to inform the market place so that the interest of the investors is safeguarde…",
     "k": "Order",
     "url": "-",
-    "ex": "NSE",
-    "seen": "2027-01-01"
-   }
-  ],
-  "FAZE3Q": [
-   {
-    "d": "2026-12-31",
-    "t": "Faze Three Limited has informed the Exchange about the Application for Migration to Round-4 under Production Linked Incentive (PLI) Scheme of Government of India",
-    "k": "Product / approval",
-    "url": "https://nsearchives.nseindia.in/corporate/FAZETHREE_31122026171209_Intimation.pdf",
-    "ex": "NSE",
-    "seen": "2027-01-01"
-   }
-  ],
-  "GALAXYSURF": [
-   {
-    "d": "2026-12-31",
-    "t": "Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
-    "k": "Order",
-    "url": "https://nsearchives.nseindia.in/corporate/GALAXYSURF_31122026164447_GIDCds.pdf",
     "ex": "NSE",
     "seen": "2027-01-01"
    }
@@ -2060,6 +2048,36 @@
     "t": "ESDS Software Solution Limited has informed the Exchange about Commencement of commercial production/operations",
     "k": "Capacity",
     "url": "https://nsearchives.nseindia.in/corporate/ESDS_01012027084657_ESDS_Commencement_Commercial_Operations_BSE_NSE.pdf",
+    "ex": "NSE",
+    "seen": "2027-01-01"
+   }
+  ],
+  "BHAGERIA": [
+   {
+    "d": "2027-01-01",
+    "t": "Bhageria Industries Limited Intimated regarding Commissioning and Commencement of Commercial Production of H-ACID Capacity Expansion at Boisar Tarapur Plant",
+    "k": "Capacity",
+    "url": "https://nsearchives.nseindia.in/corporate/BHAGERIA_01012027122513_Sign-Reg_30_HACID-Commissioned.pdf",
+    "ex": "NSE",
+    "seen": "2027-01-01"
+   }
+  ],
+  "SGFIN": [
+   {
+    "d": "2027-01-01",
+    "t": "SG Finserve Limited has informed the Exchange regarding a press release dated January 01, 2027, titled \"Loan Book Announcement\".",
+    "k": "Business update",
+    "url": "https://nsearchives.nseindia.in/corporate/SGFINSERVE_01012027121015_Announcement_Loan_Book.pdf",
+    "ex": "NSE",
+    "seen": "2027-01-01"
+   }
+  ],
+  "SSWL": [
+   {
+    "d": "2027-01-01",
+    "t": "Steel Strips Wheels Limited has informed the Exchange regarding Monthly Business Updates for the month of December 2026",
+    "k": "Business update",
+    "url": "https://nsearchives.nseindia.in/corporate/SSWL_01012027104930_CA01012027_SIGNED.pdf",
     "ex": "NSE",
     "seen": "2027-01-01"
    }

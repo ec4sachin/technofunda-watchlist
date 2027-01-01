@@ -99,7 +99,7 @@
    ],
    [
     "2027-01-01",
-    1078100.73
+    1081743.18
    ]
   ],
   "positional": [
@@ -201,7 +201,7 @@
    ],
    [
     "2027-01-01",
-    1039048.64
+    1047376.42
    ]
   ],
   "switch": [
@@ -303,7 +303,7 @@
    ],
    [
     "2027-01-01",
-    1039048.64
+    1047998.46
    ]
   ],
   "growth_switch": [
@@ -405,7 +405,7 @@
    ],
    [
     "2027-01-01",
-    978946.51
+    982697.37
    ]
   ],
   "weekly": [
@@ -507,7 +507,7 @@
    ],
    [
     "2027-01-01",
-    989444.81
+    999226.21
    ]
   ],
   "rs_switch": [
@@ -564,19 +564,19 @@
      "to": "2027-01-01",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 978947,
-     "return_pct": -2.11,
-     "booked_pnl": -60550,
-     "closed": 17,
+     "end_equity": 982697,
+     "return_pct": -1.73,
+     "booked_pnl": -65338,
+     "closed": 18,
      "wins": 0,
      "win_rate": 0.0,
      "avg_win_pct": null,
-     "avg_loss_pct": -5.81,
+     "avg_loss_pct": -5.84,
      "profit_factor": 0.0,
      "best_pct": -3.08,
      "worst_pct": -6.39,
-     "max_drawdown_pct": 6.5,
-     "open_at_end": 10,
+     "max_drawdown_pct": 6.1,
+     "open_at_end": 9,
      "index_pct": 1.0,
      "beat_index": false
     }
@@ -593,8 +593,8 @@
      "to": "2027-01-01",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1039049,
-     "return_pct": 3.9,
+     "end_equity": 1047376,
+     "return_pct": 4.74,
      "booked_pnl": -14678,
      "closed": 10,
      "wins": 0,
@@ -604,7 +604,7 @@
      "profit_factor": 0.0,
      "best_pct": -3.9,
      "worst_pct": -8.67,
-     "max_drawdown_pct": 3.6,
+     "max_drawdown_pct": 2.8,
      "open_at_end": 10,
      "index_pct": 1.0,
      "beat_index": true
@@ -622,8 +622,8 @@
      "to": "2027-01-01",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1078101,
-     "return_pct": 7.81,
+     "end_equity": 1081743,
+     "return_pct": 8.17,
      "booked_pnl": 62845,
      "closed": 18,
      "wins": 8,
@@ -633,7 +633,7 @@
      "profit_factor": 1.76,
      "best_pct": 23.86,
      "worst_pct": -8.67,
-     "max_drawdown_pct": 2.8,
+     "max_drawdown_pct": 2.6,
      "open_at_end": 8,
      "index_pct": 1.0,
      "beat_index": true
@@ -651,18 +651,18 @@
      "to": "2027-01-01",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 1039049,
-     "return_pct": 3.9,
-     "booked_pnl": -14678,
-     "closed": 10,
-     "wins": 0,
-     "win_rate": 0.0,
-     "avg_win_pct": null,
+     "end_equity": 1047998,
+     "return_pct": 4.8,
+     "booked_pnl": -10405,
+     "closed": 12,
+     "wins": 2,
+     "win_rate": 16.7,
+     "avg_win_pct": 1.79,
      "avg_loss_pct": -6.0,
-     "profit_factor": 0.0,
-     "best_pct": -3.9,
+     "profit_factor": 0.06,
+     "best_pct": 2.24,
      "worst_pct": -8.67,
-     "max_drawdown_pct": 3.6,
+     "max_drawdown_pct": 2.8,
      "open_at_end": 10,
      "index_pct": 1.0,
      "beat_index": true
@@ -680,8 +680,8 @@
      "to": "2027-01-01",
      "final": false,
      "start_equity": 1000000,
-     "end_equity": 989445,
-     "return_pct": -1.06,
+     "end_equity": 999226,
+     "return_pct": -0.08,
      "booked_pnl": 0,
      "closed": 0,
      "wins": 0,
@@ -691,7 +691,7 @@
      "profit_factor": null,
      "best_pct": null,
      "worst_pct": null,
-     "max_drawdown_pct": 4.0,
+     "max_drawdown_pct": 3.1,
      "open_at_end": 10,
      "index_pct": -3.0,
      "beat_index": true
