@@ -1,44 +1,1292 @@
 {
- "added": [],
- "rejected": [],
- "to_dt": [],
- "to_sp": [],
- "removed": [],
- "unchecked": [],
+ "added": [
+  [
+   "HAWKINCOOK",
+   "Hawkins Cookers",
+   "marks 13/13 · 3-month RS 77 (vs 3888 BSE stocks) · Daily Volume Scan, 52W High"
+  ],
+  [
+   "BECTORFOOD",
+   "Mrs Bectors",
+   "marks 11.1/13 · 3-month RS 77 (vs 3638 BSE stocks) · 52W High"
+  ]
+ ],
+ "rejected": [
+  [
+   "HNDFDS",
+   "Hindustan Foods",
+   "13/13 · 3-month RS 65 (need above 70)"
+  ],
+  [
+   "KODYTECH",
+   "Kody Technolab",
+   "5.2/13"
+  ]
+ ],
+ "to_dt": [
+  [
+   "AEROENTER",
+   "Aeroflex Enter.",
+   "close 116.61 < 200 EMA 118.17"
+  ],
+  [
+   "DURLAX",
+   "Durlax Top",
+   "close 57.35 < 200 EMA 57.7"
+  ],
+  [
+   "GANDHAR",
+   "Gandhar Oil Ref.",
+   "close 224.05 < 200 EMA 225.03"
+  ],
+  [
+   "OMAXAUTO",
+   "Omax Autos",
+   "close 181.78 < 200 EMA 186.32"
+  ],
+  [
+   "PANAMAPET",
+   "Panama Petrochem",
+   "close 408.95 < 200 EMA 417.74"
+  ],
+  [
+   "UDAYJEW",
+   "Uday Jewellery",
+   "close 198.98 < 20 EMA 202.11"
+  ],
+  [
+   "UNIVASTU",
+   "Univastu India",
+   "close 116.46 < 200 EMA 119.47"
+  ]
+ ],
+ "to_sp": [
+  [
+   "513472",
+   "Simplex Castings",
+   "close 115.85 > 200 EMA 114"
+  ],
+  [
+   "544501",
+   "Sugs Lloyd",
+   "close 200.25 > 200 EMA 197.62"
+  ],
+  [
+   "544735",
+   "Novus Loyalty",
+   "close 205.85 > 20 EMA 204.87"
+  ],
+  [
+   "544740",
+   "TIPCO Engineering",
+   "close 443.45 > 20 EMA 436.61"
+  ],
+  [
+   "544774",
+   "SMR Jewels",
+   "close 75.89 > 20 EMA 73.92"
+  ],
+  [
+   "544844",
+   "Poojaa Precision Engg. Ltd",
+   "close 1165.4 > 20 EMA 1150.34"
+  ],
+  [
+   "ANAWIL",
+   "Anawil Wire and Engineering Ltd",
+   "close 382.1 > 20 EMA 380.45"
+  ],
+  [
+   "AYMSYNTEX",
+   "AYM Syntex Ltd",
+   "close 252.55 > 200 EMA 243.98"
+  ],
+  [
+   "DANISH",
+   "Danish Power",
+   "close 884.8 > 200 EMA 884.13"
+  ],
+  [
+   "DEEPAKFERT",
+   "Deepak Fertilisers & Petrochemicals Corp Ltd",
+   "close 1368.8 > 200 EMA 1361.08"
+  ],
+  [
+   "PUSHPA",
+   "Pushpa Jewellers",
+   "close 116.6 > 200 EMA 116.01"
+  ],
+  [
+   "RAPIDFLEET",
+   "Rapid Fleet",
+   "close 200 > 200 EMA 199.32"
+  ]
+ ],
+ "removed": [
+  [
+   "504240",
+   "Delton Cables",
+   "SP: marks 10.3/13 OK, but cash tax only 0.3× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "509597",
+   "Hardcast.& Waud",
+   "SP: marks 9.2/13 OK, but cash tax only 0.58× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "524336",
+   "Sh. Hari Chem.",
+   "SP: marks 9.2/13 OK, but cash tax only 0.07× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "526433",
+   "ASM Technologies Ltd",
+   "SP: marks 12.5/13 OK, but cash tax only 0.55× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "531279",
+   "Trishakti Industries Ltd",
+   "SP: marks 9.8/13 OK, but cash tax only 0.46× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "532329",
+   "Danlaw Tech.",
+   "SP: marks 11.9/13 OK, but cash tax only 0.19× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "543410",
+   "DMR Engineering",
+   "SP: marks 9.2/13 OK, but TTM profit growth -36% (need 20% or more) and latest quarter profit growth 7.51% (need above 20%)"
+  ],
+  [
+   "544391",
+   "Retaggio Indust.",
+   "SP: marks 6/13 OK, but cash tax only -0.02× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "544468",
+   "B. D. Industries",
+   "SP: marks 8.7/13 OK, but cash tax only 0.59× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "AHCL",
+   "Anlon Healthcare",
+   "SP: marks 9.2/13 OK, but cash tax only 0× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "AMCL",
+   "ANB Metal",
+   "SP: marks 7/13 OK, but cash tax only 0.58× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "ARFIN",
+   "Arfin India",
+   "SP: marks 8.7/13 OK, but cash tax only 0.55× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "ASTRAMICRO",
+   "Astra Microwave Products Ltd",
+   "SP: marks 9.8/13 OK, but revenue guidance +15.0% a year (need 20% or more)"
+  ],
+  [
+   "BLSE",
+   "BLS E-Services",
+   "SP: marks 10.8/13 OK, but TTM profit growth 7% (need 20% or more) and latest quarter profit growth 16.67% (need above 20%)"
+  ],
+  [
+   "HALDYNGL",
+   "Haldyn Glass",
+   "SP: marks 10.3/13 OK, but cash tax only 0.27× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "INVPRECQ",
+   "Inv.& Prec.Cast.",
+   "SP: marks 9.8/13 OK, but cash tax only 0.6× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "MKJEWELS",
+   "M. K. Sons Fine",
+   "SP: marks 7.6/13 OK, but cash tax only 0.48× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "MMP",
+   "MMP Industries",
+   "SP: marks 9.2/13 OK, but cash tax only 0.6× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "NRAIL",
+   "N R Agarwal Industries Ltd",
+   "SP: marks 10.8/13 OK, but cash tax only 0.6× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "OMFREIGHT",
+   "Om Freight Forwa",
+   "SP: marks 11.9/13 OK, but cash tax only 0.31× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "OPTIEMUS",
+   "Optiemus Infracom",
+   "SP: marks 10.3/13 OK, but cash tax only 0.41× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "PANACHE",
+   "Panache Digilife",
+   "SP: marks 10/13 OK, but cash tax only 0.26× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "PRIZOR",
+   "Prizor Viztech",
+   "SP: marks 12.5/13 OK, but cash tax only 0.42× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "PROV",
+   "Proventus Agro.",
+   "SP: marks 10.8/13 OK, but cash tax only 0.47× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "SAHANA",
+   "Sahana System",
+   "SP: marks 8.1/13 OK, but cash tax only 0.31× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "SHUKRAMED",
+   "Shukra Medtech",
+   "SP: marks 10.8/13 OK, but cash tax only 0.52× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "SWARAJ",
+   "Swaraj Suiting",
+   "SP: marks 8.7/13 OK, but cash tax only 0.44× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "TAURIAN",
+   "Taurian MPS",
+   "SP: marks 6.5/13 OK, but cash tax only 0.39× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "513472",
+   "Simplex Castings",
+   "SP: marks 8.7/13 OK, but cash tax only 0.02× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "544735",
+   "Novus Loyalty",
+   "SP: marks 9.2/13 OK, but cash tax only 0.07× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "544774",
+   "SMR Jewels",
+   "SP: marks 6.5/13 OK, but cash tax only 0.48× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "AYMSYNTEX",
+   "AYM Syntex Ltd",
+   "SP: marks 10.8/13 OK, but cash tax only 0.39× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "513502",
+   "Baroda Extrusion",
+   "DT: marks 7/13 OK, but cash tax only 0.02× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "543542",
+   "Kesar India",
+   "DT: marks 7.6/13 OK, but cash tax only 0.6× the tax in the P&L (3 years, needs above 0.6)"
+  ]
+ ],
+ "unchecked": [
+  [
+   "544435",
+   "Adcounty Media India Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544442",
+   "Chemkart India",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544463",
+   "Repono",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544516",
+   "Airfloa Rail",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544518",
+   "L. T. Elevator",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544531",
+   "True Colors Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544538",
+   "Praruh Tech",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544551",
+   "Bhavik Enterpris",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544623",
+   "Mother Nutri",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544675",
+   "Gabion Technol.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544682",
+   "GRE Renew",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544695",
+   "Msafe Equipments",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544746",
+   "Safety Controls & Devices Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544755",
+   "Recode Studios",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544765",
+   "Vegorama Punjabi",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544773",
+   "Merritronix",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544810",
+   "Sampark India",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544812",
+   "Atharva Poly-Plast",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544971",
+   "Vans Electroengineerings",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544980",
+   "SJP Ultrasonics",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ACETEC",
+   "Acetech E-Commerce",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ADISOFT",
+   "Adisoft Technol.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ADVAIT",
+   "Advait Energy Transitions Limited",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ADVENTHTL",
+   "Advent Hotels International Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "AEROPLANE",
+   "A C J K Exports",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "AGARIND",
+   "Agarwal Industrial Corporation Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "AJMERA",
+   "Ajmera Realty & Infra India Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ALLCARGO",
+   "Allcargo Logistics Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ANLON",
+   "Anlon Tech",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ANTELOPUS",
+   "Antelopus Selan",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "AONESTEELS",
+   "A-One Steels",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "APOLLOPIPE",
+   "Apollo Pipes Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ARMANFIN",
+   "Arman Financial Services Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ASHIANA",
+   "Ashiana Housing",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ASHWINI",
+   "Ashwini Contain.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ASIANENE",
+   "Asian Energy Services Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "BHARATSE",
+   "Bharat Seats",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "BRANDMAN",
+   "Brandman Retail Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "COMSYN",
+   "Commerl. Synbags",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "CONNPLEX",
+   "Connplex Cinemas",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "DCI",
+   "DC Infotech",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "DEEDEV",
+   "DEE Development",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "DHABRIYA",
+   "Dhabriya Poly.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "DHARARAIL",
+   "Dhara Rail Pro.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "DMCC",
+   "DMCC Speciality",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "DOLPHIN",
+   "Dolphin Offshore",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "EBGNG",
+   "GNG Electronics",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "EPACKPEB",
+   "EPack PrefabTech",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ESDS",
+   "ESDS Software Solution Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "FCL",
+   "Fineotex Chemical Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "FEDDERSHOL",
+   "Fedders Holding",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "FONEBOX",
+   "Fonebox Retail",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "FRONTSP",
+   "Frontier Springs",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "GALAXYSURF",
+   "Galaxy Surfact.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "GKSL",
+   "Gujarat Kidney",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "GLASSWALL",
+   "Glass Wall Syst.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "GNA",
+   "GNA Axles",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "GOLDIAM",
+   "Goldiam Intl.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "HEXAGON",
+   "Hexagon Nutri.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "HOACFOODS",
+   "Hoac Foods",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "HUHTAMAKI",
+   "Huhtamaki India",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "IMFA",
+   "Indian Metals & Ferro Alloys Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "INFOBEAN",
+   "InfoBeans Technologies Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "JAYBARMARU",
+   "Jay Bharat Maru.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "JSIPL",
+   "Jindal Supreme",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "KANOHAR",
+   "Kanohar Elect.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "KANPRPLA",
+   "Kanpur Plastipa.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "KHAZANCHI",
+   "Khazanchi Jewell",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "KRN",
+   "KRN Heat Exchanger and Refrigeration Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "KRYSTAL",
+   "Krystal Integrat",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "LAXMIINDIA",
+   "Laxmi India Finance Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "LOTUSDEV",
+   "Sri Lotus",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "LRRPL",
+   "Lead Reclaim",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "MANAV",
+   "Manav Infra",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "MANINDS",
+   "Man Industries (India) Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "MARSONS",
+   "Marsons",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "MARUSHIKA",
+   "Marushika Tech.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "MAYURUNIQ",
+   "Mayur Uniquoters",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "MONARCH",
+   "Monarch Networth",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "NEOCHEM",
+   "Neochem Bio",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ONEPOINT",
+   "One Point One Solutions",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ORIRAIL",
+   "Oriental Rail Infrastructure Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "PASUPTAC",
+   "Pasupati Acrylon",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "PPL",
+   "Prakash Pipes Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "PRASOLCHEM",
+   "Prasol Chemicals",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "PRECOT",
+   "Precot",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "PREMIERPOL",
+   "Premier Polyfilm",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "PRIMECAB",
+   "Prime Cable Ind.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "RAMBHAJO",
+   "Advit Jewels",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "RATNAVEER",
+   "Ratnaveer Precision Engineering",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "RAYMONDLSL",
+   "Raymond Lifestyle Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "RAYMONDREL",
+   "Raymond Realty",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "ROCKINGDCE",
+   "Rockingdeals Cir",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "SAHASRA",
+   "Sahasra Electronic Solutions Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "SEAMECLTD",
+   "SEAMEC Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "SGFIN",
+   "SG Finserve Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "SHREEPUSHK",
+   "Sh.Pushkar Chem.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "SHRINGARMS",
+   "Shringar House",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "SIMCA",
+   "Simca Advertis.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "SONA",
+   "Sonaselection India",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "SOTL",
+   "Savita Oil Tech",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "STAR",
+   "Strides Pharma Science Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "STOVEKRAFT",
+   "Stove Kraft Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "SUNLITE",
+   "Sunlite Recycli.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "SURYODAY",
+   "Suryoday Small Finance Bank Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "SWASTIKAIN",
+   "Swastika Infra",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "TAALTECH",
+   "TAAL Tech Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "TAMBOLIIN",
+   "Tamboli Industri",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "TBI",
+   "TBI Corn Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "TECHNOCRAF",
+   "Technocraft Ven.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "TRUALT",
+   "Trualt Bioenergy",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "UTSSAV",
+   "Utssav CZ Gold",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "VENKEYS",
+   "Venky's (India)",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "VENUSREM",
+   "Venus Remedies",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "VETO",
+   "Veto Switchgears",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "VIDHIING",
+   "Vidhi Specialty Food Ingredients Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "VIDYAWIRES",
+   "Vidya Wires",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "VIVIANA",
+   "Viviana Power",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "VMARCIND",
+   "V-Marc India",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "WENDT",
+   "Wendt India Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "XTRANET",
+   "Xtranet Techno.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "AEROENTER",
+   "Aeroflex Enter.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "DURLAX",
+   "Durlax Top",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "GANDHAR",
+   "Gandhar Oil Ref.",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "OMAXAUTO",
+   "Omax Autos",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "PANAMAPET",
+   "Panama Petrochem",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "UDAYJEW",
+   "Uday Jewellery",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "UNIVASTU",
+   "Univastu India",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "500220",
+   "Jasch Industries",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "500346",
+   "Punjab Commun.",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "526071",
+   "Stellant Secu.",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "526638",
+   "Texel Industries Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "530427",
+   "Choksi Asia",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "530615",
+   "Garg Furnace",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "530741",
+   "Ovobel Foods",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "538565",
+   "Vistar Amar",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "538862",
+   "My Money Sec.",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "540652",
+   "Captain Techno.",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "541083",
+   "Inflame Appliances Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "543351",
+   "Naapbooks",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "543895",
+   "Exhicon Events",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "544047",
+   "Siyaram Recycling Industries Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "544354",
+   "Solarium Green Energy Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "544383",
+   "Paradeep Pari.",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "544458",
+   "Shree Refrigerations Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "544809",
+   "Adon Agro",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "APEXECO",
+   "Apex Ecotech",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "BALUFORGE",
+   "Balu Forge Industries Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "BELLACASA",
+   "Bella Casa Fashion & Retail Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "CANARYS",
+   "Canarys Automa.",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "CAPACITE",
+   "Capacite Infraprojects Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "CARYSIL",
+   "Carysil Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "DBREALTY",
+   "Valor Estate Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "DEEPA",
+   "Deepa Jewellers",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "DENTALKART",
+   "Vasa Denticity Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "EPWINDIA",
+   "EPW India",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "HIRECT",
+   "Hirect Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "IFBIND",
+   "IFB Industries Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "INDIAGLYCO",
+   "India Glycols",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "INDOAMIN",
+   "Indo Amines",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "INTEGRITY",
+   "Integrity Infra.",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "J&KBANK",
+   "Jammu and Kashmir Bank Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "JKIL",
+   "J Kumar Infraprojects Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "KILITCH",
+   "Kilitch Drugs (India) Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "KIRLFER",
+   "Kirloskar Ferrous Industries Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "LTFOODS",
+   "L T Foods Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "LUXIND",
+   "Lux Industries Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "MEGATHERM",
+   "Megatherm Induction Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "MPSLTD",
+   "MPS Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "MVGJL",
+   "Manoj Vaibhav",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "MYMUDRA",
+   "My Mudra Fin.",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "NITINSPIN",
+   "Nitin Spinners Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "NUVAMA",
+   "Nuvama Wealth Management Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "OSELDEVICE",
+   "OSEL Devices Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "PRAKASH",
+   "Prakash Industries Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "PRATHAM",
+   "Pratham EPC Projects Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "PROTEAN",
+   "Protean eGov Technologies Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "RBZJEWEL",
+   "RBZ Jewellers Lt",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "RELTD",
+   "Ravindra Energy Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "SAFARI",
+   "Safari Industries (India) Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "SARDAEN",
+   "Sarda Energy & Minerals Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "SHANTIGOLD",
+   "Shanti Gold International",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "SHEETAL",
+   "Sheetal Univer.",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "SHREEOSFM",
+   "Shree OSFM E-Mobility Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "SIDDHIKA",
+   "Siddhika Coatins",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "TECHERA",
+   "Techera Engineering India Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "THEJO",
+   "Thejo Engineering Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "TRACXN",
+   "Tracxn Technologies Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "UNIDT",
+   "United Drilling",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "YAAP",
+   "Yaap Digital Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "ZOTA",
+   "Zota Health Care Ltd",
+   "MR: Screener page not found — kept"
+  ]
+ ],
  "investor_moves": [],
  "no_price": [],
- "warnings": [],
+ "warnings": [
+  "Screener blocked the monthly review part-way — it will run again on the next run"
+ ],
  "first_marked": [],
  "new_listing": [
   [
    "544694",
    "Accretion Nutraveda",
-   "close 379.05 vs 20 EMA 353.97 → SP"
+   "close 404 vs 20 EMA 358.74 → SP"
   ],
   [
    "APSISAERO",
    "Apsis Aerocom Ltd",
-   "close 631 vs 20 EMA 570.82 → SP"
+   "close 625.05 vs 20 EMA 575.98 → SP"
   ],
   [
    "INTEGRIS",
    "Integris Medtech Ltd",
-   "close 562.9 (too new for any EMA)"
+   "close 567.35 (too new for any EMA)"
   ],
   [
    "MKJEWELS",
    "M. K. Sons Fine",
-   "close 201.48 vs 20 EMA 169.86 → SP"
+   "close 206.83 vs 20 EMA 175.83 → SP"
   ],
   [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
-   "close 299.3 vs 20 EMA 295.3 → SP"
+   "close 321.25 vs 20 EMA 297.77 → SP"
   ],
   [
    "RSL",
    "Rajputana Stain.",
-   "close 161.98 vs 20 EMA 160.23 → SP"
+   "close 163.92 vs 20 EMA 160.58 → SP"
   ],
   [
    "SMT",
@@ -48,12 +1296,12 @@
   [
    "TEAMTECH",
    "Teamtech Formwork",
-   "close 188.95 vs 20 EMA 181.4 → SP"
+   "close 185 vs 20 EMA 181.75 → SP"
   ],
   [
    "UDAYJEW",
    "Uday Jewellery",
-   "close 203 vs 20 EMA 202.44 → SP"
+   "close 198.98 vs 20 EMA 202.11 → DT"
   ],
   [
    "544551",
@@ -63,22 +1311,22 @@
   [
    "544623",
    "Mother Nutri",
-   "close 156.2 vs 20 EMA 163.74"
+   "close 162 vs 20 EMA 163.58"
   ],
   [
    "544735",
    "Novus Loyalty",
-   "close 203 vs 20 EMA 204.77"
+   "close 205.85 vs 20 EMA 204.87"
   ],
   [
    "544740",
    "TIPCO Engineering",
-   "close 422.35 vs 20 EMA 435.89"
+   "close 443.45 vs 20 EMA 436.61"
   ],
   [
    "544746",
    "Safety Controls & Devices Ltd",
-   "close 62.3 vs 20 EMA 66.38"
+   "close 65.56 vs 20 EMA 66.3"
   ],
   [
    "544755",
@@ -88,165 +1336,163 @@
   [
    "544765",
    "Vegorama Punjabi",
-   "close 315.65 vs 20 EMA 346.35"
+   "close 328.2 vs 20 EMA 344.62"
   ],
   [
    "544773",
    "Merritronix",
-   "close 346.15 vs 20 EMA 378.76"
+   "close 359.4 vs 20 EMA 376.92"
   ],
   [
    "544774",
    "SMR Jewels",
-   "close 69.2 vs 20 EMA 73.71"
+   "close 75.89 vs 20 EMA 73.92"
   ],
   [
    "544810",
    "Sampark India",
-   "close 104.35 vs 20 EMA 117.66"
+   "close 114 vs 20 EMA 117.31"
   ],
   [
    "544812",
    "Atharva Poly-Plast",
-   "close 128.05 vs 20 EMA 134.29"
+   "close 130.4 vs 20 EMA 133.92"
   ],
   [
    "544844",
    "Poojaa Precision Engg. Ltd",
-   "close 1081.35 vs 20 EMA 1148.76"
+   "close 1165.4 vs 20 EMA 1150.34"
   ],
   [
    "544971",
    "Vans Electroengineerings",
-   "close 608.5 vs 20 EMA 618.47"
+   "close 578.1 vs 20 EMA 614.61"
   ],
   [
    "544980",
    "SJP Ultrasonics",
-   "close 83.31 vs 20 EMA 90.48"
+   "close 81.5 vs 20 EMA 89.63"
   ],
   [
    "ACETEC",
    "Acetech E-Commerce",
-   "close 81.85 vs 20 EMA 118.56"
+   "close 76.1 vs 20 EMA 114.52"
   ],
   [
    "ADISOFT",
    "Adisoft Technol.",
-   "close 230.15 vs 20 EMA 245.8"
+   "close 234.5 vs 20 EMA 244.72"
   ],
   [
    "AEROPLANE",
    "A C J K Exports",
-   "close 212.91 vs 20 EMA 257.18"
+   "close 202.27 vs 20 EMA 251.95"
   ],
   [
    "ANAWIL",
    "Anawil Wire and Engineering Ltd",
-   "close 380.2 vs 20 EMA 380.27"
+   "close 382.1 vs 20 EMA 380.45"
   ],
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 385.75 vs 20 EMA 504.92"
+   "close 403.05 vs 20 EMA 495.2"
   ],
   [
    "DHABRIYA",
    "Dhabriya Poly.",
-   "close 483.4 vs 20 EMA 490.49"
+   "close 466.35 vs 20 EMA 488.19"
   ],
   [
    "ESDS",
    "ESDS Software Solution Ltd",
-   "close 1012.4 vs 20 EMA 1045.26"
+   "close 1028.4 vs 20 EMA 1040.24"
   ],
   [
    "GLASSWALL",
    "Glass Wall Syst.",
-   "close 228.1 vs 20 EMA 246.63"
+   "close 225.25 vs 20 EMA 242.4"
   ],
   [
    "HEXAGON",
    "Hexagon Nutri.",
-   "close 56.06 vs 20 EMA 58.55"
+   "close 55.02 vs 20 EMA 58.22"
   ],
   [
    "JSIPL",
    "Jindal Supreme",
-   "close 141.19 vs 20 EMA 154.21"
+   "close 135.1 vs 20 EMA 152.39"
   ],
   [
    "KANOHAR",
    "Kanohar Elect.",
-   "close 908.4 vs 20 EMA 949.96"
+   "close 914.7 vs 20 EMA 942.2"
   ],
   [
    "MARUSHIKA",
    "Marushika Tech.",
-   "close 99.95 vs 20 EMA 110.71"
+   "close 102 vs 20 EMA 109.88"
   ],
   [
    "PRASOLCHEM",
    "Prasol Chemicals",
-   "close 725.05 vs 20 EMA 743.97"
+   "close 717.15 vs 20 EMA 739.18"
   ],
   [
    "RAMBHAJO",
    "Advit Jewels",
-   "close 265.25 vs 20 EMA 289.35"
+   "close 261.9 vs 20 EMA 286.74"
   ],
   [
    "SIMCA",
    "Simca Advertis.",
-   "close 480 vs 20 EMA 486.52"
+   "close 479.95 vs 20 EMA 485.9"
   ],
   [
    "SONA",
    "Sonaselection India",
-   "close 109.88 vs 20 EMA 127.79"
+   "close 115.37 vs 20 EMA 126.61"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 173.26 vs 20 EMA 187"
+   "close 172.35 vs 20 EMA 185.6"
   ],
   [
    "TAALTECH",
    "TAAL Tech Ltd",
-   "close 788.65 vs 20 EMA 847.36"
+   "close 759 vs 20 EMA 838.94"
   ],
   [
    "TAMBOLIIN",
    "Tamboli Industri",
-   "close 298.05 vs 20 EMA 315.63"
+   "close 289.7 vs 20 EMA 313.16"
   ],
   [
    "TECHNOCRAF",
    "Technocraft Ven.",
-   "close 494.1 vs 20 EMA 533.14"
+   "close 397.7 vs 20 EMA 520.24"
   ],
   [
    "XTRANET",
    "Xtranet Techno.",
-   "close 208.05 vs 20 EMA 227.25"
+   "close 203.75 vs 20 EMA 225.01"
   ]
  ],
  "per_alert": {
-  "TTM Profit > 30%": 0,
-  "52W High": 0,
-  "Daily Volume Scan": 0,
-  "Weekly Volume Scan": 0,
-  "Ready after 6 Months": 0,
+  "TTM Profit > 30%": 9,
+  "52W High": 16,
+  "Daily Volume Scan": 5,
+  "Weekly Volume Scan": 5,
+  "Ready after 6 Months": 2,
   "Mukul Mahavir Agrawal": 0,
   "Ashish Kacholia": 0
  },
- "email_total": 0,
- "already_listed": 0,
+ "email_total": 24,
+ "already_listed": 20,
  "price_date": "31 Dec 2026",
- "monthly_pass": 0,
+ "monthly_pass": 174,
  "mode": "auto",
- "monthly_done": false,
- "run_at": "31 Dec 2026, 01:39 PM IST",
- "charts_at": "31 Dec 2026, 03:42 PM IST",
- "rs_at": "01 Jan 2027, 02:12 AM IST"
+ "monthly_done": true,
+ "run_at": "01 Jan 2027, 10:24 AM IST"
 }
