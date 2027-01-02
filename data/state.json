@@ -351,19 +351,132 @@
     "<179876190814.2921060.104788131661879528@screener.in>",
     "<179876219216.2921060.17037687821891776066@screener.in>",
     "<179876219868.2921060.11562124444488109411@screener.in>",
-    "<179876231502.2921060.10519585507311058711@screener.in>"
+    "<179876231502.2921060.10519585507311058711@screener.in>",
+    "<179884794785.3306805.839228457605518321@screener.in>",
+    "<179884818928.3306805.8132861457999754994@screener.in>",
+    "<179884848154.3306805.4208488034564809602@screener.in>",
+    "<179884848801.3306805.4013311513091278735@screener.in>",
+    "<179884849866.3306805.148773510889645529@screener.in>"
   ],
-  "last_run": "2027-01-01T14:08+05:30",
+  "last_run": "2027-01-02T08:08+05:30",
   "last_monthly": "2026-12-01",
-  "pending": {},
+  "pending": {
+    "SENORES": {
+      "code": "SENORES",
+      "name": "Senores Pharma.",
+      "consolidated": true,
+      "screener_path": "/company/SENORES/consolidated/",
+      "sources": [
+        "TTM Profit > 30%",
+        "52W High"
+      ],
+      "notes": [],
+      "since": "2027-01-02"
+    },
+    "INNOVACAP": {
+      "code": "INNOVACAP",
+      "name": "Innova Captab",
+      "consolidated": true,
+      "screener_path": "/company/INNOVACAP/consolidated/",
+      "sources": [
+        "TTM Profit > 30%",
+        "52W High"
+      ],
+      "notes": [],
+      "since": "2027-01-02"
+    },
+    "STYLAMIND": {
+      "code": "STYLAMIND",
+      "name": "Stylam Industrie",
+      "consolidated": false,
+      "screener_path": "/company/STYLAMIND/",
+      "sources": [
+        "TTM Profit > 30%",
+        "52W High"
+      ],
+      "notes": [],
+      "since": "2027-01-02"
+    },
+    "PNGSREVA": {
+      "code": "PNGSREVA",
+      "name": "PNGS Reva Diamo.",
+      "consolidated": false,
+      "screener_path": "/company/PNGSREVA/",
+      "sources": [
+        "TTM Profit > 30%",
+        "Weekly Volume Scan",
+        "52W High"
+      ],
+      "notes": [],
+      "since": "2027-01-02"
+    },
+    "NITTAGELA": {
+      "code": "NITTAGELA",
+      "name": "Nitta Gelatin",
+      "consolidated": true,
+      "screener_path": "/company/NITTAGELA/consolidated/",
+      "sources": [
+        "TTM Profit > 30%",
+        "Daily Volume Scan",
+        "52W High"
+      ],
+      "notes": [],
+      "since": "2027-01-02"
+    },
+    "VEEGALAND": {
+      "code": "VEEGALAND",
+      "name": "Veegaland Developers",
+      "consolidated": false,
+      "screener_path": "/company/VEEGALAND/",
+      "sources": [
+        "TTM Profit > 30%"
+      ],
+      "notes": [],
+      "since": "2027-01-02"
+    },
+    "544626": {
+      "code": "544626",
+      "name": "Exato Technologies",
+      "consolidated": false,
+      "screener_path": "/company/544626/",
+      "sources": [
+        "TTM Profit > 30%",
+        "52W High"
+      ],
+      "notes": [],
+      "since": "2027-01-02"
+    },
+    "STEAMHOUSE": {
+      "code": "STEAMHOUSE",
+      "name": "Steamhouse India",
+      "consolidated": false,
+      "screener_path": "/company/STEAMHOUSE/",
+      "sources": [
+        "52W High"
+      ],
+      "notes": [],
+      "since": "2027-01-02"
+    },
+    "EMUDHRA": {
+      "code": "EMUDHRA",
+      "name": "eMudhra",
+      "consolidated": true,
+      "screener_path": "/company/EMUDHRA/consolidated/",
+      "sources": [
+        "52W High"
+      ],
+      "notes": [],
+      "since": "2027-01-02"
+    }
+  },
   "last_strategy_check": "2027-01-01",
   "investors_since": "2026-11-07",
   "rs_preview_done": "0/80/SP",
   "screener_login": {
-    "checked": "2027-01-01",
+    "checked": "2027-01-02",
     "ok": true,
-    "pages": 368,
-    "logged": 362
+    "pages": 1,
+    "logged": 1
   },
   "last_charts": "2027-01-01T15:41+05:30"
 }
