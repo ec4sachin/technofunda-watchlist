@@ -2,19 +2,19 @@
  "last": "2027-01-02",
  "status": {
   "bse": {
-   "days": 2,
+   "days": 1,
    "rows": 0,
    "last_error": "HTTP 403 (AnnGetData/w?strCat=-1)"
   },
   "nse": {
-   "days": 2,
-   "rows": 361,
+   "days": 1,
+   "rows": 62,
    "last_error": ""
   },
   "matched": {
    "bse_codes": 63,
-   "nse_only_codes": 234,
-   "new": 7
+   "nse_only_codes": 236,
+   "new": 3
   }
  },
  "items": {
@@ -571,6 +571,14 @@
    }
   ],
   "DHARARAIL": [
+   {
+    "d": "2027-01-02",
+    "t": "Dhara Rail Projects Limited has informed the Exchange about Bagging/Receiving of orders/contracts amounting to &#8377;10.06 crore (Inclusive of GST)",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/DHARA_02012027122908_Reg_30_Order.pdf",
+    "ex": "NSE",
+    "seen": "2027-01-02"
+   },
    {
     "d": "2026-12-11",
     "t": "Dhara Rail Projects Limited has informed the Exchange about Bagging/Receiving of orders/contracts",
@@ -2018,6 +2026,14 @@
   ],
   "BHAGERIA": [
    {
+    "d": "2027-01-02",
+    "t": "Bhageria Industries Limited has informed the Exchange about Solar Power Project at Arangaon Dumala , Taluka Shrigonda, District Ahilyanagar, Maharashtra Commissioning under the MSKVY 2.0",
+    "k": "Capacity",
+    "url": "https://nsearchives.nseindia.in/corporate/BHAGERIA_02012027095818_Sign-Reg_30_Solar-010127.pdf",
+    "ex": "NSE",
+    "seen": "2027-01-02"
+   },
+   {
     "d": "2027-01-01",
     "t": "Bhageria Industries Limited Intimated regarding Commissioning and Commencement of Commercial Production of H-ACID Capacity Expansion at Boisar Tarapur Plant",
     "k": "Capacity",
@@ -2076,12 +2092,12 @@
     "seen": "2027-01-02"
    }
   ],
-  "KORE": [
+  "TECHNOCRAF": [
    {
-    "d": "2027-01-01",
-    "t": "Jay Jalaram Technologies Limited has informed the Exchange about incorporation of wholly-owned subsidiary company.",
-    "k": "Acquisition / JV",
-    "url": "https://nsearchives.nseindia.in/corporate/KORE_01012027142403_Incorproation_of_WOS_01012027Signed.pdf",
+    "d": "2027-01-02",
+    "t": "Technocraft Ventures Limited has informed the Exchange regarding receipt of lowest bidder (L-1) for the tender invited by Uttar Pradesh Jal Nigam for Construction and Commissioning of 100 MLD Sewage Treatment Plant in replacement of the existing 78 MLD STP at Dhandhupura, Agra",
+    "k": "Order",
+    "url": "https://nsearchives.nseindia.in/corporate/TECHNOCRAFT_02012027121742_Intimation_of_receipt_of_Lowest_Bidder__L-1__status_from_UP_Jal_Nigam.pdf",
     "ex": "NSE",
     "seen": "2027-01-02"
    }
