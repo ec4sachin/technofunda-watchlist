@@ -1,85 +1,108 @@
 {
- "added": [
-  [
-   "PNGSREVA",
-   "PNGS Reva Diamo.",
-   "marks 6.5/13 · 3-month RS 79 (vs 3699 BSE stocks) · TTM Profit > 30%, Weekly Volume Scan, 52W High"
-  ],
-  [
-   "EMUDHRA",
-   "eMudhra",
-   "marks 9.8/13 · 3-month RS 79 (vs 3567 BSE stocks) · 52W High"
-  ]
- ],
- "rejected": [
-  [
-   "SENORES",
-   "Senores Pharma.",
-   "9.8/13 · cash tax only 0.56× the tax in the P&L (3 years, needs above 0.6)"
-  ],
-  [
-   "INNOVACAP",
-   "Innova Captab",
-   "11.7/13 · 3-month RS 29 (need above 70)"
-  ],
-  [
-   "STYLAMIND",
-   "Stylam Industrie",
-   "7.2/13 · 3-month RS 67 (need above 70)"
-  ],
-  [
-   "NITTAGELA",
-   "Nitta Gelatin",
-   "12.4/13 · 3-month RS 57 (need above 70)"
-  ],
-  [
-   "VEEGALAND",
-   "Veegaland Developers",
-   "5.2/13"
-  ],
-  [
-   "544626",
-   "Exato Technologies",
-   "10.4/13 · 3-month RS 46 (need above 70)"
-  ],
-  [
-   "STEAMHOUSE",
-   "Steamhouse India",
-   "5.2/13"
-  ]
- ],
+ "added": [],
+ "rejected": [],
  "to_dt": [
   [
-   "524218",
-   "Resonance Speci.",
-   "close 176.85 < 200 EMA 178.01"
+   "BETA",
+   "Beta Drugs Ltd",
+   "close 1832 < 200 EMA 1833"
+  ],
+  [
+   "BMWVENTLTD",
+   "BMW Ventures",
+   "close 58.01 < 200 EMA 59.66"
+  ],
+  [
+   "DEEPAKFERT",
+   "Deepak Fertilisers & Petrochemicals Corp Ltd",
+   "close 1346.6 < 200 EMA 1360.94"
+  ],
+  [
+   "DOLPHIN",
+   "Dolphin Offshore",
+   "close 525.25 < 200 EMA 530.39"
   ]
  ],
  "to_sp": [
   [
-   "544442",
-   "Chemkart India",
-   "close 191.95 > 200 EMA 190.88"
+   "ARIES",
+   "Aries Agro",
+   "close 442.9 > 200 EMA 434.9"
   ],
   [
-   "544765",
-   "Vegorama Punjabi",
-   "close 345 > 20 EMA 344.65"
+   "ESDS",
+   "ESDS Software Solution Ltd",
+   "close 1079.8 > 20 EMA 1044.01"
   ],
   [
-   "UTSSAV",
-   "Utssav CZ Gold",
-   "close 293.8 > 200 EMA 292.1"
+   "FONEBOX",
+   "Fonebox Retail",
+   "close 108.1 > 200 EMA 108.09"
+  ],
+  [
+   "GNA",
+   "GNA Axles",
+   "close 539.85 > 200 EMA 491.17"
+  ],
+  [
+   "PATELRMART",
+   "Patel Retail",
+   "close 227.68 > 200 EMA 223.17"
+  ],
+  [
+   "PRECOT",
+   "Precot",
+   "close 661.15 > 200 EMA 644.12"
+  ],
+  [
+   "UNIVASTU",
+   "Univastu India",
+   "close 119.89 > 200 EMA 119.48"
   ]
  ],
  "removed": [
   [
-   "BECTORFOOD",
-   "Mrs Bectors",
-   "SP: marks 10.3/13 OK, but revenue guidance +15.0% a year (need 20% or more)"
+   "ESDS",
+   "ESDS Software Solution Ltd",
+   "SP: marks 8.7/13 OK, but cash tax only 0.24× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "FONEBOX",
+   "Fonebox Retail",
+   "SP: marks 10.3/13 OK, but cash tax only 0.06× the tax in the P&L (3 years, needs above 0.6)"
+  ],
+  [
+   "PRECOT",
+   "Precot",
+   "SP: marks 10.3/13 OK, but cash tax only 0.12× the tax in the P&L (3 years, needs above 0.6)"
   ]
  ],
  "unchecked": [
+  [
+   "544682",
+   "GRE Renew",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544695",
+   "Msafe Equipments",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544746",
+   "Safety Controls & Devices Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544755",
+   "Recode Studios",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "544810",
+   "Sampark India",
+   "DT: Screener page not found — kept"
+  ],
   [
    "544812",
    "Atharva Poly-Plast",
@@ -153,11 +176,6 @@
   [
    "APOLLOPIPE",
    "Apollo Pipes Ltd",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "ARIES",
-   "Aries Agro",
    "DT: Screener page not found — kept"
   ],
   [
@@ -236,11 +254,6 @@
    "DT: Screener page not found — kept"
   ],
   [
-   "ESDS",
-   "ESDS Software Solution Ltd",
-   "DT: Screener page not found — kept"
-  ],
-  [
    "FCL",
    "Fineotex Chemical Ltd",
    "DT: Screener page not found — kept"
@@ -248,11 +261,6 @@
   [
    "FEDDERSHOL",
    "Fedders Holding",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "FONEBOX",
-   "Fonebox Retail",
    "DT: Screener page not found — kept"
   ],
   [
@@ -273,11 +281,6 @@
   [
    "GLASSWALL",
    "Glass Wall Syst.",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "GNA",
-   "GNA Axles",
    "DT: Screener page not found — kept"
   ],
   [
@@ -421,11 +424,6 @@
    "DT: Screener page not found — kept"
   ],
   [
-   "PATELRMART",
-   "Patel Retail",
-   "DT: Screener page not found — kept"
-  ],
-  [
    "PPL",
    "Prakash Pipes Ltd",
    "DT: Screener page not found — kept"
@@ -433,11 +431,6 @@
   [
    "PRASOLCHEM",
    "Prasol Chemicals",
-   "DT: Screener page not found — kept"
-  ],
-  [
-   "PRECOT",
-   "Precot",
    "DT: Screener page not found — kept"
   ],
   [
@@ -566,11 +559,6 @@
    "DT: Screener page not found — kept"
   ],
   [
-   "UNIVASTU",
-   "Univastu India",
-   "DT: Screener page not found — kept"
-  ],
-  [
    "VENKEYS",
    "Venky's (India)",
    "DT: Screener page not found — kept"
@@ -616,8 +604,23 @@
    "DT: Screener page not found — kept"
   ],
   [
-   "524218",
-   "Resonance Speci.",
+   "BETA",
+   "Beta Drugs Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "BMWVENTLTD",
+   "BMW Ventures",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "DEEPAKFERT",
+   "Deepak Fertilisers & Petrochemicals Corp Ltd",
+   "DT: Screener page not found — kept"
+  ],
+  [
+   "DOLPHIN",
+   "Dolphin Offshore",
    "DT: Screener page not found — kept"
   ],
   [
@@ -833,6 +836,11 @@
   [
    "BALUFORGE",
    "Balu Forge Industries Ltd",
+   "MR: Screener page not found — kept"
+  ],
+  [
+   "BECTORFOOD",
+   "Mrs Bectors",
    "MR: Screener page not found — kept"
   ],
   [
@@ -1149,6 +1157,11 @@
    "close 442.55 vs 20 EMA 437.17 → SP"
   ],
   [
+   "544765",
+   "Vegorama Punjabi",
+   "close 345 vs 20 EMA 344.65 → SP"
+  ],
+  [
    "544844",
    "Poojaa Precision Engg. Ltd",
    "close 1190.15 vs 20 EMA 1154.13 → SP"
@@ -1171,17 +1184,17 @@
   [
    "MPIMANIPAL",
    "Manipal Payment and Identity Solutions Ltd",
-   "close 321.25 vs 20 EMA 297.77 → SP"
+   "close 319.25 vs 20 EMA 299.82 → SP"
   ],
   [
    "RSL",
    "Rajputana Stain.",
-   "close 165.77 vs 20 EMA 161.08 → SP"
+   "close 166.04 vs 20 EMA 161.55 → SP"
   ],
   [
    "SMT",
    "Sahajanand Medical Technologies Ltd",
-   "close 645.2 vs 20 EMA 590.1 → SP"
+   "close 677.8 vs 20 EMA 598.52 → SP"
   ],
   [
    "TEAMTECH",
@@ -1191,7 +1204,7 @@
   [
    "UDAYJEW",
    "Uday Jewellery",
-   "close 202.19 vs 20 EMA 202.12 → SP"
+   "close 202.17 vs 20 EMA 202.13 → SP"
   ],
   [
    "544551",
@@ -1212,11 +1225,6 @@
    "544755",
    "Recode Studios",
    "close 275 vs 20 EMA 288.83"
-  ],
-  [
-   "544765",
-   "Vegorama Punjabi",
-   "close 345 vs 20 EMA 344.65"
   ],
   [
    "544810",
@@ -1251,42 +1259,42 @@
   [
    "AEROPLANE",
    "A C J K Exports",
-   "close 192.16 vs 20 EMA 246.25"
+   "close 182.56 vs 20 EMA 240.19"
   ],
   [
    "AONESTEELS",
    "A-One Steels",
-   "close 403.05 vs 20 EMA 495.2"
+   "close 322.45 vs 20 EMA 478.71"
   ],
   [
    "DHABRIYA",
    "Dhabriya Poly.",
-   "close 470.65 vs 20 EMA 486.52"
+   "close 476.35 vs 20 EMA 485.55"
   ],
   [
    "ESDS",
    "ESDS Software Solution Ltd",
-   "close 1028.4 vs 20 EMA 1040.24"
+   "close 1079.8 vs 20 EMA 1044.01"
   ],
   [
    "GLASSWALL",
    "Glass Wall Syst.",
-   "close 225.25 vs 20 EMA 242.4"
+   "close 235.7 vs 20 EMA 241.76"
   ],
   [
    "HEXAGON",
    "Hexagon Nutri.",
-   "close 55.85 vs 20 EMA 57.99"
+   "close 56.76 vs 20 EMA 57.87"
   ],
   [
    "JSIPL",
    "Jindal Supreme",
-   "close 141.85 vs 20 EMA 151.38"
+   "close 143.64 vs 20 EMA 150.64"
   ],
   [
    "KANOHAR",
    "Kanohar Elect.",
-   "close 914.7 vs 20 EMA 942.2"
+   "close 921.6 vs 20 EMA 940.24"
   ],
   [
    "MARUSHIKA",
@@ -1296,12 +1304,12 @@
   [
    "PRASOLCHEM",
    "Prasol Chemicals",
-   "close 717.15 vs 20 EMA 739.18"
+   "close 737.05 vs 20 EMA 738.98"
   ],
   [
    "RAMBHAJO",
    "Advit Jewels",
-   "close 272.9 vs 20 EMA 285.42"
+   "close 276.7 vs 20 EMA 284.59"
   ],
   [
    "SIMCA",
@@ -1311,32 +1319,32 @@
   [
    "SONA",
    "Sonaselection India",
-   "close 121 vs 20 EMA 126.07"
+   "close 120.7 vs 20 EMA 125.56"
   ],
   [
    "SWASTIKAIN",
    "Swastika Infra",
-   "close 173.12 vs 20 EMA 184.41"
+   "close 172.92 vs 20 EMA 183.31"
   ],
   [
    "TAALTECH",
    "TAAL Tech Ltd",
-   "close 771.7 vs 20 EMA 832.54"
+   "close 810.9 vs 20 EMA 830.48"
   ],
   [
    "TAMBOLIIN",
    "Tamboli Industri",
-   "close 294.75 vs 20 EMA 311.41"
+   "close 300.5 vs 20 EMA 310.37"
   ],
   [
    "TECHNOCRAF",
    "Technocraft Ven.",
-   "close 420.95 vs 20 EMA 510.78"
+   "close 336.8 vs 20 EMA 494.21"
   ],
   [
    "XTRANET",
    "Xtranet Techno.",
-   "close 206.9 vs 20 EMA 223.28"
+   "close 209.66 vs 20 EMA 221.99"
   ]
  ],
  "per_alert": {
@@ -1351,8 +1359,8 @@
  "email_total": 0,
  "already_listed": 0,
  "price_date": "01 Jan 2027",
- "monthly_pass": 190,
+ "monthly_pass": 186,
  "mode": "auto",
  "monthly_done": true,
- "run_at": "02 Jan 2027, 01:28 PM IST"
+ "run_at": "02 Jan 2027, 02:31 PM IST"
 }
